@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:magnesium_ingot",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:magnesium_ingot",
+      "required": false
+    }
+  ]
+}

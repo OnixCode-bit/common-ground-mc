@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "moremekanismprocessing:dust_electrotine",
+      "required": false
+    },
+    {
+      "id": "projectred_core:electrotine_dust",
+      "required": false
+    }
+  ]
+}

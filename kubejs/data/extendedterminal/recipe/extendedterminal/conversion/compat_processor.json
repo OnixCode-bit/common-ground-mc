@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/compat_processor"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "myotus:compat_processor"
+  }
+}

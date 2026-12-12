@@ -1,0 +1,75 @@
+	[renderers.inventory_renderer]
+		hide_infinite_effects = false
+		hovering_tooltip = true
+		screen_border_distance = 3
+		tooltip_duration = true
+		max_columns = 5
+		widget_space_y = 1
+		widget_alpha = 1.0
+		widget_space_x = 1
+		scale = 4.0
+		respect_hide_particles = false
+		menu_blacklist = ["curios:curios_container", "tconstruct:*", "mekanism:*"]
+		max_rows = 255
+		debug_container_types = false
+		effects_everywhere = false
+		allow_fallback = true
+		screen_side = "LEFT"
+		renderer_type = "GUI_COMPACT"
+
+	[renderers.gui_renderer]
+		hide_infinite_effects = false
+		max_columns = 5
+		widget_space_y = 1
+		widget_alpha = 0.85
+		widget_space_x = 1
+		scale = 4.0
+		respect_hide_particles = true
+		max_rows = 255
+		allow_fallback = false
+		screen_side = "LEFT"
+		offset_x = 3
+		renderer_type = "GUI_COMPACT"
+		offset_y = 3
+
+	[widgets.inventory_compact]
+		amplifier_color = "WHITE"
+		blinking_alpha = true
+		quality_border = false
+		hide_infinite_duration = false
+		ambient_duration = false
+		compact_duration = false
+		effect_amplifier = "TOP_RIGHT"
+		ambient_border = true
+		duration_color = "GRAY"
+
+	[widgets.inventory_full_size]
+		blinking_alpha = true
+		quality_border = false
+		name_color = "WHITE"
+		ambient_duration = true
+		ambient_border = true
+		duration_color = "GRAY"
+
+	[widgets.gui_small]
+		amplifier_color = "WHITE"
+		blinking_alpha = true
+		quality_border = false
+		hide_infinite_duration = false
+		ambient_duration = false
+		effect_amplifier = "TOP_RIGHT"
+		ambient_border = true
+		separate_effects = false
+		duration_color = "GRAY"
+
+	[widgets.gui_compact]
+		amplifier_color = "WHITE"
+		blinking_alpha = true
+		compact_duration = false
+		quality_border = false
+		hide_infinite_duration = false
+		ambient_duration = false
+		effect_amplifier = "TOP_RIGHT"
+		ambient_border = true
+		separate_effects = false
+		duration_color = "GRAY"

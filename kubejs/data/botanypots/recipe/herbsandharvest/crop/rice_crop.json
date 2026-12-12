@@ -1,0 +1,7 @@
+{
+  "type": "botanypots:block_derived_crop",
+  "block": "herbsandharvest:rice_crop",
+  "input": {
+    "tag": "kitchensink:unify/rice_seeds"
+  }
+}

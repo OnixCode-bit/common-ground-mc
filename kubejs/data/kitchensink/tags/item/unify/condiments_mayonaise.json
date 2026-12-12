@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:mayo_jar_item",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:mayo",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:mayonaiseitem",
+      "required": false
+    }
+  ]
+}

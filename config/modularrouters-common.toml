@@ -1,0 +1,65 @@
+[Module]
+	sender1BaseRange = 8
+	sender1MaxRange = 16
+	sender2BaseRange = 24
+	sender2MaxRange = 48
+	vacuumBaseRange = 6
+	vacuumMaxRange = 12
+	extruder1BaseRange = 16
+	extruder1MaxRange = 32
+	extruder2BaseRange = 32
+	extruder2MaxRange = 64
+	puller2BaseRange = 12
+	puller2MaxRange = 24
+	fluid2BaseRange = 12
+	fluid2MaxRange = 24
+	senderParticles = true
+	pullerParticles = true
+	placerParticles = true
+	breakerParticles = true
+	vacuumParticles = true
+	flingerEffects = true
+	extruderSound = true
+	extruderPushEntities = true
+	breakerHarvestLevelLimit = true
+	dimensionBlacklist = []
+
+[Router]
+	baseTickRate = 20
+	ticksPerUpgrade = 2
+	hardMinTickRate = 2
+	ecoTimeout = 100
+	lowPowerTickRate = 100
+	fluidBaseTransferRate = 50
+	fluidMaxTransferRate = 400
+	mBperFluidUpgade = 10
+	fePerEnergyUpgrade = 50000
+	feXferPerEnergyUpgrade = 1000
+	blockBreakXPDrops = true
+
+["Energy Costs"]
+	activatorModuleEnergyCost = 0
+	activatorModuleEnergyCostAttack = 150
+	breakerModuleEnergyCost = 0
+	detectorModuleEnergyCost = 0
+	distributorModuleEnergyCost = 0
+	dropperModuleEnergyCost = 0
+	energydistributorModuleEnergyCost = 0
+	energyoutputModuleEnergyCost = 0
+	extruderModule1EnergyCost = 0
+	extruderModule2EnergyCost = 0
+	flingerModuleEnergyCost = 0
+	fluidModuleEnergyCost = 0
+	fluidModule2EnergyCost = 0
+	placerModuleEnergyCost = 0
+	playerModuleEnergyCost = 0
+	pullerModule1EnergyCost = 0
+	pullerModule2EnergyCost = 0
+	senderModule1EnergyCost = 0
+	senderModule2EnergyCost = 0
+	senderModule3EnergyCost = 0
+	vacuumModuleEnergyCost = 0
+	voidModuleEnergyCost = 0
+
+[Sound]
+	bleepVolume = 0.5

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:sausage_roll",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:sausagerollitem",
+      "required": false
+    }
+  ]
+}

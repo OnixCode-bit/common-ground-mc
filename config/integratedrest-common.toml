@@ -1,0 +1,8 @@
+	[general.general]
+		apiPort = 3000
+		apiBaseUrl = "http://localhost:3000/"
+		startApi = true
+
+	[core.general]
+		analytics = false
+		versionChecker = false

@@ -1,0 +1,16 @@
+levelChatScramble = 3
+levelSignScramble = 3
+levelNameScramble = 3
+
+[keg]
+	kegCapacityUnit = "millibuckets"
+	kegCapacity = 1000
+	kegCold = 2
+	kegChilly = 1
+	kegWarm = 1
+	kegHot = 2
+	kegBiomeTemp = true
+	kegDimTemp = true
+
+[recipe_book]
+	enableRecipeBookKeg = true

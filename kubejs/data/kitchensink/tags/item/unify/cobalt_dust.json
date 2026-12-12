@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:cobalt_dust",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:dust_cobalt",
+      "required": false
+    }
+  ]
+}

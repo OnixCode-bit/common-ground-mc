@@ -1,0 +1,23 @@
+{
+  "loot_table": "minecraft:chests/buried_treasure",
+  "max_result_itemcount": 12,
+  "integrated_loot_tables": {
+    "dldungeonsjbg:chest/chests/treasure/level_1": 2,
+    "dldungeonsjbg:chest/chests/treasure/level_2": 2,
+    "dldungeonsjbg:chest/chests/treasure/level_3": 2,
+    "dldungeonsjbg:chest/chests/treasure/level_4": 2,
+    "dldungeonsjbg:chest/chests/treasure/level_5": 2,
+    "dldungeonsjbg:chest/chests/treasure/level_6": 2,
+    "dldungeonsjbg:chest/chests/treasure/level_7": 2,
+    "dldungeonsjbg:chest/chests/treasure_boss/level_1": 2,
+    "dldungeonsjbg:chest/chests/treasure_boss/level_2": 2,
+    "dldungeonsjbg:chest/chests/treasure_boss/level_3": 2,
+    "dldungeonsjbg:chest/chests/treasure_boss/level_4": 2,
+    "dldungeonsjbg:chest/chests/treasure_boss/level_5": 2,
+    "dldungeonsjbg:chest/chests/treasure_boss/level_6": 2,
+    "dldungeonsjbg:chest/chests/treasure_boss/level_7": 2,
+    "irons_spellbooks:chests/citadel/spawner_reward": 2,
+    "irons_spellbooks:chests/generic_magic_treasure": 2,
+    "mes:bloody_mary_treasure": 2
+  }
+}

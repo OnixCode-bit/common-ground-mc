@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:cheese",
+      "required": false
+    },
+    {
+      "id": "croptopia:cheese",
+      "required": false
+    },
+    {
+      "id": "extradelight:cheese",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:cheeseitem",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:cheese",
+      "required": false
+    },
+    {
+      "id": "sushigocrafting:cheese",
+      "required": false
+    },
+    {
+      "id": "xycraft_machines:cheese",
+      "required": false
+    }
+  ]
+}

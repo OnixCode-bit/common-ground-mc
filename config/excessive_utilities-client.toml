@@ -1,0 +1,19 @@
+generatorParticleDensity = 1.0
+soundMufflerRadius = 8.0
+athenaTooltip = true
+disableVomit = false
+transferNodeParticleCount = 5
+
+[rainbow_generator]
+	rainbowGeneratorTimeFactor = 0.005
+	rainbowGeneratorRayWidth = 0.4
+	rainbowGeneratorRayLength = 2.5
+
+[ender_porcupine]
+	enderPorcupineSearchVolumeColor = 1728053247
+	enderPorcupineCurrentTargetColor = -1
+
+[tesseract]
+	tesseractSpeed = 0.025
+	tesseractInnerColor = -30720
+	tesseractOuterColor = -16742145

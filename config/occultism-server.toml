@@ -1,0 +1,137 @@
+[storage]
+	stabilizerTier1AdditionalMaxItemTypes = 64
+	stabilizerTier1AdditionalMaxTotalItemCount = 512000
+	stabilizerTier2AdditionalMaxItemTypes = 128
+	stabilizerTier2AdditionalMaxTotalItemCount = 1024000
+	stabilizerTier3AdditionalMaxItemTypes = 256
+	stabilizerTier3AdditionalMaxTotalItemCount = 2048000
+	stabilizerTier4AdditionalMaxItemTypes = 512
+	stabilizerTier4AdditionalMaxTotalItemCount = 4096000
+	stabilizerTier5AdditionalMaxItemTypes = 1024
+	stabilizerTier5AdditionalMaxTotalItemCount = 8192000
+	controllerMaxItemTypes = 128
+	controllerMaxTotalItemCount = 256000
+	stabilizedControllerStabilizers = 8
+	unlinkWormholeOnBreak = false
+
+[spirit_job]
+	crusherResultPickupDelay = 60
+	crystallizerResultPickupDelay = 60
+	smelterResultPickupDelay = 60
+	traderResultPickupDelay = 60
+	traderWonderingChance = 5
+	dayTimeToCast = 100
+	nightTimeToCast = 100
+	rainTimeToCast = 200
+	thunderTimeToCast = 300
+	clearWeatherTimeToCast = 100
+
+	[spirit_job.crusher_tier1]
+		tier = 1
+		timeMultiplier = 2.0
+		outputMultiplier = 1.0
+		operationCount = 1
+
+	[spirit_job.crusher_tier2]
+		tier = 2
+		timeMultiplier = 1.0
+		outputMultiplier = 1.5
+		operationCount = 1
+
+	[spirit_job.crusher_tier3]
+		tier = 3
+		timeMultiplier = 0.5
+		outputMultiplier = 2.0
+		operationCount = 1
+
+	[spirit_job.crusher_tier4]
+		tier = 4
+		timeMultiplier = 0.3
+		outputMultiplier = 3.0
+		operationCount = 1
+
+	[spirit_job.crystal_tier1]
+		tier = 1
+		timeMultiplier = 1.0
+		outputMultiplier = 1.0
+		operationCount = 1
+
+	[spirit_job.crystal_tier2]
+		tier = 2
+		timeMultiplier = 0.5
+		outputMultiplier = 1.5
+		operationCount = 1
+
+	[spirit_job.crystal_tier3]
+		tier = 3
+		timeMultiplier = 0.3
+		outputMultiplier = 2.0
+		operationCount = 1
+
+	[spirit_job.crystal_tier4]
+		tier = 4
+		timeMultiplier = 0.1
+		outputMultiplier = 3.0
+		operationCount = 1
+
+	[spirit_job.smelter_tier1]
+		timeMultiplier = 1.0
+		operationCount = 1
+
+	[spirit_job.smelter_tier2]
+		timeMultiplier = 0.5
+		operationCount = 1
+
+	[spirit_job.smelter_tier3]
+		timeMultiplier = 0.1
+		operationCount = 1
+
+	[spirit_job.smelter_tier4]
+		timeMultiplier = 0.01
+		operationCount = 1
+
+	[spirit_job.trader_sapling]
+		operationTimer = 20
+		operationCount = 1
+
+	[spirit_job.trader_otherstone]
+		operationTimer = 10
+		operationCount = 4
+
+	[spirit_job.trader_otherrock]
+		operationTimer = 10
+		operationCount = 4
+
+	[spirit_job.trader_gem]
+		operationTimer = 200
+		operationCount = 16
+
+[familiar]
+	drikwingFamiliarSlowFallingSeconds = 15
+	blacksmithFamiliarRepairChance = 0.33
+	blacksmithFamiliarUpgradeCost = 18
+	blacksmithFamiliarUpgradeCooldown = 400
+	greedySearchRange = 32
+	greedyVerticalSearchRange = 16
+
+[rituals]
+	enableClearWeatherRitual = true
+	enableRainWeatherRitual = true
+	enableThunderWeatherRitual = true
+	enableDayTimeRitual = true
+	enableNightTimeRitual = true
+	enableRemainingIngredientCountMatching = false
+	ritualDurationMultiplier = 1.0
+
+[items]
+	anyOreDivinationRod = false
+	minerOutputBeforeBreak = false
+	minerEfficiency = true
+	minerFortune = true
+	minerSilk = true
+	butcherHurtChance = 0.03999999910593033
+	butcherLifeMultiplier = 20
+	shatteredSoulChance = 0.17000000178813934
+	unbreakableChalks = false
+	maxDistanceRTP = 4096
+	maxTryRTP = 99

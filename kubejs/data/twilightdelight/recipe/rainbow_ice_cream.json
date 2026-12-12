@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neapolitan"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/aurora_ice_cream"
+    },
+    {
+      "item": "neapolitan:banana_ice_cream"
+    },
+    {
+      "item": "neapolitan:adzuki_ice_cream"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "twilightdelight:rainbow_ice_cream"
+  }
+}

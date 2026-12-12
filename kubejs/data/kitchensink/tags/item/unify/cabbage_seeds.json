@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:cabbage_seed",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cabbage_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cabbage_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:cabbageseeditem",
+      "required": false
+    }
+  ]
+}

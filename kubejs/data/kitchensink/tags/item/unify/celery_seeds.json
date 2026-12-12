@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:celery_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:celery_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:celeryseeditem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+[general]
+	cacheRetentionTicks = 10
+	perPlayerRadius = 100

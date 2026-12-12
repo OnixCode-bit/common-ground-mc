@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "butchercraft:cooked_ground_lamb",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:cookedgroundmuttonitem",
+      "required": false
+    }
+  ]
+}

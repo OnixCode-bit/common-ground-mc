@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "expandeddelight:cheese_sandwich",
+      "required": false
+    },
+    {
+      "id": "extradelight:cheese_sandwich",
+      "required": false
+    },
+    {
+      "id": "meadow:cheese_sandwich",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:cheese_sandwich",
+      "required": false
+    }
+  ]
+}

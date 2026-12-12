@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:magnesium_nugget",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:magnesium_nugget",
+      "required": false
+    }
+  ]
+}

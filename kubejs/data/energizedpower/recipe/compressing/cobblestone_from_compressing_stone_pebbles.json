@@ -1,0 +1,10 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "tag": "kitchensink:unify/stone_pebble"
+  },
+  "inputCount": 16,
+  "output": {
+    "item": "minecraft:cobblestone"
+  }
+}

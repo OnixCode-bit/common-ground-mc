@@ -1,0 +1,237 @@
+[wires]
+	sanitizeConnections = false
+	enableWireDamage = true
+	blocksBreakWires = true
+
+	[wires.copper]
+		maxLength = 16
+		transferRate = 2048
+		distanceLoss = 0.0125
+		wireConnectorInput = 256
+
+	[wires.electrum]
+		maxLength = 16
+		transferRate = 8192
+		distanceLoss = 0.003
+		wireConnectorInput = 1024
+
+	[wires.hv]
+		maxLength = 32
+		transferRate = 32768
+		distanceLoss = 8.0E-4
+		wireConnectorInput = 4096
+
+	[wires.rope]
+		maxLength = 32
+
+	[wires.cable]
+		maxLength = 32
+
+	[wires.redstone]
+		maxLength = 32
+
+	[wires.insulated_copper]
+		maxLength = 16
+
+	[wires.insulated_electrum]
+		maxLength = 16
+
+[machines]
+	dynamo_output = 3.0
+	thermoelectric_output = 1.0
+	lightning_output = 16000000
+	dieselGen_output = 4096
+	preheater_consumption = 32
+	charger_consumption = 256
+	sawmill_bladeDamage = 5
+	assembler_consumption = 80
+	radio_tower_consumption = 128
+	resonanz_observer_consumption = 128
+	resonanz_observer_paper_duration = 60
+	resonanz_observer_radius = 32
+
+		[machines.capacitors.lv]
+			storage = 100000
+			input = 256
+			output = 256
+
+		[machines.capacitors.mv]
+			storage = 1000000
+			input = 1024
+			output = 1024
+
+		[machines.capacitors.hv]
+			storage = 4000000
+			input = 4096
+			output = 4096
+
+	[machines.external_heater]
+		consumption = 8
+		speedupConsumption = 24
+
+	[machines.coredrill]
+		time = 200
+		consumption = 40
+
+	[machines.pump]
+		consumption = 250
+		consumption_accelerate = 5
+		placeCobble = true
+
+	[machines.teslacoil]
+		consumption = 256
+		consumption_active = 512
+		damage = 6.0
+
+	[machines.turret]
+		consumption = 64
+		chem_consumption = 32
+		gun_consumption = 32
+
+	[machines.garden_cloche]
+		consumption = 8
+		fertilizer = 6000
+		fluid = 250
+		growth_modifier = 1.0
+
+	[machines.lantern]
+		spawnPrevent = true
+		energyDraw = 1
+		maxStorage = 10
+
+	[machines.floodlight]
+		spawnPrevent = true
+		energyDraw = 5
+		max_storage = 80
+
+	[machines.metal_press]
+		energyModifier = 1.0
+		timeModifier = 1.0
+
+	[machines.crusher]
+		energyModifier = 1.0
+		timeModifier = 1.0
+
+	[machines.squeezer]
+		energyModifier = 1.0
+		timeModifier = 1.0
+
+	[machines.fermenter]
+		energyModifier = 1.0
+		timeModifier = 1.0
+
+	[machines.refinery]
+		energyModifier = 1.0
+
+	[machines.auto_workbench]
+		energyModifier = 1.0
+		timeModifier = 1.0
+
+	[machines.bottling_machine]
+		energyModifier = 1.0
+		timeModifier = 1.0
+
+	[machines.mixer]
+		energyModifier = 1.0
+		timeModifier = 1.0
+
+	[machines.sawmill]
+		energyModifier = 1.0
+		timeModifier = 1.0
+
+	[machines.arc_furnace]
+		energyModifier = 1.0
+		timeModifier = 1.0
+		electrodeDamage = 96000
+		recycle = ""
+
+	[machines.excavator]
+		consumption = 4096
+		speed = 1.0
+		particles = true
+		chance = 0.9
+		yield = 38400
+		initial_depletion = 0.2
+
+[ores]
+	retrogen_excavator_veins = false
+	retrogen_key = "DEFAULT"
+	retrogen_log_flagChunk = false
+	retrogen_log_remaining = false
+
+	[ores.bauxite]
+		distribution = "TRAPEZOID"
+		air_exposure = 0.0
+		vein_size = 6
+		min_y = 32
+		max_y = 112
+		attempts_per_chunk = 16
+		retrogen_enable = false
+
+	[ores.lead]
+		distribution = "TRAPEZOID"
+		air_exposure = 0.0
+		vein_size = 8
+		min_y = -32
+		max_y = 80
+		attempts_per_chunk = 12
+		retrogen_enable = false
+
+	[ores.silver]
+		distribution = "TRAPEZOID"
+		air_exposure = 0.25
+		vein_size = 9
+		min_y = -48
+		max_y = 32
+		attempts_per_chunk = 10
+		retrogen_enable = false
+
+	[ores.nickel]
+		distribution = "UNIFORM"
+		air_exposure = 0.0
+		vein_size = 5
+		min_y = -64
+		max_y = 24
+		attempts_per_chunk = 7
+		retrogen_enable = false
+
+	[ores.deep_nickel]
+		distribution = "TRAPEZOID"
+		air_exposure = 0.0
+		vein_size = 6
+		min_y = -120
+		max_y = -8
+		attempts_per_chunk = 11
+		retrogen_enable = false
+
+	[ores.uranium]
+		distribution = "TRAPEZOID"
+		air_exposure = 0.5
+		vein_size = 4
+		min_y = -64
+		max_y = -16
+		attempts_per_chunk = 9
+		retrogen_enable = false
+
+[tools]
+	hammer_durability = 100
+	cutter_durability = 250
+
+	[tools.bullet_damage]
+		casull = 10.0
+		ap = 10.0
+		buck = 2.0
+		dragon = 1.0
+		homing = 10.0
+		wolfpack = 4.0
+		wolfpack_part = 8.0
+		silver = 10.0
+		phial = 1.0
+
+	[tools.chemthrower]
+		consumption = 10
+		scroll = true
+
+	[tools.railgun]
+		consumption = 800
+		damage_modifier = 1.0

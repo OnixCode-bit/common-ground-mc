@@ -1,0 +1,36 @@
+[blocks]
+	explosionResistance = 1200.0
+	darkSteelLadderBoost = 0.15
+
+	[blocks.brokenSpawner]
+		dropChance = 1.0
+
+	[items.food]
+		enderioChance = 0.3
+		enderioRange = 16.0
+
+	[items.electromagnet]
+		energyUse = 1
+		maxEnergy = 100000
+		range = 5
+		maxItems = 20
+
+	[items.levitationstaff]
+		energyUse = 1
+		maxEnergy = 10000
+
+	[items.travelling]
+		blinkRange = 24
+		disabledTime = 5
+		energyUse = 1000
+		maxEnergy = 100000
+		itemToBlockRange = 192
+		blockToBlockRange = 96
+
+	[items.soulVials]
+		allowSpawners = false
+
+[grainsOfInfinity]
+	makesSound = true
+	fireMinAge = 260
+	maxTrackedFires = 500

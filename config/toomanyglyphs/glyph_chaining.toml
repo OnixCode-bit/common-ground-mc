@@ -1,0 +1,17 @@
+[general]
+	enabled = true
+	cost = 300
+	starter = false
+	per_spell_limit = 1
+	glyph_tier = 2
+	augment_limits = ["ars_nouveau:glyph_sensitive=2", "ars_nouveau:glyph_randomize=3"]
+	augment_cost_overrides = []
+	invalid_combos = ["ars_nouveau:glyph_wall", "ars_nouveau:glyph_burst", "ars_nouveau:glyph_linger"]
+	base_max_blocks = 16
+	bonus_blocks = 16
+	base_block_search_distance_euclidean = 1.75
+	bonus_block_distance_euclidean = 1.0
+	base_max_entities = 8
+	bonus_entities = 16
+	base_entity_distance = 8.0
+	bonus_entity_distance = 4.0

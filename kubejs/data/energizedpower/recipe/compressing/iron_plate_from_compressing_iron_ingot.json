@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "tag": "c:ingots/iron"
+  },
+  "output": {
+    "item": "alltheores:iron_plate"
+  }
+}

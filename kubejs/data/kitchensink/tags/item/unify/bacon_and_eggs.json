@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "farmersdelight:bacon_and_eggs",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:baconandeggsitem",
+      "required": false
+    }
+  ]
+}

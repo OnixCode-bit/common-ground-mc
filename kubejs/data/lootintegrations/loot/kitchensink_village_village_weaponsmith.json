@@ -1,0 +1,13 @@
+{
+  "loot_table": "minecraft:chests/village/village_weaponsmith",
+  "max_result_itemcount": 12,
+  "integrated_loot_tables": {
+    "biomeswevegone:chests/village/forgotten/armorer": 2,
+    "incendium:castle/barrel/blacksmith": 2,
+    "incendium:cvill/blacksmith": 2,
+    "irons_spellbooks:chests/catacombs/armory_loot": 2,
+    "mns:chests/hanging_spire/forge": 2,
+    "skyvillages:chests/sky_village_armorer": 2,
+    "skyvillages:chests/sky_village_weaponsmith": 2
+  }
+}

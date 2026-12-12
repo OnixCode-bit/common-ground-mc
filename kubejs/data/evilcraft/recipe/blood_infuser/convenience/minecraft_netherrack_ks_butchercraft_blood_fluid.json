@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "butchercraft"
+    }
+  ],
+  "type": "evilcraft:blood_infuser",
+  "input_item": {
+    "item": "minecraft:cobblestone"
+  },
+  "input_fluid": {
+    "id": "butchercraft:blood_fluid",
+    "amount": 500
+  },
+  "output_item": {
+    "id": "minecraft:netherrack"
+  },
+  "duration": 500,
+  "xp": 0.05,
+  "tier": 2
+}

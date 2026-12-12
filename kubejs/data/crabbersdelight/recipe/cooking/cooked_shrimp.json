@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/shrimp"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:cooked_shrimp"
+  }
+}

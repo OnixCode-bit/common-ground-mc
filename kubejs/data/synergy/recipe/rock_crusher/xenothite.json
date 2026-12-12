@@ -1,0 +1,36 @@
+{
+  "type": "synergy:machine/rock_crusher",
+  "energy": 1500,
+  "input_fluid": {
+    "amount": 25,
+    "tag": "c:sulfuric_acid"
+  },
+  "input_item": {
+    "count": 1,
+    "item": "synergy:xenothite"
+  },
+  "result": [
+    {
+      "chance": 0.65,
+      "item": {
+        "count": 1,
+        "id": "synergy:ancient_debris_dust"
+      }
+    },
+    {
+      "chance": 0.35,
+      "item": {
+        "count": 1,
+        "id": "alltheores:lead_dust"
+      }
+    },
+    {
+      "chance": 0.15,
+      "item": {
+        "count": 1,
+        "id": "alltheores:iron_dust"
+      }
+    }
+  ],
+  "ticks": 120
+}

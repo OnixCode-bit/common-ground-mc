@@ -1,0 +1,65 @@
+[conversion]
+	disable = false
+	save_mode = "SMART"
+	randomise_seed = true
+	max_age = 18000
+	bypass_spawn_protection = true
+	convert_mineshafts = true
+	convert_elytras_to_chests = false
+	convert_elytras_to_item_frames = true
+	convert_item_frames = true
+	skip_logging_no_loot_table_at_generation = true
+	report_unresolved_tables = false
+	check_world_border = false
+	perform_piecewise_check = true
+	tick_delay = 20
+
+[team]
+	team_loot = false
+	pinned_team_resolver = ""
+
+[whitelist]
+	dimension_whitelist = []
+	dimension_blacklist = []
+	modid_dimension_blacklist = []
+	modid_dimension_whitelist = []
+	loot_table_blacklist = []
+	loot_table_forced_whitelist = []
+	loot_modid_blacklist = []
+
+[breaking]
+	disable_break = false
+	enable_break = false
+	enable_fake_player_break = false
+	blast_resistant = false
+	blast_immune = false
+	brushables_self_support = false
+	item_frames_self_support = false
+	should_drop_player_loot = false
+	break_to_drop_loot = false
+
+[power]
+	power_comparators = true
+	trapped_custom = false
+
+[notifications]
+	disable_message_styles = false
+
+[decay]
+	decay_value = 6000
+	decay_loot_tables = []
+	decay_modids = []
+	decay_dimensions = []
+	replace_when_decayed = false
+	perform_decay_while_ticking = true
+	start_decay_while_ticking = false
+	decay_all = false
+
+[refresh]
+	refresh_value = 24000
+	refresh_loot_tables = []
+	refresh_modids = []
+	refresh_dimensions = []
+	perform_refresh_while_ticking = true
+	start_refresh_while_ticking = true
+	refresh_all = false

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:brass_ingot",
+      "required": false
+    },
+    {
+      "id": "alltheores:zinc_ingot",
+      "required": false
+    }
+  ]
+}

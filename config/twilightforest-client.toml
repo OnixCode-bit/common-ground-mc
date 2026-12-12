@@ -1,0 +1,22 @@
+silentCicadas = false
+silentCicadasOnHead = false
+screenShakingEffect = true
+rotateTrophyHeadsGui = true
+disableOptifineNagScreen = false
+disableLockedBiomeToasts = false
+questRamWoolIndicator = true
+fortificationShieldIndicator = true
+fortificationShieldIndicatorInCreative = false
+cloudBlockPrecipitationDistance = -1
+giantSkinUUIDs = []
+auroraBiomes = ["twilightforest:glacier"]
+prettifyOreMeterGui = true
+totemCharmAnimation = false
+travellersWingsGradualGlide = true
+firstPersonGloveOverlay = true
+
+["Item Display Modifier Settings"]
+	screenOffsetX = 4
+	screenOffsetY = 4
+	screenScale = 1.0
+	twentyFourHourFormat = false

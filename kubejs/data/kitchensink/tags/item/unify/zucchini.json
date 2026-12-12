@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:zucchini",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:zucchini",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:zucchiniitem",
+      "required": false
+    }
+  ]
+}

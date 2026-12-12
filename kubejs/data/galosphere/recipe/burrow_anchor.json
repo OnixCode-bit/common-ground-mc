@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "kitchensink:unify/palladium_ingot"
+    },
+    "S": {
+      "item": "minecraft:sculk_shrieker"
+    },
+    "X": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "pattern": [
+    " # ",
+    "#S#",
+    " X "
+  ],
+  "result": {
+    "count": 1,
+    "id": "galosphere:burrow_anchor"
+  }
+}

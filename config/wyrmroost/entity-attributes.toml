@@ -1,0 +1,61 @@
+["Alpine Dragon"]
+	health = 40.0
+	ground_speed = 0.22
+	knockback_resistance = 1.0
+	attack_damage = 3.0
+	flying_speed = 0.185
+	projectile_damage = 1.0
+
+["Butterfly Leviathan"]
+	health = 180.0
+	ground_speed = 0.08
+	knockback_resistance = 1.0
+	attack_damage = 14.0
+	swim_speed = 0.3
+
+["Canari Wyvern"]
+	health = 12.0
+	ground_speed = 0.2
+	attack_damage = 3.0
+	flying_speed = 0.1
+
+["Dragon Fruit Drake"]
+	health = 15.0
+	ground_speed = 0.23
+	attack_damage = 3.0
+
+["Overworld Drake"]
+	health = 70.0
+	ground_speed = 0.2125
+	knockback_resistance = 0.75
+	attack_damage = 8.0
+	attack_knockback = 2.85
+
+["Roost Stalker"]
+	health = 8.0
+	health_tamed = 20.0
+	ground_speed = 0.285
+	attack_damage = 2.0
+
+["Royal Red Male"]
+	health = 120.0
+	ground_speed = 0.2275
+	knockback_resistance = 1.0
+	attack_damage = 12.0
+	attack_knockback = 3.0
+	flying_speed = 0.125
+	projectile_damage = 4.0
+
+["Royal Red Female"]
+	health = 130.0
+	ground_speed = 0.22
+	attack_damage = 12.0
+	attack_knockback = 4.0
+	knockback_resistance = 1.0
+	flying_speed = 0.121
+	projectile_damage = 4.0
+
+["Silver Glider"]
+	health = 20.0
+	ground_speed = 0.23
+	flying_speed = 0.12

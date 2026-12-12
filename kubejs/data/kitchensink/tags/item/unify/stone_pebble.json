@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "energizedpower:stone_pebble",
+      "required": false
+    },
+    {
+      "id": "synergy:stone_pebble",
+      "required": false
+    }
+  ]
+}

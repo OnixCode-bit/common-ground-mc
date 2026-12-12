@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "alltheores:steel_ingot",
+  "ingredients": [
+    {
+      "item": "alltheores:steel_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "alltheores:steel_ingot"
+  }
+}

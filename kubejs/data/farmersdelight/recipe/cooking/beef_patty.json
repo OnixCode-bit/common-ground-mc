@@ -1,0 +1,19 @@
+{
+  "type": "culturaldelights:baking",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/beef_ground_raw"
+    },
+    {
+      "tag": "kitchensink:unify/beef_ground_raw"
+    },
+    {
+      "tag": "kitchensink:unify/beef_ground_raw"
+    }
+  ],
+  "result": {
+    "id": "farmersdelight:beef_patty",
+    "count": 3
+  },
+  "cookingtime": 200
+}

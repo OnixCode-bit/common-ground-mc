@@ -1,0 +1,1475 @@
+[tweaks]
+	"Double Door Opening" = false
+	"Armed Armor Stands" = true
+	"Automatic Recipe Unlock" = true
+	"Better Elytra Rocket" = true
+	"Campfires Boost Elytra" = true
+	"Compasses Work Everywhere" = true
+	"Coral On Cactus" = true
+	"Diamond Repair" = true
+	"Dragon Scales" = true
+	"Dyeable Item Frames" = true
+	Emotes = true
+	"Enhanced Ladders" = true
+	"Glass Shard" = true
+	"Gold Tools Have Fortune" = true
+	"Grab Chickens" = true
+	"Hoe Harvesting" = true
+	"Horses Swim" = true
+	"Improved Sponges" = true
+	"Lock Rotation" = true
+	"Magma Keeps Concrete Powder" = true
+	"Map Washing" = true
+	"More Banner Layers" = true
+	"More Note Block Sounds" = true
+	"More Villagers" = true
+	"No Durability On Cosmetics" = true
+	"Pat The Dogs" = true
+	"Petals On Water" = true
+	"Pig Litters" = true
+	"Poison Potato Usage" = true
+	"Reacharound Placing" = true
+	"Renewable Spore Blossoms" = true
+	"Replace Scaffolding" = true
+	"Safer Creatures" = true
+	"Shulker Packing" = true
+	"Simple Harvest" = true
+	"Slabs To Blocks" = true
+	"Slimes To Magma Cubes" = true
+	"Snow Golem Player Heads" = true
+	"Utility Recipes" = true
+	"Vexes Die With Their Masters" = true
+	"Villagers Follow Emeralds" = true
+	"Zombie Villagers On Normal" = true
+
+	[tweaks.double_door_opening]
+		"Enable Doors" = false
+		"Enable Fence Gates" = false
+		"Ignore Anti Overlap" = false
+
+	[tweaks.automatic_recipe_unlock]
+		"Ignored Recipes" = []
+		"Force Limited Crafting" = false
+		"Disable Recipe Book" = false
+		"Skip Empty Recipes" = true
+		"Filter Recipe Advancements" = true
+		"Ignore Anti Overlap" = false
+
+	[tweaks.campfires_boost_elytra]
+		"Boost Strength" = 0.5
+		"Max Speed" = 1.0
+
+	[tweaks.compasses_work_everywhere]
+		"Enable Compass Nerf" = true
+		"Enable Clock Nerf" = true
+		"Enable Nether" = true
+		"Enable End" = true
+
+	[tweaks.diamond_repair]
+		"Repair Item Changes" = ["minecraft:netherite_sword=minecraft:diamond", "minecraft:netherite_pickaxe=minecraft:diamond", "minecraft:netherite_axe=minecraft:diamond", "minecraft:netherite_shovel=minecraft:diamond", "minecraft:netherite_hoe=minecraft:diamond", "minecraft:netherite_helmet=minecraft:diamond", "minecraft:netherite_chestplate=minecraft:diamond", "minecraft:netherite_leggings=minecraft:diamond", "minecraft:netherite_boots=minecraft:diamond"]
+		"Unrepairable Items" = []
+		"Enable Jei Hints" = true
+
+	[tweaks.emotes]
+		"Enabled Emotes" = ["no", "yes", "wave", "salute", "cheer", "clap", "think", "point", "shrug", "headbang", "weep", "facepalm"]
+		"Custom Emotes" = []
+		"Custom Emote Debug" = false
+		"Button Shift X" = 0
+		"Button Shift Y" = 0
+
+	[tweaks.enhanced_ladders]
+		"Fall Speed" = -0.2
+		"Allow Freestanding" = true
+		"Allow Dropping Down" = true
+		"Allow Sliding" = true
+		"Allow Inventory Sneak" = true
+
+	[tweaks.gold_tools_have_fortune]
+		"Fortune Level" = 2
+		"Harvest Level" = 2
+		"Display Baked Enchantments In Tooltip" = true
+		"Italic Tooltip" = true
+		"Item Enchantments" = []
+
+	[tweaks.grab_chickens]
+		"Needs No Helmet" = true
+		"Slowness Level" = 1
+		"Chicken Offset" = 0.0
+
+	[tweaks.hoe_harvesting]
+		"Regular Hoe Radius" = 2
+		"High Tier Hoe Radius" = 3
+
+	[tweaks.improved_sponges]
+		"Maximum Water Drain" = 256
+		"Maximum Crawl Distance" = 10
+		"Enable Placing On Water" = true
+
+	[tweaks.lock_rotation]
+		"Render Like Cross Hair" = true
+		"Show Keybind" = true
+
+	[tweaks.map_washing]
+		"Ignore Anti Overlap" = false
+
+	[tweaks.more_banner_layers]
+		"Layer Limit" = 16
+
+	[tweaks.more_note_block_sounds]
+		"Enable Amethyst Sound" = true
+
+	[tweaks.more_villagers]
+		"Ocean Villager" = true
+		"Beach Villager" = true
+
+	[tweaks.no_durability_on_cosmetics]
+		"Allow Cosmetic Items" = true
+
+	[tweaks.pat_the_dogs]
+		"Dogs Want Love" = -1
+		"Pet All Mobs" = false
+		"Pettable Denylist" = ["minecraft:ender_dragon", "minecraft:wither", "minecraft:armor_stand"]
+		"Pettable Allowlist" = []
+
+	[tweaks.pig_litters]
+		"Min Pig Litter Size" = 2
+		"Max Pig Litter Size" = 3
+		"Pigs Eat Golden Carrots" = true
+		"Min Golden Carrot Boost" = 0
+		"Max Golden Carrot Boost" = 2
+
+	[tweaks.poison_potato_usage]
+		Chance = 0.1
+		"Poison Effect" = true
+
+	[tweaks.reacharound_placing]
+		Leniency = 0.5
+		Whitelist = []
+		Blacklist = []
+
+	[tweaks.renewable_spore_blossoms]
+		"Bone Meal Chance" = 0.2
+
+	[tweaks.replace_scaffolding]
+		"Max Bounces" = 1
+
+	[tweaks.safer_creatures]
+		"Height Reduction" = 5.0
+		"Enable Slime Fall Damage Removal" = true
+
+	[tweaks.simple_harvest]
+		"Empty Hand Harvest" = true
+		"Harvesting Costs Durability" = false
+		"Do Harvesting Search" = true
+		"Villagers Use Simple Harvest" = true
+		"Harvestable Blocks" = ["minecraft:wheat[age=7]", "minecraft:carrots[age=7]", "minecraft:potatoes[age=7]", "minecraft:beetroots[age=3]", "minecraft:nether_wart[age=3]", "minecraft:cocoa[age=2,facing=north],minecraft:cocoa[age=0,facing=north]", "minecraft:cocoa[age=2,facing=south],minecraft:cocoa[age=0,facing=south]", "minecraft:cocoa[age=2,facing=east],minecraft:cocoa[age=0,facing=east]", "minecraft:cocoa[age=2,facing=west],minecraft:cocoa[age=0,facing=west]"]
+		"Right Clickable Blocks" = ["minecraft:sweet_berry_bush", "minecraft:cave_vines"]
+
+	[tweaks.slabs_to_blocks]
+		"Banned Slabs" = []
+
+	[tweaks.utility_recipes]
+		"Better Stone Tool Crafting" = true
+		"Enable Dispenser" = true
+		"Enable Repeater" = true
+		"Enable Minecarts" = true
+		"Enable Chest Boats" = true
+		"Logs To Chests" = true
+		"Coral To Dye" = true
+		"Bent Recipes" = true
+		"Compostable Toxins" = true
+		"Effective Dragon Breath" = true
+		"Torches Burn" = true
+		"Bone Meal Utility" = true
+		"Charcoal To Black Dye" = true
+		"Easy Hopper" = true
+		"Easy Sticks" = true
+		"Smelt Raw Ore Blocks" = true
+
+[general]
+	"Enable 'q' Button" = false
+	"'q' Button on the Right" = false
+	"Disable Q Menu Effects" = false
+	"Advancement Visibility Depth" = 2
+	"Shulker Boxes" = ["minecraft:white_shulker_box", "minecraft:orange_shulker_box", "minecraft:magenta_shulker_box", "minecraft:light_blue_shulker_box", "minecraft:yellow_shulker_box", "minecraft:lime_shulker_box", "minecraft:pink_shulker_box", "minecraft:gray_shulker_box", "minecraft:light_gray_shulker_box", "minecraft:cyan_shulker_box", "minecraft:purple_shulker_box", "minecraft:blue_shulker_box", "minecraft:brown_shulker_box", "minecraft:green_shulker_box", "minecraft:red_shulker_box", "minecraft:black_shulker_box"]
+	"Interpret Shulker Box Like Blocks" = true
+	"Print Screen Classnames" = false
+	"Allowed Screens" = []
+	"Use Screen List Blacklist" = false
+	"Enable Onboarding" = true
+	"Chest Button Slot Target" = 27
+	"Generate Programmer Art" = true
+	"Quark V D O" = true
+
+	[general.chest_button_offsets]
+		"Player X" = 0
+		"Player Y" = 0
+		"Top X" = 0
+		"Top Y" = 0
+		"Middle X" = 0
+		"Middle Y" = 0
+
+[categories]
+	automation = true
+	building = true
+	management = true
+	tools = true
+	tweaks = true
+	world = true
+	mobs = true
+	client = true
+	experimental = true
+	oddities = true
+
+[automation]
+	"Chains Connect Blocks" = true
+	Chute = true
+	"Dispensers Place Blocks" = true
+	"Ender Watcher" = true
+	"Feeding Trough" = true
+	Gravisand = true
+	"Iron Rod" = true
+	"Metal Buttons" = true
+	"Obsidian Plate" = true
+	"Pistons Move Tile Entities" = true
+	"Redstone Randomizer" = true
+
+	[automation.dispensers_place_blocks]
+		Blacklist = ["minecraft:water", "minecraft:lava", "minecraft:fire"]
+		"Wrap Existing Behaviors" = true
+
+	[automation.feeding_trough]
+		Cooldown = 30
+		"Max Animals" = 32
+		"Love Chance" = 0.333333333
+		Range = 10.0
+		"Look Chance" = 0.015
+
+	[automation.iron_rod]
+		"Use Pre End Recipe" = false
+
+	[automation.metal_buttons]
+		"Enable Iron" = true
+		"Enable Gold" = true
+
+	[automation.pistons_move_tile_entities]
+		"Enable Chests Moving Together" = true
+		"Render Blacklist" = ["psi:programmer", "botania:starfield"]
+		"Movement Blacklist" = ["minecraft:spawner", "minecraft:trial_spawner", "minecraft:vault", "integrateddynamics:cable", "randomthings:blockbreaker", "minecraft:ender_chest", "minecraft:enchanting_table", "#minecraft:ceiling_hanging_signs", "#c:chests/trapped", "endergetic:bolloom_bud"]
+		"Namespace Movement Blacklist" = []
+		"Delayed Update List" = ["minecraft:dispenser", "minecraft:dropper"]
+
+[building]
+	"Celebratory Lamps" = true
+	"Compressed Blocks" = true
+	"Duskbound Blocks" = true
+	"Framed Glass" = true
+	"Glass Item Frame" = true
+	"Gold Bars" = true
+	Grate = true
+	Hedges = true
+	"Hollow Logs" = true
+	"Industrial Palette" = true
+	"Japanese Palette" = true
+	"Leaf Carpet" = true
+	Midori = true
+	"More Brick Types" = true
+	"More Mud Blocks" = true
+	"More Potted Plants" = true
+	"Nether Brick Fence Gate" = true
+	"Rainbow Lamps" = true
+	"Raw Metal Bricks" = true
+	Rope = true
+	"Shear Vines" = true
+	Shingles = true
+	"Soul Sandstone" = true
+	Stools = true
+	"Sturdy Stone" = true
+	Thatch = true
+	"Variant Bookshelves" = true
+	"Variant Chests" = true
+	"Variant Furnaces" = true
+	"Variant Ladders" = true
+	"Vertical Planks" = true
+	"Vertical Slabs" = true
+	"Wooden Posts" = true
+	"More Stone Variants" = true
+
+	[building.celebratory_lamps]
+		"Light Level" = 15
+
+	[building.compressed_blocks]
+		"Charcoal Block and Blaze Lantern Stay On Fire Forever" = true
+		"Charcoal Block Fuel Time" = 16000
+		"Blaze Lantern Fuel Time" = 24000
+		"Stick Block Fuel Time" = 900
+		"Enable Charcoal Block" = true
+		"Enable Sugar Cane Block" = true
+		"Enable Cactus Block" = true
+		"Enable Chorus Fruit Block" = true
+		"Enable Stick Block" = true
+		"Enable Apple Crate" = true
+		"Enable Golden Apple Crate" = true
+		"Enable Potato Crate" = true
+		"Enable Carrot Crate" = true
+		"Enable Golden Carrot Crate" = true
+		"Enable Beetroot Crate" = true
+		"Enable Cocoa Bean Sack" = true
+		"Enable Nether Wart Sack" = true
+		"Enable Gunpowder Sack" = true
+		"Enable Berry Sack" = true
+		"Enable Glow Berry Sack" = true
+		"Enable Blaze Lantern" = true
+		"Enable Bonded Leather" = true
+		"Enable Bonded Rabbit Hide" = true
+
+	[building.glass_item_frame]
+		"Glass Item Frames Update Maps" = true
+		"Glass Item Frames Update Maps Every Tick" = false
+		"Item Render Scale" = 1.5
+
+	[building.gold_bars]
+		"Generate In Nether Fortress" = true
+
+	[building.hollow_logs]
+		"Enable Auto Crawl" = true
+
+	[building.industrial_palette]
+		"Enable Iron Plates" = true
+		"Enable Iron Ladder" = true
+
+	[building.japanese_palette]
+		"Enable Paper Blocks" = true
+		"Enable Bamboo Mats" = true
+
+	[building.leaf_carpet]
+		"Ignore Anti Overlap" = false
+
+	[building.more_brick_types]
+		"Enable Blue Nether Bricks" = true
+		"Enable Sandstone Bricks" = true
+		"Enable Cobblestone Bricks" = true
+		"Enable Blackstone Bricks" = true
+		"Enable Dirt Bricks" = true
+		"Enable Netherrack Bricks" = true
+
+	[building.rainbow_lamps]
+		"Light Level" = 15
+		"Use Corundum" = true
+
+	[building.rope]
+		"Force Enable Move Tile Entities" = false
+		"Enable Dispenser Behavior" = true
+		"Ignore Anti Overlap" = false
+
+	[building.thatch]
+		"Fall Damage Multiplier" = 0.5
+		"Ignore Anti Overlap" = false
+
+	[building.variant_bookshelves]
+		"Change Names" = true
+		"Ignore Anti Overlap" = false
+
+	[building.variant_chests]
+		"Enable Reverting Wooden Chests" = true
+		"Replace Worldgen Chests" = true
+		"Structure Chests" = []
+		"Ignore Anti Overlap" = false
+
+	[building.variant_ladders]
+		"Change Names" = true
+		"Ignore Anti Overlap" = false
+
+	[building.vertical_slabs]
+		"Allow Side Connections" = true
+
+	[building.more_stone_variants]
+		"Enable Bricks" = true
+		"Enable Chiseled Bricks" = true
+		"Enable Pillar" = true
+
+[management]
+	"Automatic Tool Restock" = true
+	"Easy Transferring" = true
+	"Expanded Item Interactions" = true
+	"Hotbar Changer" = true
+	"Inventory Sorting" = true
+	"Item Sharing" = true
+	"Quick Armor Swapping" = true
+
+	[management.automatic_tool_restock]
+		"Important Enchantments" = ["minecraft:silk_touch", "minecraft:fortune", "minecraft:infinity", "minecraft:luck_of_the_sea", "minecraft:looting"]
+		"Enable Loose Matching" = true
+		"Enable Enchant Matching" = true
+		"Check Hotbar" = false
+		"Unstackables Only" = false
+		"Ignored Items" = ["quark:trowel", "botania:exchange_rod", "botania:dirt_rod", "botania:skydirt_rod", "botania:cobble_rod"]
+		"Ignore Anti Overlap" = false
+
+	[management.easy_transferring]
+		"Enable Shift Lock" = true
+
+	[management.expanded_item_interactions]
+		"Enable Armor Interaction" = true
+		"Enable Shulker Box Interaction" = true
+		"Enable Lava Interaction" = true
+		"Allow Opening Shulker Boxes" = true
+		"Allow Rotating Bundles" = true
+		"Invert Clicks" = false
+
+	[management.hotbar_changer]
+		"Animation Time" = 7.0
+
+	[management.inventory_sorting]
+		"Enable Player Inventory" = true
+		"Enable Player Inventory In Chests" = true
+		"Enable Chests" = true
+		"Satisfying Click" = true
+
+	[management.item_sharing]
+		Cooldown = 100
+		"Render Items In Chat" = true
+
+	[management.quick_armor_swapping]
+		"Swap Off Hand" = true
+
+[tools]
+	Abacus = true
+	"Ambient Discs" = true
+	"Ancient Tomes" = true
+	"Beacon Redirection" = true
+	"Bottled Cloud" = true
+	"Color Runes" = true
+	"Endermosh Music Disc" = true
+	"Parrot Eggs" = true
+	"Pathfinder Maps" = true
+	Pickarang = true
+	"Seed Pouch" = true
+	"Skull Pikes" = true
+	"Slime In A Bucket" = true
+	"Torch Arrow" = true
+	Trowel = true
+
+	[tools.abacus]
+		"Max Counting Range" = 48
+
+		[tools.abacus.highlight_color]
+			A = 0.4
+			R = 0.0
+			G = 0.0
+			B = 0.0
+
+	[tools.ambient_discs]
+		"Drop On Spider Kill" = true
+		Volume = 3.0
+
+	[tools.ancient_tomes]
+		"Loot Tables" = ["minecraft:chests/stronghold_library,20", "minecraft:chests/simple_dungeon,20", "minecraft:chests/bastion_treasure,25", "minecraft:chests/woodland_mansion,15", "minecraft:chests/nether_bridge,0", "minecraft:chests/underwater_ruin_big,0", "minecraft:chests/underwater_ruin_small,0", "minecraft:chests/ancient_city,4", "quark:misc/monster_box,5"]
+		"Item Quality" = 2
+		"Normal Upgrade Cost" = 10
+		"Limit Break Upgrade Extra Cost" = 20
+		"Max Limit Break Levels" = 1
+		"Valid Enchantments" = ["minecraft:feather_falling", "minecraft:thorns", "minecraft:sharpness", "minecraft:smite", "minecraft:bane_of_arthropods", "minecraft:knockback", "minecraft:fire_aspect", "minecraft:looting", "minecraft:sweeping_edge", "minecraft:efficiency", "minecraft:unbreaking", "minecraft:fortune", "minecraft:power", "minecraft:punch", "minecraft:luck_of_the_sea", "minecraft:lure", "minecraft:loyalty", "minecraft:riptide", "minecraft:impaling", "minecraft:piercing", "minecraft:density", "minecraft:breach", "minecraft:wind_burst"]
+		"Overleveled Books Glow Rainbow" = true
+		"Deepslate Tweak" = true
+		"Deepslate Tweak Needs Haste2" = true
+		"Librarians Exchange Ancient Tomes" = true
+		"Curse Gear" = false
+		"Combine With Books" = true
+		"Sanity Check" = true
+
+	[tools.beacon_redirection]
+		"Horizontal Move Limit" = 64
+		"Allow Tinted Glass Transparency" = true
+
+	[tools.bottled_cloud]
+		"Cloud Level Bottom" = 191
+		"Cloud Level Top" = 196
+
+	[tools.color_runes]
+		"Dungeon Weight" = 10
+		"Nether Fortress Weight" = 8
+		"Jungle Temple Weight" = 8
+		"Desert Temple Weight" = 8
+		"Item Quality" = 0
+
+	[tools.endermosh_music_disc]
+		"Play Endermosh During Enderdragon Fight" = false
+		"Add To End City Loot" = true
+		"Loot Weight" = 5
+		"Loot Quality" = 1
+
+	[tools.parrot_eggs]
+		Chance = 0.05
+		"Egg Time" = 12000
+		"Enable Special Awesome Parrot" = true
+
+	[tools.pathfinder_maps]
+		Customs = []
+		"Apply Default Trades" = true
+		"Pathfinders Quill Speed" = 32
+		"Multi Threaded" = true
+		"Allow Retrying" = true
+		"Search Radius" = 6400
+		"Xp From Trade" = 5
+		"Add To Cartographer" = true
+		"Add To Wandering Trader Forced" = true
+		"Add To Wandering Trader Generic" = false
+		"Add To Wandering Trader Rare" = false
+		"Draw Hud" = true
+		"Hud On Top" = false
+
+	[tools.pickarang]
+		"Enable Flamerang" = true
+		"Never Use Heart Of Diamond" = false
+
+		[tools.pickarang.pickarang]
+			Timeout = 20
+			"Harvest Level" = 3
+			Durability = 800
+			"Max Hardness" = 20.0
+			"Attack Damage" = 2
+			Cooldown = 10
+			"Can Act As Hoe" = false
+			"Can Act As Shovel" = true
+			"Can Act As Axe" = true
+
+		[tools.pickarang.flamerang]
+			Timeout = 20
+			"Harvest Level" = 4
+			Durability = 1040
+			"Max Hardness" = 20.0
+			"Attack Damage" = 3
+			Cooldown = 10
+			"Can Act As Hoe" = false
+			"Can Act As Shovel" = true
+			"Can Act As Axe" = true
+
+	[tools.seed_pouch]
+		"Max Items" = 640
+		"Show All Variants In Creative" = true
+		"Shift Range" = 3
+		"Allow Fertilizer" = true
+		"Fertilizer Shift Range" = 3
+
+	[tools.skull_pikes]
+		"Pike Range" = 5.0
+
+	[tools.torch_arrow]
+		"Extinguish On Miss" = false
+
+	[tools.trowel]
+		"Trowel Max Durability" = 0
+
+[world]
+	"Ancient Wood" = true
+	"Azalea Wood" = true
+	"Big Stone Clusters" = true
+	"Blossom Trees" = true
+	"Cherry Grove Water Petals" = true
+	"Chorus Vegetation" = true
+	Corundum = true
+	"Fairy Rings" = true
+	"Fallen Logs" = true
+	"Glimmering Weald" = true
+	"Monster Box" = true
+	"Nether Obsidian Spikes" = true
+	"New Stone Types" = true
+	"No More Lava Pockets" = true
+	Permafrost = true
+	"Spiral Spires" = true
+
+	[world.ancient_wood]
+		"Ancient Fruit Gives Exp" = true
+		"Ancient Fruit Exp Value" = 10
+		"Ancient City Loot Weight" = 0
+		"Ancient City Loot Quality" = 1
+		"Sniffing Loot Weight" = 1
+		"Sniffing Loot Quality" = 0
+
+	[world.azalea_wood]
+		"Replace Azalea Tree Log" = true
+		"Ignore Anti Overlap" = false
+
+	[world.big_stone_clusters]
+		"Blocks To Replace" = ["minecraft:stone", "minecraft:andesite", "minecraft:diorite", "minecraft:granite", "minecraft:netherrack|minecraft:the_nether", "minecraft:end_stone|minecraft:the_end", "quark:limestone", "quark:jasper", "quark:slate"]
+		"Generate Hints" = true
+
+		[world.big_stone_clusters.calcite]
+			Enabled = true
+			Rarity = 4
+			"Min Y Level" = 20
+			"Max Y Level" = 80
+			"Horizontal Size" = 14
+			"Vertical Size" = 14
+			"Horizontal Variation" = 9
+			"Vertical Variation" = 9
+
+			[world.big_stone_clusters.calcite.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[world.big_stone_clusters.calcite.biomes.tags]
+					"Biome Tags" = ["minecraft:is_mountain"]
+					"Is Blacklist" = false
+
+				[world.big_stone_clusters.calcite.biomes.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+		[world.big_stone_clusters.limestone]
+			Enabled = true
+			Rarity = 4
+			"Min Y Level" = 20
+			"Max Y Level" = 80
+			"Horizontal Size" = 14
+			"Vertical Size" = 14
+			"Horizontal Variation" = 9
+			"Vertical Variation" = 9
+
+			[world.big_stone_clusters.limestone.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[world.big_stone_clusters.limestone.biomes.tags]
+					"Biome Tags" = ["c:is_swamp", "minecraft:is_ocean"]
+					"Is Blacklist" = false
+
+				[world.big_stone_clusters.limestone.biomes.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+		[world.big_stone_clusters.jasper]
+			Enabled = true
+			Rarity = 4
+			"Min Y Level" = 20
+			"Max Y Level" = 80
+			"Horizontal Size" = 14
+			"Vertical Size" = 14
+			"Horizontal Variation" = 9
+			"Vertical Variation" = 9
+
+			[world.big_stone_clusters.jasper.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[world.big_stone_clusters.jasper.biomes.tags]
+					"Biome Tags" = ["minecraft:is_badlands", "c:is_sandy"]
+					"Is Blacklist" = false
+
+				[world.big_stone_clusters.jasper.biomes.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+		[world.big_stone_clusters.shale]
+			Enabled = true
+			Rarity = 4
+			"Min Y Level" = 20
+			"Max Y Level" = 80
+			"Horizontal Size" = 14
+			"Vertical Size" = 14
+			"Horizontal Variation" = 9
+			"Vertical Variation" = 9
+
+			[world.big_stone_clusters.shale.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[world.big_stone_clusters.shale.biomes.tags]
+					"Biome Tags" = ["c:is_snowy", "c:is_cold"]
+					"Is Blacklist" = false
+
+				[world.big_stone_clusters.shale.biomes.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+		[world.big_stone_clusters.myalite]
+			"Generate In Air" = true
+			Enabled = true
+			Rarity = 100
+			"Min Y Level" = 58
+			"Max Y Level" = 62
+			"Horizontal Size" = 20
+			"Vertical Size" = 40
+			"Horizontal Variation" = 6
+			"Vertical Variation" = 10
+
+			[world.big_stone_clusters.myalite.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:the_end"]
+
+				[world.big_stone_clusters.myalite.biomes.tags]
+					"Biome Tags" = []
+					"Is Blacklist" = true
+
+				[world.big_stone_clusters.myalite.biomes.biomes]
+					Biomes = ["minecraft:end_highlands"]
+					"Is Blacklist" = false
+
+	[world.blossom_trees]
+		"Drop Leaf Particles" = true
+
+		[world.blossom_trees.blue]
+			Rarity = 200
+
+			[world.blossom_trees.blue.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[world.blossom_trees.blue.biome_config.tags]
+					"Biome Tags" = ["c:is_snowy"]
+					"Is Blacklist" = false
+
+				[world.blossom_trees.blue.biome_config.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+		[world.blossom_trees.lavender]
+			Rarity = 100
+
+			[world.blossom_trees.lavender.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[world.blossom_trees.lavender.biome_config.tags]
+					"Biome Tags" = ["c:is_swamp"]
+					"Is Blacklist" = false
+
+				[world.blossom_trees.lavender.biome_config.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+		[world.blossom_trees.orange]
+			Rarity = 100
+
+			[world.blossom_trees.orange.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[world.blossom_trees.orange.biome_config.tags]
+					"Biome Tags" = ["minecraft:is_savanna"]
+					"Is Blacklist" = false
+
+				[world.blossom_trees.orange.biome_config.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+		[world.blossom_trees.yellow]
+			Rarity = 200
+
+			[world.blossom_trees.yellow.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[world.blossom_trees.yellow.biome_config.tags]
+					"Biome Tags" = ["c:is_plains"]
+					"Is Blacklist" = false
+
+				[world.blossom_trees.yellow.biome_config.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+		[world.blossom_trees.red]
+			Rarity = 30
+
+			[world.blossom_trees.red.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[world.blossom_trees.red.biome_config.tags]
+					"Biome Tags" = ["minecraft:is_badlands"]
+					"Is Blacklist" = false
+
+				[world.blossom_trees.red.biome_config.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+	[world.cherry_grove_water_petals]
+		"Chance Per Chunk" = 0.5
+		"Tries Per Chunk" = 1
+		Size = 3
+		"Size Variation" = 1
+		"Edge Variation" = 0.25
+		"Use Carpet" = false
+		"Ignore Anti Overlap" = false
+
+			[world.cherry_grove_water_petals.biomes.tags]
+				"Biome Tags" = []
+				"Is Blacklist" = true
+
+			[world.cherry_grove_water_petals.biomes.biomes]
+				Biomes = ["minecraft:cherry_grove"]
+				"Is Blacklist" = false
+
+		[world.cherry_grove_water_petals.dimensions]
+			"Is Blacklist" = false
+			Dimensions = ["minecraft:overworld"]
+
+	[world.chorus_vegetation]
+		Rarity = 150
+		Radius = 7
+		"Chunk Attempts" = 120
+		"Highlands Chance" = 1.0
+		"Midlands Chance" = 0.2
+		"Other End Biomes Chance" = 0.0
+		"Passive Teleport Chance" = 0.2
+		"Endermite Spawn Chance" = 0.01
+		"Teleport Duplication Chance" = 0.01
+
+	[world.corundum]
+		"Crystal Chance" = 0.16
+		"Crystal Cluster Chance" = 0.2
+		"Crystal Cluster On Sides Chance" = 0.6
+		"Double Crystal Chance" = 0.2
+		"Cave Crystal Growth Chance" = 5
+		"Crystals Craft Runes" = true
+		"Enable Collateral Movement" = true
+
+		[world.corundum.generation_settings]
+			Rarity = 400
+			"Min Y Level" = 0
+			"Max Y Level" = 64
+			"Horizontal Size" = 36
+			"Vertical Size" = 14
+			"Horizontal Variation" = 8
+			"Vertical Variation" = 6
+
+			[world.corundum.generation_settings.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[world.corundum.generation_settings.biomes.tags]
+					"Biome Tags" = ["minecraft:is_ocean"]
+					"Is Blacklist" = true
+
+				[world.corundum.generation_settings.biomes.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+	[world.fairy_rings]
+		"Forest Chance" = 0.00625
+		"Plains Chance" = 0.0025
+		Ores = ["minecraft:emerald_ore", "minecraft:diamond_ore"]
+
+		[world.fairy_rings.dimensions]
+			"Is Blacklist" = false
+			Dimensions = ["minecraft:overworld"]
+
+	[world.fallen_logs]
+		"Hollow Chance" = 0.7
+		Rarity = 5
+		"On Water Chance" = 0.1
+		"Sparse Biome Rarity" = 12
+		"Biome Tags" = ["has_fallen_acacia=minecraft:acacia_log", "has_fallen_birch=minecraft:birch_log", "has_fallen_cherry=minecraft:cherry_log", "has_fallen_dark_oak=minecraft:dark_oak_log", "has_fallen_jungle=minecraft:jungle_log", "has_fallen_mangrove=minecraft:mangrove_log", "has_fallen_oak=minecraft:oak_log", "has_fallen_spruce=minecraft:spruce_log"]
+
+		[world.fallen_logs.dimensions]
+			"Is Blacklist" = false
+			Dimensions = ["minecraft:overworld"]
+
+	[world.monster_box]
+		"Chance Per Chunk" = 0.2
+		"Min Y" = -50
+		"Max Y" = 0
+		"Min Mob Count" = 5
+		"Max Mob Count" = 8
+		"Enable Extra Loot Table" = true
+		"Activation Range" = 2.5
+		"Search Range" = 15
+
+		[world.monster_box.dimensions]
+			"Is Blacklist" = false
+			Dimensions = ["minecraft:overworld"]
+
+	[world.nether_obsidian_spikes]
+		"Chance Per Chunk" = 0.1
+		"Big Spike Chance" = 0.03
+		"Tries Per Chunk" = 4
+		"Big Spike Spawners" = true
+		"Spike Depth" = 5
+		"Crying Obsidian Chance" = 0.05
+
+		[world.nether_obsidian_spikes.dimensions]
+			"Is Blacklist" = false
+			Dimensions = ["minecraft:the_nether"]
+
+	[world.new_stone_types]
+		"Enable Limestone" = true
+		"Enable Jasper" = true
+		"Enable Shale" = true
+		"Enable Myalite" = true
+		"Add New Stones To Mason Trades" = true
+
+			[world.new_stone_types.limestone.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+			[world.new_stone_types.limestone.oregen_lower]
+				"Min Height" = 0
+				"Max Height" = 60
+				"Cluster Size" = 64
+				"Cluster Count" = 2.0
+
+			[world.new_stone_types.limestone.oregen_upper]
+				"Min Height" = 64
+				"Max Height" = 128
+				"Cluster Size" = 64
+				"Cluster Count" = 0.1666666
+
+			[world.new_stone_types.jasper.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+			[world.new_stone_types.jasper.oregen_lower]
+				"Min Height" = 0
+				"Max Height" = 60
+				"Cluster Size" = 64
+				"Cluster Count" = 2.0
+
+			[world.new_stone_types.jasper.oregen_upper]
+				"Min Height" = 64
+				"Max Height" = 128
+				"Cluster Size" = 64
+				"Cluster Count" = 0.1666666
+
+			[world.new_stone_types.shale.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+			[world.new_stone_types.shale.oregen_lower]
+				"Min Height" = 0
+				"Max Height" = 60
+				"Cluster Size" = 64
+				"Cluster Count" = 2.0
+
+			[world.new_stone_types.shale.oregen_upper]
+				"Min Height" = 64
+				"Max Height" = 128
+				"Cluster Size" = 64
+				"Cluster Count" = 0.1666666
+
+			[world.new_stone_types.myalite.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:the_end"]
+
+			[world.new_stone_types.myalite.oregen_lower]
+				"Min Height" = 0
+				"Max Height" = 60
+				"Cluster Size" = 64
+				"Cluster Count" = 2.0
+
+			[world.new_stone_types.myalite.oregen_upper]
+				"Min Height" = 64
+				"Max Height" = 128
+				"Cluster Size" = 64
+				"Cluster Count" = 0.1666666
+
+		[world.permafrost.generation_settings]
+			Rarity = 2
+			"Min Y Level" = 105
+			"Max Y Level" = 140
+			"Horizontal Size" = 72
+			"Vertical Size" = 15
+			"Horizontal Variation" = 22
+			"Vertical Variation" = 4
+
+			[world.permafrost.generation_settings.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[world.permafrost.generation_settings.biomes.tags]
+					"Biome Tags" = []
+					"Is Blacklist" = true
+
+				[world.permafrost.generation_settings.biomes.biomes]
+					Biomes = ["minecraft:frozen_peaks"]
+					"Is Blacklist" = false
+
+	[world.spiral_spires]
+		Rarity = 200
+		Radius = 15
+		"Enable Myalite Viaducts" = true
+		"Myalite Conduit Distance" = 24
+		"Renewable Myalite" = true
+
+		[world.spiral_spires.dimensions]
+			"Is Blacklist" = false
+			Dimensions = ["minecraft:the_end"]
+
+			[world.spiral_spires.biomes.tags]
+				"Biome Tags" = []
+				"Is Blacklist" = true
+
+			[world.spiral_spires.biomes.biomes]
+				Biomes = ["minecraft:end_highlands"]
+				"Is Blacklist" = false
+
+[mobs]
+	Crabs = true
+	Forgotten = true
+	Foxhound = true
+	Shiba = true
+	Stonelings = true
+	Toretoise = true
+	Wraith = true
+
+	[mobs.crabs]
+		"Enable Brewing" = true
+		"Resilience Required For All Effects" = true
+		"Add Crab Leg To Fisherman Trades" = true
+
+		[mobs.crabs.spawn_config]
+			"Spawn Weight" = 5
+			"Min Group Size" = 1
+			"Max Group Size" = 3
+
+				[mobs.crabs.spawn_config.biomes.tags]
+					"Biome Tags" = ["minecraft:is_beach"]
+					"Is Blacklist" = false
+
+				[mobs.crabs.spawn_config.biomes.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+	[mobs.forgotten]
+		"Forgotten Spawn Rate" = 0.05
+		"Max Height For Spawn" = 0
+
+	[mobs.foxhound]
+		"Tame Chance" = 0.05
+		"Foxhounds Speed Up Furnaces" = true
+
+		[mobs.foxhound.spawn_config]
+			"Spawn Weight" = 30
+			"Min Group Size" = 1
+			"Max Group Size" = 2
+
+				[mobs.foxhound.spawn_config.biomes.tags]
+					"Biome Tags" = []
+					"Is Blacklist" = true
+
+				[mobs.foxhound.spawn_config.biomes.biomes]
+					Biomes = ["minecraft:nether_wastes", "minecraft:basalt_deltas"]
+					"Is Blacklist" = false
+
+		[mobs.foxhound.lesser_spawn_config]
+			"Max Cost" = 0.7
+			"Spawn Cost" = 0.15
+			"Spawn Weight" = 2
+			"Min Group Size" = 1
+			"Max Group Size" = 1
+
+				[mobs.foxhound.lesser_spawn_config.biomes.tags]
+					"Biome Tags" = []
+					"Is Blacklist" = true
+
+				[mobs.foxhound.lesser_spawn_config.biomes.biomes]
+					Biomes = ["minecraft:soul_sand_valley"]
+					"Is Blacklist" = false
+
+	[mobs.shiba]
+		"Ignore Areas With Skylight" = false
+
+		[mobs.shiba.spawn_config]
+			"Spawn Weight" = 40
+			"Min Group Size" = 1
+			"Max Group Size" = 3
+
+				[mobs.shiba.spawn_config.biomes.tags]
+					"Biome Tags" = ["minecraft:is_mountain"]
+					"Is Blacklist" = false
+
+				[mobs.shiba.spawn_config.biomes.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+	[mobs.stonelings]
+		"Max Y Level" = 0
+		"Enable Diamond Heart" = true
+		"Cautious Stonelings" = false
+		"Tamable Stonelings" = true
+		"Weald Pathfinder Maps" = true
+
+		[mobs.stonelings.dimensions]
+			"Is Blacklist" = false
+			Dimensions = ["minecraft:overworld"]
+
+		[mobs.stonelings.spawn_config]
+			"Spawn Weight" = 80
+			"Min Group Size" = 1
+			"Max Group Size" = 1
+
+				[mobs.stonelings.spawn_config.biomes.tags]
+					"Biome Tags" = ["c:is_void", "minecraft:is_nether", "minecraft:is_end"]
+					"Is Blacklist" = true
+
+				[mobs.stonelings.spawn_config.biomes.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+	[mobs.toretoise]
+		"Max Y Level" = 0
+		"Cooldown Ticks" = 1200
+		Foods = ["minecraft:glow_berries"]
+		"Allow Toretoise To Regrow" = true
+		"Regrow Chance" = 3
+
+		[mobs.toretoise.dimensions]
+			"Is Blacklist" = false
+			Dimensions = ["minecraft:overworld"]
+
+		[mobs.toretoise.spawn_config]
+			"Spawn Weight" = 120
+			"Min Group Size" = 2
+			"Max Group Size" = 4
+
+				[mobs.toretoise.spawn_config.biomes.tags]
+					"Biome Tags" = ["c:is_void", "minecraft:is_nether", "minecraft:is_end"]
+					"Is Blacklist" = true
+
+				[mobs.toretoise.spawn_config.biomes.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+	[mobs.wraith]
+		"Wraith Sounds" = ["entity.sheep.ambient|entity.sheep.hurt|entity.sheep.death", "entity.cow.ambient|entity.cow.hurt|entity.cow.death", "entity.pig.ambient|entity.pig.hurt|entity.pig.death", "entity.chicken.ambient|entity.chicken.hurt|entity.chicken.death", "entity.horse.ambient|entity.horse.hurt|entity.horse.death", "entity.cat.ambient|entity.cat.hurt|entity.cat.death", "entity.wolf.ambient|entity.wolf.hurt|entity.wolf.death", "entity.villager.ambient|entity.villager.hurt|entity.villager.death", "entity.polar_bear.ambient|entity.polar_bear.hurt|entity.polar_bear.death", "entity.zombie.ambient|entity.zombie.hurt|entity.zombie.death", "entity.skeleton.ambient|entity.skeleton.hurt|entity.skeleton.death", "entity.spider.ambient|entity.spider.hurt|entity.spider.death", "|entity.creeper.hurt|entity.creeper.death", "entity.enderman.ambient|entity.enderman.hurt|entity.enderman.death", "entity.zombified_piglin.ambient|entity.zombified_piglin.hurt|entity.zombified_piglin.death", "entity.witch.ambient|entity.witch.hurt|entity.witch.death", "entity.blaze.ambient|entity.blaze.hurt|entity.blaze.death", "entity.llama.ambient|entity.llama.hurt|entity.llama.death", "|quark:entity.stoneling.cry|quark:entity.stoneling.die", "minecraft:entity.frog.ambient|minecraft:entity.frog.hurt|minecraft:entity.frog.death"]
+
+		[mobs.wraith.spawn_config]
+			"Max Cost" = 0.7
+			"Spawn Cost" = 0.15
+			"Spawn Weight" = 5
+			"Min Group Size" = 1
+			"Max Group Size" = 3
+
+				[mobs.wraith.spawn_config.biomes.tags]
+					"Biome Tags" = []
+					"Is Blacklist" = true
+
+				[mobs.wraith.spawn_config.biomes.biomes]
+					Biomes = ["minecraft:soul_sand_valley"]
+					"Is Blacklist" = false
+
+[client]
+	"Auto Walk Keybind" = true
+	"Back Button Keybind" = true
+	"Buckets Show Inhabitants" = true
+	Camera = true
+	"Chest Searching" = true
+	"Elytra Indicator" = true
+	"Greener Grass" = true
+	"Improved Tooltips" = true
+	"Long Range Pick Block" = true
+	"Microcrafting Helper" = true
+	"Soul Candles" = true
+	"Usage Ticker" = true
+	"Uses For Curses" = true
+	"Variant Animal Textures" = true
+	"Wool Shuts Up Minecarts" = true
+
+	[client.auto_walk_keybind]
+		"Draw Hud" = true
+		"Hud Height" = 10
+
+	[client.buckets_show_inhabitants]
+		"Show Axolotls" = true
+		"Show Crabs" = true
+		"Show Tropical Fish" = true
+		"Show Shiny Slime" = true
+
+	[client.camera]
+		"Date Format" = "MM/dd/yyyy"
+
+		[client.chest_searching.overlay_color]
+			A = 0.67
+			R = 0.0
+			G = 0.0
+			B = 0.0
+
+	[client.greener_grass]
+		"Affect Leaves" = true
+		"Affect Water" = false
+		"Block List" = ["minecraft:large_fern", "minecraft:tall_grass", "minecraft:grass_block", "minecraft:fern", "minecraft:short_grass", "minecraft:potted_fern", "minecraft:sugar_cane", "environmental:giant_tall_grass", "grassslabs:grass_carpet", "grassslabs:grass_slab", "grassslabs:grass_stairs"]
+		"Leaves List" = ["minecraft:spruce_leaves", "minecraft:birch_leaves", "minecraft:oak_leaves", "minecraft:jungle_leaves", "minecraft:acacia_leaves", "minecraft:dark_oak_leaves", "atmospheric:rosewood_leaves", "atmospheric:morado_leaves", "atmospheric:yucca_leaves", "autumnity:maple_leaves", "environmental:willow_leaves", "environmental:hanging_willow_leaves", "minecraft:vine", "valhelsia_structures:hanging_vines"]
+
+		[client.greener_grass.color_matrix]
+			R = [0.89, 0.0, 0.0]
+			G = [0.0, 1.11, 0.0]
+			B = [0.0, 0.0, 0.89]
+
+		[client.greener_grass.water_matrix]
+			R = [0.86, 0.0, 0.0]
+			G = [0.0, 1.0, 0.22]
+			B = [0.0, 0.0, 1.22]
+
+	[client.improved_tooltips]
+		"Attribute Tooltips" = true
+		"Food Tooltips" = true
+		"Shulker Tooltips" = true
+		"Map Tooltips" = true
+		"Enchanting Tooltips" = true
+		"Fuel Time Tooltips" = true
+		"Shulker Box Use Colors" = true
+		"Shulker Box Require Shift" = false
+		"Map Require Shift" = false
+		"Food Divisor" = 2
+		"Show Saturation" = true
+		"Food Compression Threshold" = 4
+		"Fuel Time Divisor" = 200
+		"Show Upgrade Status" = true
+		"Animate Up Down Arrows" = true
+		"Enchanting Stacks" = ["minecraft:diamond_sword", "minecraft:diamond_pickaxe", "minecraft:diamond_shovel", "minecraft:diamond_axe", "minecraft:diamond_hoe", "minecraft:diamond_helmet", "minecraft:diamond_chestplate", "minecraft:diamond_leggings", "minecraft:diamond_boots", "minecraft:mace", "minecraft:shears", "minecraft:bow", "minecraft:fishing_rod", "minecraft:crossbow", "minecraft:trident", "minecraft:elytra", "minecraft:shield", "quark:pickarang", "farmersdelight:diamond_knife", "the_bumblezone:stinger_spear", "the_bumblezone:crystal_cannon", "the_bumblezone:honey_crystal_shield", "the_bumblezone:honey_bee_leggings_2"]
+		"Enchanting Additional Stacks" = []
+
+	[client.usage_ticker]
+		Invert = false
+		"Shift Left" = 0
+		"Shift Right" = 0
+		"Enable Main Hand" = true
+		"Enable Off Hand" = true
+		"Enable Armor" = true
+
+	[client.uses_for_curses]
+		"Vanish Pumpkin Overlay" = true
+		"Bind Armor Stands With Player Heads" = true
+
+	[client.variant_animal_textures]
+		"Enable Cow" = true
+		"Enable Pig" = true
+		"Enable Chicken" = true
+		"Enable Allay" = true
+		"Enable Shiny Rabbit" = true
+		"Enable Shiny Llama" = true
+		"Enable Shiny Dolphin" = true
+		"Enable Shiny Slime" = true
+		"Enable Shiny Armadillo" = true
+		"Enable Shiny Frog" = true
+		"Enable L G B T Bees" = true
+		"Every Bee Is L G B T" = false
+		"Shiny Animal Chance" = 2048
+		"Shiny Sparkles" = true
+
+[experimental]
+	"Adjustable Chat" = false
+	"Climate Control Remover" = false
+	"Game Nerfs" = false
+	"Narrator Readout" = false
+	"Overlay Shader" = false
+	"Spawner Replacer" = false
+	"Vanilla Stone Clusters" = false
+	"Variant Selector" = false
+	"Villager Rerolling Rework" = false
+
+	[experimental.adjustable_chat]
+		"Horizontal Shift" = 0
+		"Vertical Shift" = 0
+
+	[experimental.climate_control_remover]
+		"Disable Temperature" = false
+		"Disable Humidity" = false
+		"Disable Continentalness" = false
+		"Disable Erosion" = false
+		"Disable Depth" = false
+		"Disable Weirdness" = false
+		"Disable Offset" = false
+
+	[experimental.game_nerfs]
+		"Nerf Mending" = true
+		"No Nerf for Mending II" = false
+		"Disable Iron Farms" = true
+		"Disable Ice Roads" = true
+		"Disable Wool Drops" = true
+		"Enable Selective Mob Griefing" = true
+		"Enable Dimension Locked Elytra" = true
+		"Disable Falling Block Dupe" = true
+		"Disable Piston Physics Exploits" = true
+		"Disable Mushroom Block Removal" = true
+		"Disable Tripwire Hook Dupe" = true
+		"Village Spawn Nerf" = false
+		"Village Spawn Nerf Distance" = 7000
+		"Non Griefing Entities" = ["minecraft:creeper", "minecraft:enderman"]
+		"Elytra Allowed Dimensions" = ["minecraft:the_end"]
+
+	[experimental.overlay_shader]
+		Shader = "none"
+
+	[experimental.spawner_replacer]
+		"Replace Mobs" = []
+
+	[experimental.vanilla_stone_clusters]
+
+		[experimental.vanilla_stone_clusters.granite]
+			Enabled = true
+			Rarity = 4
+			"Min Y Level" = 20
+			"Max Y Level" = 80
+			"Horizontal Size" = 14
+			"Vertical Size" = 14
+			"Horizontal Variation" = 9
+			"Vertical Variation" = 9
+
+			[experimental.vanilla_stone_clusters.granite.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[experimental.vanilla_stone_clusters.granite.biomes.tags]
+					"Biome Tags" = ["minecraft:is_mountain"]
+					"Is Blacklist" = false
+
+				[experimental.vanilla_stone_clusters.granite.biomes.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+		[experimental.vanilla_stone_clusters.diorite]
+			Enabled = true
+			Rarity = 4
+			"Min Y Level" = 20
+			"Max Y Level" = 80
+			"Horizontal Size" = 14
+			"Vertical Size" = 14
+			"Horizontal Variation" = 9
+			"Vertical Variation" = 9
+
+			[experimental.vanilla_stone_clusters.diorite.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[experimental.vanilla_stone_clusters.diorite.biomes.tags]
+					"Biome Tags" = ["c:is_savanna", "c:is_jungle", "c:is_mushroom"]
+					"Is Blacklist" = false
+
+				[experimental.vanilla_stone_clusters.diorite.biomes.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+		[experimental.vanilla_stone_clusters.andesite]
+			Enabled = true
+			Rarity = 4
+			"Min Y Level" = 20
+			"Max Y Level" = 80
+			"Horizontal Size" = 14
+			"Vertical Size" = 14
+			"Horizontal Variation" = 9
+			"Vertical Variation" = 9
+
+			[experimental.vanilla_stone_clusters.andesite.dimensions]
+				"Is Blacklist" = false
+				Dimensions = ["minecraft:overworld"]
+
+				[experimental.vanilla_stone_clusters.andesite.biomes.tags]
+					"Biome Tags" = ["minecraft:is_forest"]
+					"Is Blacklist" = false
+
+				[experimental.vanilla_stone_clusters.andesite.biomes.biomes]
+					Biomes = []
+					"Is Blacklist" = true
+
+	[experimental.variant_selector]
+		"Convert Variant Items" = false
+		"Enable Hammer" = false
+		"Show Tooltip" = true
+		"Align Hud To Hotbar" = false
+		"Show Simple Hud" = false
+		"Show Hud" = true
+		"Enable Green Tint" = true
+		"Override Held Item Render" = true
+		"Hud Offset X" = 0
+		"Hud Offset Y" = 0
+		"Render Like Cross Hair" = true
+		"Smaller Arrow" = false
+
+		[experimental.variant_selector.variants]
+			"Variant Types" = ["slab", "stairs", "wall", "fence", "fence_gate", "vertical_slab"]
+			"Tested Mods" = ["quark", "everycomp", "v_slab_compat"]
+			"Print Variant Map To Log" = false
+			Aliases = ["carpet=slab", "pane=fence"]
+			"Strip Candidates" = ["_planks", "_wool", "_block", "s"]
+			"Manual Variants" = []
+			Blacklist = ["minecraft:snow", "minecraft:bamboo", "minecraft:bamboo_block"]
+
+	[experimental.villager_rerolling_rework]
+		"Seed Initial Villager Trades" = true
+		"Chance To Reroll When Restocking" = 0.25
+		"Maximum Restocks Per Day" = 3
+		"Reroll On Any Restock" = false
+		"Reroll Even If Not Out Of Stock" = false
+
+[oddities]
+	Backpack = true
+	Crate = true
+	Magnets = true
+	"Matrix Enchanting" = true
+	Pipes = true
+	"Tiny Potato" = true
+	"Totem Of Holding" = true
+
+	[oddities.backpack]
+		"Super Op Mode" = false
+		"Enable Ravager Hide" = true
+		"Items In Backpack Tick" = true
+		"Base Ravager Hide Drop" = 1
+		"Extra Chance Per Looting" = 0.5
+		"Allow Armor Stand Unloading" = true
+
+	[oddities.crate]
+		"Max Items" = 640
+
+	[oddities.magnets]
+		"Magnetic Derivation List" = ["minecraft:iron_ingot", "minecraft:copper_ingot", "minecraft:exposed_copper", "minecraft:weathered_copper", "minecraft:oxidized_copper", "minecraft:raw_iron", "minecraft:raw_copper", "minecraft:iron_ore", "minecraft:deepslate_iron_ore", "minecraft:copper_ore", "minecraft:deepslate_copper_ore", "quark:gravisand"]
+		"Magnetic Whitelist" = ["minecraft:chipped_anvil", "minecraft:damaged_anvil", "minecraft:iron_horse_armor", "minecraft:chainmail_helmet", "minecraft:chainmail_boots", "minecraft:chainmail_leggings", "minecraft:chainmail_chestplate", "#minecraft:cauldrons"]
+		"Magnetic Blacklist" = ["minecraft:tripwire_hook", "minecraft:map", "#minecraft:all_hanging_signs", "#minecraft:hanging_signs"]
+		"Use Pre End Recipe" = false
+		"Use Piston Logic" = true
+		"Affect Entities" = true
+		"Affects Armor" = true
+		"Entities Pull Force" = 0.18000000715255737
+		"Stone Cutter Silk Touch" = true
+		"Stone Cutter Max Hardness" = 3.0
+
+	[oddities.matrix_enchanting]
+		"Max Bookshelves" = 15
+		"Piece Price Scale" = 9
+		"Book Enchantability" = 12
+		"Base Max Piece Count" = 3
+		"Base Max Piece Count Book" = 1
+		"Min Level Cutoff" = 8
+		"Charge Per Lapis" = 4
+		"Min Level Scale Factor" = 1.2
+		"Min Level Scale Factor Book" = 2.0
+		"Dupe Multiplier" = 1.4
+		"Incompatible Multiplier" = 0.0
+		"Allow Books" = true
+		"Allow Treasures" = false
+		"Allow Undiscoverable Enchantments" = false
+		"Treasure Whitelist" = []
+		"Undiscoverable Whitelist" = []
+		"Show Tooltip" = true
+		"Normalize Rarity" = true
+		"Allow Underwater Enchanting" = true
+		"Allow Short Block Enchanting" = true
+		"Allow Zero Enchantability" = false
+		"Soul Candles Invert" = true
+		"Disallowed Enchantments" = []
+		"Influences List" = ["minecraft:unbreaking", "minecraft:fire_protection", "minecraft:knockback,minecraft:punch", "minecraft:feather_falling", "minecraft:looting,minecraft:fortune,minecraft:luck_of_the_sea", "minecraft:blast_protection", "minecraft:silk_touch,minecraft:channeling", "minecraft:bane_of_arthropods", "minecraft:protection", "minecraft:respiration,minecraft:loyalty,minecraft:infinity", "minecraft:sweeping_edge,minecraft:multishot", "minecraft:efficiency,minecraft:sharpness,minecraft:lure,minecraft:power,minecraft:impaling,minecraft:quick_charge", "minecraft:aqua_affinity,minecraft:depth_strider,minecraft:riptide", "minecraft:thorns,minecraft:piercing", "minecraft:fire_aspect,minecraft:flame", "minecraft:smite,minecraft:projectile_protection"]
+		"States To Influences" = []
+		"Allow Influencing" = true
+		"Influence Max" = 4
+		"Influence Power" = 0.125
+		"Automatically Convert" = true
+
+	[oddities.pipes]
+		"Pipe Speed" = 5
+		"Max Pipe Items" = 16
+		"Do Pipes Whoosh" = true
+		"Enable Encased Pipes" = true
+		"Render Pipe Items" = true
+		"Emit Vibrations" = true
+
+	[oddities.tiny_potato]
+		"Never Use Heart Of Diamond" = false
+		"Ignore Anti Overlap" = false
+
+	[oddities.totem_of_holding]
+		"Dark Souls Mode" = true
+		"Spawn Totem on PVP Kill" = false
+		"Destroy Lost Items" = false
+		"Allow Anyone To Collect" = true
+		"Drop All Items On Hit" = false

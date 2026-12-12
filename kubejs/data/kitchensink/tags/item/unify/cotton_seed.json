@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pamhc2crops:cottonseeditem",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cotton_seeds",
+      "required": false
+    },
+    {
+      "id": "synergy:cotton_seed",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mining Dimension",
+  "icon": "allthemodium:allthemodium_ore",
+  "category": "patchouli:recursos",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A $(item)Mining Dimension$() (Allthemodium) tem os minérios de todos os mods, inclusive os que não geram no Overworld. É o lugar para minerar em quantidade sem estragar a sua área."
+    }
+  ]
+}

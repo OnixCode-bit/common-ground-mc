@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:biscuits_gravy",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:biscuitsandgravyitem",
+      "required": false
+    }
+  ]
+}

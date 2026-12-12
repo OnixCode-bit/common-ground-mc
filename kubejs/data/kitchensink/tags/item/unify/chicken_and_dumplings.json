@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:chicken_and_dumplings",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:chicken_dumplings",
+      "required": false
+    }
+  ]
+}

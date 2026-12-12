@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:coconut",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:coconut",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:coconutitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:coconut",
+      "required": false
+    }
+  ]
+}

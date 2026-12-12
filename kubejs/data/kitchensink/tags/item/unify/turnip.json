@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:turnip",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:turnip",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:turnipitem",
+      "required": false
+    }
+  ]
+}

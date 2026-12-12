@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","key":{"#":{"tag":"c:raw_materials/osmium"},"P":{"item":"alltheores:raw_osmium"}},"pattern":["###","#P#","###"],"result":{"count":1,"id":"alltheores:raw_osmium_block"}}

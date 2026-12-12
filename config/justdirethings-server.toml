@@ -1,0 +1,133 @@
+[goo]
+	goo_can_die = true
+	goo_death_chance = 0.1
+
+[general]
+	minimum_machine_tick_speed = 1
+
+[abilities]
+	mobscanner = true
+	oreminer = true
+	orescanner = true
+	lawnmower = true
+	skysweeper = true
+	treefeller = true
+	leafbreaker = true
+	runspeed = true
+	walkspeed = true
+	stepheight = true
+	jumpboost = true
+	mindfog = true
+	invulnerability = true
+	potionarrow = true
+	smelter = true
+	smoker = true
+	hammer = true
+	lavarepair = true
+	cauterizewounds = true
+	airburst = true
+	swimspeed = true
+	groundstomp = true
+	extinguish = true
+	stupefy = true
+	splash = true
+	polymorph_random = true
+	dropteleport = true
+	voidshift = true
+	negatefalldamage = true
+	nightvision = true
+	elytra = true
+	decoy = true
+	lingering = true
+	homing = true
+	waterbreathing = true
+	orexray = true
+	glowing = true
+	instabreak = true
+	eclipsegate = true
+	deathprotection = true
+	debuffremover = true
+	earthquake = true
+	noai = true
+	flight = true
+	lavaimmunity = true
+	phase = true
+	timeprotection = true
+	polymorph_target = true
+	epicarrow = true
+	tool_max_break_ferricore = 64
+	tool_max_break_blazegold = 128
+	tool_max_break_celestigem = 192
+	tool_max_break_eclipsealloy = 256
+
+[generator_t1]
+	generator_t1_fe_per_fuel_tick = 15
+	generator_t1_burn_speed_multiplier = 4
+	generator_t1_max_fe = 1000000
+	generator_t1_fe_per_tick = 1000
+
+[generator_fluid_t1]
+	generator_fluid_t1_max_fe = 5000000
+	generator_fluid_t1_fe_per_tick = 5000
+	fuel_tier2_fe_per_mb = 450
+	fuel_tier3_fe_per_mb = 1300
+	fuel_tier4_fe_per_mb = 4000
+
+[energy_transmitter_t1]
+	energy_transmitter_t1_max_rf = 1000000
+	energy_transmitter_t1_rf_per_tick = 1000
+	energy_transmitter_t1_loss_per_block = 1.0
+
+[fuel_canister]
+	fuel_canister_minimum_ticks_consumed = 200
+	fuel_canister_maximum_fuel = 10000000
+
+[pocket_generator]
+	pocket_gen_fe_per_fuel_tick = 15
+	pocket_gen_burn_speed_multiplier = 4
+	pocket_gen_max_fe = 1000000
+	pocket_gen_fe_per_tick = 5000
+
+[portal_gun]
+	portal_gun_v1_rf_capacity = 100000
+	portal_gun_v1_rf_cost = 1000
+	portal_gun_v2_rf_capacity = 1000000
+	portal_gun_v2_rf_cost = 5000
+
+[time_wand]
+	time_wand_rf_capacity = 100000
+	time_wand_rf_cost = 100
+	time_wand_fluid_cost = 0.5
+	time_wand_max_multiplier = 256
+	time_wand_fake_player_allowed = true
+
+[polymorphic_wand]
+	polymorphic_wand_fluid_cost = 100
+	polymorphic_wand_max_fluid = 2000
+	polymorphic_wand_v2_fe_cost = 50000
+	polymorphic_wand_v2_fe_capacity = 1000000
+	polymorphic_wand_v2_fluid_cost = 250
+	polymorphic_wand_v2_max_fluid = 8000
+
+[paradox_machine]
+	paradox_rf_capacity = 10000000
+	paradox_rf_per_block = 250000
+	paradox_rf_per_entity = 250000
+	paradox_fluid_capacity = 16000
+	paradox_fluid_per_block = 50
+	paradox_fluid_per_entity = 50
+	paradox_energy_per_block = 0.25
+	paradox_energy_per_entity = 0.25
+	paradox_energy_max = 100.0
+	paradox_restricted_mobs = false
+
+[player_accessor]
+	player_accessor_dimensional_blacklisting = false
+	player_accessor_validation_time = 100
+	player_accessor_blacklisted_dimensions = []
+
+[time_crystal]
+	time_crystal_custom_dimensions = false
+	time_crystal_stage_1_dims = []
+	time_crystal_stage_2_dims = []
+	time_crystal_stage_3_dims = []

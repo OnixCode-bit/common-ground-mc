@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:starfruit",
+      "required": false
+    },
+    {
+      "id": "productivetrees:star_fruit",
+      "required": false
+    }
+  ]
+}

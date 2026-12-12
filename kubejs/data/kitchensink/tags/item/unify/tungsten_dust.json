@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:tungsten_dust",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:dust_tungsten",
+      "required": false
+    }
+  ]
+}

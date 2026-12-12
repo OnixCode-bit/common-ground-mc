@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:lithium_ingot",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:lithium_ingot",
+      "required": false
+    }
+  ]
+}

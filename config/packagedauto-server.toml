@@ -1,0 +1,43 @@
+[encoder]
+	pattern_slots = 20
+	disabled_recipe_types = []
+
+[packager]
+	energy_capacity = 5000
+	energy_req = 500
+	energy_usage = 100
+	refresh_interval = 4
+	draw_me_energy = true
+
+[packager_extension]
+	energy_capacity = 5000
+	energy_req = 500
+	energy_usage = 100
+	refresh_interval = 4
+	draw_me_energy = true
+
+[unpackager]
+	energy_capacity = 5000
+	energy_usage = 50
+	refresh_interval = 4
+	draw_me_energy = true
+
+[distributor]
+	range = 16
+	refresh_interval = 4
+
+[crafting_proxy]
+	range = 8
+
+[crafter]
+	energy_capacity = 5000
+	energy_req = 500
+	energy_usage = 100
+	refresh_interval = 4
+	draw_me_energy = true
+
+[fluid_package_filler]
+	energy_capacity = 5000
+	energy_req = 500
+	energy_usage = 100
+	refresh_interval = 4

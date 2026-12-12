@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:boron_dust",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:dust_boron",
+      "required": false
+    }
+  ]
+}

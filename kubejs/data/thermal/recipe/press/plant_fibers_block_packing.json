@@ -1,0 +1,24 @@
+{
+  "type": "thermal:press",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thermal"
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/plant_fiber",
+      "count": 9
+    },
+    {
+      "item": "thermal:press_packing_3x3_die"
+    }
+  ],
+  "result": [
+    {
+      "item": "floralis:plant_fibers_block"
+    }
+  ],
+  "energy": 400
+}

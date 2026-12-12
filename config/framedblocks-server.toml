@@ -1,0 +1,13 @@
+[general]
+	allowBlockEntities = false
+	enableIntangibleFeature = false
+	oneWayWindowOwnable = true
+	consumeCamoItem = true
+	glowstoneLightLevel = 15
+	fireproofBlocks = false
+
+[powered_framing_saw]
+	energyCapacity = 5000
+	maxReceive = 250
+	consumption = 50
+	craftingDuration = 30

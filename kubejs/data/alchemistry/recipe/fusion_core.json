@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "machines",
+  "key": {
+    "N": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "T": {
+      "tag": "kitchensink:unify/tungsten_ingot"
+    }
+  },
+  "pattern": [
+    "TNT",
+    "TNT",
+    "TNT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "alchemistry:fusion_core"
+  }
+}

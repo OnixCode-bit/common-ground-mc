@@ -1,0 +1,5 @@
+[client]
+	psiBarOnRight = true
+	contextSensitiveBar = true
+	pauseGameInProgrammer = true
+	changeGridCoordinatesToLetterNumber = false

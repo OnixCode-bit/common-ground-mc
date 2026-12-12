@@ -1,0 +1,468 @@
+dumpToFile = false
+usePregenerated = false
+logFoundExploits = true
+
+[mappers]
+
+	[mappers.KubeJSProjectE]
+		enabled = true
+
+	[mappers.Custom-Conversion-Mapper]
+		enabled = true
+
+	[mappers.Brewing-Mapper]
+		enabled = true
+
+	[mappers.Oxidization-Mapper]
+		enabled = true
+
+	[mappers.Custom-EMC-Mapper]
+		enabled = true
+
+	[mappers.Waxable-Mapper]
+		enabled = true
+
+	[mappers.Crafting-Mapper]
+		enabled = true
+
+		[mappers.Crafting-Mapper.AlchemistryLiquifierMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.NaturesAuraAltarMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.CreateMillingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.EnderIOAlloySmeltingMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.CreateCUTTINGMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ActuallyAdditionsPressingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringMixerMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.PneumaticCraftRefineryMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.PneumaticCraftPressureChamberMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ArsNouveauImbuementMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.AlchemistryCombinerMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.AlchemistryFusionMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.AstralSorceryAltarMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.EvilCraftEnvironmentalAccumulatorMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.AlchemistryFissionMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.EnderIOSlicingMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.ArsNouveauGlyphMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.AstralSorceryLightwellMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringBlastFurnaceMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ActuallyAdditionsCrushingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ActuallyAdditionsEmpowererMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.EvilCraftBloodInfuserMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.CreateBASINMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ArsNouveauCrushMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringSqueezerMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.PsiTrickMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.CreateCuttingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.PneumaticCraftAmadronRecipeMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.NaturesAuraTreeRitualMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.PneumaticCraftFluidMixerMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.AlchemistryDissolverMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.AppliedEnergisticsTransformMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringSawmillMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.IndustrialForegoingCrusherMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.CreateSplashingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringMetalPressMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.AlchemistryAtomizerMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.CreateMechanicalCraftingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringFermenterMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.PneumaticCraftThermopneumaticProcessingPlantMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.OccultismSpiritTradeMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.AstralSorceryInfusionMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.CreateDeployerApplicationMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.EnderIOFermentingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.OccultismCrushingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.NaturesAuraOfferingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.CreateSequencedAssemblyMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ArsNouveauEnchantingApparatusMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.IndustrialForegoingDissolutionChamberMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringCokeOvenMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.IndustrialForegoingStoneWorksGenerateMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.EnderIOSoulBindingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.PneumaticCraftExplosionCraftingMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.FarmingForBlockheadsMarketMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.CreatePressingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.EnderIOPaintingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.MysticalAgricultureReprocessorMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.CreateCrushingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.FarmersDelightCookingPotMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.OccultismRitualMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.PneumaticCraftHeatFrameCoolingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.MysticalAgricultureInfusionMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.AppliedEnergisticsChargerMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringClocheMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringBlueprintMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.CreateHauntingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.CreateItemApplicationMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.DraconicEvolutionFusionMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.EnderIOSagMillingMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.ActuallyAdditionsFermentingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.PneumaticCraftAssemblyMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.AlchemistryCompactorMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.OccultismSpiritFireMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringBottlingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringArcFurnaceMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.FarmersDelightCuttingBoardMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ChippedWorkbenchMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.AppliedEnergisticsInscriberMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringAlloyMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.MysticalAgricultureAwakeningMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringRefineryMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.AstralSorceryFocalTransmutationMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ActuallyAdditionsLaserMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.CreateCompactingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.CreateSandpaperPolishingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ImmersiveEngineeringCrusherMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.Suspicious-Stew-Mapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Mark-Special-Recipes-Handled]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Shulker-Recoloring-Mapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Tipped-Arrow-Mapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Vanilla-Recipe-Types]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Smithing]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ProjectExpansionRefiningMapper]
+			enabled = true
+			include_emc_cost = true
+
+		[mappers.Crafting-Mapper.AE2-Recipe-Mapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Mekanism-Sawing]
+			enabled = false
+
+		[mappers.Crafting-Mapper.Mekanism-Rotary]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Mekanism-PRC]
+			enabled = false
+
+		[mappers.Crafting-Mapper.Mekanism-Item-To-Item]
+			enabled = false
+
+		[mappers.Crafting-Mapper.Mekanism-I2C]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Mekanism-IC2I]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Mekanism-Evaporating]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Mekanism-Washing]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Mekanism-Electrolysis]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Mekanism-Combiner]
+			enabled = false
+
+		[mappers.Crafting-Mapper.Mekanism-C2C]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Mekanism-Dissolution]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Mekanism-Crystallizer]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Mekanism-CC2C]
+			enabled = true
+
+		[mappers.Crafting-Mapper.Fallback]
+			enabled = true
+
+		[mappers.Crafting-Mapper.IceAndFireDragonForgeMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.ExtendedCraftingFluxCrafterMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.ExtendedCraftingCombinationMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ExtendedCraftingTableMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.ExtendedCraftingCompressorMapper]
+			enabled = false
+
+		[mappers.Crafting-Mapper.ExtendedCraftingEnderCrafterMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.CorailWoodcuttingMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.WootFluidConvertorMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.WootAnvilMapper]
+			enabled = true
+
+		[mappers.Crafting-Mapper.WootInfuserMapper]
+			enabled = true
+
+	[mappers.Raw-Ore-Blacklist-Mapper]
+		enabled = true
+
+	[mappers.Ore-Blacklist-Mapper]
+		enabled = true
+
+	[mappers.ProjectEIntegrationRecipeMapper]
+		enabled = true
+
+	[mappers.Facade-Mapper]
+		enabled = true
+
+	[mappers.P2P-Tunnel-Mapper]
+		enabled = true
+
+	[mappers.Tag-Mapper]
+		enabled = true
+
+[processors]
+
+	[processors.Damage-Processor]
+		enabled = true
+
+	[processors.Bundle-Processor]
+		enabled = true
+		persistent = false
+
+	[processors.Mercurial-Eye-Processor]
+		enabled = true
+		persistent = false
+
+	[processors.Stored-EMC-Processor]
+		enabled = true
+
+	[processors.Written-Book-Processor]
+		enabled = true
+		persistent = true
+
+	[processors.Writable-Book-Processor]
+		enabled = true
+		persistent = true
+
+	[processors.Banner-Processor]
+		enabled = true
+		persistent = true
+
+	[processors.Decorated-Pot-Processor]
+		enabled = true
+		persistent = true
+
+	[processors.Enchantment-Processor]
+		enabled = false
+		persistent = false
+		enchantment_emc_bonus = 5000
+
+	[processors.Decorated-Shield-Processor]
+		enabled = true
+		persistent = true
+
+	[processors.Firework-Processor]
+		enabled = true
+		persistent = true
+
+	[processors.Container-Processor]
+		enabled = true
+		persistent = false
+
+	[processors.Armor-Trim-Processor]
+		enabled = true
+		persistent = true
+
+	[processors.Firework-Star-Processor]
+		enabled = true
+		persistent = true
+
+	[processors.Map-Extension-Processor]
+		enabled = true
+
+	[processors.Inventory-Item-Processor]
+		enabled = true
+
+	[processors.Mek-Contents-Processor]
+		enabled = true

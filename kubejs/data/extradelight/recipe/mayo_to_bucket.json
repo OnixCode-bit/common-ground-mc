@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/condiments_mayonaise"
+    },
+    {
+      "tag": "kitchensink:unify/condiments_mayonaise"
+    },
+    {
+      "tag": "kitchensink:unify/condiments_mayonaise"
+    },
+    {
+      "tag": "kitchensink:unify/condiments_mayonaise"
+    },
+    {
+      "item": "minecraft:bucket"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:mayo_fluid_bucket"
+  }
+}

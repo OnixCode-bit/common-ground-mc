@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:cinnamon_roll",
+      "required": false
+    },
+    {
+      "id": "extradelight:cinnamon_rolls",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cinnamon_roll",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:cinnamonrollitem",
+      "required": false
+    }
+  ]
+}

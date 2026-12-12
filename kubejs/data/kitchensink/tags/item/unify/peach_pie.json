@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:peach_pie",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:peachpieitem",
+      "required": false
+    }
+  ]
+}

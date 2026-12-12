@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/sweet_potato"
+    },
+    {
+      "tag": "kitchensink:unify/sweet_potato"
+    },
+    {
+      "tag": "kitchensink:unify/sweet_potato"
+    },
+    {
+      "tag": "kitchensink:unify/sweet_potato"
+    },
+    {
+      "tag": "kitchensink:unify/sweet_potato"
+    },
+    {
+      "tag": "kitchensink:unify/sweet_potato"
+    },
+    {
+      "tag": "kitchensink:unify/sweet_potato"
+    },
+    {
+      "tag": "kitchensink:unify/sweet_potato"
+    },
+    {
+      "tag": "kitchensink:unify/sweet_potato"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "expandeddelight:sweet_potato_crate"
+  }
+}

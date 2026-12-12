@@ -1,0 +1,35 @@
+[general]
+	dimensionBlacklist = []
+	spawnBook = false
+	sylphManaCost = 250
+	whirlisprigProgress = 250
+	hunterHuntsAnimals = false
+	stalkerHuntsAnimals = false
+	defenderHuntsAnimals = false
+	destructiveDiveBomb = true
+	archwoodForest = 2
+	bookwyrmLimit = 8
+
+[drygmy_production]
+	drygmyManaCost = 1000
+	drygmyMaxProgress = 20
+	drygmyUniqueBonus = 2
+	drygmyBaseItems = 1
+	drygmyQuantityCap = 5
+
+[alakarkinos]
+	alakarkinosSourceCost = 1000
+
+[item]
+	spawnTomes = true
+	jumpRingCost = 30
+	baseArmorRepairRate = 1
+
+[block]
+	melderInputCost = 200
+	melderOutput = 100
+	melderSourceCost = 300
+	enchantedFlaskCap = 255
+
+[debug]
+	maxLogEvents = 100

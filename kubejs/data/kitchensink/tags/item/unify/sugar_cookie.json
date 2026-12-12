@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "expandeddelight:sugar_cookie",
+      "required": false
+    },
+    {
+      "id": "extradelight:sugar_cookie",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:sugar_cookie",
+      "required": false
+    },
+    {
+      "id": "silentgems:sugar_cookie",
+      "required": false
+    }
+  ]
+}

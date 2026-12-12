@@ -1,0 +1,24 @@
+[general]
+	rayTraceRange = 32
+
+[power]
+
+	[power.building_gadget]
+		maxPower = 500000
+		baseCost = 50
+
+	[power.exchanging_gadget]
+		maxPower = 500000
+		baseCost = 100
+
+	[power.cutpaste_gadget]
+		maxPower = 5000000
+		baseCost = 50
+
+	[power.copypaste_gadget]
+		maxPower = 1000000
+		baseCost = 50
+
+	[power.destruction_gadget]
+		maxPower = 2000000
+		baseCost = 50

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "culturaldelights:lemon_crate"
+  }
+}

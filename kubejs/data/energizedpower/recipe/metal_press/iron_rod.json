@@ -1,0 +1,13 @@
+{
+  "type": "energizedpower:metal_press",
+  "ingredient": {
+    "tag": "c:plates/iron"
+  },
+  "output": {
+    "count": 2,
+    "item": "alltheores:iron_rod"
+  },
+  "pressMold": {
+    "tag": "energizedpower:metal_press/press_molds/rod"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "L": {
+      "item": "galosphere:lumiere_shard"
+    },
+    "P": {
+      "tag": "kitchensink:unify/palladium_ingot"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PLP",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "galosphere:monstrometer"
+  }
+}

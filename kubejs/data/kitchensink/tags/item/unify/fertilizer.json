@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "immersiveengineering:fertilizer",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:fertilizer",
+      "required": false
+    }
+  ]
+}

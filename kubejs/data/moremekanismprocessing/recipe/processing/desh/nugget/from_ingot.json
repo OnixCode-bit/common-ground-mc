@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "moremekanismprocessing:desh_nugget",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/desh_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "moremekanismprocessing:desh_nugget"
+  }
+}

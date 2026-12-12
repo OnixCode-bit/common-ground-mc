@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "crabbersdelight:fried_fish",
+      "required": false
+    },
+    {
+      "id": "extradelight:fried_fish",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:fried_fish",
+      "required": false
+    }
+  ]
+}

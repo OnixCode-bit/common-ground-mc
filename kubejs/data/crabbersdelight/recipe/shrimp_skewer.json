@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "tag": "kitchensink:unify/cooked_shrimp"
+    },
+    {
+      "tag": "kitchensink:unify/cooked_shrimp"
+    },
+    {
+      "tag": "kitchensink:unify/tomato"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:shrimp_skewer"
+  }
+}

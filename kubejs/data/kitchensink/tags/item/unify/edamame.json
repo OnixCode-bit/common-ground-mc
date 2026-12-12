@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "doggytalents:edamame",
+      "required": false
+    },
+    {
+      "id": "extradelight:edamame",
+      "required": false
+    }
+  ]
+}

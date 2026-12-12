@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:avocado",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:avocado",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:avocado",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:avocadoitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:avocado",
+      "required": false
+    },
+    {
+      "id": "sushigocrafting:avocado",
+      "required": false
+    }
+  ]
+}

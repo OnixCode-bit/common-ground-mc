@@ -1,0 +1,10 @@
+{
+  "type": "oritech:reactor",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/plutonium_pellet"
+    }
+  ],
+  "results": [],
+  "time": 40000
+}

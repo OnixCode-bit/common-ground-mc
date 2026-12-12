@@ -1,0 +1,10 @@
+[pump]
+	range = 64
+	speed = 8
+	tankCapacity = 32000
+	energyCapacity = 32000
+	energyUsagePerMove = 0
+	energyUsagePerDrain = 100
+	useEnergy = true
+	replaceLiquidWithBlock = true
+	blockIdToReplaceLiquidsWith = "minecraft:stone"

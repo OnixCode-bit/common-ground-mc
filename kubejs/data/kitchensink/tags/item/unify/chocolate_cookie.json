@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "expandeddelight:chocolate_cookie",
+      "required": false
+    },
+    {
+      "id": "extradelight:chocolate_cookie",
+      "required": false
+    }
+  ]
+}

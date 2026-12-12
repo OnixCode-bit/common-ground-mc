@@ -1,0 +1,29 @@
+[General]
+	specialEffectIcons = true
+
+["Weaver's Spool"]
+	silkBarCorner = "BOTTOM_RIGHT"
+
+[Cyberpsychosis]
+	cyberpsychosisDisguiseEffect = true
+
+["Wonder of U"]
+	nullificationVisualEffect = true
+
+[Swiftedge]
+	swiftedgeStackIcons = true
+
+["Runic Plate"]
+	runicPlateStackIcons = true
+
+["Guts Orb"]
+	gutsOrbIcon = true
+
+["Opal Necklace"]
+	opalNecklaceIcon = true
+
+["Made in Heaven"]
+	heavenIcon = true
+
+[Moodworm]
+	moodwormIcon = true

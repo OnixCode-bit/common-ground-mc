@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "culturaldelights:vinegar",
+      "required": false
+    },
+    {
+      "id": "extradelight:vinegar",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:vinegaritem",
+      "required": false
+    },
+    {
+      "id": "roots:vinegar",
+      "required": false
+    }
+  ]
+}

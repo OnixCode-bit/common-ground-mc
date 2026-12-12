@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    {
+      "tag": "c:buckets/water"
+    },
+    {
+      "tag": "kitchensink:unify/bean"
+    },
+    {
+      "tag": "kitchensink:unify/bean"
+    },
+    {
+      "tag": "kitchensink:unify/bean"
+    }
+  ],
+  "result": {
+    "id": "minecraft:milk_bucket",
+    "count": 1
+  },
+  "container": {
+    "id": "minecraft:bucket",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

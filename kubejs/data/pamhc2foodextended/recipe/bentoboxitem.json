@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_cuttingboard"
+    },
+    {
+      "item": "pamhc2foodextended:bamboosteamedriceitem"
+    },
+    {
+      "item": "pamhc2foodcore:pickledbeetsitem"
+    },
+    {
+      "item": "pamhc2foodextended:teriyakichickenitem"
+    },
+    {
+      "tag": "kitchensink:unify/sushi"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:bentoboxitem",
+    "count": 1
+  }
+}

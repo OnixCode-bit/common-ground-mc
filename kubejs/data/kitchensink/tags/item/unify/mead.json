@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "brewinandchewin:mead",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:mead",
+      "required": false
+    }
+  ]
+}

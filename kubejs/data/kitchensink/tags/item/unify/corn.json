@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:corn",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:corn",
+      "required": false
+    },
+    {
+      "id": "merrymaking:corn",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:cornitem",
+      "required": false
+    }
+  ]
+}

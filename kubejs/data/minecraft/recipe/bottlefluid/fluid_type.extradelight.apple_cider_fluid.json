@@ -1,0 +1,10 @@
+{
+  "type": "extradelight:bottle_fluid",
+  "bottle": {
+    "tag": "kitchensink:unify/apple_cider"
+  },
+  "fluid": {
+    "amount": 250,
+    "fluid": "extradelight:apple_cider_fluid"
+  }
+}

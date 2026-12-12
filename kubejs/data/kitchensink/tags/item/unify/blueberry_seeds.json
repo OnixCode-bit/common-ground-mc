@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:blueberry_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:blueberry_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:blueberryseeditem",
+      "required": false
+    }
+  ]
+}

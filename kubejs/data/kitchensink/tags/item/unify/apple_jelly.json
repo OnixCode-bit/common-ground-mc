@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "brewinandchewin:apple_jelly",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:applejellyitem",
+      "required": false
+    }
+  ]
+}

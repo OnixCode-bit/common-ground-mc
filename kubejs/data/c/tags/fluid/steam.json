@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "xycraft_machines:steam",
+      "required": false
+    }
+  ]
+}

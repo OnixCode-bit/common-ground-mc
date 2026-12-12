@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:guacamole",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:guacamoleitem",
+      "required": false
+    }
+  ]
+}

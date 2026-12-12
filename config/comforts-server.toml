@@ -1,0 +1,13 @@
+autoUse = true
+restrictSleeping = false
+restMultiplier = 2.0
+hammockUse = "DAY"
+sleepingBagUse = "NIGHT"
+daySleepingPercentage = -1
+dayWakeTimeOffset = 0
+nightWakeTimeOffset = 0
+hammocksStopPhantoms = true
+sleepingBagsStopPhantoms = true
+sleepingBagBreakChance = 0
+sleepingBagBreakChanceLuckMultiplier = 0.0
+sleepingBagEffects = []

@@ -1,0 +1,12 @@
+{
+  "type": "xycraft_machines:squasher",
+  "ingredient": {
+    "count": 1,
+    "tag": "c:ingots/aluminum"
+  },
+  "result": {
+    "count": 1,
+    "id": "alltheores:aluminum_plate"
+  },
+  "ticks": 100
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Metals: All The Ores",
+  "icon": "alltheores:raw_aluminum",
+  "category": "patchouli:recursos",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every metal and ore comes from $(item)All The Ores$() (ATO). When another mod has the same metal (tin, lead, silver, nickel...), the pack only uses the ATO one: in world generation, recipes, loot and JEI."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Other mods' recipes accept the ATO metal. Duplicate ores from other mods that were already in the world are replaced with the ATO ones when the chunk loads."
+    }
+  ]
+}

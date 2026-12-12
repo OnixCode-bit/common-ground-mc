@@ -1,0 +1,25 @@
+[stats]
+	brassBookshelfMaxEterna = 25
+	brassBookshelfMaxQuanta = 0.25
+	brassBookshelfMaxArcana = 0.25
+	brassBookshelfAllowTreasures = true
+	multipleBrassBookshelfMaxEterna = 100
+	creativeBookshelfAllowTreasures = true
+
+[fluids]
+	infuserFluidCapacity = 4000
+	gemFluidCutterCapacity = 4000
+	affixEnhancerFluidCutterCapacity = 4000
+
+	[stressValues.v1]
+
+		[stressValues.v1.impact]
+			brass_bookshelf = 4.0
+
+	[stressValues.utility]
+		enderWovenBagCapacity = 6
+		enderWovenBagPullToggle = true
+		enderWovenBagPullBossToggle = false
+		enderWovenBagPullRadius = 5
+		enderWovenBagPullForceMultiplier = 0.10000000149011612
+		enderWovenBagStopDisableDurationAfterReleasingOnContraption = 60

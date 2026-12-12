@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "ae2:engineering_processor"
+    },
+    "2": {
+      "item": "ae2:fluix_crystal"
+    },
+    "3": {
+      "item": "megacells:accumulation_processor"
+    },
+    "4": {
+      "item": "sophisticatedstorage:stack_upgrade_tier_5"
+    },
+    "5": {
+      "item": "dimstorage:solid_dim_core"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "ae2:controller"
+    },
+    "N": {
+      "item": "ae2:quantum_ring"
+    },
+    "O": {
+      "item": "ae2:spatial_anchor"
+    },
+    "P": {
+      "item": "megacells:mega_crafting_accelerator"
+    },
+    "Q": {
+      "item": "sophisticatedbackpacks:stack_upgrade_omega_tier"
+    },
+    "R": {
+      "item": "travelersbackpack:netherite"
+    },
+    "S": {
+      "item": "sophisticatedstorage:stack_upgrade_omega_tier"
+    },
+    "T": {
+      "item": "megacells:item_storage_cell_256m"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "megacells:bulk_cell_component"
+    }
+  },
+  "result": {
+    "id": "ae2:creative_storage_cell",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "culturaldelights:baking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "tag": "kitchensink:unify/butter"
+    },
+    {
+      "item": "farmersdelight:pie_crust"
+    }
+  ],
+  "result": {
+    "id": "culturaldelights:butterscotch_cinnamon_pie",
+    "count": 1
+  }
+}

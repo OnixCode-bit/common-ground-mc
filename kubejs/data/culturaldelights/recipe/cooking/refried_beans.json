@@ -1,0 +1,30 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    {
+      "tag": "c:crops/onion"
+    },
+    {
+      "tag": "kitchensink:unify/bean"
+    },
+    {
+      "tag": "kitchensink:unify/bean"
+    },
+    {
+      "tag": "kitchensink:unify/bean"
+    },
+    {
+      "tag": "kitchensink:unify/bean"
+    }
+  ],
+  "result": {
+    "id": "culturaldelights:refried_beans",
+    "count": 1
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

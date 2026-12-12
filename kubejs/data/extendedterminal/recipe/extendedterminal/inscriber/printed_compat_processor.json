@@ -1,0 +1,16 @@
+{
+  "type": "ae2:inscriber",
+  "ingredients": {
+    "middle": {
+      "tag": "kitchensink:unify/charged_ender_pearl"
+    },
+    "top": {
+      "tag": "kitchensink:unify/inscriber_compat_press"
+    }
+  },
+  "mode": "inscribe",
+  "result": {
+    "count": 1,
+    "id": "myotus:printed_compat_processor"
+  }
+}

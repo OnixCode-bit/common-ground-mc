@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:roasted_pumpkin_seeds",
+      "required": false
+    },
+    {
+      "id": "extradelight:roasted_pumpkin_seeds",
+      "required": false
+    }
+  ]
+}

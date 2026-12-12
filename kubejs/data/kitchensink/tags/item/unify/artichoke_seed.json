@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:artichoke_seed",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:artichokeseeditem",
+      "required": false
+    }
+  ]
+}

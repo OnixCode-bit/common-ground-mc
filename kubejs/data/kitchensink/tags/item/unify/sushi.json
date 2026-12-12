@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aquaculture:sushi",
+      "required": false
+    },
+    {
+      "id": "croptopia:sushi",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:sushiitem",
+      "required": false
+    }
+  ]
+}

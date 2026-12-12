@@ -1,0 +1,43 @@
+[cooldown]
+
+	[cooldown.pedestal]
+		archangel = 40
+		body = 10
+		evertide = 20
+		harvest = 10
+		ignition = 40
+		life = 5
+		repair = 20
+		swrg = 70
+		soul = 10
+		volcanite = 20
+		zero = 40
+
+	[cooldown.player]
+		projectile = 0
+		gemChest = 0
+		repair = 20
+		heal = 20
+		feed = 20
+
+[difficulty]
+	offensiveAbilities = false
+	katarDeathAura = 1000.0
+	covalenceLoss = 1.0
+	covalenceLossRounding = true
+
+[effects]
+	timePedBonus = 18
+	timePedMobSlowness = 0.1
+	interdictionMode = true
+
+[items]
+	pickaxeAoeVeinMining = false
+	harvBandIndirect = false
+	disableAllRadiusMining = false
+	enableTimeWatch = true
+	opEvertide = false
+
+[misc]
+	unsafeKeyBinds = false
+	lookingAtDisplay = true

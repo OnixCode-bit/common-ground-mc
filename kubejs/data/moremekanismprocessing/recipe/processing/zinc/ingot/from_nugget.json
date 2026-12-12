@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "alltheores:zinc_ingot",
+  "key": {
+    "#": {
+      "tag": "c:nuggets/zinc"
+    },
+    "*": {
+      "item": "alltheores:zinc_nugget"
+    }
+  },
+  "pattern": [
+    "###",
+    "#*#",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "alltheores:zinc_ingot"
+  }
+}

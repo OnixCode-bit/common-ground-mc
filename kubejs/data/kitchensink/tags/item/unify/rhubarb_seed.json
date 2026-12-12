@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:rhubarb_seed",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:rhubarbseeditem",
+      "required": false
+    }
+  ]
+}

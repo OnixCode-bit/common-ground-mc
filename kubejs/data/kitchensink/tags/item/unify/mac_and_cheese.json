@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "expandeddelight:mac_and_cheese",
+      "required": false
+    },
+    {
+      "id": "extradelight:macaroni_cheese",
+      "required": false
+    }
+  ]
+}

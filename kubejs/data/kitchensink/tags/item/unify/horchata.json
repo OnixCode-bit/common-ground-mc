@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:horchata",
+      "required": false
+    },
+    {
+      "id": "extradelight:horchata",
+      "required": false
+    }
+  ]
+}

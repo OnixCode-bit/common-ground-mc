@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:corn_husk",
+      "required": false
+    },
+    {
+      "id": "extradelight:corn_husk",
+      "required": false
+    }
+  ]
+}

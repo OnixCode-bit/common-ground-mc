@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "irons_jewelry:topaz",
+      "required": false
+    },
+    {
+      "id": "silentgems:topaz",
+      "required": false
+    }
+  ]
+}

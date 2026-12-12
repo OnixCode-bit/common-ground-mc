@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aquaculture:fish_bones",
+      "required": false
+    },
+    {
+      "id": "crabbersdelight:fish_bones",
+      "required": false
+    }
+  ]
+}

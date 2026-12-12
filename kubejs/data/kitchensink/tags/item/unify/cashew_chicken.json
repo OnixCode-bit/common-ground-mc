@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:cashew_chicken",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:cashewchickenitem",
+      "required": false
+    }
+  ]
+}

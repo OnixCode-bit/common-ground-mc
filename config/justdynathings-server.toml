@@ -1,0 +1,133 @@
+[1-general]
+	answer = false
+	disable_doc_warning = false
+	include_any_jei_fuels = true
+	disable_jei_fuels = true
+
+[2-blocks]
+	phase_box_require_wrench = false
+	ferricore_clock_require_wrench = false
+	stabilizer_max_energy_storage = 10000
+	stabilizer_energy_every_tick = 1000
+	stabilizer_max_fluid_storage = 1000
+	stabilizer_fluid_every_tick = 100
+	stabilizer_emit_sound = true
+	thermo_generator_max_energy_storage = 1000000
+	thermo_generator_energy_every_tick = 125
+	thermo_generator_fluid_every_tick = 125
+	blackhole_keep_content = true
+	blackhole_max_energy_storage = 2147483647
+	blackhole_energy_every_tick = 2147483647
+	blackhole_max_fluid_storage = 2147483647
+	blackhole_fluid_every_tick = 2147483647
+	thermo_generator_max_fluid_storage = 100000
+
+[3-echoing_budding]
+	echoing_budding_max_fluid_storage = 10000
+	echoing_budding_fluid_every_tick = 100
+	echoing_budding_max_energy_storage = 10000
+	echoing_budding_energy_every_tick = 100
+	echoing_budding_random_energy_cost = true
+	echoing_budding_random_fluid_cost = true
+	echoing_budding_emit_sound = true
+
+[4-goo]
+	creative_goo_sound_on_change_state = true
+	creative_goo_tier = 2147483647
+	creative_goo_counter_reducer = 2147483647
+	creative_goo_sound_on_execution_recipe = true
+	generic_energy_goo_max_energy_storage = 10000
+	generic_energy_goo_energy_every_tick = 100
+	generic_energy_goo_tier_multiply_energy_capacity = true
+	generic_energy_goo_tier_multiply_energy_cost = true
+	generic_energy_goo_sound_on_execution_recipe = true
+	generic_energy_goo_extra_sound_on_execution = true
+	energized_goo_tier = 5
+	energized_goo_counter_reducer = 15
+	charged_primogel_goo_tier = 1
+	charged_primogel_goo_counter_reducer = 15
+	charged_blazebloom_goo_tier = 2
+	charged_blazebloom_goo_counter_reducer = 15
+	charged_voidshimmer_goo_tier = 3
+	charged_voidshimmer_goo_counter_reducer = 15
+	charged_shadowpulse_goo_tier = 4
+	charged_shadowpulse_goo_counter_reducer = 15
+
+[5-solar_panel]
+	ferricore_solar_panel_max_energy_storage = 100000
+	ferricore_solar_panel_energy_every_tick = 240
+	ferricore_solar_panel_reduce_production_at_y_level = false
+	ferricore_solar_panel_reduce_production_when_placed_alone = false
+	ferricore_solar_panel_require_to_see_sky = true
+	ferricore_solar_panel_require_dayTime = true
+	ferricore_solar_panel_biomeTag_list = true
+	blazegold_solar_panel_max_energy_storage = 100000
+	blazegold_solar_panel_energy_every_tick = 960
+	blazegold_solar_panel_reduce_production_at_y_level = false
+	blazegold_solar_panel_reduce_production_when_placed_alone = false
+	blazegold_solar_panel_require_to_see_sky = false
+	blazegold_solar_panel_require_dayTime = false
+	blazegold_solar_panel_biomeTag_list = true
+	celestigem_solar_panel_max_energy_storage = 1000000
+	celestigem_solar_panel_energy_every_tick = 3840
+	celestigem_solar_panel_reduce_production_at_y_level = false
+	celestigem_solar_panel_reduce_production_when_placed_alone = true
+	celestigem_solar_panel_require_to_see_sky = true
+	celestigem_solar_panel_require_dayTime = false
+	celestigem_solar_panel_biomeTag_list = false
+	eclipse_alloy_solar_panel_max_energy_storage = 1000000
+	eclipse_alloy_solar_panel_energy_every_tick = 11520
+	eclipse_alloy_solar_panel_reduce_production_at_y_level = true
+	eclipse_alloy_solar_panel_reduce_production_when_placed_alone = true
+	eclipse_alloy_solar_panel_require_to_see_sky = false
+	eclipse_alloy_solar_panel_require_dayTime = false
+	eclipse_alloy_solar_panel_biomeTag_list = false
+
+[6-anvil]
+	anvil_emit_sound = true
+	ferricore_anvil_emit_sound = true
+	blazegold_anvil_max_fluid_storage = 10000
+	blazegold_anvil_fluid_every_tick = 10
+	blazegold_anvil_emit_sound = true
+	celestigem_anvil_max_energy_storage = 10000
+	celestigem_anvil_energy_every_tick = 100
+	celestigem_anvil_emit_sound = true
+	eclipse_alloy_anvil_max_fluid_storage = 10000
+	eclipse_alloy_anvil_fluid_every_tick = 100
+	eclipse_alloy_anvil_max_energy_storage = 10000
+	eclipse_alloy_anvil_energy_every_tick = 100
+	eclipse_alloy_anvil_damage_limit = 1000
+	eclipse_alloy_anvil_emit_sound = true
+
+[7-wands]
+	picker_wand_allow_fakeplayer = false
+	swapper_wand_allow_fakeplayer = false
+	advanced_time_wand_allow_fakeplayer = true
+	advanced_time_wand_max_fluid_storage = 800000
+	advanced_time_wand_max_energy_storage = 10000000
+	advanced_time_wand_mode_normal = 1
+	advanced_time_wand_mode_x2 = 2
+	advanced_time_wand_mode_x4 = 4
+	advanced_time_wand_mode_max = 8
+	advanced_time_wand_max_multiplier = 256
+	light_wand_glowing = true
+	light_wand_placing = true
+	light_wand_sound = true
+	light_wand_light_level_change = true
+	light_wand_allow_fakeplayer = true
+	light_wand_max_energy_storage = 10000
+	light_wand_energy_every_tick = 100
+	light_wand_glowing_duration = 200
+	advanced_light_wand_glowing_duration = 800
+	light_wand_block_particles = true
+
+[8-paradox_mixer]
+	paradox_mixer_max_fluid_storage = 1000
+	paradox_mixer_emit_sound = true
+
+[9-ticker]
+	ticker_max_energy_storage = 10000
+	ticker_energy_every_tick = 10
+	ticker_max_fluid_storage = 1000
+	ticker_fluid_every_tick = 1
+	ticker_max_tick_rate = 1200

@@ -1,0 +1,124 @@
+["Module Opener #模块特性开关#"]
+	enableNewEatingModule = true
+	enableNewFleeModule = true
+	enableNewSmelteryModule = true
+	enableNewFarmerModule = true
+	enableNewDeliverymanModule = true
+	enableNewPlanterModule = true
+	enableNewNetherWorkerModule = true
+
+	["Module Opener #模块特性开关#"."Eating Module Details(Eating AI module needed) #进食模块细节调整(需开启进食模块才能生效)"]
+		diversityRequirement = 1.0
+		qualityRequirement = 1.0
+		foodNutritionNormal = 1.0
+		foodNutritionMinecolonies = 1.0
+		normalFoodBonus = 0.25
+		minecoloniesFoodBonus = 0.5
+		maxSaturation = 40.0
+		saturationScale = 0.005
+
+["Extra Worker Opener #额外工人开关#"]
+	restaurantExtraWorker = true
+	kitchenExtraWorker = true
+	hospitalExtraWorker = true
+	stoneSmelteryExtraWorker = true
+	deliveryExtraWorker = true
+
+["Building Module Opener #房屋模块特性开关#"]
+	enableTavernAssignmentModule = true
+	additionalMinimumStockModule = true
+	foodBlackListModule = true
+
+["Easycolony Feature #简易殖民地相关特性开关#"]
+	messageDisplay = true
+
+	["Easycolony Feature #简易殖民地相关特性开关#"."Resurrect #复活配置"]
+		allow_resurrect = true
+		resurrect_item = "minecraft:totem_of_undying"
+		resurrect_chance_multiplier = 1.0
+
+	["Easycolony Feature #简易殖民地相关特性开关#"."Mind Reader #市民思维读取器设置"]
+		allow_read_mind = true
+		read_mind_item = "minecraft:compass"
+
+["Update Message Display #更新信息显示#"]
+	messageDisplay = false
+
+	["Pathing Cost Modifier #寻路Cost相关设置#"."Multiplier #乘子系数#"]
+		railCostMultiplier = 0.1
+		roadCostMultiplier = 0.25
+		dropCostMultiplier = 1.0
+
+	["Pathing Cost Modifier #寻路Cost相关设置#"."Basic Cost Definer #基础Cost定义#"]
+		waterCostAddon = 12.0
+		jumpCostAddon = 4.0
+		inShapeCostAddon = 2.0
+		doorsCostAddon = 3.0
+		diveCostAddon = 48.0
+		caveCostAddon = 0.3
+		railExitAddon = 4.0
+
+	["Pathing Cost Modifier #寻路Cost相关设置#"."Typical Cost Definer #针对性Cost定义#"]
+		ladderSwitchCostAddon = 18.0
+		shingleCostAddon = 6.0
+		farmlandCostAddon = 24.0
+		leafCostAddon = 8.0
+		berryCostAddon = 63.0
+
+	["Pathing Cost Modifier #寻路Cost相关设置#"."Advanced Pathfinding Constant Definer #进阶寻路算法常数定义(警告：慎重修改！会对全局寻路产生极大影响！)#"]
+		onRailCallbackMutiplier = 1.0
+		onRoadCallbackMutiplier = 1.2
+		onRailPreference = 0.5
+		onRoadPreference = 0.78
+		swimmingPreference = 1.6
+		callbackTimesTolerance = 2
+		nodeExtendCount = 4
+
+["Restaurant Related Modifier #餐厅相关逻辑修改#"]
+	restaurantWaitingTime = 0.5
+
+["Hospital Related Modifier #医院相关逻辑修改#"]
+	curePercentageHP = 0.2
+	cureHP = 10.0
+	startHeal = 480
+	healDuration = 2000
+
+["LumberJack Modifier #伐木工相关修改#"]
+	lumberjackWorkWhenUnconstructed = false
+	lumberjackPlantWithoutSaplings = false
+	lumberjackBreakLeavesToGather = false
+	lumberjackGatherWaitingTime = 5
+
+["Structure Builder Mode Modifier #蓝图建筑相关工人修改#"]
+	builderMode = "GIBBON"
+	minerMode = "GIBBON"
+	quarrierMode = "GIBBON"
+	builderGibbonRange = 20
+	builderTakeOrdersEverywhere = true
+	enableDropMultiplier = true
+
+["Herder Modifier #养殖户修改#"]
+	increaceMaxAnimal = false
+	butcherInstantKill = true
+
+["Common Citizens Modifier #通用市民修改#"]
+	deliveryEatAtWareHouse = true
+	newWareHouseAssignMax = true
+	WareHouseAssignMultiplier = 1.0
+	crafterUseMaxStockFirst = true
+	minimumStockPrecise = false
+	pickMaterialAtHut = true
+	earlyEnchant = true
+	enchantLevelScale = 2
+	maxAdditionalLevelForEnchantTools = 2
+	generalFoodBlackList = []
+	leisureTime = 180
+	leisureRatio = 3600
+	maxPreLeisureTime = 18
+	beaconEffect = true
+	cancelTeleport = false
+	maxBedPerLevel = 3
+
+["Basic Logic Modifier #基础逻辑修改#"]
+	pathingDistance = 1000
+	cancelLevitation = false

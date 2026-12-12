@@ -1,0 +1,4 @@
+[General]
+    saveInterval = 3
+
+    enableThermalRecipe = false

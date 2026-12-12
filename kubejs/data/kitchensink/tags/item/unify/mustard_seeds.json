@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:mustard_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:mustard_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:mustardseedsitem",
+      "required": false
+    }
+  ]
+}

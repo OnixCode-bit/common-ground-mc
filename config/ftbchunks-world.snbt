@@ -1,0 +1,93 @@
+{
+	ally_mode: "default"
+
+	disable_protection: false
+
+	fire_spread_protection: false
+
+	flowing_fluid_protection: false
+
+	force_disable_minimap: false
+
+	location_mode_override: false
+
+	long_range_tracker_interval: 20
+
+	nether_portal_creation: "no_portal"
+
+	no_wilderness: false
+
+	no_wilderness_dimensions: [ ]
+
+	piston_protection: true
+
+	protect_unknown_explosions: true
+
+	pvp_mode: "always"
+
+	require_game_stage: false
+	claiming: {
+		claim_dimension_blacklist: [ ]
+
+		claim_dimension_whitelist: [ ]
+
+		hard_team_claim_limit: 0
+
+		max_claimed_chunks: 500
+
+		max_idle_days_before_unclaim: 0.0d
+
+		party_limit_mode: "largest"
+	}
+	dev: {
+		commands: false
+	}
+	fake_players: {
+		fake_players: "check"
+
+		max_prevented_log_age: 7
+	}
+	force_loading: {
+		force_load_mode: "default"
+
+		hard_team_force_limit: 0
+
+		max_force_loaded_chunks: 50
+
+		max_idle_days_before_unforce: 0.0d
+	}
+	team_prop_defaults: {
+		def_allow_explosions: false
+
+		def_block_edit: "allies"
+
+		def_block_edit_interact: "allies"
+
+		def_block_interact: "allies"
+
+		def_claim_visibility: "public"
+
+		def_entity_attack: "allies"
+
+		def_entity_interact: "allies"
+
+		def_fake_player_ids: true
+
+		def_fake_players: false
+
+		def_mob_griefing: false
+
+		def_named_fake_players: [ ]
+
+		def_player_visibility: "allies"
+
+		def_pvp: true
+	}
+	waypoint_sharing: {
+		waypoint_sharing_party: true
+
+		waypoint_sharing_players: true
+
+		waypoint_sharing_server: true
+	}
+}

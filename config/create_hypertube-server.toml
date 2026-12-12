@@ -1,0 +1,12 @@
+["Travel Settings"]
+	entityListMode = "BLACKLIST"
+	entityWhitelist = ["minecraft:player", "minecraft:villager", "minecraft:wandering_trader", "create:package"]
+	entityBlacklist = ["minecraft:wither", "minecraft:ender_dragon"]
+	speedMultiplier = 1.0
+
+["Stress Settings"]
+	entranceStressImpact = 4.0
+	acceleratorStressImpact = 4.0
+
+["Collision Settings"]
+	tubeCollision = true

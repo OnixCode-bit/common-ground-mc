@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:potassium_nitrate_dust",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:saltpeter_powder",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:dust_saltpeter",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:dust_niter",
+      "required": false
+    },
+    {
+      "id": "neovitae:saltpeter",
+      "required": false
+    }
+  ]
+}

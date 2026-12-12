@@ -1,0 +1,25 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:meadow",
+  "features": [
+    "meadow:eriophorum_field_patch_placed",
+    "meadow:fallen_pine_tree_checked",
+    "meadow:flower_field_patch_placed",
+    "meadow:forest_trees",
+    "meadow:meadow_trees",
+    "meadow:ores/ore_limestone",
+    "meadow:meadow_grass_patch_placed",
+    "meadow:small_fir_patch_placed",
+    "meadow:terrain/limestone_boulder_placed",
+    "meadow:terrain/limestone_slab_placed",
+    "meadow:terrain/limestone_cliff_band_placed",
+    "meadow:terrain/replace_stone_with_limestone",
+    "meadow:terrain/limestone_calcite_streak_placed",
+    "meadow:terrain/limestone_cobbled_patch_placed",
+    "meadow:terrain/replace_grass_with_mossy_cobbled_limestone",
+    "meadow:terrain/replace_grass_with_cobbled_limestone",
+    "meadow:terrain/replace_grass_with_coarse_dirt"
+  ],
+  "step": "vegetal_decoration",
+  "_ato_override": "parcial: removidas 2 feature(s) de salt (gerado pelo AllTheOres); mantidas 17"
+}

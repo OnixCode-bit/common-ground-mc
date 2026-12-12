@@ -1,0 +1,21 @@
+[features]
+
+	[features.fluid]
+		"fluid/dye" = true
+		"fluid/dragon_breath" = true
+		"fluid/dragon_breath/dripstone_duplication" = true
+		"fluid/dye/lava_interaction_generate_colored_concrete" = true
+
+	[features.block]
+		"block/fluid_hatch" = true
+
+	[features.item]
+		"item/blaze_upgrade_smithing_template" = false
+
+	[features.recipe]
+		"recipe/automatic_brewing/dragon_breath" = true
+		"recipe/sand_paper_polishing/polished_blocks" = true
+		"recipe/sand_paper_polishing/oxidized_blocks" = true
+		"recipe/sand_paper_polishing/waxed_blocks" = true
+		"fluid/air_current_block_interaction" = true
+		"fluid/fragile_fluid_tank" = true

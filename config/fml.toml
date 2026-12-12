@@ -1,0 +1,14 @@
+disableConfigWatcher = false
+earlyWindowControl = true
+maxThreads = -1
+versionCheck = false
+defaultConfigPath = "defaultconfigs"
+disableOptimizedDFU = true
+earlyWindowProvider = "fmlearlywindow"
+earlyWindowWidth = 1024
+earlyWindowHeight = 768
+earlyWindowFBScale = 1
+earlyWindowMaximized = false
+earlyWindowSkipGLVersions = []
+earlyWindowSquir = false
+dependencyOverrides = {}

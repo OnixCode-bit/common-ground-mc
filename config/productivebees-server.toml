@@ -1,0 +1,83 @@
+[General]
+	hiveTickRate = 1500
+	timeInHive = 4800
+	centrifugeProcessingTime = 300
+	centrifugePoweredProcessingTime = 100
+	centrifugePowerUse = 10
+	incubatorProcessingTime = 3600
+	incubatorPowerUse = 10
+	incubatorTreatUse = 20
+	breedingChamberProcessingTime = 6000
+	breedingChamberPowerUse = 50
+	generatorPowerGen = 60
+	generatorHoneyUse = 2
+	numberOfBeesPerBomb = 10
+	nestLocatorDistance = 100
+	nestSpawnCooldown = 24000
+	centrifugeHopperMode = true
+	centrifugeFluidSharing = true
+	forceEnableFarmerBeeRightClickHarvest = false
+	enableJokes = true
+	quantumArmorFailureChance = 0.1
+	beeBeeArmorDurabilityPercentageRemainder = -1
+
+[Bees]
+	allowBeeSimulation = true
+	forceBeeSimulation = false
+	spawnUndeadBeesChance = 0.05
+	deadBeeConvertChance = 0.03
+	sugarbagBeeChance = 0.02
+	cupidBeeAnimalsPerPollination = 5
+	cupidBeeAnimalDensity = 20
+	cuckooSpawnCount = 2
+	kamikazBeeChance = 0.3
+	disableWanderGoal = false
+	enableResinBeeEncasing = true
+	allowBeeBreeding = true
+
+["Bee attributes"]
+	ticks = 1337
+	damageChance = 0.1
+	toleranceChance = 0.1
+	behaviorChance = 0.1
+	geneExtractChance = 1.0
+	typeGenePurity = 33
+	effectTicks = 2337
+
+[Worldgen]
+	stone_nest = 0.1
+	coarse_dirt_nest = 0.6
+	sand_nest = 0.1
+	snow_nest = 0.1
+	gravel_nest = 0.15
+	sugar_cane_nest = 0.4
+	slimy_nest = 0.1
+	glowstone_nest = 0.9
+	soul_sand_nest = 0.1
+	nether_quartz_nest = 0.2
+	nether_brick_nest = 0.9
+	end_stone_nest = 0.15
+	obsidian_nest = 1.0
+	bumble_bee_nest = 0.02
+	oak_wood_nest = 0.15
+	spruce_wood_nest = 0.05
+	dark_oak_wood_nest = 0.05
+	birch_wood_nest = 0.2
+	jungle_wood_nest = 0.1
+	acacia_wood_nest = 0.05
+	cherry_wood_nest = 0.05
+	mangrove_wood_nest = 0.05
+	nether_bee_nest = 0.02
+	sugarbag_nest = 0.02
+	treeGrowNestChance = 0.02
+
+["Hive Upgrades"]
+	timeBonus = 0.15
+	productivityMultiplier = 1.2
+	productivityMultiplier2 = 1.5
+	productivityMultiplier3 = 2.0
+	productivityMultiplier4 = 2.6
+	breedingChance = 0.05
+	breedingMaxNearbyEntities = 10
+	samplerChance = 0.05
+	stabilityChanceIncrease = 0.15

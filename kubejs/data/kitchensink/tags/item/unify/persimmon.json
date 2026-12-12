@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:persimmon",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:persimmonitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:persimmon",
+      "required": false
+    }
+  ]
+}

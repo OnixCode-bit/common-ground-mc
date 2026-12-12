@@ -1,0 +1,33 @@
+[affinity]
+	opposingSchoolPenaltyPercentage = 0.66
+	affinityGainMultiplier = 0.001
+	deepUndergroundYThreshold = 20
+	tier1ThresholdPercentage = 25.0
+	tier2ThresholdPercentage = 50.0
+	tier3ThresholdPercentage = 75.0
+	affinityScalingDecayStrength = 1.7
+	affinityScalingMinimumFactor = 0.1
+	globalScalingDecayStrength = 1.3
+	globalScalingMinimumFactor = 0.2
+
+[ice_blast]
+	defaultManaCost = 0.3
+	defaultCooldown = 200
+	defaultDamage = 8.0
+	defaultFreezeTime = 100
+	defaultRadius = 6.0
+
+[ground_slam]
+	maxDropDistance = 10.0
+	maxRadius = 5.0
+
+[summon_distance_override]
+	minDistance = 50.0
+	maxDistance = 75.0
+	teleportDistance = 100.0
+
+[glyph_blacklist]
+	blacklistedGlyphs = ["ars_nouveau:glyph_break", "ars_nouveau:glyph_craft"]
+
+[ui]
+	enableSpellBookButton = true

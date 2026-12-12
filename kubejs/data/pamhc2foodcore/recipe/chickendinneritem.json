@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_cuttingboard"
+    },
+    {
+      "tag": "kitchensink:unify/fried_chicken"
+    },
+    {
+      "tag": "kitchensink:unify/mashed_potatoes"
+    },
+    {
+      "tag": "c:vegetables"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodcore:chickendinneritem",
+    "count": 1
+  }
+}

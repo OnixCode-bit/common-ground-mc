@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:cauliflower_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cauliflower_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:cauliflowerseeditem",
+      "required": false
+    }
+  ]
+}

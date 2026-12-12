@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:kale_chips",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:kalechipsitem",
+      "required": false
+    }
+  ]
+}

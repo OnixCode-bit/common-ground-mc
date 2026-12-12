@@ -1,0 +1,4 @@
+{
+  "values": [],
+  "remove": ["#c:ores/osmium", "#c:storage_blocks/raw_osmium"]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:calorite_nugget",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:calorite_nugget",
+      "required": false
+    }
+  ]
+}

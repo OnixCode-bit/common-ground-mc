@@ -1,0 +1,33 @@
+[general]
+
+	[general.items]
+		maxInstallerTier = "MULTIVERSAL"
+		allowAlloyBlocksInOredictionificator = false
+
+	[general.apt]
+		inputPerAntimatter = 5000
+		defaultDuration = 200
+		energyStorage = 10000000
+		energyPerInput = 100000
+
+	[general.machines]
+		alloyerEnergyUsage = 50
+		alloyerEnergyStorage = 40000
+		fluidCombinerEnergyUsage = 50
+		fluidCombinerEnergyStorage = 40000
+		fluidAlloyerEnergyUsage = 50
+		fluidAlloyerEnergyStorage = 40000
+		chemixerEnergyUsage = 50
+		chemixerEnergyStorage = 40000
+		melterEnergyUsage = 200
+		melterEnergyStorage = 80000
+		solidifierEnergyUsage = 5
+		solidifierEnergyStorage = 2000
+		laserDisenchanterEnergyStorage = 5000000000
+		enchantingStationEnergyUsage = 400
+		enchantingStationEnergyStorage = 500000
+		lunarNeutronActivatorProduction = 64.0
+		melterHeatDissipation = 0.02
+
+	[general.integrations]
+		enableDecayTimers = true

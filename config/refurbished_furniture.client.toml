@@ -1,0 +1,7 @@
+doorbellNotification = true
+electricityViewDistance = 48
+showCuttingBoardHelper = false
+ceilingFanMaxSpeed = 50.0
+
+[experimental]
+	electricityShadersFix = false

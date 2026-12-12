@@ -1,0 +1,7 @@
+[conduit_cage]
+	conduitCageRange = 32
+	waterConversionRate = 20
+	potionConversionRate = 300
+	fluidConversionRate = 60
+	awakenedTimeLimit = 7200
+	conduitFluidCapacity = 1000

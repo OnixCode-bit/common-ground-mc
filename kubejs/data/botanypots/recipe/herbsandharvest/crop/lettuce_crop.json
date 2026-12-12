@@ -1,0 +1,7 @@
+{
+  "type": "botanypots:block_derived_crop",
+  "block": "herbsandharvest:lettuce_crop",
+  "input": {
+    "tag": "kitchensink:unify/lettuce_seeds"
+  }
+}

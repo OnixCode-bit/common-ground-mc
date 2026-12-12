@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_skillet"
+    },
+    {
+      "tag": "kitchensink:unify/fried_chicken"
+    },
+    {
+      "tag": "c:crops/cashew"
+    },
+    {
+      "tag": "c:condiments/oystersauce"
+    },
+    {
+      "tag": "c:crops/rice"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:springfieldcashewchickenitem",
+    "count": 1
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "BDGHIJLMO",
+    "&EFEKEFEQ",
+    "%FPCNCPFR",
+    "$ECAKACES",
+    "#KNKUKNKT",
+    "9ECAKACEV",
+    "8FPCNCPFW",
+    "7EFEKEFEX",
+    "6543210ZY"
+  ],
+  "key": {
+    "#": {
+      "item": "allthemodium:vibranium_block"
+    },
+    "$": {
+      "item": "alltheores:enderium_block"
+    },
+    "%": {
+      "item": "alltheores:electrum_block"
+    },
+    "&": {
+      "item": "alltheores:constantan_block"
+    },
+    "0": {
+      "item": "alltheores:brass_block"
+    },
+    "1": {
+      "item": "alltheores:iridium_block"
+    },
+    "2": {
+      "item": "allthemodium:unobtainium_block"
+    },
+    "3": {
+      "item": "alltheores:zinc_block"
+    },
+    "4": {
+      "item": "alltheores:uranium_block"
+    },
+    "5": {
+      "item": "alltheores:tin_block"
+    },
+    "6": {
+      "item": "allthemodium:unobtainium_vibranium_alloy_block"
+    },
+    "7": {
+      "item": "alltheores:signalum_block"
+    },
+    "8": {
+      "item": "alltheores:lumium_block"
+    },
+    "9": {
+      "item": "alltheores:invar_block"
+    },
+    "A": {
+      "item": "extendedcrafting:ultimate_catalyst"
+    },
+    "B": {
+      "item": "allthemodium:vibranium_allthemodium_alloy_block"
+    },
+    "C": {
+      "item": "extendedcrafting:crystaltine_block"
+    },
+    "D": {
+      "item": "alltheores:aluminum_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "G": {
+      "item": "alltheores:lead_block"
+    },
+    "H": {
+      "item": "alltheores:nickel_block"
+    },
+    "I": {
+      "item": "allthemodium:allthemodium_block"
+    },
+    "J": {
+      "item": "alltheores:osmium_block"
+    },
+    "K": {
+      "item": "extendedcrafting:enhanced_ender_ingot_block"
+    },
+    "L": {
+      "item": "alltheores:platinum_block"
+    },
+    "M": {
+      "item": "alltheores:silver_block"
+    },
+    "N": {
+      "item": "allthecompressed:nether_star_block_2x"
+    },
+    "O": {
+      "item": "allthemodium:unobtainium_allthemodium_alloy_block"
+    },
+    "P": {
+      "item": "extendedcrafting:crystaltine_catalyst"
+    },
+    "Q": {
+      "item": "alltheores:steel_block"
+    },
+    "R": {
+      "item": "bigreactors:insanite_block"
+    },
+    "S": {
+      "item": "excessive_utilities:block_of_bedrockium"
+    },
+    "T": {
+      "item": "enderio_endergy:stellar_alloy_block"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "mysticalagradditions:insanium_ingot_block"
+    },
+    "W": {
+      "item": "oritech:duratium_block"
+    },
+    "X": {
+      "item": "malum:block_of_malignant_pewter"
+    },
+    "Y": {
+      "item": "advanced_ae:quantum_alloy_block"
+    },
+    "Z": {
+      "item": "alltheores:bronze_block"
+    }
+  },
+  "result": {
+    "id": "extendedcrafting:the_ultimate_ingot",
+    "count": 9
+  }
+}

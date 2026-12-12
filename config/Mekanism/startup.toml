@@ -1,0 +1,19 @@
+[gear]
+
+	[gear.armored_free_runner]
+		armor = 3
+		toughness = 2.0
+		knockbackResistance = 0.0
+
+	[gear.armored_jetpack]
+		armor = 8
+		toughness = 2.0
+		knockbackResistance = 0.0
+
+	[gear.mekasuit]
+		helmetArmor = 3
+		bodyArmorArmor = 8
+		pantsArmor = 6
+		bootsArmor = 3
+		toughness = 3.0
+		knockbackResistance = 0.10000000149011612

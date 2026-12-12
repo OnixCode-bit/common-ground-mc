@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/supreme_pizza"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:pizzasliceitem",
+    "count": 10
+  }
+}

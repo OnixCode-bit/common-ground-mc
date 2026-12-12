@@ -1,0 +1,17 @@
+{
+  "name": "Akashic Tome",
+  "icon": "akashictome:tome",
+  "category": "patchouli:inicio",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "akashictome:tome",
+      "text": "You start with an $(item)Akashic Tome$(): a book that holds the guides of several mods. Right-click to open it and pick a guide. This guide is in there too."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Guide books you get later can be stored in the tome: combine the tome and the book in a crafting table."
+    }
+  ]
+}

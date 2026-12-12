@@ -1,0 +1,6 @@
+[spell_crit]
+	enable_spell_crit = true
+
+[big_source_jars]
+	enable_big_jars = false
+	source_capacity_per_frame = 15000

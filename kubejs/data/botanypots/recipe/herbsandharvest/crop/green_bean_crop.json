@@ -1,0 +1,7 @@
+{
+  "type": "botanypots:block_derived_crop",
+  "block": "herbsandharvest:green_bean_crop",
+  "input": {
+    "tag": "kitchensink:unify/green_bean_seeds"
+  }
+}

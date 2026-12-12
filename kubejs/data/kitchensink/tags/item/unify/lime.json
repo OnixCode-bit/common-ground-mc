@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:lime",
+      "required": false
+    },
+    {
+      "id": "extradelight:lime",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:lime",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:limeitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:lime",
+      "required": false
+    },
+    {
+      "id": "tropicraft:lime",
+      "required": false
+    }
+  ]
+}

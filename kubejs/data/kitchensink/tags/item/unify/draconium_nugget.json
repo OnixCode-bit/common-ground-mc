@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "draconicevolution:draconium_nugget",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:draconium_nugget",
+      "required": false
+    }
+  ]
+}

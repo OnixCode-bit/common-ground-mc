@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:cinnamon",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:cinnamon",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:cinnamon",
+      "required": false
+    },
+    {
+      "id": "extradelight:ground_cinnamon",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cinnamon",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:ground_cinnamon",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:cinnamonitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:cinnamon",
+      "required": false
+    }
+  ]
+}

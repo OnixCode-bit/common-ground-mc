@@ -1,0 +1,13 @@
+[durability]
+	inferiumDurability = 256
+	prudentiumDurability = 512
+	tertiumDurability = 1024
+	imperiumDurability = 2048
+	supremiumDurability = 4096
+
+[durabilityEnabled]
+	inferiumDurabilityEnabled = true
+	prudentiumDurabilityEnabled = true
+	tertiumDurabilityEnabled = true
+	imperiumDurabilityEnabled = true
+	supremiumDurabilityEnabled = true

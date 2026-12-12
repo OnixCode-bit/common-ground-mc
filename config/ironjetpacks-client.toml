@@ -1,0 +1,12 @@
+[General]
+	jetpackSounds = true
+	jetpackParticles = true
+	advancedTooltips = true
+
+[HUD]
+	enable = true
+	position = 1
+	offsetX = 0
+	offsetY = 0
+	animationSpeed = 0.1
+	showOverChat = false

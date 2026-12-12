@@ -1,0 +1,16 @@
+{
+  "name": "Valor dos itens",
+  "icon": "projecte:philosophers_stone",
+  "category": "patchouli:emc",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "No ProjectE, o EMC de um item é sempre o $(thing)custo da receita mais barata$() dele. Receita de máquina conta também a energia: 1 carvão (128 EMC) equivale a 32.000 RF."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Itens sem receita (minérios, cultivos, drops) têm valor fixo. Drop exclusivo de mob vale conforme a dificuldade de matar o mob: chefes valem muito mais.$(br2)Os elementos e compostos do Alchemistry não têm EMC."
+    }
+  ]
+}

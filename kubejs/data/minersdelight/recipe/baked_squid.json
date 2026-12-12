@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "ingredient": [
+    {
+      "tag": "kitchensink:unify/squid"
+    },
+    {
+      "tag": "kitchensink:unify/glow_squid"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minersdelight:baked_squid"
+  }
+}

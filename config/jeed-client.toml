@@ -1,0 +1,8 @@
+effect_color = true
+effect_box = true
+ignore_derivative_potions = true
+sort_ingredients = false
+hidden_effects = [""]
+ingredients_list = true
+render_slots = false
+replace_vanilla_tooltips = true

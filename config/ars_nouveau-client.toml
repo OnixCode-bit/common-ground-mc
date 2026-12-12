@@ -1,0 +1,27 @@
+[lights]
+	showSupporterMessage = false
+	lightsEnabled = false
+	touchLightLuminance = 8
+	touchLightDuration = 8
+	entity_lights = ["minecraft:blaze=10", "ars_nouveau:orbit=15", "ars_nouveau:linger=15", "ars_nouveau:spell_proj=15", "minecraft:magma_cube=8", "ars_nouveau:flying_item=10", "minecraft:spectral_arrow=8", "ars_nouveau:follow_proj=10"]
+	item_lights = ["minecraft:redstone_torch=10", "minecraft:soul_lantern=12", "minecraft:glow_ink_sac=10", "minecraft:verdant_froglight=15", "minecraft:blaze_rod=10", "minecraft:shroomlight=10", "minecraft:lantern=14", "minecraft:soul_torch=10", "minecraft:glow_berries=8", "minecraft:glowstone_dust=8", "minecraft:pearlescent_froglight=15", "minecraft:nether_star=14", "minecraft:glowstone=15", "minecraft:torch=14", "minecraft:ochre_froglight=15", "minecraft:lava_bucket=15"]
+
+[overlays]
+	xTooltip = 20
+	yTooltip = 0
+	xManaBar = 0
+	yManaBar = 0
+	xSpellName = 10
+	ySpellName = 30
+	showRecipeBook = true
+	invertLecternScrolling = false
+	informLights = false
+	toggleSelectionHUD = true
+	ySpellbook = 5
+
+[misc]
+	no_end_portal_render = false
+	disable_skyweave = false
+	glyphTooltips = true
+	gui_transparency = true
+	opaque_particles = false

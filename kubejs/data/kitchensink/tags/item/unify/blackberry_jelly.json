@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pamhc2foodextended:blackberryjellyitem",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:blackberry_jelly",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Radial menus",
+  "icon": "minecraft:clock",
+  "category": "patchouli:teclas",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Many rarely used mod actions live in $(thing)radial menus$() (Key Bundles) instead of taking a key each. $(bold)Hold$() the menu key, point at the action with the mouse and click."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)'$(): Roots (spells)$(li)$(bold)0$(): magic items (Enigmatic, Ars Elemental, Myths & Legends, Overenchanted)$(li)$(bold)Shift+`$(): utilities (teleporter, Oracle Index, Blockprints, luggage, overlays, key atlas)$(li)$(bold)Ctrl+`$(): mod screens and options (Occultism, Draconic, PneumaticCraft, Silent Gear...)$(li)$(bold)Ctrl+N$(): map (Xaero's waypoints and settings, FTB claims)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The menus can be edited in game, on the Key Bundles controls screen."
+    }
+  ]
+}

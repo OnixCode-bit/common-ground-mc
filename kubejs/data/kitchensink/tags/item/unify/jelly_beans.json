@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "dungeonsdelight:jelly_beans",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:jellybeansitem",
+      "required": false
+    }
+  ]
+}

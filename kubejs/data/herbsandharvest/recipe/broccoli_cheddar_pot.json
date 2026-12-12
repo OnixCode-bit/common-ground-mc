@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "herbsandharvest:empty_pot"
+    },
+    {
+      "tag": "c:foods/broccoli"
+    },
+    {
+      "tag": "c:foods/cream"
+    },
+    {
+      "tag": "c:foods/cheddar"
+    },
+    {
+      "tag": "c:foods/carrot"
+    },
+    {
+      "tag": "kitchensink:unify/cauliflower"
+    },
+    {
+      "tag": "c:foods/minced_garlic"
+    },
+    {
+      "item": "herbsandharvest:chopped_thyme"
+    },
+    {
+      "item": "herbsandharvest:chopped_parsley"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:broccoli_cheddar_pot"
+  }
+}

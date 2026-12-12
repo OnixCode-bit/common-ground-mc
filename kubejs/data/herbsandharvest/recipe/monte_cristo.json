@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/cooked_pork"
+    },
+    {
+      "tag": "kitchensink:unify/bread_slice"
+    },
+    {
+      "tag": "kitchensink:unify/bread_slice"
+    },
+    {
+      "tag": "c:foods/swiss"
+    },
+    {
+      "tag": "c:foods/raspberry_jam"
+    },
+    {
+      "tag": "c:foods/butter"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:monte_cristo"
+  }
+}

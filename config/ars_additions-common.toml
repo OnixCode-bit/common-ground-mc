@@ -1,0 +1,7 @@
+[chunkloading]
+	ritual_enabled = false
+
+[structures]
+	ruined_warp_portals_enabled = true
+	nexus_tower_enabled = true
+	arcane_library_enabled = true

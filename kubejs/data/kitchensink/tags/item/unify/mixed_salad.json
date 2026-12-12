@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "farmersdelight:mixed_salad",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:mixedsaladitem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:blackberry_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:blackberry_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:blackberryseeditem",
+      "required": false
+    }
+  ]
+}

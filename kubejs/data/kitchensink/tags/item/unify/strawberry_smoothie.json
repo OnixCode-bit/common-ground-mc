@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:strawberry_smoothie",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:strawberrysmoothieitem",
+      "required": false
+    }
+  ]
+}

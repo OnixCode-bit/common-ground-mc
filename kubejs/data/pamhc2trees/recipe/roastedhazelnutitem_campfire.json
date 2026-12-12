@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": {
+    "tag": "kitchensink:unify/hazelnut"
+  },
+  "result": {
+    "id": "pamhc2trees:roastedhazelnutitem"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

@@ -1,0 +1,14 @@
+[ex-fluid]
+	gemCutterCostGemDustToCrystalEssenceRatio = 10
+	gemCutterCostCrackedGemToCrystalEssenceRatio = 20
+	gemCutterCostApotheoticEssenceCostToCrystalEssenceRatio = 10
+	affixAugmentorCostExperienceToApotheoticEssenceTotal = 19347
+	affixAugmentorCostSigilToApotheoticEssenceRatio = 81
+
+[ex-utility]
+	bulkSalvagingSalvageEquippedItemProbability = 0.019999999552965164
+	fragileFluidTankInfusedDragonBreathSalvageDroppedItems = true
+	fragileFluidTankInfusedDragonBreathDroppedItemSalvageChance = 1.0
+	fragileFluidTankInfusedDragonBreathSalvageEquippedItems = true
+	fragileFluidTankInfusedDragonBreathEquippedItemSalvageChance = 0.25
+	fragileFluidTankInfusedDragonBreathMaxEquippedItemsPerEntity = 1

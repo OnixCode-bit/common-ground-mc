@@ -1,0 +1,77 @@
+["Bumblezone Fluid Options"]
+	bzHoneyFluidFromHoneyBottles = true
+
+["Variant Bee Options"]
+	variantBeeAfterWorldgenSpawnRate = 0.05
+	variantBeeTypes = ["redtail_bee", "green_bee", "blue_bee", "white_bee", "ukraine_bee", "trans_bee", "asexual_bee", "agender_bee", "aroace_bee", "aromantic_bee", "bisexual_bee", "pan_bee", "enby_bee", "reverse_bee", "neapolitan_bee", "rainbow_bee"]
+
+["Beehemoth Options"]
+	beehemothSpeed = 0.95
+	beehemothFriendlyFire = true
+
+["Special Bee Spawning Options"]
+	specialBeeSpawning = true
+	nearbyBeesPerPlayerInBz = 25
+
+["Bee Loot Injection Options"]
+	beeLootInjection = true
+	moddedBeeLootInjection = true
+
+["Brewing Recipe Options"]
+	glisteringHoneyBrewingRecipe = true
+	beeStingerBrewingRecipe = true
+	beeSoupBrewingRecipe = true
+
+["Enchantments Options"]
+	neurotoxinMaxLevel = 2
+	paralyzedMaxTickDuration = 600
+
+["Bee Queen Options"]
+	beeQueenBonusTradeRewardMultiplier = 3
+	beeQueenBonusTradeDurationInTicks = 24000
+	beeQueenBonusTradeAmountTillSatified = 24
+	beeQueenSpecialDayTrades = true
+	beeQueenRespawning = true
+	beeQueenGroundPickup = true
+
+["Crystalline Flower Options"]
+	crystallineFlowerConsumeItemEntities = true
+	crystallineFlowerConsumeExperienceOrbEntities = true
+	crystallineFlowerConsumeItemUI = true
+	crystallineFlowerConsumeExperienceUI = true
+	crystallineFlowerExtraXpNeededForTiers = 0
+	crystallineFlowerExtraTierCost = 0
+	crystallineFlowerEnchantingPowerAllowedPerTier = 8
+
+["General Mechanics Options"]
+	dispensersDropGlassBottles = false
+	broodBlocksBeeSpawnCapacity = 40
+	pileOfPollenHyperFireSpread = false
+	superCandlesBurnsMobs = true
+
+["Music Disc Options"]
+	allowWanderingTraderMusicDiscsTrades = true
+
+["Essence Item And Events Options"]
+	repeatableEssenceEvents = true
+	blueArenaBubblesMechanic = true
+	blueArenaTimeFrameInTicks = 10800
+	greenArenaTimeFrameInTicks = 6000
+	purpleArenaTimeFrameInTicks = 5020
+	redArenaTimeFrameInTicks = 10800
+	yellowArenaTimeFrameInTicks = 6000
+	whiteArenaTimeFrameInTicks = 10000
+	cosmicCrystalHealth = 60
+	ragingEssenceAbilityUse = 28
+	ragingEssenceCooldown = 36000
+	ragingEssenceStrengthLevels = [1, 2, 3, 5, 8, 14, 20]
+	knowingEssenceAbilityUse = 1200
+	knowingEssenceCooldown = 18000
+	knowingEssenceStructureNameServer = true
+	calmingEssenceAbilityUse = 600
+	calmingEssenceCooldown = 12000
+	lifeEssenceAbilityUse = 1000
+	lifeEssenceCooldown = 12000
+	radianceEssenceAbilityUse = 4800
+	radianceEssenceCooldown = 12000
+	continuityEssenceCooldown = 48000

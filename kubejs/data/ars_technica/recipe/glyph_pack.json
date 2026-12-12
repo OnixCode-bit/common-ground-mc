@@ -1,0 +1,22 @@
+{
+  "type": "ars_nouveau:glyph",
+  "exp": 27,
+  "inputs": [
+    {
+      "item": "ars_nouveau:manipulation_essence"
+    },
+    {
+      "tag": "kitchensink:unify/crafting_table"
+    },
+    {
+      "tag": "kitchensink:unify/wooden_chest"
+    },
+    {
+      "item": "minecraft:iron_block"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "ars_technica:glyph_pack"
+  }
+}

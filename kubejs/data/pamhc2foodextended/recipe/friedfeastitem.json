@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_cuttingboard"
+    },
+    {
+      "tag": "kitchensink:unify/fried_chicken"
+    },
+    {
+      "item": "pamhc2foodextended:coleslawitem"
+    },
+    {
+      "tag": "kitchensink:unify/mashed_potatoes"
+    },
+    {
+      "tag": "c:sodas"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:friedfeastitem",
+    "count": 1
+  }
+}

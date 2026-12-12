@@ -1,0 +1,8 @@
+[General]
+    basicCollectorMaxRange = 5
+
+    basicCollectorFilter = false
+
+    advancedCollectorMaxRange = 7
+
+    advancedCollectorFilter = true

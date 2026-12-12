@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:cashew",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:cashewitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:cashew",
+      "required": false
+    }
+  ]
+}

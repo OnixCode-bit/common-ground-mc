@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:roasted_sunflower_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:roastedsunflowerseedsitem",
+      "required": false
+    }
+  ]
+}

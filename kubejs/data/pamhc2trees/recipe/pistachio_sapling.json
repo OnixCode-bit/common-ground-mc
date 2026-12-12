@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/nuts_pistachio"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pistachio"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pistachio"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pistachio"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pistachio"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pistachio"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pistachio"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pistachio"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:pistachio_sapling"
+  }
+}

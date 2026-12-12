@@ -1,0 +1,38 @@
+[General]
+	enableItemCustomFrequency = true
+	enableFluidCustomFrequency = true
+	enableEnergyCustomFrequency = true
+	enableGasCustomFrequency = true
+	restrictFrequencyToNative = true
+	enableRememberLastTab = true
+
+[Optimization]
+	enableSmartSleepToggle = true
+	itemMaxSleep = 40
+	fluidMaxSleep = 40
+	energyMaxSleep = 5
+	gasMaxSleep = 40
+
+	[Upgrades.Item]
+		itemRateAtm = 4096
+		itemRateVibranium = 65536
+		itemRateUnobtainium = 1048576
+		itemRateStellar = 16777216
+
+	[Upgrades.Fluid]
+		fluidRateAtm = 1000000
+		fluidRateVibranium = 16000000
+		fluidRateUnobtainium = 256000000
+		fluidRateStellar = 1000000000
+
+	[Upgrades.Energy]
+		energyRateAtm = 10000000
+		energyRateVibranium = 100000000
+		energyRateUnobtainium = 500000000
+		energyRateStellar = 1500000000
+
+	[Upgrades.Gas]
+		gasRateAtm = 4000000
+		gasRateVibranium = 64000000
+		gasRateUnobtainium = 512000000
+		gasRateStellar = 1500000000

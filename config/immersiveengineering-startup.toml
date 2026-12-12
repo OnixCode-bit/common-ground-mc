@@ -1,0 +1,11 @@
+importantInfo = true
+preferredOres = ["alltheores", "minecraft", "immersiveengineering"]
+
+	[debug.wires]
+		enableWireLogger = false
+		validateNets = false
+
+[compat]
+	theoneprobe = true
+	create = true
+	computercraft = true

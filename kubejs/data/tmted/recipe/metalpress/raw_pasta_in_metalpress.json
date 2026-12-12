@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:metal_press",
+  "energy": 3200,
+  "input": {
+    "tag": "kitchensink:unify/dough"
+  },
+  "mold": "immersiveengineering:mold_wire",
+  "result": {
+    "count": 2,
+    "id": "farmersdelight:raw_pasta"
+  }
+}

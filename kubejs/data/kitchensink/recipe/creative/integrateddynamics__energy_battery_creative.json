@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "integrateddynamics:crystalized_menril_block"
+    },
+    "2": {
+      "item": "integrateddynamics:crystalized_menril_chunk"
+    },
+    "3": {
+      "item": "integrateddynamics:crystalized_chorus_block"
+    },
+    "4": {
+      "item": "fluxnetworks:flux_core"
+    },
+    "5": {
+      "item": "appflux:core_256m"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "integrateddynamics:logic_programmer"
+    },
+    "N": {
+      "item": "integrateddynamics:mechanical_squeezer"
+    },
+    "O": {
+      "item": "integrateddynamics:mechanical_drying_basin"
+    },
+    "P": {
+      "item": "integrateddynamics:proxy"
+    },
+    "Q": {
+      "item": "powah:nitro_crystal_block"
+    },
+    "R": {
+      "item": "rftoolspower:power_core3"
+    },
+    "S": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "T": {
+      "item": "integrateddynamics:energy_battery"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "draconicevolution:chaotic_energy_core"
+    }
+  },
+  "result": {
+    "id": "integrateddynamics:energy_battery_creative",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/mustard_seeds"
+    }
+  ],
+  "result": {
+    "id": "pamhc2crops:mustardseedsseeditem"
+  }
+}

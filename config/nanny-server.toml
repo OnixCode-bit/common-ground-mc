@@ -1,0 +1,4 @@
+["Server Config for NaNny"]
+	doHeal = true
+	health = 1.0
+	log = true

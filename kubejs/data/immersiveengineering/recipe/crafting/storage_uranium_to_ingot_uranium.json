@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alltheores:uranium_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "alltheores:uranium_ingot"
+  }
+}

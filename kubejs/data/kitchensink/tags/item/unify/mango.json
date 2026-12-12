@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:mango",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:mango",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:mangoitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:mango",
+      "required": false
+    }
+  ]
+}

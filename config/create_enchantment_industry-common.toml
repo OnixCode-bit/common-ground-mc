@@ -1,0 +1,4 @@
+[features]
+
+	[features.processing]
+		"processing/classic_blaze_enchanter" = false

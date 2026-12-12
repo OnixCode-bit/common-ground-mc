@@ -1,0 +1,5 @@
+energyType = "FORGE_ENERGY"
+temperatureUnit = "KELVIN"
+enableDecayTimers = true
+copyBlockData = true
+holidays = true

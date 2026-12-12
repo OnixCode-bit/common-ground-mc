@@ -1,0 +1,22 @@
+{
+	"gauntlet_arena": {
+		"salt": 499672,
+		"separation": 24,
+		"spacing": 48
+	},
+	"lich_tower": {
+		"salt": 1230784,
+		"separation": 75,
+		"spacing": 150
+	},
+	"obsidilith_arena": {
+		"salt": 499672,
+		"separation": 48,
+		"spacing": 96
+	},
+	"void_blossom": {
+		"salt": 574839,
+		"separation": 36,
+		"spacing": 96
+	}
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/peanut_butter"
+    },
+    {
+      "tag": "kitchensink:unify/bread_slice"
+    },
+    {
+      "tag": "c:foods/jams"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:peanut_butter_jelly"
+  }
+}

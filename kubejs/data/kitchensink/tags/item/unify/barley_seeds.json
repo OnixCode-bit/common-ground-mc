@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:barley_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:barley_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:barleyseeditem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+invert_radial_scroll = false
+radial_tooltip = "ALWAYS"
+radial_stack_count = "TOOLS_ONLY"
+remember_radial_row = true

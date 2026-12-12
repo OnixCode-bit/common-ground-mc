@@ -1,0 +1,219 @@
+	[general.general]
+		bloodGuiOverlay = true
+		bloodGuiOverlayPosition = 1
+		farting = true
+		bloodGuiOverlayPositionOffsetX = -5
+		mbFlowRate = 100
+		broomSmashEnabled = true
+		dieWithoutAnyReason = false
+		bloodGuiOverlayPositionOffsetY = -5
+
+	[general.weather_container]
+		shapelessRecipes = true
+
+	[worldgeneration.general]
+		darkTempleChestChance = 0.15
+		extraSilverfish = false
+
+	[core.general]
+		analytics = false
+		versionChecker = false
+
+	[block.blood_stain]
+		bloodMBPerHP = 20
+		spawnBlacklist = ["tconstruct:.*"]
+		spawnOnBlockEntities = false
+
+	[block.undead_leaves]
+		maxBloodStainAmount = 25
+
+	[block.spiked_plate]
+		mobMultiplier = 40.0
+		damage = 4.0
+
+	[block.gem_stone_torch]
+		area = 15
+
+	[block.eternal_water]
+		autoOutputDefault = true
+
+	[machine.blood_chest]
+		ticksPerDamage = 2
+		itemBlacklist = ["minecraft:stick"]
+		randomBadEnchantsChance = 10000
+		mBPerDamage = 5
+		addRandomBadEnchants = true
+
+	[machine.envir_acc]
+		defaultProcessItemTickCount = 100
+		defaultProcessItemSpeed = 0.015
+		defaultTickCooldown = 1200
+
+	[machine.purifier]
+		maxPotionEffectDuration = 6000
+		disenchantBlacklist = ["tetra:.*"]
+		enchantmentIdBlacklist = []
+
+	[machine.spirit_furnace]
+		mBPerTick = 25
+		mobDeathSounds = true
+		mobDrops = []
+		villagerDropEmeraldChance = 20
+		playerMBPerTick = 100
+		requiredTicksPerHp = 10
+		bossMBPerTick = 250
+		playerDrops = ["93b459be-ce4f-4700-b457-c1aa91b3b687|minecraft:stone_slab"]
+
+	[machine.dark_tank]
+		maxTankCreativeSize = 4096000
+		staticBlockRendering = false
+		creativeTabFluids = true
+
+	[machine.spirit_reanimator]
+		requiredTicks = 500
+		clearBoxContents = true
+		mBPerTick = 5
+
+	[machine.entangled_chalice]
+		staticBlockRendering = false
+
+	[machine.colossal_blood_chest]
+		baseConcurrentItems = 1
+		ticksPerDamage = 2
+		baseMBPerDamage = 5
+
+	[machine.sang_envir_acc]
+		baseUsage = 50
+
+	[machine.blood_infuser]
+		recipeTagOutputModPriorities = ["alltheores", "minecraft"]
+
+	[item.dark_tank]
+		autoFillBuckets = false
+
+	[item.sanguinary_pedestal_0]
+		efficiencyBoost = 1.5
+
+	[item.sanguinary_pedestal_1]
+		efficiencyBoost = 1.5
+
+	[item.flesh_werewolf]
+		humanoidFleshDropChance = 5
+
+	[item.flesh_humanoid]
+		humanoidFleshDropChance = 5
+
+	[item.redstone_grenade]
+		dropAfterUsage = false
+
+	[item.blood_extractor]
+		autoFillBuckets = false
+		minimumMobMultiplier = 5.0
+		containerSize = 5000
+		maximumMobMultiplier = 40.0
+
+	[item.blood_pearl_of_teleportation]
+		slownessDuration = 0
+
+	[item.broom]
+		guiOverlayPosition = 1
+		bloodUsage = 1
+		broomPartTooltips = true
+		guiOverlayPositionOffsetX = -15
+		guiOverlayPositionOffsetY = -10
+		bloodUsageBlockBreak = 1
+		broomModifierTooltips = false
+
+	[item.mace_of_distortion]
+		attackSpeed = -2.4
+
+	[item.kineticator]
+		tickHoldoff = 1
+		moveXP = true
+		consumeHoldoff = 20
+
+	[item.kineticator_repelling]
+		consumeHoldoff = 20
+		moveXP = true
+		tickHoldoff = 1
+
+	[item.vengeance_ring]
+		areaOfEffect = 10
+
+	[item.vengeance_pickaxe]
+		fortuneLevel = 5
+		vengeanceLevel = 3
+
+	[item.burning_gem_stone]
+		maxDamage = 64
+
+	[item.vein_sword]
+		extractionBoost = 2.0
+		durability = 32
+
+	[item.exalted_crafter]
+		shiftCraftingGrid = false
+
+	[item.exalted_crafter_wooden]
+		shiftCraftingGrid = false
+
+	[item.exalted_crafter_empowered]
+		shiftCraftingGrid = false
+
+	[item.exalted_crafter_wooden_empowered]
+		shiftCraftingGrid = false
+
+	[item.necromancer_staff]
+		capacity = 10000
+		usage = 2000
+
+	[item.invig_pendant]
+		fireUsage = 500
+		usage = 100
+		reduceDuration = 30
+		capacity = 5000
+
+	[item.flesh_rejuvenated]
+		containerSize = 10000
+		biteUsage = 250
+
+	[item.primed_pendant]
+		potionMultipliers = ["minecraft:health_boost;-1", "minecraft:regeneration;10"]
+		usage = 10
+		capacity = 5000
+
+	[item.biome_extract]
+		usageBlacklist = []
+		craftingBlacklist = []
+		creativeTabVariants = true
+
+	[item.mace_of_destruction]
+		attackSpeed = -3.0
+
+	[mob.kineticator]
+		kineticateBlacklist = ["appliedenergistics2:item.ItemCrystalSeed"]
+
+	[mob.kineticator_repelling]
+		kineticateBlacklist = ["appliedenergistics2:item.ItemCrystalSeed"]
+
+	[mob.poisonous_libelle]
+		hasAttackDamage = false
+		poisonChance = 20
+		minY = 55
+
+	[mob.vengeance_spirit]
+		nonDegradedSpawnChance = 5
+		spawnOnNonPlayerKills = true
+		spawnLimitArea = 32
+		entityBlacklist = ["evilcraft:vengeance_spirit", "evilcraft:controlled_zombie", "evilcraft:werewolf", "minecraft:ender_dragon", "farmingforblockheads:merchant"]
+		alwaysVisibleInCreative = false
+		spawnLimit = 5
+
+	[mob.werewolf]
+		convertOnLightning = true
+
+	[entity.lightning_bomb_primed]
+		fuse = 100
+
+	[entity.attack_vengeance_beam]
+		crossBeamsExplosions = true

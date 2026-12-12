@@ -1,0 +1,16 @@
+removeChargeSpeedBoost = false
+enableSpellLockSystem = false
+disableKrampusItemSteal = true
+enableMissionaryRain = false
+soulFireNecklaceMaxCharges = 100
+infernalFireNecklaceMaxCharges = 100
+soulFireBaseDamageBonusPercent = 20.0
+infernalFireBaseDamageBonusPercent = 30.0
+staffsUseLegacyOffhand = false
+disableSoulBreakerBonusSoulDamage = false
+disableCustodiaCaeliCraftingAndLooting = false
+disableJingleBellCraftingAndLooting = false
+disableWitheredRoseSpellsCraftingAndLooting = false
+enableWitheredRoseVortexBuff = false
+hideCentauriFromCreativeTab = true
+hideScornFromCreativeTab = true

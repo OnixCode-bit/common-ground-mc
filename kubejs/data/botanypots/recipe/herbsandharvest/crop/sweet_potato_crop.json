@@ -1,0 +1,7 @@
+{
+  "type": "botanypots:block_derived_crop",
+  "block": "herbsandharvest:sweet_potato_crop",
+  "input": {
+    "tag": "kitchensink:unify/sweet_potato"
+  }
+}

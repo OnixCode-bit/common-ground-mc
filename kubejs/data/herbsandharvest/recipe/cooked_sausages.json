@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/cooked_sausage"
+    },
+    {
+      "tag": "kitchensink:unify/cooked_sausage"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:cooked_sausages"
+  }
+}

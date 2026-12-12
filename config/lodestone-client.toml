@@ -1,0 +1,12 @@
+	[graphics.particle]
+		buffer_particles = true
+		screen_particles = true
+
+	[graphics.fire]
+		fire_overlay_offset = 0.0
+
+[screenshake]
+	screenshake_intensity = 1.0
+
+[model]
+	lod_distance_multiplier = 1.0

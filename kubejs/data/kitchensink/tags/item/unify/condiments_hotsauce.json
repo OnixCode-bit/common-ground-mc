@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:hot_sauce_item",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:hotsauceitem",
+      "required": false
+    }
+  ]
+}

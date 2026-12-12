@@ -1,0 +1,12 @@
+[Features]
+	Disable-Vanila-Food-Placement = false
+	Tooltips = true
+	Display-Message = true
+	Disable-Eating-Animation-Fix = false
+	SilkTouchDropFoodBlock = true
+	WanderingTraderSellFoodBlock = true
+	DisableCreativeTabItems = false
+	DisablePlaceAllInteratction = false
+	DisableTakeAllInteratction = false
+	DisableHidePlateInteratction = false
+	DisablePutPlateInteratction = false

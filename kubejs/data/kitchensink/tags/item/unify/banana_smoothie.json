@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:banana_smoothie",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:bananasmoothieitem",
+      "required": false
+    }
+  ]
+}

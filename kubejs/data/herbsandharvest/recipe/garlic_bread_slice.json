@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/garlic_bread"
+    }
+  ],
+  "result": {
+    "count": 8,
+    "id": "herbsandharvest:garlic_bread_slice"
+  }
+}

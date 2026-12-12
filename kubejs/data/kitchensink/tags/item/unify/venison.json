@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "naturalist:venison",
+      "required": false
+    },
+    {
+      "id": "roots:venison",
+      "required": false
+    }
+  ]
+}

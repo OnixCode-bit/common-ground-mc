@@ -1,0 +1,6 @@
+maxShieldingAbsorption = 8.0
+wildenSpellDamageBonus = 0.2
+wildenMaxManaBonus = 0.2
+wildenManaRegenBonus = 0.2
+drygmyFarmingToolPlainCopy = false
+drygmyFarmingDamageTool = 2

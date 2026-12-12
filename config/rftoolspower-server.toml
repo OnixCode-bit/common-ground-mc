@@ -1,0 +1,49 @@
+[general]
+
+	[general.blazing]
+		blazingGeneratorMaxPower = 1000000
+		blazingGeneratorSendPerTick = 20000
+		blazingAgitatorMaxPower = 50000
+		blazingAgitatorRFPerTick = 100
+		blazingAgitatorUsePerTick = 10
+		blazingInfuserMaxPower = 50000
+		blazingInfuserRFPerTick = 100
+		blazingInfuserUsePerTick = 10
+
+	[general.dimensionalcell]
+		rfPerTick = 5000
+		rfPerNormalCell = 1000000
+		advancedFactor = 4
+		simpleFactor = 4
+		powerCellCostFactor = 1.1
+		powerCellDistanceCap = 10000.0
+		powerCellMinDistance = 100.0
+		powerCellRFToolsDimensionAdvantage = 0.5
+		powercellChargePerTick = 30000
+
+	[general.endergenic]
+		endergenicMaxPower = 5000000
+		endergenicChanceLost = 5
+		endergenicRfHolding = 500
+		endergenicKeepRf = 2000
+		endergenicSendPerTick = 20000
+		endergenicGoodParticles = 10
+		endergenicBadParticles = 10
+		powergenFactor = 2.0
+
+	[general.coalgenerator]
+		generatePerTick = 60
+		ticksPerCoal = 600
+		generatorMaxRF = 500000
+		generatorRFPerTick = 2000
+		generatorChargePerTick = 1000
+
+	[general.powercell]
+		tier1MaxRF = 500000
+		tier2MaxRF = 4000000
+		tier3MaxRF = 20000000
+		tier1MaxRFPerTick = 250
+		tier2MaxRFPerTick = 1000
+		tier3MaxRFPerTick = 4000
+		rfPerTickScale = 0.25
+		networkMax = 729

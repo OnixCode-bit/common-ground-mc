@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "kitchensink:unify/crafting_table"
+    },
+    "L": {
+      "item": "minecraft:lava_bucket"
+    },
+    "P": {
+      "item": "minecraft:stick"
+    },
+    "S": {
+      "item": "betterblockz:blockz_core"
+    },
+    "W": {
+      "item": "minecraft:water_bucket"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "WCL",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "betterblockz:cobble_crafter"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:peach_jam",
+      "required": false
+    },
+    {
+      "id": "pastel:peach_jam",
+      "required": false
+    }
+  ]
+}

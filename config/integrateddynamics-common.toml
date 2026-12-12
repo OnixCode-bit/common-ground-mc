@@ -1,0 +1,109 @@
+	[core.general]
+		ingredientNetworkObserverFrequencyDecreaseFactor = 5
+		logChangeEvents = false
+		numberCompactUseLongStyle = false
+		numberCompactMinimumIntegerDigits = 1
+		analytics = false
+		numberCompactMinimumFractionDigits = 0
+		ingredientNetworkObserverThreads = 4
+		ingredientNetworkObserverFrequencyForced = 0
+		logCardEvaluation = false
+		numberCompactMaximumIntegerDigits = 3
+		ingredientNetworkObserverFrequencyIncreaseFactor = 1
+		ingredientNetworkObserverFrequencyMin = 5
+		cacheCableModels = true
+		recreateCorruptedNetworks = true
+		numberCompactMaximumFractionDigits = 2
+		ingredientNetworkObserverFrequencyMax = 40
+		ingredientNetworkObserverEnableMultithreading = true
+		safeMode = false
+		speachMaxFrequency = 1000
+		energyRateLimit = 2147483647
+		operatorRecursionLimit = 256
+		tickUnloadedNetworkElements = false
+		versionChecker = false
+
+	[general.general]
+		energyConsumptionMultiplier = 0
+		fluidReaderBaseConsumption = 1
+		panelDisplayBaseConsumptionEnabled = 2
+		audioWriterBaseConsumption = 1
+		inventoryReaderBaseConsumption = 1
+		partMinimumUpdateIntervals = []
+		panelLightDynamicBaseConsumption = 0
+		entityReaderBaseConsumption = 1
+		panelLightStaticBaseConsumption = 0
+		inventoryWriterBaseConsumption = 1
+		networkReaderBaseConsumption = 1
+		entityWriterBaseConsumption = 1
+		connectorOmniDirectionalBaseConsumption = 128
+		extraDimensionalReaderBaseConsumption = 1
+		machineWriterBaseConsumption = 1
+		proxyBaseConsumption = 2
+		partOverlayRenderdistance = 15
+		audioReaderBaseConsumption = 1
+		redstoneReaderBaseConsumption = 1
+		materializerBaseConsumption = 1
+		partsMinimumUpdateInterval = 1
+		worldReaderBaseConsumption = 1
+		panelDisplayBaseConsumptionDisabled = 1
+		redstoneWriterBaseConsumption = 1
+		variablestoreBaseConsumption = 4
+		delayerBaseConsumption = 2
+		effectWriterBaseConsumption = 1
+		connectorMonoDirectionalBaseConsumption = 32
+		blockReaderBaseConsumption = 1
+		diagnosticsWebServerPort = 3030
+		machineReaderBaseConsumption = 1
+
+	[machine.general]
+		maxPartOffset = 32
+		disableCableCollision = false
+		enchancementOffsetPartDropValue = 4
+		valueDecodingEnabled = true
+		recipeTagOutputModPriorities = ["alltheores", "minecraft"]
+		defaultPartUpdateFreq = 1
+		nbtTagBlacklist = []
+		expressionMaxLength = 8192
+		maxDirectionalConnectorOffset = 512
+		partOffsetRenderDistance = 16
+		valueEncodingMaxLength = 65536
+		valueEncodingMaxDepth = 512
+
+	[machine.coal_generator]
+		energyPerTick = 20
+
+	[machine.cable]
+		dynamicShape = true
+
+	[machine.invisible_light]
+		invisibleLightBlock = true
+
+	[machine.energy_battery]
+		energyRateCapacityFraction = 2000
+		maxCreativeCapacity = 40960000
+		minEnergyRate = 2000
+		capacity = 1000000
+		maxCreativeTabCapacity = 655360000
+
+	[machine.delay]
+		maxHistoryCapacity = 1024
+
+	[machine.mechanical_squeezer]
+		capacity = 100000
+		autoEjectFluidRate = 500
+		consumptionRate = 80
+
+	[machine.mechanical_drying_basin]
+		consumptionRate = 80
+		capacity = 100000
+
+	[worldgeneration.menril_log_filled]
+		filledMenrilLogChance = 10
+
+	[item.menril_berries]
+		nightVision = true
+
+	[item.on_the_dynamics_of_integration]
+		obtainOnSpawn = false
+		bookRewards = true

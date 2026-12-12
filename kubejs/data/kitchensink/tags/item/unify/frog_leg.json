@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:frog_legs",
+      "required": false
+    },
+    {
+      "id": "tropicraft:frog_leg",
+      "required": false
+    }
+  ]
+}

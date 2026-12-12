@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "tag": "kitchensink:unify/crafting_table"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "r": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    " X ",
+    "rir",
+    " X "
+  ],
+  "result": {
+    "count": 1,
+    "id": "rftoolsstorage:storage_control_module"
+  }
+}

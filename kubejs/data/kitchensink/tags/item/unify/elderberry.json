@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:elderberry",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:elderberryitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:elderberry",
+      "required": false
+    },
+    {
+      "id": "rootsclassic:elderberry",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,2016 @@
+{
+  "comment": "GERADO por `python tools/pack.py emc-vanilla --write` (tools/emc.py). Não edite à mão. Teto no valor de referência do ProjectE (só receitas vanilla) para itens vanilla sem EMC no pack (receita mais barata prevalece); valor fixo só onde a receita mais barata custa menos de 1 EMC.",
+  "values": {
+    "before": [
+      {
+        "type": "projecte:fake",
+        "description": "ks_unit",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 40,
+        "id": "minecraft:acacia_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 104,
+        "id": "minecraft:acacia_chest_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "minecraft:bamboo_button"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 104,
+        "id": "minecraft:bamboo_chest_raft"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "minecraft:bamboo_door"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 13,
+        "id": "minecraft:bamboo_fence"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "minecraft:bamboo_mosaic"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "minecraft:bamboo_mosaic_slab"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 12,
+        "id": "minecraft:bamboo_mosaic_stairs"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "minecraft:bamboo_pressure_plate"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 40,
+        "id": "minecraft:bamboo_raft"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 17,
+        "id": "minecraft:bamboo_sign"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "minecraft:bamboo_slab"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 12,
+        "id": "minecraft:bamboo_stairs"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 24,
+        "id": "minecraft:bamboo_trapdoor"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 40,
+        "id": "minecraft:birch_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 104,
+        "id": "minecraft:birch_chest_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:black_dye"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:black_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:black_stained_glass_pane"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:black_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 100,
+        "id": "minecraft:blaze_powder"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "minecraft:blue_dye"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:blue_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 9,
+        "id": "minecraft:blue_ice"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 3,
+        "id": "minecraft:blue_stained_glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:blue_stained_glass_pane"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:blue_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 36,
+        "id": "minecraft:bone_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "minecraft:bone_meal"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 43,
+        "id": "minecraft:book"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 6,
+        "id": "minecraft:bowl"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:bread"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 10,
+        "id": "minecraft:brown_concrete"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 10,
+        "id": "minecraft:brown_concrete_powder"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "minecraft:brown_dye"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 72,
+        "id": "minecraft:brown_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 72,
+        "id": "minecraft:brown_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 768,
+        "id": "minecraft:bucket"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "minecraft:charcoal"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 40,
+        "id": "minecraft:cherry_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 104,
+        "id": "minecraft:cherry_chest_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "minecraft:chest"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:chiseled_stone_bricks"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "minecraft:clay"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 28,
+        "id": "minecraft:composter"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:cracked_deepslate_bricks"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:cracked_deepslate_tiles"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "minecraft:crafting_table"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65,
+        "id": "minecraft:cyan_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:cyan_stained_glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65,
+        "id": "minecraft:cyan_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 40,
+        "id": "minecraft:dark_oak_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 104,
+        "id": "minecraft:dark_oak_chest_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2049,
+        "id": "minecraft:dark_prismarine"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1032,
+        "id": "minecraft:dark_prismarine_slab"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2049,
+        "id": "minecraft:dark_prismarine_stairs"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:deepslate"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:deepslate_brick_slab"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:deepslate_brick_stairs"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:deepslate_brick_wall"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:deepslate_bricks"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:deepslate_tile_slab"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:deepslate_tile_stairs"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:deepslate_tile_wall"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:deepslate_tiles"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:dirt_path"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 43,
+        "id": "minecraft:enchanted_book"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "minecraft:furnace"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1288,
+        "id": "minecraft:furnace_minecart"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:glass_bottle"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 192,
+        "id": "minecraft:goat_horn"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 227,
+        "id": "minecraft:gold_nugget"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:gray_dye"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:gray_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:gray_stained_glass_pane"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:gray_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "minecraft:green_dye"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65,
+        "id": "minecraft:green_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:green_stained_glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65,
+        "id": "minecraft:green_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 15,
+        "id": "minecraft:honeycomb"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 62,
+        "id": "minecraft:honeycomb_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1344,
+        "id": "minecraft:hopper"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2624,
+        "id": "minecraft:hopper_minecart"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 28,
+        "id": "minecraft:iron_nugget"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 40,
+        "id": "minecraft:jungle_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 104,
+        "id": "minecraft:jungle_chest_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "minecraft:leather"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "id": "minecraft:leather_boots"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "minecraft:leather_chestplate"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 160,
+        "id": "minecraft:leather_helmet"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 224,
+        "id": "minecraft:leather_horse_armor"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 224,
+        "id": "minecraft:leather_leggings"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:light_blue_dye"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:light_blue_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:light_blue_stained_glass_pane"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:light_blue_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:light_gray_dye"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:light_gray_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:light_gray_stained_glass_pane"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:light_gray_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 12,
+        "id": "minecraft:lime_dye"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65,
+        "id": "minecraft:lime_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:lime_stained_glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65,
+        "id": "minecraft:lime_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65,
+        "id": "minecraft:magenta_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:magenta_stained_glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65,
+        "id": "minecraft:magenta_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 40,
+        "id": "minecraft:mangrove_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 104,
+        "id": "minecraft:mangrove_chest_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "minecraft:melon_seeds"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1280,
+        "id": "minecraft:minecart"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "minecraft:mossy_cobblestone_slab"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "minecraft:mossy_stone_brick_slab"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 9,
+        "id": "minecraft:mossy_stone_brick_stairs"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 9,
+        "id": "minecraft:mossy_stone_brick_wall"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 9,
+        "id": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:mycelium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 40,
+        "id": "minecraft:oak_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 104,
+        "id": "minecraft:oak_chest_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:orange_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 3,
+        "id": "minecraft:orange_stained_glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:orange_stained_glass_pane"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:orange_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 9,
+        "id": "minecraft:packed_ice"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "minecraft:paper"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "minecraft:pink_dye"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "minecraft:pink_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:pink_stained_glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "minecraft:pink_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:polished_deepslate"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:polished_deepslate_slab"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:polished_deepslate_stairs"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:polished_deepslate_wall"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "id": "minecraft:prismarine"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1152,
+        "id": "minecraft:prismarine_brick_slab"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2304,
+        "id": "minecraft:prismarine_brick_stairs"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2304,
+        "id": "minecraft:prismarine_bricks"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "id": "minecraft:prismarine_slab"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "id": "minecraft:prismarine_stairs"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "id": "minecraft:prismarine_wall"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 25,
+        "id": "minecraft:pumpkin_seeds"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:purple_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 3,
+        "id": "minecraft:purple_stained_glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:purple_stained_glass_pane"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:purple_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:red_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 3,
+        "id": "minecraft:red_stained_glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:red_stained_glass_pane"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:red_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 576,
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32800,
+        "id": "minecraft:skull_banner_pattern"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 72,
+        "id": "minecraft:slime_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:smooth_stone"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:soul_soil"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 40,
+        "id": "minecraft:spruce_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 104,
+        "id": "minecraft:spruce_chest_boat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:stone"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:stone_brick_stairs"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:stone_brick_wall"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:stone_bricks"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:stone_button"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "minecraft:stone_pressure_plate"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:stone_stairs"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 15,
+        "id": "minecraft:sugar"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "minecraft:terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "minecraft:tinted_glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2244,
+        "id": "minecraft:tnt_minecart"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "id": "minecraft:wet_sponge"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:white_dye"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:white_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:white_stained_glass_pane"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:white_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "minecraft:yellow_dye"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:yellow_glazed_terracotta"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 3,
+        "id": "minecraft:yellow_stained_glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:yellow_stained_glass_pane"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 66,
+        "id": "minecraft:yellow_terracotta"
+      }
+    ]
+  },
+  "groups": {
+    "teto": {
+      "comment": "v x ks_unit (1 EMC) -> item: teto no valor de referência",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 32
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:acacia_fence_gate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 14
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:arrow"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 32
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:bamboo_fence_gate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 392
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:bamboo_hanging_sign"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 95
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:beehive"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 32
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:birch_fence_gate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:black_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 43
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:black_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:blue_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 43
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:blue_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 528
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:bookshelf"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:brown_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 91
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:brown_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 27
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 96
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:cartography_table"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 2048
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:chainmail_chestplate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 1280
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:chainmail_helmet"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 1792
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:chainmail_leggings"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 32
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:cherry_fence_gate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 1344
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:chest_minecart"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 5079
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:chipped_anvil"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:chiseled_deepslate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:cobbled_deepslate_slab"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:cobbled_deepslate_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:cobbled_deepslate_wall"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:cobblestone_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 32
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:crimson_fence_gate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:cyan_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 39
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:cyan_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 2222
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:damaged_anvil"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 32
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:dark_oak_fence_gate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 65536
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:diamond_chestplate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 330
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:fire_charge"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 496
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:glow_item_frame"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:gray_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 43
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:gray_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:green_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 35
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:green_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 216
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:hay_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 32
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:jungle_fence_gate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:ladder"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 236
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 40
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:lead"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 544
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:lectern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:light_blue_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 43
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:light_blue_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:light_gray_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 43
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:light_gray_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:lime_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 39
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:lime_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:magenta_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 37
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:magenta_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 800
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:magma_cream"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 32
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:mangrove_fence_gate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:mossy_cobblestone"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:mossy_cobblestone_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:mossy_cobblestone_wall"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 32
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:oak_fence_gate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 266
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:ochre_froglight"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:orange_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 43
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:orange_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 266
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:pearlescent_froglight"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:pink_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 31
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:pink_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:purple_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 43
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:purple_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:red_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 43
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:red_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 34
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:scaffolding"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 32160
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:sculk_shrieker"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 157
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:soul_campfire"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 248
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:soul_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 21
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:soul_torch"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 775
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:spectral_arrow"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 32
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:spruce_fence_gate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 288
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:stripped_bamboo_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:torch"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 266
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:verdant_froglight"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 32
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:warped_fence_gate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 24
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:wheat"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:white_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 43
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:white_candle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 168
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:yellow_bed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_unit",
+              "amount": 43
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:yellow_candle"
+          }
+        }
+      ]
+    }
+  }
+}

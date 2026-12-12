@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "createdieselgenerators:ethanol",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:ethanol",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:bioethanol",
+      "required": false
+    },
+    {
+      "id": "pneumaticcraft:ethanol",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+cleanEntityNbtKeys = ["HurtByTimestamp", "Sitting", "FallFlying", "PortalCooldown", "FallDistance", "InLove", "DeathTime", "ForcedAge", "Motion", "Air", "OnGround", "Rotation", "Pos", "HurtTime"]
+cleanEntityNbtKeysStripUniqueness = ["id", "UUID"]

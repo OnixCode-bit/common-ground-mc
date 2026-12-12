@@ -1,0 +1,121 @@
+[ores]
+
+	[ores.aluminum]
+		color = ""
+
+	[ores.amethyst]
+		color = ""
+
+	[ores.antimony]
+		color = ""
+
+	[ores.apatite]
+		color = ""
+
+	[ores.azure_silver]
+		color = ""
+
+	[ores.bismuth]
+		color = ""
+
+	[ores.boron]
+		color = ""
+
+	[ores.bort]
+		color = ""
+
+	[ores.cinnabar]
+		color = ""
+
+	[ores.cobalt]
+		color = ""
+
+	[ores.crimson_iron]
+		color = ""
+
+	[ores.desh]
+		color = ""
+
+	[ores.dilithium]
+		color = ""
+
+	[ores.draconium]
+		color = ""
+
+	[ores.electrotine]
+		color = ""
+
+	[ores.green_sapphire]
+		color = ""
+
+	[ores.iridium]
+		color = ""
+
+	[ores.lithium]
+		color = ""
+
+	[ores.magnesium]
+		color = ""
+
+	[ores.nickel]
+		color = ""
+
+	[ores.niter]
+		color = ""
+
+	[ores.peridot]
+		color = ""
+
+	[ores.platinum]
+		color = ""
+
+	[ores.ruby]
+		color = ""
+
+	[ores.sapphire]
+		color = ""
+
+	[ores.ostrum]
+		color = ""
+
+	[ores.calorite]
+		color = ""
+
+	[ores.silver]
+		color = ""
+
+	[ores.sulfur]
+		color = ""
+
+	[ores.titanium]
+		color = ""
+
+	[ores.tungsten]
+		color = ""
+
+	[ores.thorium]
+		color = ""
+
+	[ores.zinc]
+		color = ""
+
+	[ores.palladium]
+		color = ""
+
+	[ores.coal]
+		color = ""
+
+	[ores.lapis]
+		color = ""
+
+	[ores.diamond]
+		color = ""
+
+	[ores.redstone]
+		color = ""
+
+	[ores.emerald]
+		color = ""
+
+	[ores.quartz]
+		color = ""

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "culturaldelights:fish_taco",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:fishtacoitem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:celery",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:celery",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:celeryitem",
+      "required": false
+    }
+  ]
+}

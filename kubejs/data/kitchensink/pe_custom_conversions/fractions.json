@@ -1,0 +1,2552 @@
+{
+  "comment": "GERADO por `python tools/pack.py emc-fraction --write` (tools/emc_fraction.py). Não edite à mão. Itens cuja receita custa < 1 EMC (o ProjectE descarta a fração e os deixa sem EMC) valem 1.",
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "id": "actuallyadditions:void_crystal_shard",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:chiseled_glacio_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:chiseled_mars_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:chiseled_mercury_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:chiseled_moon_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:chiseled_permafrost_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:chiseled_venus_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:glacio_cobblestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:glacio_stone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:glacio_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:mars_cobblestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:mars_stone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:mars_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:mercury_cobblestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:mercury_stone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:mercury_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:moon_cobblestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:moon_stone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:moon_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:permafrost_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:polished_glacio_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:polished_mars_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:polished_mercury_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:polished_moon_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:polished_permafrost_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:polished_venus_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:venus_cobblestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:venus_stone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:venus_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "additionallanterns:cobbled_deepslate_chain",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "additionallanterns:cobblestone_chain",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "additionallanterns:deepslate_bricks_chain",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "additionallanterns:end_stone_chain",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "additionallanterns:mossy_cobblestone_chain",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "additionallanterns:smooth_stone_chain",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "additionallanterns:stone_bricks_chain",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "additionallanterns:stone_chain",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ae2:sky_stone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ae2:sky_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ae2:sky_stone_small_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ae2:smooth_sky_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:holystone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:holystone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:quicksoil_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:aether_dirt_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:aether_dirt_bricks_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:blue_roseroot_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:conberry_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:cruderoot_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:crystal_fruit_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:crystal_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:decorated_holiday_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:flowering_blue_roseroot_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:flowering_roseroot_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:golden_oak_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:holiday_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:holystone_brick_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:holystone_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:roseroot_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:skyroot_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:sunroot_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:yagroot_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "bellsandwhistles:station_platform",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "betterarcheology:cracked_mud_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "betterblockz:aurora_blockz",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "betterblockz:stone_blockz",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:chiseled_dacite_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:chiseled_red_rock_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:chiseled_white_dacite_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:cracked_dacite_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:cracked_red_rock_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:cracked_white_dacite_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:dacite_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:dacite_cobblestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:dacite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:dacite_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:mossy_red_rock_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:mossy_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:polished_red_rock_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:red_rock_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:red_rock_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:red_rock_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:rocky_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:white_dacite_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:white_dacite_cobblestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:white_dacite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:white_dacite_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "cataclysm:frosted_stone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "cataclysm:polished_end_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "cataclysm:stone_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_black_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_brown_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_cyan_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_gray_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_green_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_light_blue_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_light_gray_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_lime_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_magenta_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_pink_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_white_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_black_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_brown_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_cyan_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_gray_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_green_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_light_blue_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_light_gray_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_lime_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_magenta_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_pink_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_white_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_black_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_brown_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_cyan_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_gray_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_green_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_light_blue_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_light_gray_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_lime_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_magenta_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_pink_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_white_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:cut_scorchia_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:cut_scorchia_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:cut_scoria_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:cut_scoria_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:framed_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:horizontal_framed_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:polished_cut_scorchia_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:polished_cut_scoria_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:small_scorchia_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:small_scoria_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:tiled_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:vertical_framed_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "croptopia:corn_husk",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "culturaldelights:buttered_toast",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "culturaldelights:tortilla_chips",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:aseterite_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:aseterite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:big_holystone_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:clorite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:cobbled_aseterite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:holystone_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:polished_aseterite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:polished_clorite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamics:aquamarine_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamics:bubblegum_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamics:conifer_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamics:icy_blue_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamics:lavender_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamics:maroon_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamics:mint_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamics:navy_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamics:peach_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamics:rose_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamics:wine_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_borderless_glass_aquamarine_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_borderless_glass_bubblegum_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_borderless_glass_conifer_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_borderless_glass_icy_blue_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_borderless_glass_lavender_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_borderless_glass_maroon_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_borderless_glass_mint_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_borderless_glass_navy_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_borderless_glass_peach_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_borderless_glass_rose_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_borderless_glass_wine_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_clear_glass_aquamarine_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_clear_glass_bubblegum_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_clear_glass_conifer_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_clear_glass_icy_blue_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_clear_glass_lavender_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_clear_glass_maroon_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_clear_glass_mint_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_clear_glass_navy_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_clear_glass_peach_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_clear_glass_rose_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_clear_glass_wine_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_aquamarine_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_bubblegum_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_conifer_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_icy_blue_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_lavender_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_maroon_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_mint_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_navy_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_peach_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_rose_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_wine_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ecologics:ice_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ecologics:thin_ice",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:cobbled_grimstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:cobbled_radianite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:cobbled_voidstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:cut_twilight_sandstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:doomeden_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:doomeden_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:eternal_ice_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:flowglaze_bricks",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:flowglaze_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:grimstone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:grimstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:grimstone_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:haze_ice_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_abysslate_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_abysslate_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_cryobysslate_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_cryobysslate_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_doomeden_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_grimstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_grimstone_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_radianite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_springstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_stellagmite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_thermabysslate_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_thermabysslate_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_toxite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:polished_voidstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:radianite_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:radianite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:springstone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:springstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:stellagmite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:toxite_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:toxite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:twilight_sandstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:voidstone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:voidstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:voidstone_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "excessive_utilities:mini_chest",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "extradelight:corn_husk",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "farmersdelight:rope",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:pastel_pink_salt_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:pastel_pink_salt_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:pink_salt_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:pink_salt_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:polished_pastel_pink_salt_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:polished_pink_salt_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:polished_rose_pink_salt_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:rose_pink_salt_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:rose_pink_salt_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "glassential:glass_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "handcrafted:stone_pillar_trim",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "herbsandharvest:barley_slice",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "herbsandharvest:bread_slice",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "herbsandharvest:chicken_cutlet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "herbsandharvest:garlic_bread_slice",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "herbsandharvest:ground_cinnamon",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "herbsandharvest:rye_slice",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "herbsandharvest:salmon_steak",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "immersiveengineering:concrete_sheet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "immersiveengineering:slab_alloybrick",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:brown_oak_leaves_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:garland",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:icicle",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:icicle_big",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:icicle_sharp",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:icicle_straight",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:icicle_thick",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:snowy_oak_leaves_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:snowy_spruce_leaves_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:unmeltable_snow",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:wavy_garland",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:white_garland",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:white_wavy_garland",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobbled_deepslate_basket_weave_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobbled_deepslate_clover_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobbled_deepslate_crystal_floor_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobbled_deepslate_diamond_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobbled_deepslate_dumble_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobbled_deepslate_flagstone_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobbled_deepslate_honeycomb_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobbled_deepslate_running_bond_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobbled_deepslate_square_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobbled_deepslate_strewn_rocky_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobbled_deepslate_windmill_weave_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobblestone_basket_weave_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobblestone_clover_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobblestone_diamond_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobblestone_dumble_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobblestone_honeycomb_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:cobblestone_square_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:deepslate_basket_weave_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:deepslate_clover_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:deepslate_crystal_floor_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:deepslate_diamond_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:deepslate_dumble_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:deepslate_flagstone_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:deepslate_honeycomb_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:deepslate_running_bond_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:deepslate_square_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:deepslate_strewn_rocky_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:deepslate_windmill_weave_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mossy_cobblestone_basket_weave_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mossy_cobblestone_clover_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mossy_cobblestone_diamond_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mossy_cobblestone_dumble_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mossy_cobblestone_honeycomb_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mossy_cobblestone_square_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_basket_weave_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_clover_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_crystal_floor_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_crystal_floor_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_diamond_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_dumble_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_flagstone_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_flagstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_honeycomb_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_running_bond_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_running_bond_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_square_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_strewn_rocky_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_windmill_weave_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:mud_brick_windmill_weave_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:stone_crystal_floor_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:stone_crystal_floor_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:stone_flagstone_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:stone_flagstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:stone_running_bond_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:stone_running_bond_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:stone_strewn_rocky_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:stone_windmill_weave_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:stone_windmill_weave_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:cobbled_deepslate_platform",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:cobblestone_balcony",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:cobblestone_platform",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:cobblestone_railing",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:deepslate_brick_platform",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:mossy_cobblestone_balcony",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:mossy_cobblestone_platform",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:mossy_cobblestone_railing",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:mud_brick_balcony",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:mud_brick_platform",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:mud_brick_railing",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:stone_brick_balcony",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:stone_brick_platform",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:stone_brick_railing",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwwindows:one_way_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwwindows:pink_mosaic_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "meadow:cheese_roll",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "meadow:cheese_sandwich",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "meadow:cobbled_limestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "meadow:limestone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "meadow:limestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "meadow:pine_window_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:cobblestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:cyan_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:end_stone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:green_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:lime_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:magenta_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:mud_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:pink_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:smooth_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:stone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "morered:stone_plate",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "naturalist:azure_froglass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "naturalist:crimson_froglass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "naturalist:verdant_froglass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "naturesaura:gold_powder",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "naturesaura:infused_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "naturesaura:infused_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_brick_slab_c",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_brick_slab_d",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_brick_slab_st",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_brick_slab_v",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_polished_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_polished_slab_c",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_polished_slab_d",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_polished_slab_st",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_polished_slab_v",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_stone_slab_c",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_stone_slab_d",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_stone_slab_st",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_stone_slab_v",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_tile_slab_c",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_tile_slab_d",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_tile_slab_st",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:dungeon_tile_slab_v",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "occultism:othercobblerock_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "occultism:othercobblestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "occultism:otherrock_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "occultism:otherrock_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "occultism:otherstone_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "occultism:otherstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "occultism:polished_otherrock_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "occultism:polished_otherstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "pastel:basal_marble_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "pastel:basal_marble_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "pastel:basal_marble_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "pastel:polished_basal_marble_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "pastel:polished_shale_clay_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "pastel:shale_clay_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "pastel:shale_clay_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "pneumaticcraft:compressed_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "pneumaticcraft:compressed_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "projectred_core:plate",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:acacia_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:ancient_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:azalea_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:birch_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:blue_blossom_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:cherry_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:cobblestone_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:cobblestone_bricks_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:cobblestone_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:dark_oak_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:dirt_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:end_stone_brick_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:flowering_azalea_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:jasper_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:jasper_bricks_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:jasper_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:jasper_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:jungle_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:lavender_blossom_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:limestone_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:limestone_bricks_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:limestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:limestone_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:mangrove_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:mossy_cobblestone_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:mossy_cobblestone_bricks_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:mossy_cobblestone_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:mud_brick_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:myalite_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:myalite_bricks_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:myalite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:myalite_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:netherrack_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:netherrack_bricks_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:oak_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:orange_blossom_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:permafrost_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:permafrost_bricks_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:permafrost_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:permafrost_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:polished_jasper_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:polished_jasper_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:polished_limestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:polished_limestone_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:polished_myalite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:polished_myalite_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:polished_shale_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:polished_shale_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:red_blossom_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:shale_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:shale_bricks_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:shale_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:shale_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:smooth_stone_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:spruce_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:stone_brick_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:stone_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:stripped_bamboo_post",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:thatch_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:yellow_blossom_leaf_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "refurbished_furniture:bread_slice",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:blue_magnolia_flowers",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:chalk_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:chalk_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:pink_magnolia_flowers",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:polished_chalk_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:white_magnolia_flowers",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgear:stone_rod",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:cobbled_end_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:cobbled_netherrack_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:end_stone_paver_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:end_stone_plate_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:end_stone_shingle_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:end_stone_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:mossy_cobbled_end_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:mossy_cobbled_netherrack_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:mossy_end_stone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:mossy_netherrack_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:netherrack_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:polished_end_stone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:polished_netherrack_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:stone_paver_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:stone_plate_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:stone_shingle_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:stone_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "supplementaries:stone_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "synergy:mud_ball",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "synergy:netherrack_pebble",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "synergy:packed_mud_ball",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "synergy:stone_pebble",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "the_bumblezone:dirt_pellet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "theurgy:alchemical_sulfur_ice",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "twigs:cobblestone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "twigs:mossy_cobblestone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "twigs:smooth_stone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "undergarden:depthrock_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "undergarden:depthrock_pebble",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "undergarden:depthrock_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "undergarden:depthrock_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "undergarden:polished_depthrock_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "undergarden:sediment_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "vinery:dirt_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "vinery:wine_bottle",
+        "emc_value": 1
+      }
+    ]
+  }
+}

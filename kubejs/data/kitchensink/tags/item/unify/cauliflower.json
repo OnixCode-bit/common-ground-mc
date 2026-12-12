@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:cauliflower",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cauliflower",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:caulifloweritem",
+      "required": false
+    }
+  ]
+}

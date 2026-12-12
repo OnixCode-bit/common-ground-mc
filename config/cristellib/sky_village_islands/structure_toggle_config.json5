@@ -1,0 +1,9 @@
+{
+	"villages_witch_hat": {
+		"villages": {
+			"witch_hat": true,
+			"witch_hat_large": true,
+			"witch_hat_small": true
+		}
+	}
+}

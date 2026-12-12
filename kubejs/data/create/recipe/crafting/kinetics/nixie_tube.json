@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/electron_tube"
+    },
+    {
+      "tag": "kitchensink:unify/electron_tube"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "create:nixie_tube"
+  }
+}

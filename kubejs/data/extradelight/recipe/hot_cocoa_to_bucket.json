@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/hot_cocoa"
+    },
+    {
+      "tag": "kitchensink:unify/hot_cocoa"
+    },
+    {
+      "tag": "kitchensink:unify/hot_cocoa"
+    },
+    {
+      "tag": "kitchensink:unify/hot_cocoa"
+    },
+    {
+      "item": "minecraft:bucket"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:hot_cocoa_fluid_bucket"
+  }
+}

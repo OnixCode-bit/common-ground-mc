@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "xycraft_machines:machine_base"
+    },
+    "C": {
+      "tag": "kitchensink:unify/crafting_table"
+    },
+    "I": {
+      "tag": "c:chests"
+    },
+    "K": {
+      "tag": "xycraft:kivi"
+    },
+    "X": {
+      "tag": "c:gems/xychorium"
+    }
+  },
+  "pattern": [
+    "XCX",
+    "KBK",
+    "XIX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "xycraft_machines:fabricator"
+  }
+}

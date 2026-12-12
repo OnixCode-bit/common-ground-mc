@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "allthemodium:unobtainium_plate",
+      "required": false
+    },
+    {
+      "id": "create_redline:unobtainium_sheet",
+      "required": false
+    }
+  ]
+}

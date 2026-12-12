@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/beer"
+    },
+    {
+      "tag": "kitchensink:unify/butter"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    }
+  ],
+  "result": {
+    "id": "culturaldelights:butterbeer",
+    "count": 1
+  }
+}

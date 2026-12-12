@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "appflux:emerald_dust",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:powdered_emerald",
+      "required": false
+    },
+    {
+      "id": "mekanism:dust_emerald",
+      "required": false
+    },
+    {
+      "id": "neovitae:emerald_dust",
+      "required": false
+    },
+    {
+      "id": "occultism:emerald_dust",
+      "required": false
+    },
+    {
+      "id": "synergy:emerald_dust",
+      "required": false
+    }
+  ]
+}

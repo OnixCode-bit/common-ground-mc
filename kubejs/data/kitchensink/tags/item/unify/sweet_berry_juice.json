@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "expandeddelight:sweet_berry_juice",
+      "required": false
+    },
+    {
+      "id": "extradelight:sweet_berry_juice",
+      "required": false
+    }
+  ]
+}

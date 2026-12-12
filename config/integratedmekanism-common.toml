@@ -1,0 +1,18 @@
+	[general.general]
+		importerWorldChemicalBaseConsumptionDisabled = 1
+		transferRadioactiveChemicals = true
+		importerWorldChemicalBaseConsumptionEnabled = 32
+		exporterChemicalBaseConsumption = 1
+		exporterWorldChemicalBaseConsumptionEnabled = 32
+		exporterWorldChemicalBaseConsumptionDisabled = 1
+		interfaceQIOBaseConsumption = 32
+		importerChemicalBaseConsumption = 1
+		chemicalReaderBaseConsumption = 1
+		interfaceChemicalBaseConsumption = 0
+
+	[machine.general]
+		guiStorageChemicalInitialQuantity = 100000
+		guiStorageChemicalIncrementalQuantity = 1000
+
+	[core.general]
+		chemicalRateLimit = 9223372036854775807

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:gingerbread_cookie",
+      "required": false
+    },
+    {
+      "id": "merrymaking:gingerbread_cookie",
+      "required": false
+    },
+    {
+      "id": "snowyspirit:gingerbread_cookie",
+      "required": false
+    }
+  ]
+}

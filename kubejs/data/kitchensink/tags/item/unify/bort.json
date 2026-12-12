@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "moremekanismprocessing:gem_bort",
+      "required": false
+    },
+    {
+      "id": "silentgear:bort",
+      "required": false
+    }
+  ]
+}

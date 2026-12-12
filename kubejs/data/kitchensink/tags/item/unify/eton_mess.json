@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:eton_mess",
+      "required": false
+    },
+    {
+      "id": "extradelight:eton_mess",
+      "required": false
+    }
+  ]
+}

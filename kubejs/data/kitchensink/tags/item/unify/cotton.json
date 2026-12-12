@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pamhc2crops:cottonitem",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cotton_boll",
+      "required": false
+    },
+    {
+      "id": "synergy:cotton",
+      "required": false
+    }
+  ]
+}

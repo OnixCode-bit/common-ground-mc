@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "endersdelight:ender_shard",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:ender_shard",
+      "required": false
+    }
+  ]
+}

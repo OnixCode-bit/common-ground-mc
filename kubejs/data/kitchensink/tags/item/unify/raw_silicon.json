@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "oritech:raw_silicon",
+      "required": false
+    },
+    {
+      "id": "synergy:raw_silicon",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "doggytalents:soy_pods",
+      "required": false
+    },
+    {
+      "id": "extradelight:soybean_pod",
+      "required": false
+    }
+  ]
+}

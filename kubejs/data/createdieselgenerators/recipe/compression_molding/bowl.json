@@ -1,0 +1,23 @@
+{
+  "type": "createdieselgenerators:compression_molding",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/sawdust"
+    },
+    {
+      "tag": "kitchensink:unify/sawdust"
+    },
+    {
+      "tag": "kitchensink:unify/sawdust"
+    },
+    {
+      "tag": "kitchensink:unify/sawdust"
+    }
+  ],
+  "mold": "createdieselgenerators:bowl",
+  "results": [
+    {
+      "id": "minecraft:bowl"
+    }
+  ]
+}

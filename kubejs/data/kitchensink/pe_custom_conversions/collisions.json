@@ -1,0 +1,310 @@
+{
+  "comment": "Colisões de conversão (09/12). O ProjectE considera iguais duas conversões com a mesma saída e os mesmos ingredientes, IGNORANDO a quantidade produzida (MappingCollector.Conversion.equals): fica só a primeira registrada, e a ordem dos mapeadores muda entre carregamentos. Cada conversão aqui repete a receita mais barata com ingredientes que não colidem (item explícito no lugar da tag, ou quantidades dobradas), para o valor não oscilar. Detector: tools/emc_collisions.py (pack.py emc-collisions).",
+  "groups": {
+    "mahoutsukai_pos": {
+      "comment": "Pó do Mahou Tsukai: material + martelo -> 1 e material + pilão -> 2 (as ferramentas não são gastas). Dobrado para não colidir com a conversão de 1 material.",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:diamond",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "mahoutsukai:powdered_diamond"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:emerald",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "mahoutsukai:powdered_emerald"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:ender_pearl",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "mahoutsukai:powdered_ender"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:ender_eye",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "mahoutsukai:powdered_eye"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:gold_ingot",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "mahoutsukai:powdered_gold"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:iron_ingot",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "mahoutsukai:powdered_iron"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:quartz",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "mahoutsukai:powdered_quartz"
+          },
+          "count": 4
+        }
+      ]
+    },
+    "fios_ie": {
+      "comment": "Fio do IE: placa + alicate -> 1 (bancada) e placa -> 2 (corte do Create). Placa do ATO explícita no lugar da tag c:plates/*.",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:aluminum_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "immersiveengineering:wire_aluminum"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:copper_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "immersiveengineering:wire_copper"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:electrum_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "immersiveengineering:wire_electrum"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:lead_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "immersiveengineering:wire_lead"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:steel_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "immersiveengineering:wire_steel"
+          },
+          "count": 2
+        }
+      ]
+    },
+    "outros": {
+      "comment": "Bloco de ametista -> 4 fragmentos (Utilitarian) x 3 (britagem do Create); cacau -> 2 corantes marrons (moagem do Create) x 1 (bancada). Dobrado para não colidir.",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:amethyst_block",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:amethyst_shard"
+          },
+          "count": 8
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:cocoa_beans",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:brown_dye"
+          },
+          "count": 4
+        }
+      ]
+    },
+    "d65_pendentes": {
+      "comment": "D6.5 (12/12, decisão do usuário): as 3 colisões pendentes, repetindo a receita mais barata com quantidades dobradas. Diesel: refinaria do PneumaticCraft, 10 mB de petróleo -> 4 mB (oil_2), em vez de #c:crude_oil usa o fluido explícito. Farinha de trigo do PneumaticCraft: câmara de pressão, 1 trigo -> 3 (a explosão dá 1). Pasta de musgo do Quark: moedor do Create, 1 bloco de musgo -> 2 (a fornalha dá 1). Tábuas do Ad Astra (aeronos, strophar): apareceram quando #minecraft:planks deixou de ser fixo (D6.2); a serra do Create dá 6 tábuas por chapéu/caule e a bancada 4. Item explícito no lugar da tag (tag como ingrediente não se liga no ProjectE).",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fluid",
+              "id": "pneumaticcraft:oil",
+              "amount": 20
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "pneumaticcraft:diesel"
+          },
+          "count": 8
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:wheat",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pneumaticcraft:wheat_flour"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:moss_block",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "quark:moss_paste"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:aeronos_cap"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "ad_astra:aeronos_planks"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:aeronos_stem"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "ad_astra:aeronos_planks"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:strophar_cap"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "ad_astra:strophar_planks"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:strophar_stem"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "ad_astra:strophar_planks"
+          },
+          "count": 6
+        }
+      ]
+    }
+  }
+}

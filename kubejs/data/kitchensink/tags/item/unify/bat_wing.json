@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "doggytalents:bat_wings",
+      "required": false
+    },
+    {
+      "id": "forbidden_arcanus:bat_wing",
+      "required": false
+    },
+    {
+      "id": "minersdelight:bat_wing",
+      "required": false
+    },
+    {
+      "id": "reliquary:bat_wing",
+      "required": false
+    }
+  ]
+}

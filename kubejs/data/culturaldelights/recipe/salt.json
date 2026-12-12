@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "alltheores:salt_block"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "alltheores:salt"
+  }
+}

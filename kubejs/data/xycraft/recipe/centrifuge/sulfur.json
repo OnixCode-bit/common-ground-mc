@@ -1,0 +1,12 @@
+{
+  "type": "xycraft_machines:centrifuge",
+  "input": {
+    "amount": 100,
+    "fluid": "xycraft_machines:heavy_oil_residue"
+  },
+  "output_a": {
+    "count": 1,
+    "id": "alltheores:sulfur"
+  },
+  "ticks": 100
+}

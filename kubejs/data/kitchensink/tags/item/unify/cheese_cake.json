@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:cheese_cake",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:cheesecakeitem",
+      "required": false
+    }
+  ]
+}

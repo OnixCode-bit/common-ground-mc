@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "create:precision_mechanism"
+    },
+    "2": {
+      "item": "create:andesite_alloy"
+    },
+    "3": {
+      "item": "create_sa:vault_component"
+    },
+    "4": {
+      "item": "enderstorage:ender_tank"
+    },
+    "5": {
+      "item": "dimstorage:dimensional_tank"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "sophisticatedstorage:netherite_tank"
+    },
+    "N": {
+      "item": "mekanism:ultimate_fluid_tank"
+    },
+    "O": {
+      "item": "excessive_utilities:bedrockium_drum"
+    },
+    "P": {
+      "item": "twilightforest:fiery_block"
+    },
+    "Q": {
+      "item": "cataclysm:cursium_block"
+    },
+    "R": {
+      "item": "megacells:fluid_storage_cell_256m"
+    },
+    "S": {
+      "item": "mekanism:ultimate_chemical_tank"
+    },
+    "T": {
+      "item": "create_sa:large_filling_tank"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "allthecompressed:nether_star_block_2x"
+    }
+  },
+  "result": {
+    "id": "create_sa:creative_filling_tank",
+    "count": 1
+  }
+}

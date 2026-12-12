@@ -1,0 +1,12 @@
+["The Bumblezone Welcome Options"]
+	enableInitialWelcomeMessage = false
+
+["The Bumblezone Teleportation Options"]
+	enableEntranceTeleportation = true
+	enableExitTeleportation = true
+	forceBumblezoneOriginMobToOverworldCenter = true
+	forceExitToOverworld = false
+	onlyOverworldHivesTeleports = false
+	warnPlayersOfWrongBlockUnderHive = true
+	allowTeleportationWithModdedBeehives = true
+	defaultDimension = "minecraft:overworld"

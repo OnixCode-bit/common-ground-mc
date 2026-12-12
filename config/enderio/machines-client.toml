@@ -1,0 +1,18 @@
+[general]
+	machineVolume = 1.0
+
+[blocks]
+	vacuumChestRangeColor = "0000FF"
+	vacuumXpRangeColor = "00FF00"
+	poweredSpawnerRangeColor = "FF0000"
+	drainRangeColor = "FFA500"
+	niardRangeColor = "FFA500"
+	inhibitorRangeColor = "8B0000"
+	relocatorRangeColor = "8B0000"
+	aversionRangeColor = "8B0000"
+	attractorRangeColor = "8B0000"
+	wirelessChargerRangeColor = "C7CC2A"
+	farmingStationRangeColor = "FFA500"
+
+[ioconfig]
+	neighbourTransparency = 0.4

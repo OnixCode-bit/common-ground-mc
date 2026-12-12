@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:cooking_oil",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:cookingoilitem",
+      "required": false
+    }
+  ]
+}

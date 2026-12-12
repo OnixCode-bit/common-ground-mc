@@ -1,0 +1,13 @@
+[health]
+	vanillaHearts = true
+	colors = ["#F06E14", "#F5DC23", "#2DB928", "#1EAFBE", "#7346E1", "#FA7DEB", "#EB375A", "#FF8278", "#AAFFFA", "#EBEBFF"]
+	poisonedColors = ["#739B00"]
+	witheredColors = ["#0F0F0F"]
+	frozenColors = ["#3E70E6"]
+
+[absorption]
+	vanillaHearts = true
+	colors = ["#E1FA9B", "#A0FFAF", "#AAFFFA", "#AACDFF", "#D7B4FF", "#FAA5FF", "#FFB4B4", "#FFAA7D", "#D7F0FF", "#EBFFFA"]
+	poisonedColors = ["#BFF230", "#7AA15A"]
+	witheredColors = ["#787061", "#73625C"]
+	frozenColors = ["#90D136", "#36D183"]

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:garlic",
+      "required": false
+    },
+    {
+      "id": "extradelight:garlic",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:garlicitem",
+      "required": false
+    }
+  ]
+}

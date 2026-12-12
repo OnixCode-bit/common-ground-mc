@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "livingthings:cooked_giraffe",
+      "required": false
+    },
+    {
+      "id": "reanimal:cooked_giraffe_meat",
+      "required": false
+    }
+  ]
+}

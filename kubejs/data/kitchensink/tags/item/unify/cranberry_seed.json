@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:cranberry_seed",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:cranberryseeditem",
+      "required": false
+    }
+  ]
+}

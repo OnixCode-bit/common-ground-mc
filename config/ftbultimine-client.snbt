@@ -1,0 +1,25 @@
+{
+	general: {
+		require_ultimine_key_for_cycling: true
+
+		shape_feedback_hotbar_message: false
+	}
+	overlay: {
+		overlay_inset_x: 2
+
+		overlay_inset_y: 2
+
+		overlay_pos: "top_left"
+
+		overlay_scale: 1.0d
+
+		require_sneak_for_menu: true
+
+		shape_menu_context_lines: 2
+	}
+	rendering: {
+		preview_line_alpha: 45
+
+		render_outline: 256
+	}
+}

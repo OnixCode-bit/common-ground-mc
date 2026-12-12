@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:trail_mix",
+      "required": false
+    },
+    {
+      "id": "extradelight:trail_mix",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:trailmixitem",
+      "required": false
+    }
+  ]
+}

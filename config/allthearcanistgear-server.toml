@@ -1,0 +1,97 @@
+[armor_config]
+	_comment = "A world restart is needed after changing these config options."
+
+	[armor_config.allthemodium]
+		_comment = "Config for Allthemodium armor"
+
+		[armor_config.allthemodium.armor_values]
+			hat = 4
+			robes = 9
+			leggings = 7
+			boots = 4
+			toughness = 4
+			knockback_resistance = 0.0
+
+		[armor_config.allthemodium.arcanist_stats]
+			mana_boost = 200
+			mana_regen = 6.0
+			spell_power = 6.0
+
+		[armor_config.allthemodium.capabilities]
+			prevent_drowning = true
+			prevent_kinetic = true
+			prevent_fire = true
+			prevent_dragons_breath = false
+			prevent_wither = false
+			prevent_levitation = false
+			prevent_fall_damage = true
+
+		[armor_config.allthemodium.allthemodium_spellbook]
+			_comment = "Config for Allthemodium spellbook"
+			bonus_glyphs = 2
+			bonus_damage_multiplier = 1.100000023841858
+
+	[armor_config.vibranium]
+		_comment = "Config for Vibranium armor"
+
+		[armor_config.vibranium.armor_values]
+			hat = 6
+			robes = 11
+			leggings = 9
+			boots = 6
+			toughness = 5
+			knockback_resistance = 0.0
+
+		[armor_config.vibranium.arcanist_stats]
+			mana_boost = 325
+			mana_regen = 9.0
+			spell_power = 9.0
+
+		[armor_config.vibranium.capabilities]
+			prevent_drowning = true
+			prevent_kinetic = true
+			prevent_fire = true
+			prevent_dragons_breath = false
+			prevent_wither = true
+			prevent_levitation = false
+			prevent_fall_damage = true
+
+		[armor_config.vibranium.vibranium_spellbook]
+			_comment = "Config for Vibranium spellbook"
+			bonus_glyphs = 5
+			bonus_damage_multiplier = 1.2000000476837158
+
+	[armor_config.unobtainium]
+		_comment = "Config for Unobtainium armor"
+
+		[armor_config.unobtainium.armor_values]
+			hat = 8
+			robes = 13
+			leggings = 11
+			boots = 8
+			toughness = 6
+			knockback_resistance = 0.0
+
+		[armor_config.unobtainium.arcanist_stats]
+			mana_boost = 450
+			mana_regen = 12.0
+			spell_power = 12.0
+
+		[armor_config.unobtainium.capabilities]
+			prevent_drowning = true
+			prevent_kinetic = true
+			prevent_fire = true
+			prevent_dragons_breath = true
+			prevent_wither = true
+			prevent_levitation = true
+			prevent_fall_damage = true
+
+		[armor_config.unobtainium.unobtainium_spellbook]
+			_comment = "Config for Unobtainium spellbook"
+			bonus_glyphs = 10
+			bonus_damage_multiplier = 1.2999999523162842
+
+	[armor_config.creative_spellbook]
+		_comment = "Config for Creative spellbook"
+		bonus_glyphs = 10
+		bonus_damage_multiplier = 1.2999999523162842

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:cucumber_seed",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:cucumber_seeds",
+      "required": false
+    },
+    {
+      "id": "extradelight:cucumber_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cucumber_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:cucumberseeditem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[General]
+    [General."Basic Wireless Block Charger"]
+        basicBlockChargerRange = 2
+
+        basicBlockChargerCapacity = 25000
+
+        basicBlockChargerTransferRate = 50
+
+    [General."Advanced Wireless Block Charger"]
+        advancedBlockChargerRange = 3
+
+        advancedBlockChargerCapacity = 100000
+
+        advancedBlockChargerTransferRate = 200
+
+    [General."Basic Wireless Player Charger"]
+        basicPlayerChargerRange = 4
+
+        basicPlayerChargerCapacity = 25000
+
+        basicPlayerChargerTransferRate = 50
+
+    [General."Advanced Wireless Player Charger"]
+        advancedPlayerChargerRange = 6
+
+        advancedPlayerChargerCapacity = 100000
+
+        advancedPlayerChargerTransferRate = 200

@@ -1,0 +1,6 @@
+blizzard_custom_fog = true
+blizzard_fog_start = 0.0
+blizzard_fog_end = 128.0
+blizzard_custom_particles = true
+blizzard_wind_offset = 10.0
+blizzard_speed_multiplier = 20.0

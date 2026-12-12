@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:raisins"
+    },
+    {
+      "tag": "kitchensink:unify/oatmeal"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:flour"
+    }
+  ],
+  "result": {
+    "id": "croptopia:raisin_oatmeal_cookie",
+    "count": 4
+  }
+}

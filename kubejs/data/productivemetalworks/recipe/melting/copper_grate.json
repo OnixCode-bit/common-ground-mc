@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ],
+  "type": "productivemetalworks:item_melting",
+  "ingredient": [
+    {
+      "item": "minecraft:copper_grate"
+    },
+    {
+      "item": "minecraft:exposed_copper_grate"
+    },
+    {
+      "item": "minecraft:weathered_copper_grate"
+    },
+    {
+      "item": "minecraft:oxidized_copper_grate"
+    },
+    {
+      "item": "minecraft:waxed_copper_grate"
+    },
+    {
+      "item": "minecraft:waxed_exposed_copper_grate"
+    },
+    {
+      "item": "minecraft:waxed_weathered_copper_grate"
+    },
+    {
+      "item": "minecraft:waxed_oxidized_copper_grate"
+    }
+  ],
+  "maximum_temperature": 0,
+  "minimum_temperature": 1000,
+  "result": [
+    {
+      "amount": 200,
+      "id": "alltheores:molten_copper"
+    }
+  ]
+}

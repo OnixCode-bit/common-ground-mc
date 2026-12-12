@@ -1,0 +1,8 @@
+{
+  "material": [
+    "aluminum", "brass", "bronze", "cinnabar", "constantan", "copper", "diamond", "electrum",
+    "enderium", "fluorite", "gold", "invar", "iridium", "iron", "lead", "lumium", "netherite",
+    "nickel", "osmium", "peridot", "platinum", "ruby", "salt", "sapphire", "signalum", "silver",
+    "steel", "sulfur", "tin", "uranium", "zinc"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:peach",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:peach",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:peachitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:peach",
+      "required": false
+    }
+  ]
+}

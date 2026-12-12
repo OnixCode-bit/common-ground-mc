@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/guacamole"
+    },
+    {
+      "item": "herbsandharvest:chips"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:guacamole_chips"
+  }
+}

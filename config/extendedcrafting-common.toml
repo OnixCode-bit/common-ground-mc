@@ -1,0 +1,50 @@
+[General]
+	handheldWorkbench = true
+
+["Combination Crafting"]
+	enabled = true
+	powerCapacity = 5000000
+	powerRate = 500
+
+["Table Crafting"]
+	enabled = true
+	autoTablesEnabled = true
+	useVanillaRecipes = true
+	autoTableTimeRequired = 20
+	autoTablePowerCapacity = 500000
+	autoTablePowerRate = 500
+	autoTableInsertPowerRate = 100
+
+["Quantum Compression"]
+	enabled = true
+	powerCapacity = 10000000
+	powerRate = 5000
+
+["Ender Crafting"]
+	enabled = true
+	autoCrafterEnabled = true
+	defaultTimeRequired = 60
+	alternatorEffectiveness = 0.01
+	autoCrafterPowerCapacity = 500000
+	autoCrafterInsertPowerRate = 100
+
+["Flux Crafting"]
+	enabled = true
+	autoCrafterEnabled = true
+	defaultPowerRate = 400
+	powerCapacity = 80000
+	autoCrafterPowerCapacity = 500000
+	autoCrafterInsertPowerRate = 100
+
+[Singularities]
+	enabled = true
+	defaultMaterialsRequired = 10000
+	defaultPowerRequired = 5000000
+	defaultRecipes = true
+	defaultCatalyst = "extendedcrafting:ultimate_catalyst"
+	ultimateSingularityRecipe = true
+
+["Recipe Maker"]
+	enabled = true
+	useTags = false
+	useDataComponents = true

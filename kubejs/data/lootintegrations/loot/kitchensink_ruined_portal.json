@@ -1,0 +1,8 @@
+{
+  "loot_table": "minecraft:chests/ruined_portal",
+  "max_result_itemcount": 12,
+  "integrated_loot_tables": {
+    "ars_additions:chests/ruined_portal": 2,
+    "mos:portal_archway/portal_gold": 2
+  }
+}

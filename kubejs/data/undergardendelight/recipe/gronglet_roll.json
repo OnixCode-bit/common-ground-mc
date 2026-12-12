@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "b "
+  ],
+  "key": {
+    "a": {
+      "item": "undergarden:gronglet"
+    },
+    "b": {
+      "tag": "kitchensink:unify/cooked_rice"
+    }
+  },
+  "result": {
+    "id": "undergardendelight:gronglet_roll",
+    "count": 2
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "merrymaking:empty_tray"
+    },
+    {
+      "item": "merrymaking:tree_christmas_cookie"
+    },
+    {
+      "item": "merrymaking:tree_christmas_cookie"
+    },
+    {
+      "item": "merrymaking:stocking_christmas_cookie"
+    },
+    {
+      "item": "merrymaking:stocking_christmas_cookie"
+    },
+    {
+      "item": "merrymaking:mitten_christmas_cookie"
+    },
+    {
+      "item": "merrymaking:mitten_christmas_cookie"
+    },
+    {
+      "tag": "kitchensink:unify/gingerbread_cookie"
+    },
+    {
+      "tag": "kitchensink:unify/gingerbread_cookie"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "merrymaking:cookie_tray"
+  }
+}

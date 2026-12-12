@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ],
+  "type": "productivemetalworks:fluid_alloying",
+  "fluids": [
+    {
+      "amount": 1,
+      "fluid": "productivemetalworks:molten_diamond"
+    },
+    {
+      "amount": 1,
+      "fluid": "alltheores:molten_nickel"
+    }
+  ],
+  "result": {
+    "amount": 1,
+    "id": "oritech:still_molten_adamant"
+  },
+  "speed": 10
+}

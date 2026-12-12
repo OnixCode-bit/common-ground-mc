@@ -1,0 +1,17 @@
+[general]
+	enable_conflicts = true
+
+[boosted_growth_accelerator]
+	boosted_internal_energy_multiplier = 60
+	boosted_idle_power_consumption = 24
+	boosted_speed_multiplier = 8.0
+
+[cranked_growth_accelerator]
+	cranked_internal_energy_multiplier = 20
+	cranked_idle_power_consumption = 8
+	cranked_speed_multiplier = 8.0
+
+[directional_growth_accelerator]
+	directional_internal_energy_multiplier = 20
+	directional_idle_power_consumption = 12
+	directional_speed_multiplier = 2.0

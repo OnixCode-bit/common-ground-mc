@@ -1,0 +1,11 @@
+{
+  "name": "singularity.kitchensink.allthemodium",
+  "colors": [
+    "f2c94c",
+    "b7862a"
+  ],
+  "materialCount": 2000,
+  "ingredient": {
+    "tag": "c:ingots/allthemodium"
+  }
+}

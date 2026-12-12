@@ -1,0 +1,12 @@
+enableRecursiveAE2PatternProvider = true
+enableEncodingGuiToggle = true
+defaultRecursiveMode = false
+recursionDepth = -1
+defaultAllowSubstitutes = false
+defaultAllowFluidSubstitutes = false
+recipeItem = "minecraft:iron_ingot"
+maxAlternativesPerItem = 8
+retainRecipeAlternatives = true
+generatedIngredientAlternatives = true
+skipSelfReferentialRecipes = true
+recipeBlacklist = []

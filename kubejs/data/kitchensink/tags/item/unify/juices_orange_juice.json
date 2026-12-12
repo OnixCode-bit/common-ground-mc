@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:orange_juice",
+      "required": false
+    },
+    {
+      "id": "extradelight:orange_juice",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:orangejuiceitem",
+      "required": false
+    }
+  ]
+}

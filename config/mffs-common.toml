@@ -1,0 +1,22 @@
+[general]
+	enableElectricity = true
+	useCache = true
+	maxFFGenPerTick = 1000000
+	allowOpBiometryOverride = true
+	interactCreative = true
+	maxCustomModeScale = 200
+	giveGuidebookOnFirstJoin = false
+
+[coercion_deriver]
+	feCostPerFortron = 400
+	fortronToFeLoss = 1
+	fortronPerTick = 200
+	fortronPerTickSpeedModule = 200
+
+[balance]
+	catalystMultiplier = 2.0
+	catalystBurnTime = 200
+	interdictionMatrixKillEnergy = 0
+
+[force_field]
+	disableForceFieldEffectsForAuthorizedPlayers = false

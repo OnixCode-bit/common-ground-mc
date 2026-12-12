@@ -1,0 +1,5 @@
+[infuser]
+	maxInfuse = 256
+	usePerTick = 600
+	infuserMaxRF = 60000
+	infuserRFPerTick = 600

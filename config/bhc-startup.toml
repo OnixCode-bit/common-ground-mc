@@ -1,0 +1,23 @@
+[General]
+	heartStackSize = 10
+	boneDropRate = 0.18
+	echoShardDropRate = 0.5
+	soulHeartReturnChance = 1.0
+	heartAmuletSlotCapacity = 10
+	heartEffectivenessDefault = 1.0
+
+["Heart Patches"]
+	redPatchHealAmount = 2
+	yellowPatchHealAmount = 6
+	greenPatchHealAmount = 10
+	bluePatchHealAmount = 20
+	redPatchCooldown = 5
+	yellowPatchCooldown = 10
+	greenPatchCooldown = 20
+	bluePatchCooldown = 30
+
+[Tools]
+	vigorBowDamagePerContainer = 0.5
+	bladeOfVitalityDamagePerContainer = 1.0
+	vigorBowSlotCapacity = 10
+	bladeOfVitalitySlotCapacity = 10

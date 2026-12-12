@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PHP",
+    "AQA",
+    "PHP"
+  ],
+  "key": {
+    "P": {
+      "tag": "kitchensink:unify/plutonium_pellet"
+    },
+    "A": {
+      "item": "mekanism:pellet_polonium"
+    },
+    "H": {
+      "item": "mekanism:hdpe_sheet"
+    },
+    "Q": {
+      "item": "mekanism:quantum_entangloporter"
+    }
+  },
+  "result": {
+    "id": "mekanismengineering:radioactive_quantum_entangloporter",
+    "count": 1
+  }
+}

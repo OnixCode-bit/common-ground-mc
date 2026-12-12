@@ -1,0 +1,3 @@
+[general]
+	enable_decay = true
+	decay_time = 3600

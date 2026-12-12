@@ -1,0 +1,27 @@
+	[general.general]
+		graalAllowCreateProcess = false
+		scriptingDriveBaseConsumption = 2
+		graalAllowHostArrayAccess = true
+		graalAllowHostListAccess = true
+		graalAllowIo = false
+		graalAllowHostAccessInheritance = false
+		graalAllowHostClassLoading = false
+		graalAllowHostAllImplementations = false
+		graalAllowCreateThread = false
+		graalAllowHostMapAccess = true
+		terminalScriptingClientSyncTickInterval = 20
+		graalAllowNative = false
+		graalAllowHostAllClassImplementations = false
+		graalAllowExperimentalOptions = false
+		graalAllowHostPublicAccess = false
+		graalAllowHostIterableAccess = true
+		terminalScriptingBaseConsumption = 1
+		graalAllowHostIteratorAccess = true
+		maxLogLines = 2096
+		graalAllowEnvironment = false
+		terminalScriptingIndentSize = 2
+		graalAllowHostBufferAccess = true
+		graalStatementLimit = 16384
+
+	[core.general]
+		versionChecker = false

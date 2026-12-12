@@ -1,0 +1,82 @@
+[player_death]
+	decay_time = -1
+	xp_loss_on_death = 95
+	ghostly_shape_duration = 120
+
+[enchantments]
+	soulbound_enchanting_table = true
+	spectral_bite_enchanting_table = true
+	magic_siphon_enchanting_table = true
+	plague_bringer_enchanting_table = true
+	curse_of_bones_enchanting_table = true
+	blessing_enchanting_table = true
+	frostbite_enchanting_table = true
+	spectral_conjurer_enchanting_table = true
+	incurable_wounds_enchanting_table = true
+	decrepitude_enchanting_table = true
+	sanctified_enchanting_table = true
+	ruthless_strike_enchanting_table = true
+
+[potions]
+	allow_earthly_garden = true
+	allow_bait = true
+	allow_frostbite = true
+	allow_darkness = true
+	allow_discretion = true
+	allow_restoration = true
+	allow_weaver_walk = true
+	allow_giant_strength = true
+	allow_little_world = true
+
+[magic_item]
+	chance_enchanted_grave_key = 0
+	disable_enchanted_grave_key_recipe = false
+	scroll_duration = 12000
+	scroll_of_knowledge_loss = 0
+	tablet_cooldown = 300
+	level_max_magic_scrolls = 4
+	cooldown_reset_perk = 120
+
+[decorative_grave]
+	prayer_cooldown = 60
+
+[allowedMagicItems]
+	allow_voodoo_poppet = true
+	allow_receptacle_of_familiar = true
+	allow_book_of_disenchantment = true
+	allow_scroll_of_preservation = true
+	allow_grave_key = true
+	allow_scroll_of_knowledge = true
+	allow_tablet_of_recall = true
+	allow_tablet_of_home = true
+	allow_tablet_of_assistance = true
+	allow_tablet_of_cupidity = true
+	allow_tablet_of_guard = true
+	allow_scroll_of_unstable_intangibility = true
+	allow_scroll_of_feather_fall = true
+	allow_scroll_of_purification = true
+	allow_scroll_of_true_sight = true
+	allow_lost_tablet = true
+	allow_scroll_of_reach = true
+	allow_scroll_of_lightning_resistance = true
+	allow_scroll_of_frost_resistance = true
+	allow_scroll_of_aquatic_life = true
+	allow_scroll_of_mercy = true
+	allow_scroll_of_projectile_reflection = true
+	allow_dust_of_vanishing = true
+	allow_dust_of_frost = true
+	allow_book_of_recycling = true
+	allow_book_of_repairing = true
+	allow_book_of_magic_impregnation = true
+	allow_book_of_scribe = true
+	allow_book_of_soulbound = true
+	allow_book_of_oblivion = true
+	allow_smoke_ball = true
+	allow_seeker_rod = true
+	allow_christmas_hat = true
+	allow_bag_of_seeds = true
+	allow_magic_scroll = true
+	allow_gemstone_of_familiar = true
+	allow_gemstone_of_merchant = true
+	allow_gemstone_of_prayer = true
+	allow_gemstone_of_guardian = true

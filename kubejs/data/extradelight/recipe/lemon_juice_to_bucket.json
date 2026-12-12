@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/lemon_juice"
+    },
+    {
+      "tag": "kitchensink:unify/lemon_juice"
+    },
+    {
+      "tag": "kitchensink:unify/lemon_juice"
+    },
+    {
+      "tag": "kitchensink:unify/lemon_juice"
+    },
+    {
+      "item": "minecraft:bucket"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:lemon_juice_fluid_bucket"
+  }
+}

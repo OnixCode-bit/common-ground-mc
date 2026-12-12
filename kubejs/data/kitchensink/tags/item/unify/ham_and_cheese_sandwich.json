@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "brewinandchewin:ham_and_cheese_sandwich",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:hamandcheesesandwichitem",
+      "required": false
+    }
+  ]
+}

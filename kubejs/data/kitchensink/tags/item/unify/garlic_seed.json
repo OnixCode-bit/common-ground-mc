@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:garlic_seed",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:garlicseeditem",
+      "required": false
+    }
+  ]
+}

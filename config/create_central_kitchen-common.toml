@@ -1,0 +1,10 @@
+[recipes]
+	addTreeBarkToSawingRecipes = true
+	convertCuttingBoardRecipesToSawingRecipes = true
+	convertCuttingBoardRecipesToDeployingRecipes = true
+	convertKegPouringRecipesToFillingRecipes = true
+	convertKegPouringRecipesToEmptyingRecipes = true
+	convertMortarGrindingRecipesToCompactingRecipes = true
+	convertJuicerRecipesToCompactingRecipes = true
+	convertMeltingPotRecipesToMixingRecipes = true
+	convertToolOnBlockRecipesToDeployingRecipes = true

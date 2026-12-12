@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pamhc2foodcore:carrotjuiceitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:carrotjuiceitem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+["raids and illagers"]
+	"Illagers in raids attack animals?" = true
+	"Witches attack villagers?" = true
+	"Have Illagers have some common sense?" = true
+
+["mob ai in general"]
+	"Guards attack all mobs?" = true
+	"All mobs attack guards" = false
+	"Mob Blacklist" = ["minecraft:villager", "minecraft:iron_golem", "minecraft:wandering_trader", "guardvillagers:guard", "minecraft:creeper", "minecraft:enderman"]
+	"Mob Whitelist" = []
+
+["villager stuff"]
+	"Profession Whitelist for healing ai for clerics" = ["cleric"]
+	"Profession Whitelist for golem repair ai" = ["armorer", "weaponsmith"]
+	"Profession Whitelist for guard weaponry repair ai" = ["weaponsmith", "armorer", "toolsmith"]
+	"How many times a cleric can heal a guard in one day" = 3
+	"How many times a smith villager can heal a golem in one day" = 3
+	"How many times a villager can heal a guard's equipment in one day" = 3
+	"Allow armorers and weaponsmiths repair guard items when down below half durability?" = true
+	"Make it so players have to have hero of the village to convert villagers into guards?" = false
+	"Have it so blacksmiths heal golems under 60 health?" = true
+	"Have it so clerics heal guards and players with hero of the village?" = true
+	"Have Villagers have some common sense?" = true
+	"Profession Whitelist for guard conversion" = ["nitwit", "none"]
+
+["golem stuff"]
+	"Allow Iron Golems to float on water?" = false
+
+["guard stuff"]
+	"Allow guards to sink temporarily to fight mobs that are under water?" = true
+	"Depth value for guards fighting underwater mobs" = 5
+	"Mobs that guards actively protect when they get targeted" = ["minecraft:villager", "guardvillagers:guard", "minecraft:iron_golem"]
+	"Mobs that guards actively protect when they get hurt" = ["minecraft:villager", "guardvillagers:guard", "minecraft:iron_golem"]
+	"Guard crossbow attack radius" = 8.0
+	"Structure pieces that spawn guards" = ["minecraft:village/common/iron_golem"]
+	"How many guards should spawn in a village?" = 6
+	"Allow guards to convert to zombie villagers upon being killed by zombies?" = true
+	"Allow the player to right click on bells to mass order guards to follow them?" = true
+	"Chance to drop equipment" = 100.0
+	"Have Guards have some common sense?" = false
+	"Have Guards open doors?" = true
+	"Have Guards raise their shield all the time?" = false
+	"Chance for guards to lose durability" = 1.0
+	"Allow guards to teleport if following the player" = true
+	"Have guards form a phalanx?" = true
+	"Angle of how ranged guards determine if a friendly mob is infront of them before firing" = -0.9
+	"Have guards attempt to avoid firing into other friendlies?" = true
+	Range = 50.0
+	"Guard health regeneration amount" = 1.0
+	"Allow guard arrows to damage villagers, iron golems, or other guards? The i-frames will still be shown for them but they won't lose any health if this is set to false" = true
+	"Allow players to give guards stuff only if they have the hero of the village effect?" = false
+	"Allow players to set guard patrol points only if they have hero of the village" = false
+	"Minimum reputation requirement for guards to give you access to their inventories" = 15
+	"Have guards only follow the player if they have hero of the village?" = true
+	"How low of a reputation of a player should have to be instantly aggroed upon by guards and golems?" = -100
+	"Allow guards to naturally patrol villages? This feature can cause lag if a lot of guards are spawned" = false
+	"Allow guards to patrol around villager workstations like golems?" = true

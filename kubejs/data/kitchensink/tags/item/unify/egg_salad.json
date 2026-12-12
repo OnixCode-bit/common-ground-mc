@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:egg_salad",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:eggsaladitem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/grain"
+    },
+    {
+      "tag": "c:foods/egg"
+    },
+    {
+      "tag": "c:foods/milk"
+    },
+    {
+      "tag": "c:items/sugar"
+    },
+    {
+      "item": "herbsandharvest:oil"
+    },
+    {
+      "tag": "kitchensink:unify/strawberry"
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "result": {
+    "count": 8,
+    "id": "herbsandharvest:strawberry_cupcake"
+  }
+}

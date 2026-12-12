@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "kitchensink:unify/lemon"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:lemon_sapling"
+  }
+}

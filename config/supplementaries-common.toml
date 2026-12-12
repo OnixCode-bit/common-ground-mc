@@ -1,0 +1,487 @@
+[functional]
+	fodder = true
+	hourglass = true
+
+	[functional.rope]
+		enabled = true
+		block_side_attachment = true
+		slide_on_fall = true
+		horizontal_ropes = true
+		lead_knots = true
+		replace_in_loot_tables = "NONE"
+		broken_by_arrows = true
+
+	[functional.jar]
+		enabled = true
+		capacity = 12
+		drink_from_jar = false
+		drink_from_jar_item = false
+		jar_auto_detect = false
+		jar_capture = true
+		jar_cookies = true
+		jar_liquids = true
+
+	[functional.cage]
+		enabled = true
+		allow_all_mobs = false
+		cage_allow_all_babies = false
+		cage_auto_detect = false
+		persistent_mobs = false
+		health_threshold = 100
+		require_taming = true
+
+	[functional.safe]
+		enabled = true
+		prevent_breaking = false
+		simple_safes = false
+
+	[functional.sack]
+		enabled = true
+		sack_penalty = true
+		sack_increment = 2
+		slots = 9
+
+	[functional.bamboo_spikes]
+		enabled = true
+		tipped_spikes = true
+		player_loot = false
+		only_allow_harmful_effects = true
+		populate_creative_tab = true
+
+	[functional.urn]
+		enabled = true
+		critter_spawn_chance = 0.01
+		cave_urns = true
+
+	[functional.soap]
+		enabled = true
+		block_cleaning_enabled = true
+		clean_blacklist = ["minecraft:glazed_terracotta", "botania:mystical_flower", "mna:chimerite_crystal", "botania:floating_flower", ",minecraft:mushroom", "botania:mushroom", "botania:tall_mystical_flower", "botania:petal_block", "morered:network_cable", "xycraft_world:glowing_shiny_aurey_block", "xycraft_world:shiny_aurey_block", "xycraft_world:rgb_lamp", "xycraft_world:glowing_rgb_viewer", "xycraft_world:glowing_matte_rgb_block", "xycraft_world:rgb_lamp_pole"]
+
+		[functional.soap.special_blocks]
+			"quark:dirty_glass" = "minecraft:glass"
+			"#alexscaves:cave_paintings" = "alexscaves:smooth_limestone"
+			"quark:dirty_glass_pane" = "minecraft:glass_pane"
+
+	[functional.cannon]
+		enabled = true
+		explode_tnt = "IGNITE"
+		fire_power = 0.6
+		fuse_time = 40
+		cooldown = 60
+		music_disc_heave_ho = true
+
+		[functional.cannon.cannon_boat]
+			enabled = true
+			recoil_multiplier = 0.5
+
+		[functional.cannon.cannonball]
+			enabled = true
+			power_scaling = 3.5
+			break_radius = 1.1
+
+		[functional.cannon.plunderer]
+			enabled = true
+			galleon = true
+			naval_raid_when_no_land = true
+			naval_raid_chance = 0.4
+			naval_raid_min_boats = 1
+			naval_raid_max_boats = 2
+
+	[functional.present]
+		enabled = true
+		trapped_present = true
+
+	[functional.flax]
+		enabled = true
+		wild_flax = true
+
+	[functional.lumisene]
+		enabled = true
+		flammable_from_lumisene_block_duration = 50
+
+		[functional.lumisene.lumisene_bottle]
+			enabled = true
+			flammable_duration = 300
+			glowing_duration = 200
+
+[tools]
+	candy = true
+	altimeter = true
+	confetti_popper = true
+
+	[tools.quiver]
+		enabled = true
+		use_without_slow = true
+		slots = 6
+		quiver_skeleton_spawn_chance = 0.03
+		quiver_skeleton_spawn_depend_on_global_difficulty = true
+		only_works_in_curio = false
+		quiver_pickup = true
+
+	[tools.lunch_basket]
+		enabled = true
+		placeable = true
+		slots = 6
+
+	[tools.slice_map]
+		enabled = true
+		range_multiplier = 0.25
+
+	[tools.bubble_blower]
+		enabled = true
+		stasis_cost = 5
+
+		[tools.bubble_blower.bubble_block]
+			lifetime = 1200
+			break_when_touched = true
+			max_charges = 200
+
+	[tools.wrench]
+		enabled = true
+		bypass_when_on = "MAIN_HAND"
+
+	[tools.rope_arrow]
+		enabled = true
+		capacity = 32
+		exclusive_to_crossbows = false
+
+	[tools.flute]
+		enabled = true
+		unbound = false
+		unbound_radius = 64
+		bound_distance = 64
+
+	[tools.bomb]
+		enabled = true
+		explosion_radius = 2.0
+		break_blocks = "WEAK"
+		bomb_fuse = 0
+		cooldown = true
+
+		[tools.bomb.blue_bomb]
+			explosion_radius = 3.0
+			break_blocks = "WEAK"
+			split_count = 5
+			baby_explosion_radius = 1.2
+			baby_fire_duration = 5
+
+	[tools.slingshot]
+		enabled = true
+		range_multiplier = 1.0
+		charge_time = 20
+		stasis_deceleration = 0.9625
+		unrestricted_enderman_intercept = true
+		allow_buckets = true
+		damageable_damage = 0.5
+		allow_splash_potions = false
+		allow_bombs = false
+		allow_fire_charges = false
+		allow_snowballs = false
+		allow_enderpearls = false
+
+	[tools.antique_ink]
+		enabled = true
+
+	[tools.enchantments]
+		stasis = true
+		whimsy = true
+		carousel = true
+
+[redstone]
+	wind_vane = true
+	clock_block = true
+	redstone_illuminator = true
+	crank = true
+	cog_block = true
+	gold_door = true
+	gold_trapdoor = true
+	lock_block = true
+	relayer = true
+
+	[redstone.speaker_block]
+		enabled = true
+		narrator_enabled = true
+		max_text = 32
+		range = 64
+
+	[redstone.bellows]
+		enabled = true
+		base_period = 78
+		power_scaling = 2.0
+		base_velocity_scaling = 5.0
+		range = 5
+
+	[redstone.spring_launcher]
+		enabled = true
+		velocity = 1.5
+		fall_height_required = 5
+
+	[redstone.enderman_head]
+		enabled = true
+		drop_head = true
+		ticks_to_increase_power = 15
+		work_from_any_side = false
+
+	[redstone.turn_table]
+		enabled = true
+		rotate_entities = true
+		shuffle_containers = true
+
+	[redstone.pulley_block]
+		enabled = true
+		continuous_retraction = true
+		cooperative_pulleys = true
+		pull_limit = 8
+		pull_interval = 4
+		mineshaft_elevator = 0.035
+
+	[redstone.dispenser_minecart]
+		enabled = true
+		adjust_projectile_angle = true
+
+	[redstone.faucet]
+		enabled = true
+		spill_items = true
+		fill_entities_below = false
+
+	[redstone.crystal_display]
+		enabled = true
+		chaining = true
+
+	[redstone.grouper]
+		enabled = true
+		compare_entities = true
+
+[building]
+	lapis_bricks = true
+	deepslate_lamp = true
+	end_stone_lamp = true
+	redstone_lantern = true
+	blackstone_lamp = true
+	stone_lamp = true
+	stone_tile = true
+	blackstone_tile = true
+	bunting = true
+	pancake = true
+	checker_block = true
+	raked_gravel = true
+	feather_block = true
+	statue = true
+	doormat = true
+	flint_block = true
+	fine_wood = true
+	candle_holder = true
+	fire_pit = true
+	wicker_fence = true
+
+	[building.spider_head]
+		enabled = true
+
+	[building.barnacles]
+		enabled = true
+
+	[building.blackboard]
+		enabled = true
+		colored_blackboard = false
+		interaction_mode = "BOTH"
+		connected_gui = true
+
+	[building.gravel_bricks]
+		enabled = true
+		allow_breaking = true
+
+	[building.slidy_block]
+		enabled = true
+		speed = 0.125
+
+	[building.timber_frame]
+		enabled = true
+		swap_on_shift = false
+		axes_strip = true
+		replace_daub = true
+
+	[building.iron_gate]
+		enabled = true
+		double_opening = true
+		door-like_gates = false
+
+	[building.gold_bars]
+		enabled = true
+
+	[building.item_shelf]
+		enabled = true
+		climbable_shelves = false
+
+	[building.sugar_cube]
+		enabled = true
+		horse_speed_duration = 10
+
+	[building.planter]
+		enabled = true
+		broken_by_sapling = false
+		rich_soil_planter = true
+
+	[building.notice_board]
+		enabled = true
+		allow_any_item = false
+		gui = true
+
+	[building.pedestal]
+		enabled = true
+		crystal_enchanting = 3.0
+
+	[building.ash]
+		enabled = true
+		ash_from_fire_chance = 1.0
+		ash_from_burning_mobs = true
+		rain_wash_ash = true
+		basalt_ash = true
+
+	[building.flag]
+		enabled = true
+		stick_pole = true
+		pole_length = 16
+
+	[building.goblet]
+		enabled = true
+		allow_drinking = true
+
+	[building.globe]
+		enabled = true
+		show_coordinates = true
+		sepia_globe = true
+
+	[building.way_sign]
+		enabled = true
+
+		[building.way_sign.road_signs]
+			enabled = true
+			show_distance_text = true
+			max_search_radius = 200
+			exit_search_early = true
+			max_structures_searches = 12
+
+	[building.daub]
+		enabled = true
+		wattle_and_daub = true
+
+	[building.ash_bricks]
+		enabled = true
+
+	[building.hat_stand]
+		enabled = true
+		unrestricted = false
+
+	[building.awning]
+		enabled = true
+		slant = true
+		shift_through = true
+		angle = 69.44395478041653
+
+	[building.flower_box]
+		enabled = true
+		simple_mode = true
+
+	[building.netherite_doors]
+		door = true
+		trapdoor = true
+		unbreakable = false
+
+	[building.sconce]
+		enabled = true
+		sconce_lever = true
+
+	[building.pignata]
+		enabled = true
+		heal_interval = 10
+
+[general]
+	dynamic_assets_generation_mode = "CACHED"
+	creative_tab = false
+	dispensers = true
+	sanity_checks_messages = true
+	red_merchant_spawn_multiplier = 1.0
+
+[tweaks]
+	dragon_banner_pattern = true
+	golden_apple_disenchant = true
+	raked_gravel = true
+
+	[tweaks.ai_tweaks]
+		pillagers_use_cannon_boats = true
+		smart_boat_dismount = true
+		traders_open_doors = true
+		noteblock_scare = true
+
+	[tweaks.dispenser_tweaks]
+		axe_strip = true
+		shoot_ender_pearls = true
+		extract_from_bundles = true
+
+	[tweaks.throwable_bricks]
+		enabled = true
+
+	[tweaks.placeable_sticks]
+		sticks = true
+		blaze_rods = true
+
+	[tweaks.placeable_gunpowder]
+		enabled = true
+		speed = 2
+		spread_age = 2
+
+	[tweaks.bottle_xp]
+		enabled = false
+		cost = 2
+		target_block = ""
+
+	[tweaks.map_tweaks]
+		block_map_markers = true
+		death_marker = "WITH_COMPASS"
+		quill_adventurer_maps = true
+		quill_vanilla_maps = true
+		min_search_radius = 75
+		tinted_blocks_on_maps = true
+
+		[tweaks.map_tweaks.random_adventurer_maps]
+			enabled = true
+			max_search_radius = 100
+			max_structures_searches = 1
+
+	[tweaks.placeable_books]
+		enabled = true
+		mixed_books = false
+
+	[tweaks.zombie_horse]
+		zombie_horse_conversion = true
+		rotten_flesh = 64
+		rideable_underwater = true
+		zombie_horse_inverse_conversion = true
+
+	[tweaks.bad_luck_tweaks]
+		cat_unluck = true
+		lightning_unluck = true
+
+	[tweaks.extra_crafting]
+		item_lore = true
+		sus_recipes = true
+
+	[tweaks.slimed_effect]
+		enabled = true
+		throwable_slimeballs = true
+		hinders_jump = "NORMAL_DIFFICULTY"
+		duration = 300
+		environmental_mud_ball_compat = true
+		mud_ball_duration = 600
+		chance_per_slime_size = 0.15
+
+	[tweaks.clock_and_compass]
+		clock_right_click = true
+		compass_right_click = false
+		works_in_unnatural_dimensions = false
+
+	[tweaks.piston_tweaks]
+		push_block_entities = true
+		cooperative_pistons = true
+		moved_cauldron_filling = true

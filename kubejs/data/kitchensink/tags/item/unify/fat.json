@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "butchercraft:fat",
+      "required": false
+    },
+    {
+      "id": "naturalist:fat",
+      "required": false
+    }
+  ]
+}

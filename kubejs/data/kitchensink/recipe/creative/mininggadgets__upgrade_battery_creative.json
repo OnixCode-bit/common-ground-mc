@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1K3ETE3K1",
+    "43L2F2L34",
+    "2E25T52E2",
+    "VTFTBTFTR",
+    "2E25T52E2",
+    "43L2F2L34",
+    "1K3ETE3K1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "mininggadgets:upgrade_efficiency_5"
+    },
+    "2": {
+      "item": "mininggadgets:upgrade_empty"
+    },
+    "3": {
+      "item": "mininggadgets:upgrade_size_3"
+    },
+    "4": {
+      "item": "constructionstick:netherite_stick"
+    },
+    "5": {
+      "item": "buildinggadgets2:gadget_destruction"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "allthemodium:unobtainium_vibranium_alloy_ingot"
+    },
+    "N": {
+      "item": "projecte:red_matter_block"
+    },
+    "O": {
+      "item": "draconicevolution:awakened_draconium_ingot"
+    },
+    "P": {
+      "item": "iceandfire:dragonsteel_fire_ingot"
+    },
+    "Q": {
+      "item": "justdirethings:eclipsealloy_ingot"
+    },
+    "R": {
+      "item": "iceandfire:dragonsteel_ice_ingot"
+    },
+    "S": {
+      "item": "cataclysm:cursium_block"
+    },
+    "T": {
+      "item": "mininggadgets:upgrade_battery_3"
+    },
+    "V": {
+      "item": "draconicevolution:chaotic_core"
+    }
+  },
+  "result": {
+    "id": "mininggadgets:upgrade_battery_creative",
+    "count": 1
+  }
+}

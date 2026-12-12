@@ -1,0 +1,11 @@
+[tiers]
+	tierMultiplier = 4
+	strictAttachment = true
+
+[belts]
+	maxItemRpm = 256
+
+[steamRedliner]
+	multiplier = 4.0
+	outputRpm = 256
+	waterPerTick = 200

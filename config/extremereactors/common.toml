@@ -1,0 +1,29 @@
+[common]
+
+	[common.general]
+		fuelUsageMultiplier = 1.0
+		powerProductionMultiplier = 1.0
+		ticksPerRedstoneUpdate = 20
+
+	[common.reactor]
+		maxReactorHeight = 48
+		maxReactorSize = 32
+		reactorPowerProductionMultiplier = 1.0
+
+	[common.turbine]
+		maxTurbineHeight = 32
+		maxTurbineSize = 32
+		turbineAeroDragMultiplier = 1.0
+		turbineCoilDragMultiplier = 1.0
+		turbineFluidPerBladeMultiplier = 1.0
+		turbineMassDragMultiplier = 1.0
+		turbinePowerProductionMultiplier = 1.0
+
+	[common.fluidizer]
+		maxFluidizerHeight = 16
+		maxFluidizerSize = 16
+		energyPerRecipeTick = 25
+
+	[common.energizer]
+		maxEnergizerHeight = 32
+		maxEnergizerSize = 32

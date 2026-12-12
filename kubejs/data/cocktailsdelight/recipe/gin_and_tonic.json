@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "cocktailsdelight:tonic_water"
+    },
+    {
+      "tag": "kitchensink:unify/gin"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "result": {
+    "id": "cocktailsdelight:gin_and_tonic",
+    "count": 2
+  }
+}

@@ -1,0 +1,85 @@
+maxHorizontalCrystalDistance = 10
+maxVerticalCrystalDistance = 1
+startupTime = 70
+shutdownTime = 70
+powerStoragePerBlock = 50000
+powerPerTickOut = 20000
+maxCrystalsPerBlock = 2
+maxPowerInputPerBlock = 10000
+
+[crystals]
+	maximumStoredPower = 1000000
+	maximumPowerTick = 20000
+
+[plate]
+	radiationStrength = 20000
+	radiationRadius = 10
+	radiationTicks = 100
+
+[crystallizer]
+	powerPerTickIn = 200
+	powerPerTick = 20
+	powerMaximum = 10000
+	rclPerCrystal = 6000
+	rclPerTick = 1
+
+[laser]
+	powerPerTickIn = 2000
+	powerMaximum = 100000
+	crystalLiquidMaximum = 20000
+	minCrystalLiquidPerCrystal = 2000
+	maxCrystalLiquidPerCrystal = 10000
+	rfUsePerCatalyst = 4000
+	ticks10PerCatalyst = 4
+	crystalLiquidPerCatalyst = 25
+	rclPerCatalyst = 500
+
+[purifier]
+	ticksPerPurify = 100
+	rclPerPurify = 200
+	addedPurity = 25
+	maxPurity = 85
+
+[smelter]
+	powerPerTickIn = 200
+	powerPerOreTick = 10
+	powerMaximum = 5000
+	processTime = 200
+	lavaCost = 200
+	rclPerOre = 200
+
+[valve]
+	ticksPerOperation = 5
+	rclPerOperation = 100
+
+[explosion]
+	radiationExplosionFactor = 1.3
+	minimumExplosionMultiplier = 6.0
+	maximumExplosionMultiplier = 17.0
+	absoluteMaximumExplosionMultiplier = 20.0
+
+[radiation]
+	minRadiationRadius = 7.0
+	maxRadiationRadius = 50.0
+	minRadiationStrength = 3000.0
+	maxRadiationStrength = 600000.0
+	strengthGrowthFactor = 0.002
+	strengthDecreasePerTick = 3.0
+	radiationDestructionEventLevel = 300000.0
+	radiationDestructionEventChance = 0.02
+	radiationEffectLevelNone = 2000.0
+	radiationEffectLevel0 = 20000.0
+	radiationEffectLevel1 = 50000.0
+	radiationEffectLevel2 = 100000.0
+	radiationEffectLevel3 = 200000.0
+	radiationEffectLevel4 = 500000.0
+	radiationEffectLevel5 = 1000000.0
+	maxRadiationMeter = 200000.0
+	radiationShieldObsidianFactor = 0.20000000298023224
+	radiationShieldDenseObsidianFactor = 0.05000000074505806
+	radiationShieldDenseGlassFactor = 0.10000000149011612
+	radiationShieldLeadFactor = 0.10000000149011612
+	suitProtection1 = 0.25
+	suitProtection2 = 0.5
+	suitProtection3 = 0.75
+	suitProtection4 = 0.949999988079071

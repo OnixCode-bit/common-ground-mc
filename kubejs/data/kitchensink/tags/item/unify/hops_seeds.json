@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cocktailsdelight:hops_seeds",
+      "required": false
+    },
+    {
+      "id": "croptopia:hops_seed",
+      "required": false
+    }
+  ]
+}

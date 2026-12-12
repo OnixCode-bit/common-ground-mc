@@ -1,0 +1,5 @@
+heatGenerator = 160000
+bioGenerator = 160000
+solarGenerator = 96000
+advancedSolarGenerator = 200000
+windGenerator = 200000

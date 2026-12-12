@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "tag": "kitchensink:unify/nuts_pistachio"
+  },
+  "result": {
+    "id": "pamhc2trees:roastedpistachioitem"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

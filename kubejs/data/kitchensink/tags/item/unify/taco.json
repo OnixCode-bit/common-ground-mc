@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:taco",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:taco",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:tacoitem",
+      "required": false
+    }
+  ]
+}

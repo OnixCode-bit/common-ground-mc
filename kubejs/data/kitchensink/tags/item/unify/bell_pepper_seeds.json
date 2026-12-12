@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:bellpepper_seed",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_seeds",
+      "required": false
+    }
+  ]
+}

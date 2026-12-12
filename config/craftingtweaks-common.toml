@@ -1,0 +1,11 @@
+[common]
+	compressRequiresCraftingGrid = true
+	compressDenylist = ["minecraft:sandstone", "minecraft:iron_trapdoor"]
+
+[client]
+	rightClickCraftsStack = true
+	hideVanillaCraftingGuide = true
+	vanillaCraftingGuideOffsetX = -25
+	vanillaCraftingGuideOffsetY = 5
+	mode = "DEFAULT"
+	disabledAddons = []

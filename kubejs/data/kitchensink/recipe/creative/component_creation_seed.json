@@ -1,0 +1,54 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "N12321N",
+    "4EFFFE4",
+    "5F6Q6F5",
+    "7FQXQF7",
+    "5F6Q6F5",
+    "4EFFFE4",
+    "N12321N"
+  ],
+  "key": {
+    "1": {
+      "item": "mysticalagriculture:awakened_supremium_ingot_block"
+    },
+    "2": {
+      "item": "mysticalagriculture:supremium_block"
+    },
+    "3": {
+      "item": "justdirethings:time_crystal_block"
+    },
+    "4": {
+      "item": "mysticalagradditions:nitro_crystal_crux"
+    },
+    "5": {
+      "item": "minecraft:enchanted_golden_apple"
+    },
+    "6": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "7": {
+      "item": "mysticalagradditions:insanium_essence"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "N": {
+      "item": "allthecompressed:nether_star_block_2x"
+    },
+    "Q": {
+      "item": "mysticalagriculture:awakened_supremium_essence"
+    },
+    "X": {
+      "item": "mysticalagradditions:insanium_block"
+    }
+  },
+  "result": {
+    "id": "kitchensink:creation_seed",
+    "count": 1
+  }
+}

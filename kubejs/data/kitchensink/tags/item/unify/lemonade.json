@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "culturaldelights:lemonade",
+      "required": false
+    },
+    {
+      "id": "extradelight:lemonade",
+      "required": false
+    }
+  ]
+}

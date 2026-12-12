@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:cactus_soup",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:cactussoupitem",
+      "required": false
+    }
+  ]
+}

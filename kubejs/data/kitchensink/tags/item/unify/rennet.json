@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:rennet",
+      "required": false
+    },
+    {
+      "id": "meadow:rennet",
+      "required": false
+    }
+  ]
+}

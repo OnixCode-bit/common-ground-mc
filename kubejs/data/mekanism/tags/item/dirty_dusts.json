@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:dirty_aluminum_dust",
+      "required": false
+    },
+    {
+      "id": "alltheores:dirty_iridium_dust",
+      "required": false
+    },
+    {
+      "id": "alltheores:dirty_nickel_dust",
+      "required": false
+    },
+    {
+      "id": "alltheores:dirty_platinum_dust",
+      "required": false
+    },
+    {
+      "id": "alltheores:dirty_zinc_dust",
+      "required": false
+    }
+  ]
+}

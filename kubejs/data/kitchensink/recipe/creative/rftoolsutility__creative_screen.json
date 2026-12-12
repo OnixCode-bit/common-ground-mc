@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1K3ETE3K1",
+    "43L2F2L34",
+    "2E25T52E2",
+    "VTFTBTFTR",
+    "2E25T52E2",
+    "43L2F2L34",
+    "1K3ETE3K1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "rftoolspower:power_core3"
+    },
+    "2": {
+      "item": "rftoolsbase:dimensionalshard"
+    },
+    "3": {
+      "item": "rftoolsbase:machine_frame"
+    },
+    "4": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "5": {
+      "item": "pipez:ultimate_upgrade"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "laserio:overclocker_node"
+    },
+    "N": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "O": {
+      "item": "advanced_ae:quantum_core"
+    },
+    "P": {
+      "item": "evolvedmekanism:multiversal_control_circuit"
+    },
+    "Q": {
+      "item": "draconicevolution:chaotic_core"
+    },
+    "R": {
+      "item": "projecte:red_matter_block"
+    },
+    "S": {
+      "item": "sfm:manager"
+    },
+    "T": {
+      "item": "rftoolsutility:screen"
+    },
+    "V": {
+      "item": "oritech:machine_core_7"
+    }
+  },
+  "result": {
+    "id": "rftoolsutility:creative_screen",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pamhc2foodextended:mulberrypieitem",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:mulberry_pie",
+      "required": false
+    }
+  ]
+}

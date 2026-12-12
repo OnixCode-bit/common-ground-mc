@@ -1,0 +1,36 @@
+[Gameplay]
+	"Beds explode" = false
+	"Debuff non-Aether tools" = true
+	"Ambrosium Shards are edible" = true
+	"Berry Bush consistency" = false
+	"Crystal Fruit Leaves consistency" = false
+	"Gummy Swets restore health" = false
+	"Maximum consumable Life Shards" = 10
+	"Cooldown for the Hammer of Kingbdogz projectile" = 50
+	"Cooldown for the Cloud Staff" = 40
+	"Require gloves for set abilities" = true
+
+[Loot]
+	"Golden Feather in loot" = false
+	"Valkyrie Cape in loot" = true
+
+["World Generation"]
+	"Generate Tall Grass in the Aether" = true
+	"Generate Holiday Trees always" = false
+	"Generate Holiday Trees seasonally" = true
+
+[Multiplayer]
+	"Balance Invisibility Cloak for PVP" = false
+	"Invisibility Cloak visibility timer" = 50
+	"Only whitelisted users access Sun Altars" = false
+	"Configure Sun Altar dimensions" = ["aether:the_aether"]
+
+[Modpack]
+	"Spawns the player in the Aether" = false
+	"Disables Aether Portal creation" = false
+	"Disables falling into the Overworld" = false
+	"Disables eternal day" = false
+	"Overworld-length Aether time cycle" = false
+	"Syncs time cycles" = false
+	"Sets portal destination dimension" = "aether:the_aether"
+	"Sets portal return dimension" = "minecraft:overworld"

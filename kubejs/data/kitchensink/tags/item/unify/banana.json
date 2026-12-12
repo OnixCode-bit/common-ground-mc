@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:banana",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:banana",
+      "required": false
+    },
+    {
+      "id": "livingthings:banana",
+      "required": false
+    },
+    {
+      "id": "oritech:banana",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:bananaitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:banana",
+      "required": false
+    }
+  ]
+}

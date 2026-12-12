@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "culturaldelights:chocolate_muffin",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:chocolatemuffinitem",
+      "required": false
+    }
+  ]
+}

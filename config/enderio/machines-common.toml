@@ -1,0 +1,117 @@
+	[energy.alloySmelter]
+		capacity = 64000
+		usage = 20
+		vanillaItemEnergy = 1500
+
+	[energy.crafter]
+		capacity = 64000
+		usage = 3200
+
+	[energy.impulseHopper]
+		capacity = 64000
+		usage = 16
+
+	[energy.poweredSpawner]
+		capacity = 100000
+		usage = 20
+
+	[energy.sagMill]
+		capacity = 64000
+		usage = 20
+
+	[energy.slicer]
+		capacity = 100000
+		usage = 30
+
+	[energy.soulBinder]
+		capacity = 128000
+		usage = 60
+
+	[energy.stirlingGenerator]
+		capacity = 64000
+		burnSpeed = 0.375
+		fuelEfficiencyBase = 80
+		fuelEfficiencyStep = 20
+		generation = 40
+
+	[energy.paintingMachine]
+		capacity = 64000
+		usage = 30
+		energyCost = 2400
+
+	[energy.photovoltaicCellRates]
+		energetic = 4
+		pulsating = 16
+		vibrant = 64
+
+	[energy.capacitorBankCapacity]
+		basic = 500000
+		advanced = 2000000
+		vibrant = 4000000
+
+	[energy.wiredCharger]
+		capacity = 128000
+		usage = 60
+
+	[energy.wirelessCharger]
+		capacity = 128000
+		energyUpkeep = 2
+		chargeRate = 60
+
+	[energy.soulEngine]
+		capacity = 100000
+		burnSpeed = 1
+		generation = 1.0
+
+	[energy.drain]
+		capacity = 64000
+		usage = 10
+
+	[energy.niard]
+		capacity = 64000
+		usage = 10
+
+	[energy.farmingStation]
+		capacity = 64000
+		usage = 40
+
+	[energy.inhibitor]
+		capacity = 64000
+		usage = 20
+
+	[energy.aversion]
+		capacity = 64000
+		usage = 20
+
+	[energy.relocator]
+		capacity = 64000
+		usage = 20
+
+	[energy.attractor]
+		capacity = 64000
+		usage = 20
+
+[enchanter]
+	lapisCostFactor = 3.0
+	levelCostFactor = 0.75
+	baseLevelCost = 2
+
+[poweredSpawner]
+	spawnAmount = 4
+	maxEntities = 2
+	spawnType = "NEW"
+	maxSpawners = 10
+	defaultSpawnEnergyCost = 50000
+
+[enderface]
+	enderIoRange = 8
+
+[wirelessCharger]
+	baseRange = 16
+
+[obelisks]
+	attractorRange = 8
+	attractorAttractBosses = false
+	inhibitorRange = 16
+	aversionRange = 16
+	relocatorRange = 16

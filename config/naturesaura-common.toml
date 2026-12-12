@@ -1,0 +1,36 @@
+[general]
+	additionalBotanistPickaxeConversions = []
+	auraTypeOverrides = []
+	additionalOres = []
+	oreExceptions = []
+	plantBoostExceptions = []
+	additionalProjectiles = []
+	fieldCreatorRange = 24
+	auraToRFRatio = 0.05
+	maxAnimalsAroundPowder = 200
+	maxAuraSpreadRange = 150
+
+[features]
+	rfConverter = true
+	chunkLoader = true
+	grassDieEffect = true
+	netherDecayEffect = true
+	plantBoostEffect = true
+	cacheRechargeEffect = true
+	explosionEffect = true
+	breathlessEffect = true
+	angerEffect = true
+	animalEffect = true
+	oreEffect = true
+	auraBlooms = true
+	netherGrassEffect = true
+
+[client]
+	particleAmount = 1.0
+	respectVanillaParticleSettings = false
+	excessParticleAmount = 1.0
+	auraBarLocation = 0
+	cacheBarLocation = 0
+	debugText = true
+	debugLevel = false
+	renderItemsOnPlayer = true

@@ -1,0 +1,19 @@
+[max_chemical_tanks]
+	basicCapacity = 256000
+	basicOutput = 4000
+	advancedCapacity = 1024000
+	advancedOutput = 64000
+	eliteCapacity = 4096000
+	eliteOutput = 512000
+	ultimateCapacity = 32768000
+	ultimateOutput = 2048000
+
+[mid_chemical_tanks]
+	basicCapacity = 160000
+	basicOutput = 2500
+	advancedCapacity = 640000
+	advancedOutput = 40000
+	eliteCapacity = 2560000
+	eliteOutput = 320000
+	ultimateCapacity = 20480000
+	ultimateOutput = 1280000

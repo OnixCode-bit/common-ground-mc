@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "doggytalents:onigiri",
+      "required": false
+    },
+    {
+      "id": "sushigocrafting:onigiri",
+      "required": false
+    }
+  ]
+}

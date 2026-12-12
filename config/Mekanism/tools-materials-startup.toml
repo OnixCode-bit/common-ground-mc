@@ -1,0 +1,235 @@
+[materials]
+
+	[materials.wood]
+		woodPaxelDamage = 7.0
+		woodPaxelAtkSpeed = -2.4000000953674316
+		woodPaxelEfficiency = 2.0
+		woodPaxelEnchantability = 15
+		woodPaxelDurability = 118
+
+	[materials.stone]
+		stonePaxelDamage = 8.0
+		stonePaxelAtkSpeed = -2.4000000953674316
+		stonePaxelEfficiency = 4.0
+		stonePaxelEnchantability = 5
+		stonePaxelDurability = 262
+
+	[materials.gold]
+		goldPaxelDamage = 7.0
+		goldPaxelAtkSpeed = -2.4000000953674316
+		goldPaxelEfficiency = 12.0
+		goldPaxelEnchantability = 22
+		goldPaxelDurability = 64
+
+	[materials.iron]
+		ironPaxelDamage = 7.0
+		ironPaxelAtkSpeed = -2.4000000953674316
+		ironPaxelEfficiency = 6.0
+		ironPaxelEnchantability = 14
+		ironPaxelDurability = 500
+
+	[materials.diamond]
+		diamondPaxelDamage = 6.0
+		diamondPaxelAtkSpeed = -2.4000000953674316
+		diamondPaxelEfficiency = 8.0
+		diamondPaxelEnchantability = 10
+		diamondPaxelDurability = 3122
+
+	[materials.netherite]
+		netheritePaxelDamage = 6.0
+		netheritePaxelAtkSpeed = -2.4000000953674316
+		netheritePaxelEfficiency = 9.0
+		netheritePaxelEnchantability = 15
+		netheritePaxelDurability = 4062
+
+	[materials.lapis_lazuli]
+		lapis_lazuliToolDurability = 128
+		lapis_lazuliEfficiency = 9.0
+		lapis_lazuliAttackDamage = 1.0
+		lapis_lazuliEnchantability = 32
+		lapis_lazuliShieldDurability = 224
+		lapis_lazuliSwordDamage = 3.0
+		lapis_lazuliSwordAtkSpeed = -2.4000000953674316
+		lapis_lazuliShovelDamage = 1.5
+		lapis_lazuliShovelAtkSpeed = -3.0
+		lapis_lazuliAxeDamage = 4.0
+		lapis_lazuliAxeAtkSpeed = -2.9000000953674316
+		lapis_lazuliPickaxeDamage = 1.0
+		lapis_lazuliPickaxeAtkSpeed = -2.799999952316284
+		lapis_lazuliHoeDamage = -1.0
+		lapis_lazuliHoeAtkSpeed = -2.0
+		lapis_lazuliPaxelDamage = 5.0
+		lapis_lazuliPaxelAtkSpeed = -2.4000000953674316
+		lapis_lazuliPaxelEfficiency = 9.0
+		lapis_lazuliPaxelEnchantability = 32
+		lapis_lazuliPaxelDurability = 256
+		lapis_lazuliToughness = 0.0
+		lapis_lazuliKnockbackResistance = 0.0
+		lapis_lazuliBootDurability = 130
+		lapis_lazuliBootArmor = 1
+		lapis_lazuliLeggingDurability = 150
+		lapis_lazuliLeggingArmor = 3
+		lapis_lazuliChestplateDurability = 160
+		lapis_lazuliChestplateArmor = 4
+		lapis_lazuliHelmetDurability = 110
+		lapis_lazuliHelmetArmor = 1
+
+	[materials.bronze]
+		bronzeToolDurability = 375
+		bronzeEfficiency = 7.0
+		bronzeAttackDamage = 2.0
+		bronzeEnchantability = 10
+		bronzeShieldDurability = 403
+		bronzeSwordDamage = 3.0
+		bronzeSwordAtkSpeed = -2.4000000953674316
+		bronzeShovelDamage = 1.5
+		bronzeShovelAtkSpeed = -3.0
+		bronzeAxeDamage = 7.0
+		bronzeAxeAtkSpeed = -3.0
+		bronzePickaxeDamage = 1.0
+		bronzePickaxeAtkSpeed = -2.799999952316284
+		bronzeHoeDamage = -2.0
+		bronzeHoeAtkSpeed = -1.0
+		bronzePaxelDamage = 8.0
+		bronzePaxelAtkSpeed = -2.4000000953674316
+		bronzePaxelEfficiency = 7.0
+		bronzePaxelEnchantability = 10
+		bronzePaxelDurability = 750
+		bronzeToughness = 1.0
+		bronzeKnockbackResistance = 0.0
+		bronzeBootDurability = 234
+		bronzeBootArmor = 2
+		bronzeLeggingDurability = 270
+		bronzeLeggingArmor = 6
+		bronzeChestplateDurability = 288
+		bronzeChestplateArmor = 7
+		bronzeHelmetDurability = 198
+		bronzeHelmetArmor = 3
+
+	[materials.osmium]
+		osmiumToolDurability = 1024
+		osmiumEfficiency = 4.0
+		osmiumAttackDamage = 4.0
+		osmiumEnchantability = 14
+		osmiumShieldDurability = 672
+		osmiumSwordDamage = 3.0
+		osmiumSwordAtkSpeed = -2.4000000953674316
+		osmiumShovelDamage = 1.5
+		osmiumShovelAtkSpeed = -3.0
+		osmiumAxeDamage = 8.0
+		osmiumAxeAtkSpeed = -3.299999952316284
+		osmiumPickaxeDamage = 1.0
+		osmiumPickaxeAtkSpeed = -2.799999952316284
+		osmiumHoeDamage = -4.0
+		osmiumHoeAtkSpeed = 1.0
+		osmiumPaxelDamage = 9.0
+		osmiumPaxelAtkSpeed = -2.4000000953674316
+		osmiumPaxelEfficiency = 4.0
+		osmiumPaxelEnchantability = 14
+		osmiumPaxelDurability = 2048
+		osmiumToughness = 3.0
+		osmiumKnockbackResistance = 0.10000000149011612
+		osmiumBootDurability = 390
+		osmiumBootArmor = 3
+		osmiumLeggingDurability = 450
+		osmiumLeggingArmor = 6
+		osmiumChestplateDurability = 480
+		osmiumChestplateArmor = 8
+		osmiumHelmetDurability = 330
+		osmiumHelmetArmor = 4
+
+	[materials.steel]
+		steelToolDurability = 500
+		steelEfficiency = 8.0
+		steelAttackDamage = 3.0
+		steelEnchantability = 16
+		steelShieldDurability = 448
+		steelSwordDamage = 3.0
+		steelSwordAtkSpeed = -2.4000000953674316
+		steelShovelDamage = 1.5
+		steelShovelAtkSpeed = -3.0
+		steelAxeDamage = 7.0
+		steelAxeAtkSpeed = -3.0
+		steelPickaxeDamage = 1.0
+		steelPickaxeAtkSpeed = -2.799999952316284
+		steelHoeDamage = -3.0
+		steelHoeAtkSpeed = 0.0
+		steelPaxelDamage = 8.0
+		steelPaxelAtkSpeed = -2.4000000953674316
+		steelPaxelEfficiency = 8.0
+		steelPaxelEnchantability = 16
+		steelPaxelDurability = 1000
+		steelToughness = 2.0
+		steelKnockbackResistance = 0.0
+		steelBootDurability = 260
+		steelBootArmor = 3
+		steelLeggingDurability = 300
+		steelLeggingArmor = 6
+		steelChestplateDurability = 320
+		steelChestplateArmor = 8
+		steelHelmetDurability = 220
+		steelHelmetArmor = 3
+
+	[materials.refined_glowstone]
+		refined_glowstoneToolDurability = 384
+		refined_glowstoneEfficiency = 15.0
+		refined_glowstoneAttackDamage = 2.0
+		refined_glowstoneEnchantability = 20
+		refined_glowstoneShieldDurability = 381
+		refined_glowstoneSwordDamage = 3.0
+		refined_glowstoneSwordAtkSpeed = -2.4000000953674316
+		refined_glowstoneShovelDamage = 1.5
+		refined_glowstoneShovelAtkSpeed = -3.0
+		refined_glowstoneAxeDamage = 6.0
+		refined_glowstoneAxeAtkSpeed = -2.9000000953674316
+		refined_glowstonePickaxeDamage = 1.0
+		refined_glowstonePickaxeAtkSpeed = -2.799999952316284
+		refined_glowstoneHoeDamage = -2.0
+		refined_glowstoneHoeAtkSpeed = -1.0
+		refined_glowstonePaxelDamage = 7.0
+		refined_glowstonePaxelAtkSpeed = -2.4000000953674316
+		refined_glowstonePaxelEfficiency = 15.0
+		refined_glowstonePaxelEnchantability = 20
+		refined_glowstonePaxelDurability = 768
+		refined_glowstoneToughness = 0.0
+		refined_glowstoneKnockbackResistance = 0.0
+		refined_glowstoneBootDurability = 221
+		refined_glowstoneBootArmor = 3
+		refined_glowstoneLeggingDurability = 255
+		refined_glowstoneLeggingArmor = 6
+		refined_glowstoneChestplateDurability = 272
+		refined_glowstoneChestplateArmor = 8
+		refined_glowstoneHelmetDurability = 187
+		refined_glowstoneHelmetArmor = 3
+
+	[materials.refined_obsidian]
+		refined_obsidianToolDurability = 4096
+		refined_obsidianEfficiency = 12.0
+		refined_obsidianAttackDamage = 8.0
+		refined_obsidianEnchantability = 18
+		refined_obsidianShieldDurability = 1680
+		refined_obsidianSwordDamage = 3.0
+		refined_obsidianSwordAtkSpeed = -2.4000000953674316
+		refined_obsidianShovelDamage = 1.5
+		refined_obsidianShovelAtkSpeed = -3.0
+		refined_obsidianAxeDamage = 7.0
+		refined_obsidianAxeAtkSpeed = -2.9000000953674316
+		refined_obsidianPickaxeDamage = 1.0
+		refined_obsidianPickaxeAtkSpeed = -2.799999952316284
+		refined_obsidianHoeDamage = -8.0
+		refined_obsidianHoeAtkSpeed = 5.0
+		refined_obsidianPaxelDamage = 8.0
+		refined_obsidianPaxelAtkSpeed = -2.4000000953674316
+		refined_obsidianPaxelEfficiency = 12.0
+		refined_obsidianPaxelEnchantability = 18
+		refined_obsidianPaxelDurability = 8192
+		refined_obsidianToughness = 5.0
+		refined_obsidianKnockbackResistance = 0.20000000298023224
+		refined_obsidianBootDurability = 975
+		refined_obsidianBootArmor = 5
+		refined_obsidianLeggingDurability = 1125
+		refined_obsidianLeggingArmor = 8
+		refined_obsidianChestplateDurability = 1200
+		refined_obsidianChestplateArmor = 12
+		refined_obsidianHelmetDurability = 825
+		refined_obsidianHelmetArmor = 6

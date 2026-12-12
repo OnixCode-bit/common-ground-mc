@@ -1,0 +1,23 @@
+name: Crash
+description: The game crashed or failed to start
+labels: [crash]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Pack version
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What were you doing?
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Crash report or latest.log
+      description: Upload the file from crash-reports/ or logs/, or paste a link (mclo.gs).
+    validations:
+      required: true

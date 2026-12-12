@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:grape_seed",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:grapeseeditem",
+      "required": false
+    }
+  ]
+}

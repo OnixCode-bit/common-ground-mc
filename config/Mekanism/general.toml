@@ -1,0 +1,104 @@
+logPackets = false
+allowChunkloading = true
+blockDeactivationDelay = 60
+aestheticWorldDamage = true
+transmitterAlloyUpgrade = true
+maxUpgradeMultiplier = 10
+maxSolarNeutronActivatorRate = 64
+
+[heater]
+	heatPerFuelTick = 400.0
+	fuelwoodTickMultiplier = 1
+	resistiveEfficiency = 0.6
+
+[cardboard_box]
+	strictUnboxing = false
+	modBlacklist = []
+
+[item_fill_rate]
+	fluid = 1024
+	chemical = 1024
+
+[dynamic_tank]
+	fluidPerTank = 350000
+	chemicalPerTank = 16000000
+
+[auto_eject]
+	fluid = 1024
+	chemical = 1024
+	dumpExcessKeepRatio = 0.85
+
+[prefilled]
+	fluidTanks = false
+	chemicalTanks = false
+
+[energy_conversion]
+	blacklistForge = false
+	feConversionRate = 2.5
+	blacklistFluxNetworks = false
+	blacklistGrandPower = false
+	maxEnergyPerSteam = 10
+
+[radiation]
+	enabled = true
+	chunkCheckRadius = 5
+	sourceDecayRate = 0.9995
+	targetDecayRate = 0.9995
+	negativeEffectsMinSeverity = 0.1
+	wasteBarrelCapacity = 512000
+	wasteBarrelProcessTicks = 20
+	wasteBarrelDecayAmount = 1
+
+[digital_miner]
+	silkMultiplier = 12
+	maxRadius = 32
+	ticksPerMine = 80
+	easyMinerFilters = false
+
+[laser]
+	range = 64
+	energyPerHardness = 100000
+	energyPerDamage = 2500
+
+[oredictionificator]
+	validItemFilters = ["c:dusts/", "c:ingots/", "c:nuggets/", "c:ores/", "c:raw_materials/", "c:storage_blocks/"]
+
+[pump]
+	range = 80
+	pumpInfiniteFluidSources = false
+	heavyWaterAmount = 10
+	maxPlenisherNodes = 4000
+
+[quantum_entangloporter]
+	energyBuffer = 256000000
+	fluidBuffer = 256000
+	chemicalBuffer = 8192000
+
+[security]
+	allowProtection = true
+	opsBypassRestrictions = false
+
+[nutritional_paste]
+	saturation = 0.8
+	mbPerFood = 50
+
+[boiler]
+	waterPerTank = 16000
+	steamPerTank = 160000
+	heatedCoolantPerTank = 256000
+	cooledCoolantPerTank = 256000
+	waterConductivity = 0.7
+	superheatingHeatTransfer = 1.6E7
+
+[thermal_evaporation]
+	heatDissipation = 0.02
+	solarMultiplier = 0.2
+	tempMultiplier = 0.4
+	heatCapacity = 100.0
+	fluidPerTank = 64000
+	outputTankCapacity = 10000
+
+[sps]
+	inputPerAntimatter = 1000
+	outputTankCapacity = 1000
+	energyPerInput = 1000000

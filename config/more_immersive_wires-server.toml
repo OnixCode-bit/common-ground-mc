@@ -1,0 +1,10 @@
+[wires]
+
+	[wires.ae]
+		aeMaxLen = 16
+
+	[wires.ae_dense]
+		ae_denseMaxLen = 16
+
+	[wires.id]
+		idMaxLen = 16

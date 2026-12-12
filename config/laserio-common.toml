@@ -1,0 +1,12 @@
+[card]
+
+	[card.fluid_card]
+		base_milli_buckets_fluid = 5000
+		multiplier_milli_buckets_fluid = 10000
+
+	[card.energy_card]
+		max_fe_tick = 1000000
+
+	[card.chemical_card]
+		base_milli_buckets_chemical = 15000
+		multiplier_milli_buckets_chemical = 60000

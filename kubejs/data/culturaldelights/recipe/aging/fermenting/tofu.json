@@ -1,0 +1,25 @@
+{
+  "type": "culturaldelights:aging",
+  "cooktime": 200,
+  "ingredients": [
+    {
+      "tag": "c:buckets/water"
+    },
+    {
+      "tag": "kitchensink:unify/bean"
+    },
+    {
+      "tag": "kitchensink:unify/bean"
+    },
+    {
+      "tag": "kitchensink:unify/bean"
+    },
+    {
+      "tag": "c:dusts/salt"
+    }
+  ],
+  "result": {
+    "id": "culturaldelights:tofu",
+    "count": 1
+  }
+}

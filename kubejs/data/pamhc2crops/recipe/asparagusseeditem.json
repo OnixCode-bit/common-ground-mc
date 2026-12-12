@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/asparagus"
+    }
+  ],
+  "result": {
+    "id": "pamhc2crops:asparagusseeditem"
+  }
+}

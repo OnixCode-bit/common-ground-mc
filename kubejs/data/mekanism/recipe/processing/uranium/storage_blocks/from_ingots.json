@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","key":{"#":{"tag":"c:ingots/uranium"},"P":{"item":"alltheores:uranium_ingot"}},"pattern":["###","#P#","###"],"result":{"count":1,"id":"alltheores:uranium_block"}}

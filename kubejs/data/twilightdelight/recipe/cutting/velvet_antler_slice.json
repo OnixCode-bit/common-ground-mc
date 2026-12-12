@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/antler"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 3,
+        "id": "twilightdelight:velvet_antler_slice"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

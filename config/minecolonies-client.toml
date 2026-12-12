@@ -1,0 +1,8 @@
+[gameplay]
+	enablecitizenvoices = true
+	neighborbuildingrendering = true
+	neighborbuildingrange = 4
+	buildgogglerange = 50
+	colonyteamborders = true
+	holidayfeatures = true
+	showdyetooltips = true

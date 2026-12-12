@@ -1,0 +1,5 @@
+["Common Config"]
+	"Capacity of Tools requiring Fluids" = 200
+	"Capacity Addition of Tools with Capacity Enchantment" = 100
+	"Capacity of Canisters" = 4000
+	"Capacity Addition of Capacity Enchantment in Canisters" = 1000

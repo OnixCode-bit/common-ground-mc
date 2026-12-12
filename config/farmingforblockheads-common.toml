@@ -1,0 +1,10 @@
+feedingTroughRange = 8
+enabledOptionalPresets = []
+fertilizerRegressionChance = 0.0
+treatMerchantsLikeBabies = false
+fertilizerBonusGrowthChance = 1.0
+merchantNames = ["Swap-O-Matic", "Emerald Muncher", "Weathered Salesperson"]
+chickenNestRange = 8
+feedingTroughMaxAnimals = 24
+disabledDefaultPresets = []
+fertilizerBonusCropChance = 1.0

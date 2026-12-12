@@ -1,0 +1,20 @@
+{
+  "type": "synergy:machine/macerator",
+  "energy": 500,
+  "input": {
+    "count": 1,
+    "tag": "c:netherracks"
+  },
+  "output": {
+    "count": 2,
+    "id": "alltheores:sulfur"
+  },
+  "secondary_item": {
+    "chance": 0.75,
+    "item": {
+      "count": 1,
+      "id": "alltheores:sulfur"
+    }
+  },
+  "ticks": 40
+}

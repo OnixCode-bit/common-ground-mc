@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ecologics:penguin_feather",
+      "required": false
+    },
+    {
+      "id": "friendsandfoes:penguin_feather",
+      "required": false
+    }
+  ]
+}

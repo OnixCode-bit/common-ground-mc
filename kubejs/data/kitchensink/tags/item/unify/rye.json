@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:rye",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:ryeitem",
+      "required": false
+    }
+  ]
+}

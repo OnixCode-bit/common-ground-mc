@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:palladium_nugget",
+      "required": false
+    },
+    {
+      "id": "galosphere:palladium_nugget",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:palladium_nugget",
+      "required": false
+    }
+  ]
+}

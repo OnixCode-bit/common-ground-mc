@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:peanut_butter_cookie",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:peanutbuttercookiesitem",
+      "required": false
+    }
+  ]
+}

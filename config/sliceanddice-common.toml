@@ -1,0 +1,17 @@
+[harvester]
+	uses_knife = true
+
+[slicer]
+	consume_tool_durability = true
+	ignore_rotation = false
+	jei_show_converted_recipes = false
+
+[basin_cooking]
+	enabled = true
+	replace_fluid_containers = true
+	heat_condition = "HEATED"
+
+[sprinkler]
+	fluid_capacity = 300
+	fluid_per_use = 100
+	horizontal_range = 5

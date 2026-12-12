@@ -1,0 +1,9 @@
+disableGazeRites = false
+doVillagerUmbralsOnServer = true
+umbralDropEntities = ["minecraft:villager"]
+umbralDropChance = 0.1
+integrityRatio = 5.0
+healingConversionAttributes = ["apothic_attributes:healing_received"]
+farmUmbrals = true
+fancyParticles = true
+bestiary = true

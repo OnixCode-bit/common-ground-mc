@@ -1,0 +1,6 @@
+showMachinePreview = true
+enableHelpButton = true
+maxZiplineSpeed = 8.0
+ziplineAcceleration = 0.1
+ziplineAutoJump = true
+ziplineCameraSwitch = true

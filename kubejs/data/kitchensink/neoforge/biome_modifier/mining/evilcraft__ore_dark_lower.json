@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "allthemodium"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "evilcraft"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "allthemodium:mining",
+  "features": "kitchensink:mining/evilcraft__ore_dark_lower",
+  "step": "underground_ores"
+}

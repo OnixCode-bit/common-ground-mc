@@ -1,0 +1,3 @@
+wheelBaseSpeed = 16
+wheelMaxSpeed = 24
+wheelStressCapacity = 16.0

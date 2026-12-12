@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "culturaldelights:ginger_beer",
+      "required": false
+    },
+    {
+      "id": "extradelight:ginger_beer",
+      "required": false
+    }
+  ]
+}

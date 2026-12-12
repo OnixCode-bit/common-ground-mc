@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "quarryplus:remove_bedrock_module"
+    },
+    "2": {
+      "item": "quarryplus:filter_module"
+    },
+    "3": {
+      "item": "quarryplus:adv_pump"
+    },
+    "4": {
+      "item": "fluxnetworks:flux_core"
+    },
+    "5": {
+      "item": "appflux:core_256m"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "quarryplus:placer_plus"
+    },
+    "N": {
+      "item": "quarryplus:mover"
+    },
+    "O": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "P": {
+      "item": "fluxnetworks:gargantuan_flux_storage"
+    },
+    "Q": {
+      "item": "draconicevolution:chaotic_energy_core"
+    },
+    "R": {
+      "item": "rftoolspower:power_core3"
+    },
+    "S": {
+      "item": "powah:nitro_crystal_block"
+    },
+    "T": {
+      "item": "quarryplus:adv_quarry"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "bigreactors:insanite_block"
+    }
+  },
+  "result": {
+    "id": "quarryplus:creative_generator",
+    "count": 1
+  }
+}

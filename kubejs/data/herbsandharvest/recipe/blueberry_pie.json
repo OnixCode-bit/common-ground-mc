@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/grain"
+    },
+    {
+      "tag": "c:foods/butter"
+    },
+    {
+      "tag": "kitchensink:unify/blueberry"
+    },
+    {
+      "tag": "c:items/sugar"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:blueberry_pie"
+  }
+}

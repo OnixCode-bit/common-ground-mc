@@ -1,0 +1,230 @@
+[machineSettings]
+	additiveAddons = true
+	layeredExtenders = false
+	blockBreakHardnessExponentialFactor = 0.5
+
+	[machineSettings.processingMachines]
+		machineFrameMaxLength = 64
+
+		[machineSettings.processingMachines.assemblerData]
+			energyCapacity = 50000
+			maxEnergyInsertion = 1024
+			maxEnergyExtraction = 0
+			energyPerTick = 128
+
+		[machineSettings.processingMachines.atomicForgeData]
+			energyCapacity = 1024
+			maxEnergyInsertion = 0
+			maxEnergyExtraction = 0
+			energyPerTick = 1024
+
+		[machineSettings.processingMachines.centrifugeData]
+			energyCapacity = 10000
+			maxEnergyInsertion = 512
+			energyPerTick = 64
+			tankSizeInBuckets = 8
+
+		[machineSettings.processingMachines.foundryData]
+			energyCapacity = 50000
+			maxEnergyInsertion = 1024
+			maxEnergyExtraction = 0
+			energyPerTick = 128
+
+		[machineSettings.processingMachines.coolerData]
+			energyCapacity = 50000
+			maxEnergyInsertion = 256
+			maxEnergyExtraction = 0
+			energyPerTick = 32
+
+		[machineSettings.processingMachines.fragmentForgeData]
+			energyCapacity = 50000
+			maxEnergyInsertion = 2048
+			maxEnergyExtraction = 0
+			energyPerTick = 256
+
+		[machineSettings.processingMachines.furnaceData]
+			energyCapacity = 10000
+			maxEnergyInsertion = 256
+			energyPerTick = 32
+			speedMultiplier = 0.5
+
+		[machineSettings.processingMachines.pulverizerData]
+			energyCapacity = 25000
+			maxEnergyInsertion = 256
+			maxEnergyExtraction = 0
+			energyPerTick = 32
+
+		[machineSettings.processingMachines.refineryData]
+			energyCapacity = 50000
+			maxEnergyInsertion = 512
+			maxEnergyExtraction = 0
+			energyPerTick = 64
+
+	[machineSettings.generators]
+		animationSpeedMultiplier = 10.0
+		steamId = "oritech:still_steam"
+
+		[machineSettings.generators.basicGeneratorData]
+			energyCapacity = 50000
+			maxEnergyInsertion = 0
+			maxEnergyExtraction = 256
+			energyPerTick = 32
+
+		[machineSettings.generators.bioGeneratorData]
+			energyCapacity = 100000
+			maxEnergyInsertion = 0
+			maxEnergyExtraction = 512
+			energyPerTick = 64
+
+		[machineSettings.generators.lavaGeneratorData]
+			energyCapacity = 100000
+			maxEnergyInsertion = 0
+			maxEnergyExtraction = 512
+			energyPerTick = 64
+
+		[machineSettings.generators.fuelGeneratorData]
+			energyCapacity = 250000
+			maxEnergyInsertion = 0
+			maxEnergyExtraction = 2048
+			energyPerTick = 256
+
+		[machineSettings.generators.steamEngineData]
+			energyCapacity = 100000
+			maxEnergyExtraction = 50000
+			rfToSteamRatio = 2.0
+			steamToRfRatio = 1
+			stopOnEnergyFull = false
+			stopOnWaterFull = true
+			steamBoilerCapacityBuckets = 8.0
+
+		[machineSettings.generators.solarGeneratorData]
+			energyCapacity = 100000
+			maxEnergyInsertion = 0
+			maxEnergyExtraction = 256
+			energyPerTick = 32
+
+	[machineSettings.laserArmConfig]
+		energyCapacity = 20000
+		maxEnergyInsertion = 1024
+		energyPerTick = 128
+		blockBreakEnergyBase = 1024
+		damageTickBase = 2.0
+		range = 128
+
+	[machineSettings.deepDrillConfig]
+		energyCapacity = 20000
+		stepsPerOre = 20
+		energyPerStep = 1024
+
+	[machineSettings.destroyerConfig]
+		moveDuration = 15
+		workDuration = 40
+		moveEnergyUsage = 8
+		workEnergyUsage = 128
+
+	[machineSettings.fertilizerConfig]
+		moveDuration = 10
+		workDuration = 20
+		moveEnergyUsage = 8
+		workEnergyUsage = 128
+		liquidPerBlockUsage = 0.25
+
+	[machineSettings.placerConfig]
+		moveDuration = 10
+		workDuration = 5
+		moveEnergyUsage = 8
+		workEnergyUsage = 64
+
+	[machineSettings.addonConfig]
+		burstAddonSpeedMultiplier = 8.0
+		burstAddonThrottleMultiplier = 1.2
+		addonShrinkerRF = 50000000
+
+[storageBlocks]
+	portableTankCapacityBuckets = 256
+	overchargedCrystalChargeRate = 10
+
+	[storageBlocks.smallEnergyStorage]
+		energyCapacity = 1000000
+		maxEnergyInsertion = 5000
+		maxEnergyExtraction = 5000
+		energyPerTick = 0
+
+	[storageBlocks.largeEnergyStorage]
+		energyCapacity = 20000000
+		maxEnergyInsertion = 10000
+		maxEnergyExtraction = 10000
+		energyPerTick = 0
+
+[logistics]
+	itemPipeTransferAmount = 8
+	itemPipeIntervalDuration = 5
+	fluidPipeExtractAmountBuckets = 0.5
+	fluidPipeExtractIntervalDuration = 3
+	fluidPipeInternalStorageBuckets = 2.0
+	energyPipeTransferRate = 10000
+	superConductorTransferRate = 4194304
+
+	[logistics.poleConfig]
+		energyCapacity = 1000000
+		minRange = 50
+		maxRange = 1000
+
+[equipment]
+	chainsawTreeCutting = true
+
+	[equipment.charger]
+		energyCapacity = 500000
+		maxEnergyInsertion = 10000
+		maxEnergyExtraction = 5000
+		energyPerTick = 0
+
+[worldGeneration]
+	easyFindFeatures = true
+
+[reactor]
+	safeMode = false
+	safeModeCooldown = 2400
+	maxSize = 64
+	reactorMaxEnergyStored = 50000000
+	reactorMaxEnergyOutput = 25000
+	rfPerPulse = 64
+	absorberRate = 16
+	ventBaseRate = 4
+	ventRelativeRate = 100
+	maxHeat = 2000
+	maxUnstableTicks = 600
+	boringNukes = false
+
+[arcane]
+	enchanterCostMultiplier = 5
+	catalystBaseSouls = 50
+	catalystRFPerSoul = 20
+	catalystCostMultiplier = 2
+	catalystHyperMultiplier = 2
+	catalystHyperExpFactor = 1.15
+	spawnerCostMultiplier = 1
+
+[particleAccelerator]
+	maxGateDist = 10
+	bendFactor = 2.5
+	accelerationRFCost = 10
+	acceleratorMotorRFCapacity = 5000000
+	endPortalRequiredSpeed = 10000
+	netherPortalRequiredSpeed = 5000
+	blackHoleRequiredSpeed = 15000
+	collectorEnergyStorage = 1000000
+	tachyonCollisionEnergyFactor = 1.0
+
+[blackHole]
+	pullTimeMultiplier = 8
+	pullRange = 16
+	idleWaitTicks = 200
+	blackHoleTachyonEnergy = 50000
+	unstableContainerBaseCapacity = 20000000
+
+[augments]
+	augmenterMaxEnergy = 500000000
+
+[interaction]
+	machineVolumeMultiplier = 1.0

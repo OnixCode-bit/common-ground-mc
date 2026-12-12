@@ -1,0 +1,15 @@
+{
+  "type": "createaddition:charging",
+  "energy": 36000,
+  "ingredients": [
+    {
+      "item": "alltheores:gold_plate"
+    }
+  ],
+  "max_charge_rate": 360,
+  "results": [
+    {
+      "id": "alltheores:electrum_plate"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:kiwi_seed",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:kiwiseeditem",
+      "required": false
+    }
+  ]
+}

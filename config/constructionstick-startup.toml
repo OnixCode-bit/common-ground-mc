@@ -1,0 +1,54 @@
+[wooden_stick]
+	durability = 59
+	batteryStorage = 5000
+	batteryUsage = 10
+	limit = 3
+	angel = 1
+	destruction = 1
+	upgradeable = true
+
+[copper_stick]
+	durability = 131
+	batteryStorage = 10000
+	batteryUsage = 10
+	limit = 9
+	angel = 2
+	destruction = 3
+	upgradeable = true
+
+[iron_stick]
+	durability = 250
+	batteryStorage = 25000
+	batteryUsage = 10
+	limit = 27
+	angel = 4
+	destruction = 9
+	upgradeable = true
+
+[diamond_stick]
+	durability = 1561
+	batteryStorage = 100000
+	batteryUsage = 10
+	limit = 128
+	angel = 8
+	destruction = 25
+	upgradeable = true
+
+[netherite_stick]
+	durability = 2031
+	batteryStorage = 200000
+	batteryUsage = 10
+	limit = 1024
+	angel = 16
+	destruction = 81
+	upgradeable = true
+
+[misc]
+	MaxRange = 100
+	UndoHistory = 3
+	AngelFalling = false
+	SimilarBlocks = ["minecraft:dirt;minecraft:grass_block;minecraft:coarse_dirt;minecraft:podzol;minecraft:mycelium;minecraft:farmland;minecraft:dirt_path;minecraft:rooted_dirt"]
+
+[blockentity]
+	BEList = ["chiselsandbits", "mekanism", "waystones"]
+	BEWhitelist = false

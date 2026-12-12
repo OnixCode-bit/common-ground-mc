@@ -1,0 +1,3 @@
+[general]
+	maxChemicalRateNormal = 1000
+	maxChemicalRateAdvanced = 5000

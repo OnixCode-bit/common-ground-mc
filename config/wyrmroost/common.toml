@@ -1,0 +1,11 @@
+[general]
+	debugMode = false
+
+[dragons]
+	home_radius = 16
+	breath_lammability = 0.8
+	breed_limits = ["butterfly_leviathan:1", "royal_red:2"]
+
+	[dragons.griefing]
+		respect_mob_griefing = true
+		dragon_griefing = true

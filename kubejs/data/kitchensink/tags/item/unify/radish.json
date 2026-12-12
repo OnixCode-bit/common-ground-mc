@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:radish",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:radish",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:radishitem",
+      "required": false
+    }
+  ]
+}

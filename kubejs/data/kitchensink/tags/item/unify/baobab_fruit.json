@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "biomeswevegone:baobab_fruit",
+      "required": false
+    },
+    {
+      "id": "productivetrees:baobab_fruit",
+      "required": false
+    }
+  ]
+}

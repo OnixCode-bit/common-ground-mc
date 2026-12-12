@@ -1,0 +1,73 @@
+	[MachineAgricultureHusbandryConfig.AnimalFeederConfig]
+		maxProgress = 100
+		powerPerOperation = 400
+		maxStoredPower = 10000
+		maxAnimalInTheArea = 35
+
+	[MachineAgricultureHusbandryConfig.MobCrusherConfig]
+		maxProgress = 100
+		powerPerOperation = 50
+		maxStoredPower = 10000
+		tankSize = 32000
+		attackDamage = 75
+
+	[MachineAgricultureHusbandryConfig.SewageComposterConfig]
+		maxProgress = 100
+		powerPerTick = 40
+		maxStoredPower = 10000
+		maxTankSize = 8000
+
+	[MachineAgricultureHusbandryConfig.PlantGathererConfig]
+		maxProgress = 40
+		powerPerOperation = 400
+		maxStoredPower = 10000
+		maxSludgeTankSize = 8000
+		maxEtherTankSize = 1000
+
+	[MachineAgricultureHusbandryConfig.AnimalRancherConfig]
+		maxProgress = 100
+		powerPerOperation = 400
+		maxStoredPower = 10000
+		maxTankSize = 8000
+
+	[MachineAgricultureHusbandryConfig.PlantFertilizerConfig]
+		maxProgress = 50
+		powerPerOperation = 1000
+		maxStoredPower = 10000
+
+	[MachineAgricultureHusbandryConfig.SlaughterFactoryConfig]
+		maxProgress = 100
+		powerPerOperation = 400
+		maxStoredPower = 10000
+		maxMeatTankSize = 8000
+		maxPinkSlimeTankSize = 8000
+
+	[MachineAgricultureHusbandryConfig.PlantSowerConfig]
+		maxProgress = 40
+		powerPerOperation = 1000
+		maxStoredPower = 10000
+
+	[MachineAgricultureHusbandryConfig.MobDuplicatorConfig]
+		maxProgress = 62
+		powerPerOperation = 5000
+		maxStoredPower = 50000
+		tankSize = 8000
+		exactCopy = false
+		essenceNeeded = 12
+
+	[MachineAgricultureHusbandryConfig.WitherBuilderConfig]
+		maxProgress = 40
+		powerPerOperation = 20000
+		maxStoredPower = 70000
+
+	[MachineAgricultureHusbandryConfig.AnimalBabySeparatorConfig]
+		maxProgress = 100
+		powerPerOperation = 400
+		maxStoredPower = 10000
+
+	[MachineAgricultureHusbandryConfig.SewerConfig]
+		maxProgress = 100
+		powerPerOperation = 10
+		maxStoredPower = 10000
+		maxSewageTankSize = 8000
+		maxEssenceTankSize = 8000

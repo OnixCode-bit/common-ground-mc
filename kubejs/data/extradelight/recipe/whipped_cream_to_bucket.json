@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/whipped_cream"
+    },
+    {
+      "tag": "kitchensink:unify/whipped_cream"
+    },
+    {
+      "tag": "kitchensink:unify/whipped_cream"
+    },
+    {
+      "tag": "kitchensink:unify/whipped_cream"
+    },
+    {
+      "item": "minecraft:bucket"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:whipped_cream_fluid_bucket"
+  }
+}

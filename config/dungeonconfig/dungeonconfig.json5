@@ -1,0 +1,16 @@
+{
+
+  "titleScreenButton": false,
+
+  "menuBackground": "",
+
+  "menuBackgroundBlurPercent": 0,
+
+  "menuBackgroundDimPercent": 55,
+
+  "menuBackgroundFps": 30,
+
+  "menuMusic": "",
+
+  "menuMusicVolumePercent": 30
+}

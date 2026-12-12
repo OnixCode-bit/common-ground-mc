@@ -1,0 +1,16 @@
+{
+   "neoforge:conditions": [
+      {
+         "type": "neoforge:mod_loaded",
+         "modid": "mekanism"
+      }
+   ],
+   "transforms" : {
+      "cold" : "alltheores:lead_block"
+   },
+   "heatCapacity" : 500000,
+   "block" : "alltheores:uranium_block",
+   "temperature" : 438,
+   "thermalResistance" : 500,
+   "type" : "pneumaticcraft:heat_properties"
+}

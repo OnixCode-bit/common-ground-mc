@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:gold_dust",
+      "required": false
+    },
+    {
+      "id": "alltheores:gold_plate",
+      "required": false
+    }
+  ]
+}

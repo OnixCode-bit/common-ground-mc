@@ -1,0 +1,32 @@
+{
+	"flower_home_steads": {
+		"salt": 1455290924,
+		"separation": 40,
+		"spacing": 45
+	},
+	"forest_home_steads": {
+		"salt": 434016414,
+		"separation": 50,
+		"spacing": 65
+	},
+	"prospector_badlands_camp": {
+		"salt": 2122272372,
+		"separation": 40,
+		"spacing": 45
+	},
+	"prospector_cave_camp": {
+		"salt": 891634061,
+		"separation": 25,
+		"spacing": 30
+	},
+	"swamp_home_steads": {
+		"salt": 620878823,
+		"separation": 30,
+		"spacing": 40
+	},
+	"taiga_home_steads": {
+		"salt": 1421090506,
+		"separation": 45,
+		"spacing": 55
+	}
+}

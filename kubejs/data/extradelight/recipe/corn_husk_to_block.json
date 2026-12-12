@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/corn_husk"
+    },
+    {
+      "tag": "kitchensink:unify/corn_husk"
+    },
+    {
+      "tag": "kitchensink:unify/corn_husk"
+    },
+    {
+      "tag": "kitchensink:unify/corn_husk"
+    },
+    {
+      "tag": "kitchensink:unify/corn_husk"
+    },
+    {
+      "tag": "kitchensink:unify/corn_husk"
+    },
+    {
+      "tag": "kitchensink:unify/corn_husk"
+    },
+    {
+      "tag": "kitchensink:unify/corn_husk"
+    },
+    {
+      "tag": "kitchensink:unify/corn_husk"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:corn_husk_bundle"
+  }
+}

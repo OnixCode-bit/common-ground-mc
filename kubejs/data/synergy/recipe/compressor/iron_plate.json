@@ -1,0 +1,18 @@
+{
+  "type": "synergy:machine/compressor",
+  "consume_catalyst": false,
+  "energy": 500,
+  "input": {
+    "count": 1,
+    "item": "minecraft:iron_ingot"
+  },
+  "output": {
+    "count": 2,
+    "id": "alltheores:iron_plate"
+  },
+  "plate": {
+    "count": 1,
+    "item": "synergy:plate_mold"
+  },
+  "ticks": 80
+}

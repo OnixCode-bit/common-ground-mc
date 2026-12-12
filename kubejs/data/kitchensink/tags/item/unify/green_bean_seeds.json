@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:greenbean_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:green_bean_seeds",
+      "required": false
+    }
+  ]
+}

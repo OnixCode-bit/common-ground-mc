@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "createaddition:copper_wire",
+      "required": false
+    },
+    {
+      "id": "energizedpower:copper_wire",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:wire_copper",
+      "required": false
+    }
+  ]
+}

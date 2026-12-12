@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:toast_sandwich",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:toastsandwichitem",
+      "required": false
+    }
+  ]
+}

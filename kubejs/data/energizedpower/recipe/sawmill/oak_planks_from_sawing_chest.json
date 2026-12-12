@@ -1,0 +1,11 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": {
+    "tag": "kitchensink:unify/wooden_chest"
+  },
+  "output": {
+    "count": 7,
+    "item": "minecraft:oak_planks"
+  },
+  "sawdustAmount": 3
+}

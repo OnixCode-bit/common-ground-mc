@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "irons_jewelry:garnet",
+      "required": false
+    },
+    {
+      "id": "silentgems:garnet",
+      "required": false
+    }
+  ]
+}

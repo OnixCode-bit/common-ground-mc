@@ -1,0 +1,39 @@
+{
+  "type": "energizedpower:plant_growth_chamber",
+  "fluid": "minecraft:water",
+  "fluidConsumption": 0.0625,
+  "ingredient": {
+    "tag": "kitchensink:unify/tomato_seeds"
+  },
+  "outputs": [
+    {
+      "output": {
+        "item": "farmersdelight:tomato_seeds"
+      },
+      "percentages": [
+        1.0
+      ]
+    },
+    {
+      "output": {
+        "item": "farmersdelight:tomato"
+      },
+      "percentages": [
+        1.0,
+        0.75,
+        0.5,
+        0.25
+      ]
+    },
+    {
+      "output": {
+        "item": "farmersdelight:rotten_tomato"
+      },
+      "percentages": [
+        0.05
+      ]
+    }
+  ],
+  "soilType": "#energizedpower:flowers",
+  "ticks": 4000
+}

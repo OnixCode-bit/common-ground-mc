@@ -1,0 +1,21 @@
+[general]
+	forbiddenSounds = ["ui.", "music.", "ambient."]
+	lawfulAllList = false
+	defaultMuteVolume = 0.0
+	leftButtons = false
+	showTip = true
+	useDarkTheme = false
+	forbiddenMods = ["fabricloader", "neoforge", "java", "mixinextras", "fiber", "extremesoundmuffler"]
+	useGlobalMuffledSounds = false
+
+[inventory_button]
+	disableInventoryButton = false
+	invButtonX = 75
+	invButtonY = 7
+	disableCreativeInventoryButton = false
+	creativeInvButtonX = 2
+	creativeInvButtonY = 2
+
+[Anchors]
+	disableAnchors = false
+	maxAnchorRange = 32

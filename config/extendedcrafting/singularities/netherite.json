@@ -1,0 +1,11 @@
+{
+  "name": "singularity.kitchensink.netherite",
+  "colors": [
+    "5a4a4a",
+    "2b2222"
+  ],
+  "materialCount": 2000,
+  "ingredient": {
+    "tag": "c:ingots/netherite"
+  }
+}

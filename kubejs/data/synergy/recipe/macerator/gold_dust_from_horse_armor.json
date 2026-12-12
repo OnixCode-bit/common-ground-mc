@@ -1,0 +1,13 @@
+{
+  "type": "synergy:machine/macerator",
+  "energy": 500,
+  "input": {
+    "count": 1,
+    "item": "minecraft:golden_horse_armor"
+  },
+  "output": {
+    "count": 5,
+    "id": "alltheores:gold_dust"
+  },
+  "ticks": 100
+}

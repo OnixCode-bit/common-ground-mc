@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "farmersdelight:ham",
+      "required": false
+    },
+    {
+      "id": "merrymaking:ham",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:grape_juice",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:grapejuiceitem",
+      "required": false
+    }
+  ]
+}

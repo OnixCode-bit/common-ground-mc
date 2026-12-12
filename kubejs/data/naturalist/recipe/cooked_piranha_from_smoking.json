@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "tag": "kitchensink:unify/piranha"
+  },
+  "result": {
+    "id": "naturalist:cooked_piranha"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

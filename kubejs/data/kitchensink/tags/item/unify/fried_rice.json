@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "farmersdelight:fried_rice",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:friedriceitem",
+      "required": false
+    }
+  ]
+}

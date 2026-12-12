@@ -1,0 +1,8 @@
+[behavior]
+	travelKeyHoldDelayTicks = 8
+
+[visual]
+	machineParticles = true
+	anchorsUseIconAsBlock = true
+	anchorBackgroundColor = "0B4D42"
+	anchorActiveColor = "55FFFF"

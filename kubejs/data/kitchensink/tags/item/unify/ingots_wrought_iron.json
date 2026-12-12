@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "synergy:wrought_iron_ingot",
+      "required": false
+    },
+    {
+      "id": "twilightforest:wrought_iron_bar",
+      "required": false
+    }
+  ]
+}

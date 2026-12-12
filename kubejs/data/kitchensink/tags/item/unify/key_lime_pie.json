@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:key_lime_pie",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:keylimepieitem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "immersiveengineering:railgun"
+    },
+    "2": {
+      "item": "immersiveengineering:component_electronic_adv"
+    },
+    "3": {
+      "item": "immersiveengineering:circuit_board"
+    },
+    "4": {
+      "item": "fluxnetworks:flux_core"
+    },
+    "5": {
+      "item": "appflux:core_256m"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "immersiveengineering:tesla_coil"
+    },
+    "N": {
+      "item": "immersiveengineering:chemthrower"
+    },
+    "O": {
+      "item": "immersiveengineering:skyhook"
+    },
+    "P": {
+      "item": "immersiveengineering:revolver"
+    },
+    "Q": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "R": {
+      "item": "draconicevolution:awakened_core"
+    },
+    "S": {
+      "item": "bigreactors:insanite_block"
+    },
+    "T": {
+      "item": "immersiveengineering:capacitor_hv"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "powah:nitro_crystal_block"
+    }
+  },
+  "result": {
+    "id": "immersiveengineering:capacitor_creative",
+    "count": 1
+  }
+}

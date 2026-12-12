@@ -1,0 +1,341 @@
+[tools_and_abilities]
+	supernova_cost = 60
+
+	[tools_and_abilities.suns_blessing]
+		suns_blessing_duration = 60
+		suns_blessing_attack_multiplier = 1.0
+		solar_beam_cost = 5
+
+	[tools_and_abilities.wrought_helm]
+		breakable = false
+
+		[tools_and_abilities.wrought_helm.armor_config]
+			damage_reduction_multiplier = 1.0
+			toughness_multiplier = 1.0
+
+	[tools_and_abilities.axe_of_a_thousand_metals]
+		breakable = false
+
+		[tools_and_abilities.axe_of_a_thousand_metals.tool_config]
+			attack_damage = 9.0
+			attack_speed = 0.8999999761581421
+
+	[tools_and_abilities.sol_visage]
+		breakable = false
+		max_followers = 10
+
+		[tools_and_abilities.sol_visage.armor_config]
+			damage_reduction_multiplier = 1.0
+			toughness_multiplier = 1.0
+
+	[tools_and_abilities.ice_crystal]
+		attack_multiplier = 1.0
+		breakable = false
+		durability = 600
+		freeze_duration = 50
+
+		[tools_and_abilities.umvuthana_mask.armor_config]
+			damage_reduction_multiplier = 1.0
+			toughness_multiplier = 1.0
+
+		[tools_and_abilities.geomancerArmor.armor_config]
+			damage_reduction_multiplier = 1.0
+			toughness_multiplier = 1.0
+
+		[tools_and_abilities.spear.tool_config]
+			attack_damage = 5.0
+			attack_speed = 1.600000023841858
+
+	[tools_and_abilities.naga_fang_dagger]
+		poison_duration = 40
+		backstab_damage_mult = 2.0
+
+		[tools_and_abilities.naga_fang_dagger.tool_config]
+			attack_damage = 3.0
+			attack_speed = 2.0
+
+	[tools_and_abilities.blowgun]
+		poison_duration = 40
+		attack_damage = 1.0
+
+	[tools_and_abilities.earthrend_gauntlet]
+		attack_multiplier = 1.0
+		breakable = false
+		durability = 400
+		enable_tunneling = true
+
+		[tools_and_abilities.earthrend_gauntlet.tool_config]
+			attack_damage = 6.0
+			attack_speed = 1.2000000476837158
+
+	[tools_and_abilities.sculptor_staff]
+		attack_multiplier = 1.0
+
+		[tools_and_abilities.sculptor_staff.tool_config]
+			attack_damage = 3.0
+			attack_speed = 1.0
+
+	[tools_and_abilities.elokosa_paw]
+		effect_duration = 600
+		cooldown = 1800
+		number_of_uses = 3
+
+	[mobs.frostmaw]
+		has_boss_bar = true
+		heals_out_of_battle = true
+		stealable_ice_crystal = true
+		reset_health_when_respawn = true
+
+		[mobs.frostmaw.biome_config]
+			biome_tags = ["c:is_snowy,!c:is_ocean,!c:is_river,!c:is_beach,!c:is_forest,!c:is_taiga"]
+			biome_whitelist = []
+			biome_blacklist = []
+
+		[mobs.frostmaw.generation_config]
+			generation_distance = 25
+			generation_separation = 8
+			height_max = 100.0
+			height_min = 50.0
+			avoid_structures = ["minecraft:villages", "minecraft:pillager_outposts"]
+
+		[mobs.frostmaw.combat_config]
+			health_multiplier = 1.0
+			attack_multiplier = 1.0
+
+	[mobs.umvuthi]
+		has_boss_bar = true
+		heals_out_of_battle = true
+		trade_which_item = "minecraft:gold_block"
+		trade_how_many = 7
+		reset_health_when_respawn = true
+		spawn_healers_threshold = 45
+
+		[mobs.umvuthi.biome_config]
+			biome_tags = ["c:is_savanna"]
+			biome_whitelist = []
+			biome_blacklist = []
+
+		[mobs.umvuthi.generation_config]
+			generation_distance = 25
+			generation_separation = 8
+			height_max = 100.0
+			height_min = 50.0
+			avoid_structures = ["minecraft:villages", "minecraft:pillager_outposts"]
+
+		[mobs.umvuthi.combat_config]
+			health_multiplier = 1.0
+			attack_multiplier = 1.0
+
+	[mobs.ferrous_wroughtnaut]
+		has_boss_bar = true
+		heals_out_of_battle = true
+		reset_health_when_respawn = true
+
+		[mobs.ferrous_wroughtnaut.biome_config]
+			biome_tags = ["!c:is_ocean"]
+			biome_whitelist = []
+			biome_blacklist = []
+
+		[mobs.ferrous_wroughtnaut.generation_config]
+			generation_distance = 15
+			generation_separation = 5
+			height_max = 50.0
+			height_min = 20.0
+			avoid_structures = []
+
+		[mobs.ferrous_wroughtnaut.combat_config]
+			health_multiplier = 1.0
+			attack_multiplier = 1.0
+
+	[mobs.sculptor]
+		test_height = 60
+		test_time_limit = 400
+		heals_out_of_battle = true
+		has_boss_bar = true
+		trade_which_item = "mowziesmobs:bluff_rod"
+		trade_how_many = 1
+		disappear_after_reward = true
+
+		[mobs.sculptor.biome_config]
+			biome_tags = ["c:is_mountain/peak"]
+			biome_whitelist = []
+			biome_blacklist = []
+
+		[mobs.sculptor.generation_config]
+			generation_distance = 25
+			generation_separation = 8
+			height_max = 200.0
+			height_min = 120.0
+			avoid_structures = []
+
+		[mobs.sculptor.combat_config]
+			health_multiplier = 1.0
+			attack_multiplier = 1.0
+
+		[mobs.grottol.biome_config]
+			biome_tags = ["!c:is_mushroom"]
+			biome_whitelist = []
+			biome_blacklist = []
+
+		[mobs.grottol.spawn_config]
+			spawn_rate = 2
+			min_group_size = 1
+			max_group_size = 1
+			extra_rarity = 1.0
+			dimensions = ["minecraft:overworld"]
+			allowed_blocks = []
+			allowed_block_tags = ["minecraft:base_stone_overworld"]
+			height_max = 16
+			height_min = -65
+			needs_darkness = true
+			needs_see_sky = false
+			needs_cant_see_sky = true
+			avoid_structures = []
+
+		[mobs.grottol.combat_config]
+			health_multiplier = 1.0
+			attack_multiplier = 1.0
+
+		[mobs.lantern.biome_config]
+			biome_tags = ["c:is_forest,mowziesmobs:is_magical,!c:is_snowy"]
+			biome_whitelist = []
+			biome_blacklist = []
+
+		[mobs.lantern.spawn_config]
+			spawn_rate = 5
+			min_group_size = 2
+			max_group_size = 4
+			extra_rarity = 1.0
+			dimensions = ["minecraft:overworld"]
+			allowed_blocks = []
+			allowed_block_tags = ["minecraft:animals_spawnable_on", "minecraft:leaves", "minecraft:logs"]
+			height_max = -65
+			height_min = 60
+			needs_darkness = true
+			needs_see_sky = false
+			needs_cant_see_sky = false
+			avoid_structures = []
+
+		[mobs.lantern.combat_config]
+			health_multiplier = 1.0
+			attack_multiplier = 1.0
+
+		[mobs.umvuthana.biome_config]
+			biome_tags = ["c:is_savanna"]
+			biome_whitelist = []
+			biome_blacklist = []
+
+		[mobs.umvuthana.spawn_config]
+			spawn_rate = 5
+			min_group_size = 1
+			max_group_size = 1
+			extra_rarity = 1.0
+			dimensions = ["minecraft:overworld"]
+			allowed_blocks = []
+			allowed_block_tags = ["minecraft:animals_spawnable_on", "minecraft:sand"]
+			height_max = -65
+			height_min = 60
+			needs_darkness = false
+			needs_see_sky = false
+			needs_cant_see_sky = false
+			avoid_structures = ["minecraft:villages", "minecraft:pillager_outposts", "mowziesmobs:umvuthana_groves"]
+
+		[mobs.umvuthana.combat_config]
+			health_multiplier = 1.0
+			attack_multiplier = 1.0
+
+		[mobs.naga.biome_config]
+			biome_tags = ["c:is_beach,c:is_mountain", "c:is_beach,minecraft:is_hill"]
+			biome_whitelist = ["minecraft:stony_shore"]
+			biome_blacklist = []
+
+		[mobs.naga.spawn_config]
+			spawn_rate = 20
+			min_group_size = 1
+			max_group_size = 2
+			extra_rarity = 1.0
+			dimensions = ["minecraft:overworld"]
+			allowed_blocks = []
+			allowed_block_tags = ["minecraft:animals_spawnable_on", "minecraft:base_stone_overworld"]
+			height_max = -65
+			height_min = 68
+			needs_darkness = true
+			needs_see_sky = true
+			needs_cant_see_sky = false
+			avoid_structures = ["minecraft:villages", "minecraft:pillager_outposts"]
+
+		[mobs.naga.combat_config]
+			health_multiplier = 1.0
+			attack_multiplier = 1.0
+
+		[mobs.foliaath.biome_config]
+			biome_tags = ["c:is_jungle"]
+			biome_whitelist = []
+			biome_blacklist = []
+
+		[mobs.foliaath.spawn_config]
+			spawn_rate = 70
+			min_group_size = 1
+			max_group_size = 4
+			extra_rarity = 1.0
+			dimensions = ["minecraft:overworld"]
+			allowed_blocks = []
+			allowed_block_tags = ["minecraft:animals_spawnable_on", "minecraft:leaves", "minecraft:logs"]
+			height_max = -65
+			height_min = 60
+			needs_darkness = true
+			needs_see_sky = false
+			needs_cant_see_sky = false
+			avoid_structures = ["minecraft:villages", "minecraft:pillager_outposts"]
+
+		[mobs.foliaath.combat_config]
+			health_multiplier = 1.0
+			attack_multiplier = 1.0
+
+		[mobs.bluff.biome_config]
+			biome_tags = []
+			biome_whitelist = []
+			biome_blacklist = []
+
+		[mobs.bluff.spawn_config]
+			spawn_rate = 10
+			min_group_size = 2
+			max_group_size = 3
+			extra_rarity = 1.0
+			dimensions = ["minecraft:overworld"]
+			allowed_blocks = []
+			allowed_block_tags = []
+			height_max = -65
+			height_min = -65
+			needs_darkness = true
+			needs_see_sky = false
+			needs_cant_see_sky = true
+			avoid_structures = []
+
+		[mobs.bluff.combat_config]
+			health_multiplier = 1.0
+			attack_multiplier = 1.0
+
+		[mobs.Elokosa.biome_config]
+			biome_tags = ["c:is_jungle"]
+			biome_whitelist = []
+			biome_blacklist = []
+
+		[mobs.Elokosa.spawn_config]
+			spawn_rate = 5
+			min_group_size = 1
+			max_group_size = 1
+			extra_rarity = 1.0
+			dimensions = ["minecraft:overworld"]
+			allowed_blocks = []
+			allowed_block_tags = ["minecraft:leaves", "minecraft:logs"]
+			height_max = -65
+			height_min = 60
+			needs_darkness = false
+			needs_see_sky = false
+			needs_cant_see_sky = false
+			avoid_structures = ["minecraft:villages", "minecraft:pillager_outposts"]
+
+		[mobs.Elokosa.combat_config]
+			health_multiplier = 1.0
+			attack_multiplier = 1.0

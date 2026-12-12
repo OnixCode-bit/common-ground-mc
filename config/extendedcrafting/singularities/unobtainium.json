@@ -1,0 +1,11 @@
+{
+  "name": "singularity.kitchensink.unobtainium",
+  "colors": [
+    "c77dff",
+    "6a2c99"
+  ],
+  "materialCount": 500,
+  "ingredient": {
+    "tag": "c:ingots/unobtainium"
+  }
+}

@@ -1,0 +1,32 @@
+[Client]
+    playToggleSound = true
+
+    showToggleMessage = true
+
+    showDemagnetizationArea = true
+
+[General]
+    basicMagnetRange = 5
+
+    advancedMagnetRange = 8
+
+    advancedMagnetMinRange = 3
+
+    advancedMagnetMaxRange = 11
+
+    [General."Demagnetization Coils"]
+        basicCoilRange = 2
+
+        basicCoilMinRange = 1
+
+        basicCoilMaxRange = 3
+
+        basicCoilFilter = false
+
+        advancedCoilRange = 3
+
+        advancedCoilMinRange = 1
+
+        advancedCoilMaxRange = 5
+
+        advancedCoilFilter = true

@@ -1,0 +1,9 @@
+placeholder = true
+
+[OneProbe]
+	enableOneProbeBasicInfo = true
+	enableOneProbeAdvancedInfo = true
+	enableOneProbeSneaking = true
+
+[integration]
+	enableGTCEU = true

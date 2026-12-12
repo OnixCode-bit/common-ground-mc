@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pamhc2foodcore:pastaitem",
+      "required": false
+    },
+    {
+      "id": "xycraft_machines:pasta",
+      "required": false
+    }
+  ]
+}

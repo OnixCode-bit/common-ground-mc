@@ -1,0 +1,10 @@
+{
+  "type": "extradelight:bottle_fluid",
+  "bottle": {
+    "tag": "kitchensink:unify/gravy"
+  },
+  "fluid": {
+    "amount": 250,
+    "fluid": "extradelight:gravy_fluid"
+  }
+}

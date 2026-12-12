@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:cheesecake_slice",
+      "required": false
+    },
+    {
+      "id": "meadow:cheesecake_slice",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+[general]
+	dayLength = 24000
+	giveTomeOnJoin = false
+
+[perks]
+	perkLevelCap = 30
+
+		[perks.root.armara]
+			expMultiplier = 1.0
+			extendedCombatDuration = 2400
+
+		[perks.root.discidia]
+			expMultiplier = 1.0
+			extendedCombatDuration = 2400
+
+		[perks.root.vicio]
+			expMultiplier = 1.0
+
+		[perks.root.aevitas]
+			expMultiplier = 1.0
+
+		[perks.root.evorsio]
+			expMultiplier = 1.0
+
+	[perks.key_projectile_proximity]
+		distanceCap = 100.0
+		additionalDamageMultiplier = 2.5
+
+	[perks.key_cull_attack]
+		cullHealthPercentage = 0.15
+
+	[perks.key_no_armor]
+		damageTakenMultiplier = 0.7
+
+	[perks.key_cheat_death]
+		cooldownTicks = 1800
+
+	[perks.key_mend_armor]
+		chanceToRepair = 800
+
+	[perks.key_last_breath]
+		damageMultiplier = 3.0
+		digSpeedMultiplier = 2.0
+
+	[perks.key_damage_effects]
+		effectApplicationChance = 0.2
+
+	[perks.key_projectile_distance]
+		distanceCap = 192.0
+		additionalDamageMultiplier = 1.5
+
+	[perks.key_grow_plants]
+		chance = 1.0
+		radius = 3
+
+	[perks.key_disarm]
+		disarmChance = 0.10000000149011612
+
+	[perks.key_damage_armor]
+		damageConversionPerArmor = 0.05000000074505806
+
+[enchantment_amulet]
+	chance2nd = 0.8
+	chance3rd = 0.25
+	chance2Level = 0.15
+	chanceToAll = 0.02
+	chanceToNonExisting = 0.35
+
+	[tiles.tree_beacon]
+		range = 12.0
+		production_pivot = 300
+		harvest_chance = 15
+		break_chance = 800
+		log_weight = 2
+
+[artifact]
+	triggerDelay = 240
+	triggerChance = 20
+	pulseDelay = 800
+	artifactConditionCountMin = 4
+	artifactConditionCountMax = 6
+	negativeEffectGainChance = 0.4000000059604645
+	positiveEffectChanceMin = 0.20000000298023224
+	positiveEffectChanceMax = 0.550000011920929
+	negativeEffectChanceMin = 0.30000001192092896
+	negativeEffectChanceMax = 0.699999988079071

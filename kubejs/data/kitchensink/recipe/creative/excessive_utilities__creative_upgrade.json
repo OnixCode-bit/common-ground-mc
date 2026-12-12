@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1K3ETE3K1",
+    "43L2F2L34",
+    "2E25T52E2",
+    "VTFTBTFTR",
+    "2E25T52E2",
+    "43L2F2L34",
+    "1K3ETE3K1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "excessive_utilities:opinium_core"
+    },
+    "2": {
+      "item": "excessive_utilities:bedrockium_ingot"
+    },
+    "3": {
+      "item": "excessive_utilities:demon_ingot"
+    },
+    "4": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "5": {
+      "item": "pipez:ultimate_upgrade"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "excessive_utilities:rainbow_generator"
+    },
+    "N": {
+      "item": "excessive_utilities:resonator"
+    },
+    "O": {
+      "item": "excessive_utilities:ender_quarry"
+    },
+    "P": {
+      "item": "excessive_utilities:wireless_fe_transmitter"
+    },
+    "Q": {
+      "item": "advanced_ae:quantum_core"
+    },
+    "R": {
+      "item": "projecte:red_matter_block"
+    },
+    "S": {
+      "item": "evolvedmekanism:multiversal_control_circuit"
+    },
+    "T": {
+      "item": "excessive_utilities:speed_upgrade_ultimate"
+    },
+    "V": {
+      "item": "laserio:overclocker_node"
+    }
+  },
+  "result": {
+    "id": "excessive_utilities:creative_upgrade",
+    "count": 1
+  }
+}

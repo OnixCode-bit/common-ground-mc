@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:lithium_nugget",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:lithium_nugget",
+      "required": false
+    }
+  ]
+}

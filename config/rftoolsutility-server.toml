@@ -1,0 +1,95 @@
+[crafter]
+	rfPerOperation = 100
+	speedOperations = 5
+	crafterMaxRF = 50000
+	crafterRFPerTick = 500
+
+[screen]
+	screenControllerMaxRF = 60000
+	screenControllerRFPerTick = 1000
+	buttonRFPerTick = 9
+	clockRFPerTick = 1
+	computerRFPerTick = 4
+	counterRFPerTick = 4
+	dimensionRFPerTick = 6
+	energyRFPerTick = 4
+	fluidRFPerTick = 4
+	itemstackRFPerTick = 4
+	machineInfoRFPerTick = 4
+	redstoneRFPerTick = 4
+	textRFPerTick = 0
+	screenRefreshTiming = 500
+
+[spawner]
+	maxMobInjections = 10
+
+[tank]
+	maxCapacity = 32000
+
+[teleporter]
+	transmitterMaxRF = 200000
+	transmitterRFPerTick = 1000
+	receiverMaxRF = 100000
+	receiverRFPerTick = 500
+	dialerMaxRF = 50000
+	dialerRFPerTick = 100
+	dimensionWarnPercentage = 5
+	advancedChargedPorterMaxRF = 1000000
+	chargedPorterMaxRF = 200000
+	chargedPorterRFPerTick = 2000
+	advancedSpeedBonus = 4
+	horizontalDialerRange = 10
+	verticalDialerRange = 5
+	rfPerDial = 1000
+	rfPerCheck = 5000
+	rfDialedConnectionPerTick = 10
+	rfStartTeleportLocal = 5000
+	rfStartTeleportDim = 100000
+	rfStartTeleportDist = 10
+	rfTeleportPerTick = 500
+	rfMatterIdleTick = 0
+	rfPerTeleportReceiver = 5000
+	rfBoostedTeleport = 20000
+	timeTeleportBaseLocal = 5
+	timeTeleportBaseDim = 50
+	timeTeleportDist = 10
+	whooshMessage = true
+	volumeTeleport = 1.0
+	volumeTeleportError = 1.0
+	checkUnloadedChunk = -1
+	checkUnloadedWorld = -1
+	logTeleportUsages = false
+	preventInterdimensionalTeleports = false
+	blacklistedTeleportationSources = ""
+	blacklistedTeleportationDestinations = ""
+
+[environmental]
+	environmentalMaxRF = 500000
+	environmentalRFPerTick = 20000
+	environmentalMinRFUsage = 5
+	mobsPowerMultiplier = 2.0
+	featherfallingRFPerTick = 0.001
+	featherfallingPlusRFPerTick = 0.003
+	flightRFPerTick = 0.004
+	glowingRFPerTick = 0.001
+	hasteRFPerTick = 0.001
+	hastePlusRFPerTick = 0.003
+	nightvisionRFPerTick = 0.001
+	peacefulRFPerTick = 0.001
+	regenerationRFPerTick = 0.0015
+	regenerationPlusRFPerTick = 0.0045
+	saturationRFPerTick = 0.001
+	saturationPlusRFPerTick = 0.003
+	speedRFPerTick = 0.001
+	speedPlusRFPerTick = 0.003
+	watherBreathingRFPerTick = 0.001
+	luckRFPerTick = 0.002
+	noTeleportRFPerTick = 0.002
+	blindnessRFPerTick = 0.01
+	blindnessAvailable = false
+	weaknessRFPerTick = 0.01
+	weaknessAvailable = false
+	poisonRFPerTick = 0.02
+	poisonAvailable = false
+	slownessRFPerTick = 0.012
+	slownessAvailable = false

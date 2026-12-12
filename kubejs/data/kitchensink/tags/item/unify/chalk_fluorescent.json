@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "dyenamicsandfriends:chalk_fluorescent_chalk",
+      "required": false
+    },
+    {
+      "id": "occultism_dyenamics:chalk_fluorescent",
+      "required": false
+    }
+  ]
+}

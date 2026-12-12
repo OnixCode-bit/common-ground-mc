@@ -1,0 +1,33 @@
+{
+  "feature": "evolvedmekanism:ore_noctis_buried",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "evolvedmekanism:configurable_constant",
+        "ore_type": {
+          "type": "noctis_rozuli",
+          "index": 1
+        }
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 65
+        },
+        "max_inclusive": {
+          "absolute": 247
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

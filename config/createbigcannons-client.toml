@@ -1,0 +1,66 @@
+[client]
+	showAutocannonPlumes = true
+	showDropMortarPlumes = true
+	showMortarStoneClouds = true
+	fluidBlobParticleCount = 20
+	blockArmorInfoPrecision = 2
+	useShaderCompatibleGraphics = false
+	enableEmissiveTracers = false
+	moltenMetalTransparency = 1.0
+	blastEffectDelaySpeed = 320.0
+	highlightFuzeInputOnShellBlocks = true
+
+	[client.projectileFlybySounds]
+		enableBigCannonProjectileFlybySounds = true
+		enableAutocannonProjectileFlybySounds = true
+
+	[client.cannonMountGoggleTooltip]
+		anglePrecision = 2
+		use180_180RangeForYaw = false
+
+	[client.screenShake]
+		cannonScreenShakeIntensity = 1.2999999523162842
+		cannonScreenShakeSpringiness = 0.07999999821186066
+		cannonScreenShakeDecay = 0.30000001192092896
+
+	[client.bigCannonBlast]
+		showBigCannonPlumes = true
+		showExtraSmoke = true
+		showExtraFlames = true
+		screenShakePowerMultiplier = 6.0
+		screenShakePowerLimit = 45.0
+
+	[client.flakClouds]
+		showFlakClouds = true
+		showExtraFlames = true
+		showExtraShockwave = true
+		showExtraTrails = true
+
+	[client.shrapnelClouds]
+		showShrapnelClouds = true
+		showExtraFlames = true
+		showExtraShockwave = true
+
+	[client.fluidShellClouds]
+		showFluidShellClouds = true
+		showExtraFlames = true
+		showExtraShockwave = true
+
+	[client.projectileSplashes]
+		showProjectileSplashes = true
+
+	[client.projectileImpacts]
+		showProjectileImpacts = true
+
+	[client.sounds]
+		blastSoundAirAbsorption = true
+
+	[client.shellExplosions]
+		showShellExplosionClouds = true
+		showExtraTrails = true
+		screenShakePowerMultiplier = 6.0
+		screenShakePowerLimit = 45.0
+
+	[client.particleWindEffect]
+		maximumWindSpeed = 1.25
+		maximumWindBearingChangeSpeed = 8.0

@@ -1,0 +1,8 @@
+fluidDisplayUnit = "millibuckets"
+oppositeFluidDisplay = "never"
+numbedHeartFlickering = true
+intoxicationFoodOverlay = true
+scrambleChat = true
+scrambleName = true
+scrambleSign = true
+renderFluidInKeg = true

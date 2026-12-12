@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:chicken_noodle_soup",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:chickennoodlesoupitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:chickennoodlesoupitem",
+      "required": false
+    }
+  ]
+}

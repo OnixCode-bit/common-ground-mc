@@ -1,0 +1,10 @@
+[General]
+	allowTeleport = true
+	maxNextSearches = 100
+	displayCoordinates = true
+	maxRadius = 10000
+	structureBlacklist = []
+	defaultXpLevels = 0
+	xpLevelOverrides = []
+	maxSamples = 100000
+	compassDurability = 0

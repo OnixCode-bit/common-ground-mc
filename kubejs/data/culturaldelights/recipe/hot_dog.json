@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/cooked_sausage"
+    },
+    {
+      "tag": "culturaldelights:cheese_wedges"
+    },
+    {
+      "item": "farmersdelight:tomato_sauce"
+    },
+    {
+      "tag": "c:foods/bread"
+    }
+  ],
+  "result": {
+    "id": "culturaldelights:hot_dog",
+    "count": 1
+  }
+}

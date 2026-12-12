@@ -1,0 +1,2 @@
+[scryers_linkage]
+	blacklisted_capabilities = ["com.hollingsworth.arsnouveau.common.block.tile.LecternInvWrapper", "appeng.api.networking.IInWorldGridNodeHost"]

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:apple_pie",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:apple_pie",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:applepieitem",
+      "required": false
+    }
+  ]
+}

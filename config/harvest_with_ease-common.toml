@@ -1,0 +1,16 @@
+[compatibility]
+	crops = []
+	blacklist = []
+
+[balancing]
+	"require hoe" = false
+	"damage on harvest" = 0
+	"exhaustion multiplier" = 1.0
+	"exp on harvest" = 0
+	"gather drops" = false
+
+[multiharvest]
+	tiers = ["none", "wood", "stone", "iron", "gold", "diamond", "netherite"]
+	"multi-harvest starting tier" = "wood"
+	"starting harvest area size" = "SINGLE"
+	"area increment step" = "NONE"

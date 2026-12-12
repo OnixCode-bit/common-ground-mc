@@ -1,0 +1,30 @@
+[dimensional_mineshaft]
+
+	[dimensional_mineshaft.miner_foliot_unspecialized]
+		maxMiningTime = 400
+		rollsPerOperation = 1
+		durability = 1000
+
+	[dimensional_mineshaft.miner_djinni_ores]
+		maxMiningTime = 300
+		rollsPerOperation = 1
+		durability = 400
+
+	[dimensional_mineshaft.miner_afrit_deeps]
+		maxMiningTime = 200
+		rollsPerOperation = 1
+		durability = 800
+
+	[dimensional_mineshaft.miner_marid_master]
+		maxMiningTime = 100
+		rollsPerOperation = 1
+		durability = 1600
+
+	[dimensional_mineshaft.miner_ancient_eldritch]
+		maxMiningTime = 15
+		rollsPerOperation = 1
+		durability = 3200
+
+[rituals]
+	possibleSpiritNames = []
+	usePossibleSpiritNamesChance = 0.0

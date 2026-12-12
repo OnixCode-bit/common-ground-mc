@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:oat",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:oats_item",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:oatsitem",
+      "required": false
+    }
+  ]
+}

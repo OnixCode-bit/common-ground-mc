@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_bakeware"
+    },
+    {
+      "tag": "c:batter"
+    },
+    {
+      "tag": "c:sugar"
+    },
+    {
+      "tag": "kitchensink:unify/raisins"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:oatmealraisincookiesitem",
+    "count": 1
+  }
+}

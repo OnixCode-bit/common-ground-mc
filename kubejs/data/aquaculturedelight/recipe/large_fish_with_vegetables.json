@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:crops/tomato"
+    },
+    {
+      "item": "aquaculture:fish_fillet_cooked"
+    },
+    {
+      "item": "aquaculture:fish_fillet_cooked"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "c:crops/onion"
+    },
+    {
+      "tag": "kitchensink:unify/cooked_rice"
+    }
+  ],
+  "result": {
+    "id": "aquaculturedelight:large_fish_with_vegetables"
+  }
+}

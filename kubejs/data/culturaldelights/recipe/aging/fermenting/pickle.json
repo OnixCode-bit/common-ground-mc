@@ -1,0 +1,28 @@
+{
+  "type": "culturaldelights:aging",
+  "cooktime": 200,
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/cucumber"
+    },
+    {
+      "tag": "kitchensink:unify/cucumber"
+    },
+    {
+      "tag": "kitchensink:unify/cucumber"
+    },
+    {
+      "tag": "kitchensink:unify/cucumber"
+    },
+    {
+      "tag": "kitchensink:unify/vinegar"
+    },
+    {
+      "tag": "c:dusts/salt"
+    }
+  ],
+  "result": {
+    "id": "culturaldelights:pickle",
+    "count": 4
+  }
+}

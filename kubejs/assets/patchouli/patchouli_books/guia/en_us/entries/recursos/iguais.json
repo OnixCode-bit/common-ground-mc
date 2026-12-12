@@ -1,0 +1,16 @@
+{
+  "name": "Equal items across mods",
+  "icon": "minecraft:apple",
+  "category": "patchouli:recursos",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Items that do the same job in different mods (foods, juices, flours, dusts, salt...) $(thing)work in each other's recipes$(). Each mod still makes its own item; nothing is replaced.$(br2)In JEI they show up together in a ×N group."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The same goes for fluids: one mod's honey, milk or blood works in the other mods' machines. Molten metals are the exception: they become the ATO ones."
+    }
+  ]
+}

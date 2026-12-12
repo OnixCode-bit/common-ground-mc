@@ -1,0 +1,3 @@
+[wireless_transmission_station_tank_capacity]
+	chemicalTankCapacity = 10000
+	fluidTankCapacity = 10000

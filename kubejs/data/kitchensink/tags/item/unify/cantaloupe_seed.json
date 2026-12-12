@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:cantaloupe_seed",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:cantaloupeseeditem",
+      "required": false
+    }
+  ]
+}

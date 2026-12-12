@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:broccoli_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:broccoli_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:broccoliseeditem",
+      "required": false
+    }
+  ]
+}

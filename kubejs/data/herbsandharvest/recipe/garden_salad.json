@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "kitchensink:unify/cucumber"
+    },
+    {
+      "tag": "c:foods/lettuce"
+    },
+    {
+      "tag": "c:foods/onion"
+    },
+    {
+      "tag": "c:foods/tomato"
+    },
+    {
+      "tag": "c:foods/carrot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:garden_salad"
+  }
+}

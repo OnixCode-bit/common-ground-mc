@@ -1,0 +1,5 @@
+[mekasuit]
+	geothermalChargingRate = 10
+
+	[mekasuit.damage_absorption]
+		heatDamageReductionRatio = 0.8

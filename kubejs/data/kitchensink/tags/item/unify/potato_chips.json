@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:potato_chips",
+      "required": false
+    },
+    {
+      "id": "extradelight:potato_chips",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:potatochipsitem",
+      "required": false
+    }
+  ]
+}

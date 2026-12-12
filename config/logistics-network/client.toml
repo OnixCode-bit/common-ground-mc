@@ -1,0 +1,8 @@
+defaultNodeVisibility = true
+sidesFromClickedFace = false
+invertCopyPasteControls = false
+confirmNetworkCreation = true
+maxRenderedNodes = 200
+maxVisibleNodes = 500
+connectedNodeTextures = true
+theme = "dark"

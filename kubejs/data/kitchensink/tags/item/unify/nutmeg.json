@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:nutmeg",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:nutmegitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:nutmeg",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+enabled = true
+backupType = "FULL_BACKUPS"
+saveAll = true
+fullBackupTimer = 525960
+backupsToKeep = 10
+timer = 120
+compressionLevel = -1
+sendMessages = false
+maxDiskSize = "25 GB"
+outputPath = "simplebackups"
+noPlayerBackups = false
+createSubDirs = true
+useTickCounter = false
+
+[to_ignore]
+	ignored_paths = []
+	ignored_files = []
+	ignored_files_regex = ""
+
+[mod_compat]
+	mc2discord = true
+	onlyFavorites = false

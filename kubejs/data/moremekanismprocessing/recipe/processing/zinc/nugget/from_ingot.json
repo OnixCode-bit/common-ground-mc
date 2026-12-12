@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "alltheores:zinc_nugget",
+  "ingredients": [
+    {
+      "item": "alltheores:zinc_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "alltheores:zinc_nugget"
+  }
+}

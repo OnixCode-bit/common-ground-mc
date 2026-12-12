@@ -1,0 +1,7 @@
+	[core.general]
+		crashOnModCompatCrash = false
+		jeiHeuristicTags = true
+		reiHeuristicTags = true
+
+	[biome.general]
+		meneglinBiomeSpawnWeight = 5

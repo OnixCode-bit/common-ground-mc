@@ -1,0 +1,5 @@
+[source_fluid]
+	show_source_fluid = false
+
+[debug_numbers]
+	show_debug_numbers = false

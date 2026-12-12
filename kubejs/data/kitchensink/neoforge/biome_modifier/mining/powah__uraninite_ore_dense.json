@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "allthemodium"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "allthemodium:mining",
+  "features": "kitchensink:mining/powah__uraninite_ore_dense",
+  "step": "underground_ores"
+}

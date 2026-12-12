@@ -1,0 +1,4 @@
+[general]
+	dimensionCardDrain = 100
+	infinityCardDrain = 50
+	chunkLoadingEnabled = true

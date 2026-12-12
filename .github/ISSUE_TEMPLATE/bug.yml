@@ -1,0 +1,24 @@
+name: Bug
+description: Something in the pack does not work as expected (recipe, unification, EMC, loot, keybind...)
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Pack version
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or logs

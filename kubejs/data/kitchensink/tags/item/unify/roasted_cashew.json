@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pamhc2trees:roastedcashewitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:roasted_cashew",
+      "required": false
+    }
+  ]
+}

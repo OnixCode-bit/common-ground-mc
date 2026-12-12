@@ -1,0 +1,11 @@
+actuator_pickup_delay = 2
+
+[Visuals]
+	ui_interpolation_rate = 0.015
+	fluid_unit = "Buckets"
+
+["Debug Settings"]
+	show_item_tags = false
+	show_reload_message = true
+	show_hidden_recipes = false
+	show_blockstate_counts = false

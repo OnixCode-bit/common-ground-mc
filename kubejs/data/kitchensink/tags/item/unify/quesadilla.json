@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:quesadilla",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:quesadillaitem",
+      "required": false
+    }
+  ]
+}

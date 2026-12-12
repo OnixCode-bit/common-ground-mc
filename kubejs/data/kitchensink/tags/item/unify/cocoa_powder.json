@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:cocoa_powder",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:cocoapowderitem",
+      "required": false
+    }
+  ]
+}

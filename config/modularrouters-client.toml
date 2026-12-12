@@ -1,0 +1,5 @@
+[Misc]
+	alwaysShowSettings = true
+	moduleGuiBackgroundTint = true
+	renderFlyingItems = true
+	heldRouterShowsCamoRouters = true

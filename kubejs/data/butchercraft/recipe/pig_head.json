@@ -1,0 +1,141 @@
+{
+  "type": "butchercraft:butcher_block",
+  "carcass": {
+    "item": "butchercraft:pig_head_item"
+  },
+  "jei": [
+    {
+      "item": "butchercraft:eyeball"
+    },
+    {
+      "item": "butchercraft:brain"
+    },
+    {
+      "item": "butchercraft:tongue"
+    },
+    {
+      "item": "butchercraft:pig_skull_head_item"
+    },
+    {
+      "item": "butchercraft:pork_scraps"
+    },
+    {
+      "tag": "kitchensink:unify/leather_scrap"
+    },
+    {
+      "item": "butchercraft:ear"
+    },
+    {
+      "item": "butchercraft:snout"
+    }
+  ],
+  "tools": [
+    {
+      "count": 1,
+      "damage": true,
+      "effects": [
+        {
+          "chance": 0.8,
+          "duration": 3600,
+          "location": "butchercraft:dirty_hands"
+        },
+        {
+          "chance": 0.8,
+          "duration": 3600,
+          "location": "butchercraft:blood_trail"
+        },
+        {
+          "chance": 0.8,
+          "duration": 3600,
+          "location": "butchercraft:pungent_reek"
+        },
+        {
+          "chance": 0.8,
+          "duration": 3600,
+          "location": "butchercraft:blood_splatter"
+        }
+      ],
+      "loot_table": "butchercraft:butcherblock/pig_head",
+      "models": [
+        {
+          "IsBlock": true,
+          "animation": {
+            "location": {
+              "x": {
+                "speed": 1.0
+              }
+            },
+            "rotation": {},
+            "scale": {
+              "x": {
+                "max": 1.0,
+                "min": 1.0,
+                "speed": 1.0
+              },
+              "y": {
+                "max": 1.0,
+                "min": 1.0,
+                "speed": 1.0
+              },
+              "z": {
+                "max": 1.0,
+                "min": 1.0,
+                "speed": 1.0
+              }
+            }
+          },
+          "location": "butchercraft:meathook/pig_head"
+        },
+        {
+          "animation": {
+            "location": {
+              "x": {
+                "max": 8.0,
+                "min": -8.0
+              },
+              "y": {
+                "max": 14.0,
+                "min": -14.0
+              },
+              "z": {
+                "max": 8.0,
+                "min": -8.0
+              }
+            },
+            "rotation": {
+              "z": {
+                "loop": true,
+                "max": 45.0,
+                "min": -45.0,
+                "pingpong": true,
+                "speed": 0.05
+              }
+            },
+            "scale": {
+              "x": {
+                "max": 0.5,
+                "min": -0.5,
+                "speed": 1.0
+              },
+              "y": {
+                "max": 0.5,
+                "min": -0.5,
+                "speed": 1.0
+              },
+              "z": {
+                "max": 0.5,
+                "min": -0.5,
+                "speed": 1.0
+              }
+            }
+          },
+          "location": "butchercraft:gut_knife"
+        }
+      ],
+      "tool": {
+        "item": "butchercraft:gut_knife"
+      },
+      "uses": 4
+    }
+  ]
+}

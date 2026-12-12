@@ -1,0 +1,13 @@
+[textures]
+	vanilla_textures = false
+	new_textures = true
+
+[particles]
+	unopened_particles = true
+	refresh_particles = true
+	decay_particles = true
+
+[notifications]
+	display_toasts = true
+	disable_notifications = false
+	notification_delay = 600

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "livingthings:cooked_ostrich",
+      "required": false
+    },
+    {
+      "id": "reanimal:cooked_ostrich_meat",
+      "required": false
+    }
+  ]
+}

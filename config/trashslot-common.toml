@@ -1,0 +1,5 @@
+enableHints = true
+allowDeletionWhileTrashSlotIsInvisible = false
+deletionDenyList = []
+instantDeletion = false
+enableDeleteKeysInCreative = true

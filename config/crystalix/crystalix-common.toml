@@ -1,0 +1,2 @@
+max_edit_operations = 512
+max_edit_force = 16384

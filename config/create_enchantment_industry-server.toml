@@ -1,0 +1,54 @@
+[kinetics]
+	deployerKillDropXp = true
+	deployerKillXpScale = 1.0
+	deployerMineDropXp = true
+	deployerMineXpScale = 1.0
+	deployerCollectXp = true
+	deployerMendItem = true
+	deployerSweepAttack = true
+	crushingWheelKillDropXp = true
+	crushingWheelKillDropXpChance = 0.30000001192092896
+	crushingWheelKillDropXpScale = 0.3400000035762787
+
+		[kinetics.stressValues.v1]
+
+			[kinetics.stressValues.v1.impact]
+				mechanical_grindstone = 4.0
+				grindstone_drain = 4.0
+
+	[kinetics.fluids]
+		experienceVaporizeOnPlacement = true
+		printerFluidCapacity = 4000
+		enableWrittenBookPrinting = true
+		enableEnchantedBookPrinting = true
+		enableCreateCopiableItemPrinting = true
+		enablePackagePatternPrinting = true
+		enablePackageAddressPrinting = true
+		enableCustomNamePrinting = true
+		enableBannerPatternPrinting = true
+		printingCustomNameAsItemName = false
+		printingGenerationChange = -3
+		printingEnchantedBookCostMultiplier = 1.0
+		printingEnchantedBookDenylistStopCopying = true
+		blazeEnchanterFluidCapacity = 4000
+		blazeForgerFluidCapacity = 4000
+		experienceLanternFluidCapacity = 1000
+		experienceLanternDrainRate = 50
+		experienceLanternPullToggle = true
+		experienceLanternPullRadius = 10
+		experienceLanternPullForceMultiplier = 0.07500000298023224
+		mechanicalGrindstoneFluidCapacity = 5000
+
+	[kinetics.enchantments]
+		blazeEnchanterMaxEnchantLevel = 30
+		blazeEnchanterMaxSuperEnchantLevel = 60
+		enchantmentMaxLevelExtension = 1
+		ignoreEnchantmentCompatibility = true
+		splitEnchantmentRespectLevelExtension = false
+
+	[kinetics.processing]
+		regularLightningStrikeTransformXpBlockChance = 1.0
+		classicBlazeEnchanterFluidCapacity = 4000
+		classicBlazeEnchanterNormalEnchantingCostCoefficient = 1.0
+		classicBlazeEnchanterSuperEnchantingCostCoefficient = 1.0
+		classicBlazeEnchanterSuperEnchantingCurseLevelDroppingRate = 0.25

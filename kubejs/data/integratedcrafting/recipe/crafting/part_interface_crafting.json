@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ICI",
+    "VMW",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "C": {
+      "tag": "kitchensink:unify/crafting_table"
+    },
+    "V": {
+      "item": "integrateddynamics:variable_transformer_output"
+    },
+    "M": {
+      "item": "integrateddynamics:crystalized_menril_block"
+    },
+    "W": {
+      "item": "integrateddynamics:variable_transformer_input"
+    }
+  },
+  "result": {
+    "id": "integratedcrafting:part_interface_crafting"
+  }
+}

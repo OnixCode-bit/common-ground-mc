@@ -1,0 +1,21 @@
+[chunkloading]
+	has_cost = true
+	repeat_cost = true
+	cost = 10000
+	interval = 24000
+	initial_radius = 0
+	radius_incremental = false
+	radius_increment_item = "ars_nouveau:source_gem_block"
+	radius_increment_max = 1
+	require_online = true
+	max_rituals = 2147483647
+	log_chunkloading = false
+
+[locator]
+	threads = 1
+
+[mark_and_recall]
+	cost_player = 1000
+	cost_entity = 250
+	cost_location = 50
+	effect_duration = 300

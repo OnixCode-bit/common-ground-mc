@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "frightsdelight:soup_spider_eye",
+      "required": false
+    },
+    {
+      "id": "pamhc2fantasy:spidereyesoupitem",
+      "required": false
+    }
+  ]
+}

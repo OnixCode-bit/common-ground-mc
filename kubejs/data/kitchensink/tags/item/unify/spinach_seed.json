@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:spinach_seed",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:spinachseeditem",
+      "required": false
+    }
+  ]
+}

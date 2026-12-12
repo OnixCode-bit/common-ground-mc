@@ -1,0 +1,22 @@
+disableFancyTESR = false
+showTextOverlay = true
+manualGuiScale = 4
+badEyesight = false
+fluidFractions = true
+tagTooltips = false
+increasedTileRenderdistance = 1.5
+showUpdateNews = false
+fancyItemHolding = true
+stencilBufferEnabled = true
+earDefenders_SoundBlacklist = []
+enableVBO = true
+
+[wire_colors]
+	copper = 11758655
+	electrum = 15573061
+	steel = 7303023
+	structure_rope = 9862765
+	structure_steel = 7303023
+	redstone = 16723759
+	copper_insulated = 16445918
+	electrum_insulated = 10323322

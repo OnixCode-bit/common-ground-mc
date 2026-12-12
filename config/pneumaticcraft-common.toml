@@ -1,0 +1,160 @@
+[general]
+	enable_dungeon_loot = true
+	fuel_bucket_efficiency = 0.05
+	max_programming_area = 250000
+	min_fluid_fuel_temperature = 373
+	use_up_dyes_when_coloring = false
+	bandage_cooldown = 160
+	bandage_use_time = 40
+	bandage_health_restored = 6.0
+	plastic_brick_damage = 3.0
+	top_shows_fluids = false
+
+[worldgen]
+	oil_world_gen_dimension_whitelist = []
+	oil_world_gen_dimension_blacklist = []
+	no_oil_lakes_in_structures = true
+
+[machines]
+	aerial_interface_armor_compat = true
+	crop_sticks_growth_boost_chance = 0.002
+	electric_compressor_efficiency = 40
+	electrostatic_lightning_chance = 100000
+	elevator_base_blocks_per_base = 6
+	flux_compressor_efficiency = 40
+	solar_compressor_multiplier = 1.0
+	kerosene_lamp_can_use_any_fuel = true
+	kerosene_lamp_fuel_efficiency = 1.0
+	kinetic_compressor_efficiency = 40
+	liquid_hopper_dispenser = true
+	omni_hopper_dispenser = true
+	security_station_creative_players_exempt = false
+	security_station_allow_hacking = true
+	manual_compressor_air_per_cycle = 1000
+	manual_compressor_hunger_drain_per_cycle_step = 0.1
+	manual_compressor_allow_fake_players = false
+	pneumatic_dynamo_efficiency = 40
+	pneumatic_engine_efficiency = 40
+	pneumatic_generator_efficiency = 40
+	pneumatic_pump_efficiency = 40
+	pressurized_spawner_min_pressure = 10.0
+	speed_upgrade_speed_multiplier = 1.5
+	speed_upgrade_usage_multiplier = 1.649999976158142
+	disenchanting_blacklist = ["quark:ancient_tome", "tetra:*"]
+	aerial_interface_dimension_blacklist = []
+	vortex_cannon_player_boost_rate = 10
+
+[pneumatic_armor]
+	jet_boots_air_usage = 12
+	jet_boots_height_limit = 64
+	armor_startup_time = 200
+	flippers_speed_boost_ground = 0.03
+	flippers_speed_boost_floating = 0.045
+	repair_air_usage = 100
+	magnet_air_usage = 20
+	scuba_multiplier = 8
+	scuba_min_air_usage_increase_depth = 0
+	scuba_air_usage_per_block_depth = 0.0
+
+[advanced]
+	disable_kerosene_lamp_fake_air_block = false
+	fluid_tank_update_rate = 10
+	dont_update_infinite_water_sources = true
+
+[micromissiles]
+	base_explosion_damage = 1.0
+	damage_terrain = false
+	start_fires = false
+	launch_cooldown = 15
+	lifetime = 300
+	max_lifetime = 600
+	missile_pod_size = 100
+
+[minigun]
+	ap_ammo_damage_multiplier = 1.25
+	ap_ammo_ignore_armor_chance = 100
+	armor_piercing_ammo_cartridge_size = 500
+	base_damage = 6.0
+	base_range = 50
+	explosive_ammo_cartridge_size = 250
+	explosive_ammo_damage_multiplier = 0.2
+	explosive_ammo_explosion_chance = 50
+	explosive_ammo_explosion_power = 1.5
+	explosive_ammo_terrain_damage = false
+	freezing_ammo_block_ice_chance = 10
+	freezing_ammo_cartridge_size = 1000
+	freezing_ammo_entity_ice_chance = 20
+	incendiary_ammo_block_ignite_chance = 20
+	incendiary_ammo_cartridge_size = 1000
+	incendiary_ammo_entity_ignite_chance = 100
+	incendiary_ammo_fire_duration = 8
+	potion_proc_chance = 7
+	standard_ammo_cartridge_size = 2000
+	weighted_ammo_air_usage_multiplier = 8.0
+	weighted_ammo_cartridge_size = 500
+	weighted_ammo_damage_multiplier = 2.5
+	weighted_ammo_range_multiplier = 0.2
+	block_hit_particles = true
+	invulnerability_ticks = 10
+
+[integration]
+	ie_external_heater_heat_per_fe = 0.01
+	ie_external_heater_fe_per_tick = 100
+	mek_thermal_resistance_factor = 5.0
+	mek_thermal_conversion_efficiency = 0.01
+	cold_sweat_block_cooling = -2.0
+	cold_sweat_block_heating = 2.0
+	cold_sweat_air_con_efficiency = 1.0
+	curios_aerial_interface_access = true
+
+[recipes]
+	in_world_plastic_solidification = true
+	in_world_yeast_crafting = true
+
+[amadron]
+	numPeriodicOffers = 10
+	numVillagerOffers = 20
+	reshuffleInterval = 24000
+	max_trades_per_player = 50
+	notify_of_trade_addition = true
+	notify_of_trade_removal = true
+	notify_of_deal_made = true
+	amadrone_spawn_location = [30, 30, 0]
+	amadrone_spawn_location_relative_to_ground_level = true
+
+[heat]
+	block_thermal_resistance = 500.0
+	fluid_thermal_resistance = 100.0
+	air_thermal_resistance = 100.0
+	default_fluid_heat_capacity = 10000
+	ambient_temperature_biome_modifier = 25.0
+	ambient_temperature_height_modifier = 0.1
+	add_default_fluid_entries = true
+
+[logistics]
+	item_transport_cost = 1.0
+	fluid_transport_cost = 0.02
+	min_pressure = 3.0
+
+[jackhammer]
+	max_vein_miner_range = 10
+	base_air_usage = 50
+
+[villagers]
+	add_mechanic_house = 8
+	mechanic_trades = "ALL"
+
+[drones]
+	enable_drone_suffocation = true
+	drones_render_held_item = true
+	drones_can_import_xp_orbs = true
+	drones_can_be_picked_up = false
+	drone_debugger_path_particles = true
+	stop_drone_ai = false
+	max_drone_charging_station_search_range = 80
+	max_drone_teleport_range = 0
+	allow_navigate_to_unloaded_chunks = false
+	stuck_drone_teleport_ticks = 20
+	allow_any_player_var_query = true
+	allow_teleport_to_protected_area = true
+	chunkload_offline_time = 0

@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1K3ETE3K1",
+    "43L2F2L34",
+    "2E25T52E2",
+    "VTFTBTFTR",
+    "2E25T52E2",
+    "43L2F2L34",
+    "1K3ETE3K1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "iceandfire:dragonsteel_ice_ingot"
+    },
+    "2": {
+      "item": "iceandfire:dragonsteel_fire_ingot"
+    },
+    "3": {
+      "item": "iceandfire:dragonsteel_lightning_ingot"
+    },
+    "4": {
+      "item": "farmersdelight:honey_glazed_ham_block"
+    },
+    "5": {
+      "item": "vinery:jellie_wine"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "culturaldelights:glow_wine"
+    },
+    "N": {
+      "item": "minecraft:enchanted_golden_apple"
+    },
+    "O": {
+      "item": "endersdelight:chorus_pie"
+    },
+    "P": {
+      "item": "farmersdelight:stuffed_pumpkin_block"
+    },
+    "Q": {
+      "item": "draconicevolution:chaotic_core"
+    },
+    "R": {
+      "item": "twilightforest:fiery_block"
+    },
+    "S": {
+      "item": "farmersdelight:roast_chicken_block"
+    },
+    "T": {
+      "item": "iceandfire:dragon_meal"
+    },
+    "V": {
+      "item": "brewinandchewin:mead"
+    }
+  },
+  "result": {
+    "id": "iceandfire:creative_dragon_meal",
+    "count": 1
+  }
+}

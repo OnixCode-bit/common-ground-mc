@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:pumpkin_muffin",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:pumpkinmuffinitem",
+      "required": false
+    }
+  ]
+}

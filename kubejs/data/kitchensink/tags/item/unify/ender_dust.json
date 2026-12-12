@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ae2:ender_dust",
+      "required": false
+    },
+    {
+      "id": "enderio:powdered_ender_pearl",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:powdered_ender",
+      "required": false
+    },
+    {
+      "id": "potionsmaster:ender_powder",
+      "required": false
+    }
+  ]
+}

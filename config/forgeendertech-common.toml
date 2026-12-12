@@ -1,0 +1,12 @@
+debug = false
+
+[Painting]
+	requiresWaterBucket = true
+	requiresDye = true
+
+[SmokeContainers]
+	maxVentDuctLength = 256
+	ventReachDistance = 4
+	maxBlocksInMultiblock = 81
+	pumpedChimneyAirflow = 1
+	suctionHoppers = ["minecraft:hopper, 8", "brickhopper:brick_hopper, 6", "goldenhopper:golden_hopper, 12", "littlelogistics:rapid_hopper, 12"]

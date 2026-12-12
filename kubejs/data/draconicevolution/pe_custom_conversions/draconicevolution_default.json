@@ -1,0 +1,23 @@
+{
+  "replace": true,
+  "comment": "Sobrescrita (replace) de data/draconicevolution/pe_custom_conversions/draconicevolution_default.json do ProjectE_Integration-1.21.1-8.4.0.jar (08/12): igual ao original, com valores no CUSTO DA RECEITA do pack onde o valor fixo ficava mais de 10 EMC acima de uma receita mais barata (\"EMC Exploit\" no log). Entradas de item no fim vencem a tag do mesmo arquivo (o ProjectE aplica values.before em ordem; o último vence). Fragmento do caos 4.096.000 -> 4.095.522: 9 fragmentos grandes (9 x 9 x 9 pequenos, drop do guardião). Atualizar se o mod mudar o arquivo.",
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:dusts/draconium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 262144,
+        "id": "draconicevolution:dragon_heart"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4095522,
+        "id": "draconicevolution:chaos_shard"
+      }
+    ]
+  }
+}

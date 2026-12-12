@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/gravy"
+    },
+    {
+      "tag": "kitchensink:unify/gravy"
+    },
+    {
+      "tag": "kitchensink:unify/gravy"
+    },
+    {
+      "tag": "kitchensink:unify/gravy"
+    },
+    {
+      "item": "minecraft:bucket"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:gravy_fluid_bucket"
+  }
+}

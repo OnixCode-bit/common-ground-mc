@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:gravy_boat_item",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:gravyitem",
+      "required": false
+    }
+  ]
+}

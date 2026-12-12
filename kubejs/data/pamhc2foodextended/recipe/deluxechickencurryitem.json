@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_cuttingboard"
+    },
+    {
+      "tag": "kitchensink:unify/chicken_curry"
+    },
+    {
+      "tag": "c:crops/rice"
+    },
+    {
+      "item": "pamhc2foodextended:naanitem"
+    },
+    {
+      "item": "pamhc2foodextended:mangochutneyitem"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:deluxechickencurryitem",
+    "count": 1
+  }
+}

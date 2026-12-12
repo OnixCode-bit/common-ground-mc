@@ -1,0 +1,412 @@
+{
+	"abandoned_small_castle": {
+		"salt": 85683942,
+		"separation": 70,
+		"spacing": 90
+	},
+	"badlands_dwelling": {
+		"salt": 54062493,
+		"separation": 55,
+		"spacing": 75
+	},
+	"bamboo_firework_site": {
+		"salt": 72434277,
+		"separation": 30,
+		"spacing": 40
+	},
+	"basalt_castle": {
+		"salt": 39572947,
+		"separation": 25,
+		"spacing": 45
+	},
+	"basalt_factory_ruin": {
+		"salt": 38616066,
+		"separation": 16,
+		"spacing": 40
+	},
+	"bat_monolith": {
+		"salt": 63515397,
+		"separation": 95,
+		"spacing": 140
+	},
+	"bee_farm_cherry": {
+		"salt": 80145345,
+		"separation": 12,
+		"spacing": 30
+	},
+	"bee_farm_forest": {
+		"salt": 52676275,
+		"separation": 15,
+		"spacing": 40
+	},
+	"beetroot_patch": {
+		"salt": 31742963,
+		"separation": 2,
+		"spacing": 8
+	},
+	"birch_mushroom_cave": {
+		"salt": 82950274,
+		"separation": 15,
+		"spacing": 30
+	},
+	"candlemaker_house": {
+		"salt": 88902204,
+		"separation": 30,
+		"spacing": 50
+	},
+	"carrot_patch": {
+		"salt": 90519684,
+		"separation": 2,
+		"spacing": 7
+	},
+	"chorus_orchard": {
+		"salt": 19612320,
+		"separation": 27,
+		"spacing": 60
+	},
+	"concrete_mill_ruins_desert": {
+		"salt": 43989373,
+		"separation": 40,
+		"spacing": 50
+	},
+	"concrete_mill_ruins_shore": {
+		"salt": 93083295,
+		"separation": 25,
+		"spacing": 30
+	},
+	"dark_witch_keep": {
+		"salt": 80286661,
+		"separation": 50,
+		"spacing": 60
+	},
+	"effigy_patch_forest": {
+		"salt": 28748113,
+		"separation": 16,
+		"spacing": 24
+	},
+	"effigy_patch_jungle": {
+		"salt": 31976610,
+		"separation": 8,
+		"spacing": 14
+	},
+	"effigy_patch_mushroom": {
+		"salt": 13302459,
+		"separation": 4,
+		"spacing": 8
+	},
+	"effigy_patch_savanna": {
+		"salt": 57760837,
+		"separation": 6,
+		"spacing": 12
+	},
+	"effigy_patch_swamp": {
+		"salt": 59097140,
+		"separation": 9,
+		"spacing": 15
+	},
+	"ender_claw": {
+		"salt": 21731007,
+		"separation": 9,
+		"spacing": 30
+	},
+	"firewatch_tower": {
+		"salt": 19482044,
+		"separation": 75,
+		"spacing": 100
+	},
+	"forgotten_remnants": {
+		"salt": 14609234,
+		"separation": 4,
+		"spacing": 12
+	},
+	"frost_reactor_plant": {
+		"salt": 92934491,
+		"separation": 45,
+		"spacing": 50
+	},
+	"gallows": {
+		"salt": 11937847,
+		"separation": 10,
+		"spacing": 50
+	},
+	"hellish_orphanage": {
+		"salt": 66603948,
+		"separation": 20,
+		"spacing": 50
+	},
+	"hide_tannery_cherry": {
+		"salt": 70044418,
+		"separation": 35,
+		"spacing": 60
+	},
+	"hide_tannery_oak": {
+		"salt": 93198983,
+		"separation": 55,
+		"spacing": 80
+	},
+	"howlers_garrison": {
+		"salt": 40832627,
+		"separation": 12,
+		"spacing": 32
+	},
+	"ice_shanty": {
+		"salt": 95554105,
+		"separation": 20,
+		"spacing": 35
+	},
+	"infested_castle_stony": {
+		"salt": 25439096,
+		"separation": 35,
+		"spacing": 45
+	},
+	"lighthouse": {
+		"salt": 48151623,
+		"separation": 42,
+		"spacing": 108
+	},
+	"llama_sanctuary_hills": {
+		"salt": 81894083,
+		"separation": 13,
+		"spacing": 30
+	},
+	"llama_sanctuary_plateau": {
+		"salt": 27141095,
+		"separation": 14,
+		"spacing": 32
+	},
+	"lost_foot": {
+		"salt": 19670253,
+		"separation": 75,
+		"spacing": 120
+	},
+	"lumpy_tower": {
+		"salt": 69835014,
+		"separation": 10,
+		"spacing": 30
+	},
+	"marine_observation_hub": {
+		"salt": 50198703,
+		"separation": 5,
+		"spacing": 160
+	},
+	"melon_field": {
+		"salt": 69302036,
+		"separation": 40,
+		"spacing": 80
+	},
+	"melon_patch": {
+		"salt": 62436780,
+		"separation": 1,
+		"spacing": 17
+	},
+	"memorial_of_tonkis": {
+		"salt": 63482734,
+		"separation": 45,
+		"spacing": 90
+	},
+	"monster_egg": {
+		"salt": 19270044,
+		"separation": 8,
+		"spacing": 30
+	},
+	"monster_egg_banquet": {
+		"salt": 23108103,
+		"separation": 60,
+		"spacing": 110
+	},
+	"moss_blob": {
+		"salt": 75371766,
+		"separation": 1,
+		"spacing": 5
+	},
+	"mossy_roof_house": {
+		"salt": 83837866,
+		"separation": 45,
+		"spacing": 70
+	},
+	"mossy_roof_shed": {
+		"salt": 67048129,
+		"separation": 20,
+		"spacing": 50
+	},
+	"muddy_badlands_well": {
+		"salt": 50077583,
+		"separation": 25,
+		"spacing": 40
+	},
+	"mushroom_house": {
+		"salt": 29054525,
+		"separation": 25,
+		"spacing": 50
+	},
+	"obsidian_egg": {
+		"salt": 13096474,
+		"separation": 3,
+		"spacing": 12
+	},
+	"old_fort": {
+		"salt": 89543847,
+		"separation": 45,
+		"spacing": 70
+	},
+	"old_stable": {
+		"salt": 39285927,
+		"separation": 39,
+		"spacing": 80
+	},
+	"old_tiny_house": {
+		"salt": 84939291,
+		"separation": 30,
+		"spacing": 55
+	},
+	"potato_patch": {
+		"salt": 73970953,
+		"separation": 1,
+		"spacing": 7
+	},
+	"pumpkin_field": {
+		"salt": 49875918,
+		"separation": 80,
+		"spacing": 120
+	},
+	"pumpkin_patch": {
+		"salt": 47585503,
+		"separation": 1,
+		"spacing": 25
+	},
+	"river_boat": {
+		"salt": 40925850,
+		"separation": 1,
+		"spacing": 45
+	},
+	"rot_tree": {
+		"salt": 58375910,
+		"separation": 37,
+		"spacing": 66
+	},
+	"sand_ship": {
+		"salt": 10064451,
+		"separation": 59,
+		"spacing": 60
+	},
+	"sphinx_hidey_hole_icy": {
+		"salt": 27162599,
+		"separation": 15,
+		"spacing": 22
+	},
+	"sphinx_hidey_hole_sandy": {
+		"salt": 16948181,
+		"separation": 35,
+		"spacing": 50
+	},
+	"spider_cellar": {
+		"salt": 32377950,
+		"separation": 25,
+		"spacing": 60
+	},
+	"spruce_berry_farm": {
+		"salt": 29583744,
+		"separation": 45,
+		"spacing": 85
+	},
+	"spruce_cabin": {
+		"salt": 28325161,
+		"separation": 30,
+		"spacing": 60
+	},
+	"strider_stable": {
+		"salt": 72442665,
+		"separation": 15,
+		"spacing": 30
+	},
+	"sunken_steamboat": {
+		"salt": 69420842,
+		"separation": 28,
+		"spacing": 35
+	},
+	"tall_birch_house": {
+		"salt": 84672050,
+		"separation": 30,
+		"spacing": 60
+	},
+	"totem_pole": {
+		"salt": 58829375,
+		"separation": 5,
+		"spacing": 45
+	},
+	"tree_cage": {
+		"salt": 33746128,
+		"separation": 15,
+		"spacing": 20
+	},
+	"turtle_soup_kitchen": {
+		"salt": 37178504,
+		"separation": 40,
+		"spacing": 80
+	},
+	"vigilante_fort": {
+		"salt": 50521235,
+		"separation": 35,
+		"spacing": 50
+	},
+	"wandering_trader_cart_cold": {
+		"salt": 86291238,
+		"separation": 45,
+		"spacing": 75
+	},
+	"wandering_trader_cart_temperate": {
+		"salt": 41907044,
+		"separation": 35,
+		"spacing": 50
+	},
+	"warped_ender_claw": {
+		"salt": 21731007,
+		"separation": 10,
+		"spacing": 20
+	},
+	"water_tower_dark_oak": {
+		"salt": 38087860,
+		"separation": 20,
+		"spacing": 65
+	},
+	"water_tower_forest": {
+		"salt": 19209850,
+		"separation": 30,
+		"spacing": 100
+	},
+	"water_tower_oak": {
+		"salt": 37050964,
+		"separation": 20,
+		"spacing": 100
+	},
+	"water_tower_savanna": {
+		"salt": 29121069,
+		"separation": 30,
+		"spacing": 85
+	},
+	"water_tower_spruce": {
+		"salt": 31052885,
+		"separation": 20,
+		"spacing": 100
+	},
+	"wheat_patch": {
+		"salt": 91783742,
+		"separation": 1,
+		"spacing": 8
+	},
+	"woody_camp": {
+		"salt": 64148635,
+		"separation": 25,
+		"spacing": 50
+	},
+	"xocolatl_farm": {
+		"salt": 63562716,
+		"separation": 40,
+		"spacing": 60
+	},
+	"zen_chair_museum": {
+		"salt": 24670125,
+		"separation": 50,
+		"spacing": 130
+	}
+}

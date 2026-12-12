@@ -1,0 +1,16 @@
+{
+  "name": "Loot dos baús",
+  "icon": "minecraft:chest",
+  "category": "patchouli:fim",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Os baús das estruturas são $(thing)por jogador$() (Lootr): cada um pega o próprio loot do mesmo baú. Os baús também trazem itens de outros mods (Loot Integrations)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para não quebrar a progressão:$(li)élitro só no End;$(li)netherite fora do Nether e do End vira sucata;$(li)maçã encantada e totem aparecem pela metade nos baús de mods."
+    }
+  ]
+}

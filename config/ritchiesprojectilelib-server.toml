@@ -1,0 +1,5 @@
+[server]
+	maxChunksForceLoaded = 64
+	maxChunksLoadedEachTick = 32
+	projectileChunkAge = 3
+	entityLoadTimeout = 10

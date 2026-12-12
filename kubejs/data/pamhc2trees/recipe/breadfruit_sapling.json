@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/breadfruit"
+    },
+    {
+      "tag": "kitchensink:unify/breadfruit"
+    },
+    {
+      "tag": "kitchensink:unify/breadfruit"
+    },
+    {
+      "tag": "kitchensink:unify/breadfruit"
+    },
+    {
+      "tag": "kitchensink:unify/breadfruit"
+    },
+    {
+      "tag": "kitchensink:unify/breadfruit"
+    },
+    {
+      "tag": "kitchensink:unify/breadfruit"
+    },
+    {
+      "tag": "kitchensink:unify/breadfruit"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:breadfruit_sapling"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "actuallyadditions:rice_seeds",
+      "required": false
+    },
+    {
+      "id": "croptopia:rice_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:rice",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:riceseeditem",
+      "required": false
+    },
+    {
+      "id": "sushigocrafting:rice_seeds",
+      "required": false
+    },
+    {
+      "id": "synergy:rice_seed",
+      "required": false
+    }
+  ]
+}

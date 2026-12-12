@@ -1,0 +1,12 @@
+	[items.banner]
+		giveEffect = true
+		showTooltip = true
+
+	[items.hat]
+		damageReductionEnabled = true
+		damageReductionAmount = 40
+
+[blocks]
+	dryingDuration = 900
+	brewingDuration = 1200
+	jugEffectDuration = 900

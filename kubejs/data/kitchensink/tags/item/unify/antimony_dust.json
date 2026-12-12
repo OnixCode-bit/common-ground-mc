@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:antimony_dust",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:dust_antimony",
+      "required": false
+    }
+  ]
+}

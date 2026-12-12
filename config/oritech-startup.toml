@@ -1,0 +1,72 @@
+generateOresFabricOnly = true
+speedAddonSpeed = 0.5
+speedAddonEfficiency = 1.2
+efficiencyAddonEfficiency = 0.8
+ultimateAddonSpeed = 0.25
+ultimateAddonEfficiency = 1.1
+chamberAddonEfficiency = 1.5
+burstAddonTicks = 240
+tightMachineAddonHitboxes = true
+tightMachineFrameHitboxes = false
+tightCableHitboxes = true
+
+[basicJetpack]
+	energyCapacity = 100000
+	fuelCapacity = 4000
+	energyUsage = 128
+	fuelUsage = 10
+	chargeSpeed = 1024
+	speed = 0.4
+
+[exoJetpack]
+	energyCapacity = 5000000
+	fuelCapacity = 32000
+	energyUsage = 256
+	fuelUsage = 15
+	chargeSpeed = 10000
+	speed = 1.5
+
+[elytraJetpack]
+	energyCapacity = 100000
+	fuelCapacity = 4000
+	energyUsage = 128
+	fuelUsage = 10
+	chargeSpeed = 1024
+	speed = 0.6
+
+[exoElytraJetpack]
+	energyCapacity = 5000000
+	fuelCapacity = 32000
+	energyUsage = 256
+	fuelUsage = 15
+	chargeSpeed = 10000
+	speed = 1.4
+
+[exoChestplate]
+	energyCapacity = 5000000
+	energyUsage = 10000
+	chargeSpeed = 10000
+
+[basicDrill]
+	energyCapacity = 10000
+	energyUsage = 10
+	chargeSpeed = 512
+
+[chainSaw]
+	energyCapacity = 10000
+	energyUsage = 10
+	chargeSpeed = 512
+
+[electricMace]
+	energyCapacity = 500000
+	energyUsage = 2048
+	chargeSpeed = 50000
+	lightningCostMultiplier = 8
+
+[portableLaserConfig]
+	energyCapacity = 5000000
+	energyPerTick = 4096
+	energyPerBoom = 100000
+	blockBreakSpeed = 0.125
+	damageBase = 4
+	explosionStrength = 6

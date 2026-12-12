@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "chest_boat",
+  "ingredients": [
+    {
+      "item": "eternal_starlight:banyin_boat"
+    },
+    {
+      "tag": "kitchensink:unify/wooden_chest"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "eternal_starlight:banyin_chest_boat"
+  }
+}

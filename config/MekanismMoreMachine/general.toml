@@ -1,0 +1,14 @@
+gasCollectAmount = 1
+wirelessChargingStationChargingRate = 100000
+
+[replicator_recipes]
+	itemReplicatorRecipe = []
+	fluidReplicatorRecipe = []
+	chemicalReplicatorRecipe = []
+
+[wireless_transmission_station_max_output_rate]
+	energyRate = 10000000
+	fluidsRate = 10000
+	chemicalsRate = 40000
+	itemsRate = 64
+	heatRate = 1.6777216E7

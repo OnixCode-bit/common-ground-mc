@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/bean"
+    }
+  ],
+  "result": {
+    "id": "pamhc2crops:beanseeditem"
+  }
+}

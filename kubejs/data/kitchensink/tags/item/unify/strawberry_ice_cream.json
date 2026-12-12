@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:strawberry_ice_cream",
+      "required": false
+    },
+    {
+      "id": "extradelight:strawberry_ice_cream",
+      "required": false
+    }
+  ]
+}

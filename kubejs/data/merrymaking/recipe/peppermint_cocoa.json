@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/hot_cocoa"
+    },
+    {
+      "item": "merrymaking:peppermint_extract"
+    },
+    {
+      "item": "merrymaking:candy_cane"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "merrymaking:peppermint_cocoa"
+  }
+}

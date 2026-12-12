@@ -1,0 +1,1807 @@
+{
+  "comment": "GERADO por `python tools/pack.py emc-mobs --write` (tools/emc_mobs.py). Não edite à mão. Drops exclusivos de mob sem EMC: dificuldade de matar o mob (vida efetiva x taxa) / quantidade por morte. Regra do usuário de 07/12.",
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "id": "aether:aechor_petal",
+        "emc_value": 69
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:bronze_dungeon_key",
+        "emc_value": 179743
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:gold_dungeon_key",
+        "emc_value": 224679
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:silver_dungeon_key",
+        "emc_value": 224679
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:sun_altar",
+        "emc_value": 224679
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:victory_medal",
+        "emc_value": 231
+      },
+      {
+        "type": "projecte:item",
+        "id": "aquamirae:angler_fang",
+        "emc_value": 370
+      },
+      {
+        "type": "projecte:item",
+        "id": "aquamirae:dead_sea_scroll",
+        "emc_value": 28
+      },
+      {
+        "type": "projecte:item",
+        "id": "aquamirae:esca",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "aquamirae:frozen_key",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "aquamirae:jellyfish_jelly",
+        "emc_value": 370
+      },
+      {
+        "type": "projecte:item",
+        "id": "aquamirae:music_disc_forsaken_drownage",
+        "emc_value": 925
+      },
+      {
+        "type": "projecte:item",
+        "id": "aquamirae:salvager_helmet",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "aquamirae:sharp_bones",
+        "emc_value": 6
+      },
+      {
+        "type": "projecte:item",
+        "id": "aquamirae:ship_graveyard_echo",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "aquamirae:treasure_pouch",
+        "emc_value": 12
+      },
+      {
+        "type": "projecte:item",
+        "id": "arsdelight:chimera_horn",
+        "emc_value": 472015
+      },
+      {
+        "type": "projecte:item",
+        "id": "arsdelight:chimera_meat",
+        "emc_value": 118004
+      },
+      {
+        "type": "projecte:item",
+        "id": "arsdelight:wilden_meat",
+        "emc_value": 94
+      },
+      {
+        "type": "projecte:item",
+        "id": "block_factorys_bosses:dragon_skull",
+        "emc_value": 140425
+      },
+      {
+        "type": "projecte:item",
+        "id": "block_factorys_bosses:ice_gauntlet",
+        "emc_value": 114166
+      },
+      {
+        "type": "projecte:item",
+        "id": "block_factorys_bosses:knight_sword",
+        "emc_value": 112340
+      },
+      {
+        "type": "projecte:item",
+        "id": "block_factorys_bosses:kraken_tooth",
+        "emc_value": 53495
+      },
+      {
+        "type": "projecte:item",
+        "id": "block_factorys_bosses:pirate_saber",
+        "emc_value": 2623
+      },
+      {
+        "type": "projecte:item",
+        "id": "block_factorys_bosses:sandworm_gauntlet",
+        "emc_value": 112340
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:bagof_candy",
+        "emc_value": 311
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:birch_branches",
+        "emc_value": 936164
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:bloody_gadfly_eye",
+        "emc_value": 186
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:charmof_endurance",
+        "emc_value": 229564
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:charmof_fury",
+        "emc_value": 327948
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:charmof_power",
+        "emc_value": 229564
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:charmof_resistance",
+        "emc_value": 229564
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:charmof_stealth",
+        "emc_value": 229564
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:corpse_maggot",
+        "emc_value": 37
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:damned_demomans_hat_helmet",
+        "emc_value": 2468
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:dark_rod",
+        "emc_value": 108
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:diamond_termite_shard",
+        "emc_value": 69
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:ethereal_spirit",
+        "emc_value": 69
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:fangofthe_hound_leader",
+        "emc_value": 232
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:fire_dust",
+        "emc_value": 69
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:intoxicating_decoction",
+        "emc_value": 126
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:krampus_horn",
+        "emc_value": 122108
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:krampuss_bag",
+        "emc_value": 122108
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:lifestealer_bone",
+        "emc_value": 145
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:lord_pumpkinheads_hat_helmet",
+        "emc_value": 606552
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:missionary_hat_helmet",
+        "emc_value": 2179633
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:monster_flesh",
+        "emc_value": 74
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:monster_skin",
+        "emc_value": 79
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:nightmare_claw",
+        "emc_value": 334
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:orbofthe_summoner",
+        "emc_value": 289
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:permafrost_shard",
+        "emc_value": 1177
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:phantom_powder",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:pileof_dark_metal",
+        "emc_value": 3392
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:pumpkinhandgun",
+        "emc_value": 96845
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:pumpkinstaffa",
+        "emc_value": 311
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:rotten_fish",
+        "emc_value": 43
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:sea_terror_eye",
+        "emc_value": 213
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:sea_terror_stomach",
+        "emc_value": 426
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:seedof_chaos",
+        "emc_value": 139
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:serpumpkinhead_m",
+        "emc_value": 7816
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:shattered_skull",
+        "emc_value": 247
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:soulbane",
+        "emc_value": 96845
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:spider_mandible",
+        "emc_value": 278
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:spiny_shell",
+        "emc_value": 138
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:spiritual_guide_sombrero_helmet",
+        "emc_value": 5004
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:stimulating_decoction",
+        "emc_value": 211
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:trident_hayfork",
+        "emc_value": 2410
+      },
+      {
+        "type": "projecte:item",
+        "id": "born_in_chaos_v1:wood_splitter_axe",
+        "emc_value": 1826
+      },
+      {
+        "type": "projecte:item",
+        "id": "bosses_of_mass_destruction:ancient_anima",
+        "emc_value": 67404
+      },
+      {
+        "type": "projecte:item",
+        "id": "bosses_of_mass_destruction:crystal_fruit",
+        "emc_value": 64990
+      },
+      {
+        "type": "projecte:item",
+        "id": "bosses_of_mass_destruction:void_thorn",
+        "emc_value": 81237
+      },
+      {
+        "type": "projecte:item",
+        "id": "cataclysm:athame",
+        "emc_value": 208
+      },
+      {
+        "type": "projecte:item",
+        "id": "cataclysm:gauntlet_of_guard",
+        "emc_value": 249394
+      },
+      {
+        "type": "projecte:item",
+        "id": "cataclysm:infernal_forge",
+        "emc_value": 351907
+      },
+      {
+        "type": "projecte:item",
+        "id": "cataclysm:tidal_claws",
+        "emc_value": 195373
+      },
+      {
+        "type": "projecte:item",
+        "id": "chococraft:chocobo_drumstick_raw",
+        "emc_value": 139
+      },
+      {
+        "type": "projecte:item",
+        "id": "chococraft:chocobo_feather",
+        "emc_value": 139
+      },
+      {
+        "type": "projecte:item",
+        "id": "crabbersdelight:raw_frog_leg",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "crabbersdelight:raw_glow_squid_tentacles",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "crabbersdelight:raw_squid_tentacles",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "darkdoppelganger:doppelganger_ring",
+        "emc_value": 13480755
+      },
+      {
+        "type": "projecte:item",
+        "id": "darkdoppelganger:elder_necklace",
+        "emc_value": 13480755
+      },
+      {
+        "type": "projecte:item",
+        "id": "darkdoppelganger:summons_necklace",
+        "emc_value": 13480755
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:bio_crystal",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:brass_dungeon_key",
+        "emc_value": 98904
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:raw_aerglow_fish",
+        "emc_value": 14
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:raw_quail",
+        "emc_value": 28
+      },
+      {
+        "type": "projecte:item",
+        "id": "dungeonsdelight:rotbulb",
+        "emc_value": 36
+      },
+      {
+        "type": "projecte:item",
+        "id": "earthmobsmod:bone_shard",
+        "emc_value": 30
+      },
+      {
+        "type": "projecte:item",
+        "id": "earthmobsmod:bone_spider_eye",
+        "emc_value": 301
+      },
+      {
+        "type": "projecte:item",
+        "id": "earthmobsmod:fancy_feather",
+        "emc_value": 18
+      },
+      {
+        "type": "projecte:item",
+        "id": "earthmobsmod:harder_flesh",
+        "emc_value": 96
+      },
+      {
+        "type": "projecte:item",
+        "id": "earthmobsmod:hyper_rabbit_foot",
+        "emc_value": 185
+      },
+      {
+        "type": "projecte:item",
+        "id": "earthmobsmod:tropical_ball",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "earthmobsmod:zombified_rabbit_foot",
+        "emc_value": 370
+      },
+      {
+        "type": "projecte:item",
+        "id": "ecologics:crab_claw",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "endermanoverhaul:badlands_hood",
+        "emc_value": 1850
+      },
+      {
+        "type": "projecte:item",
+        "id": "endermanoverhaul:enderman_tooth",
+        "emc_value": 4625
+      },
+      {
+        "type": "projecte:item",
+        "id": "endermanoverhaul:savanna_hood",
+        "emc_value": 1850
+      },
+      {
+        "type": "projecte:item",
+        "id": "endermanoverhaul:snowy_hood",
+        "emc_value": 1619
+      },
+      {
+        "type": "projecte:item",
+        "id": "endermanoverhaul:tiny_skull",
+        "emc_value": 1850
+      },
+      {
+        "type": "projecte:item",
+        "id": "endersdelight:enderman_sight",
+        "emc_value": 185
+      },
+      {
+        "type": "projecte:item",
+        "id": "endersdelight:mite_crust",
+        "emc_value": 37
+      },
+      {
+        "type": "projecte:item",
+        "id": "enderzoology:confusing_powder",
+        "emc_value": 185
+      },
+      {
+        "type": "projecte:item",
+        "id": "enderzoology:ender_fragment",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "enderzoology:withering_dust",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "ends_delight:dragon_leg",
+        "emc_value": 89872
+      },
+      {
+        "type": "projecte:item",
+        "id": "ends_delight:dragon_tooth",
+        "emc_value": 44936
+      },
+      {
+        "type": "projecte:item",
+        "id": "ends_delight:enderman_gristle",
+        "emc_value": 185
+      },
+      {
+        "type": "projecte:item",
+        "id": "ends_delight:raw_ender_mite_meat",
+        "emc_value": 37
+      },
+      {
+        "type": "projecte:item",
+        "id": "ends_delight:shulker_meat",
+        "emc_value": 139
+      },
+      {
+        "type": "projecte:item",
+        "id": "enigmaticlegacyplus:ichor_droplet",
+        "emc_value": 148
+      },
+      {
+        "type": "projecte:item",
+        "id": "enigmaticlegacyplus:sacred_crystal",
+        "emc_value": 282
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:book",
+        "emc_value": 121701
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:coldsnap",
+        "emc_value": 603
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:coniceras_shell",
+        "emc_value": 940
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:crescent_pendant",
+        "emc_value": 99416
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:creteor_hide",
+        "emc_value": 12
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:energy_sword",
+        "emc_value": 130249
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:frozen_tube",
+        "emc_value": 35
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:gleech_egg",
+        "emc_value": 4
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:glistering_bow",
+        "emc_value": 640617
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:glistering_greatsword",
+        "emc_value": 640617
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:glistering_morning_star",
+        "emc_value": 640617
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:glistering_sword",
+        "emc_value": 640617
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:magic_stone",
+        "emc_value": 47
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:moonring_bow",
+        "emc_value": 99416
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:music_disc_fake_light",
+        "emc_value": 198831
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:music_disc_mechanical_fossil",
+        "emc_value": 195373
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:music_disc_moonlight",
+        "emc_value": 198831
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:music_disc_optimized_option",
+        "emc_value": 121701
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:seeker_tentacle",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:shadow_snail_shell",
+        "emc_value": 39
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:shivering_gel",
+        "emc_value": 206
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:soul_dew",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:tangled_skull",
+        "emc_value": 15
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:tenacious_petal",
+        "emc_value": 7953
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:tenacious_vine",
+        "emc_value": 7953
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:tooth_of_hunger",
+        "emc_value": 154
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:wand_of_teleportation",
+        "emc_value": 132554
+      },
+      {
+        "type": "projecte:item",
+        "id": "evilcraft:werewolf_fur",
+        "emc_value": 185
+      },
+      {
+        "type": "projecte:item",
+        "id": "fishofthieves:ancientscale",
+        "emc_value": 5
+      },
+      {
+        "type": "projecte:item",
+        "id": "fishofthieves:battlegill",
+        "emc_value": 5
+      },
+      {
+        "type": "projecte:item",
+        "id": "fishofthieves:devilfish",
+        "emc_value": 5
+      },
+      {
+        "type": "projecte:item",
+        "id": "fishofthieves:islehopper",
+        "emc_value": 5
+      },
+      {
+        "type": "projecte:item",
+        "id": "fishofthieves:plentifin",
+        "emc_value": 5
+      },
+      {
+        "type": "projecte:item",
+        "id": "fishofthieves:pondie",
+        "emc_value": 5
+      },
+      {
+        "type": "projecte:item",
+        "id": "fishofthieves:splashtail",
+        "emc_value": 5
+      },
+      {
+        "type": "projecte:item",
+        "id": "fishofthieves:stormfish",
+        "emc_value": 5
+      },
+      {
+        "type": "projecte:item",
+        "id": "fishofthieves:wildsplash",
+        "emc_value": 5
+      },
+      {
+        "type": "projecte:item",
+        "id": "fishofthieves:wrecker",
+        "emc_value": 5
+      },
+      {
+        "type": "projecte:item",
+        "id": "friendsandfoes:barnacle_tooth",
+        "emc_value": 185
+      },
+      {
+        "type": "projecte:item",
+        "id": "friendsandfoes:crab_claw",
+        "emc_value": 56
+      },
+      {
+        "type": "projecte:item",
+        "id": "friendsandfoes:penguin_feather",
+        "emc_value": 56
+      },
+      {
+        "type": "projecte:item",
+        "id": "friendsandfoes:totem_of_freezing",
+        "emc_value": 111
+      },
+      {
+        "type": "projecte:item",
+        "id": "friendsandfoes:totem_of_illusion",
+        "emc_value": 111
+      },
+      {
+        "type": "projecte:item",
+        "id": "friendsandfoes:wildfire_crown_fragment",
+        "emc_value": 139
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:preserved_flesh",
+        "emc_value": 69651
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:preserved_template",
+        "emc_value": 69651
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:amphithere_feather",
+        "emc_value": 58
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:cockatrice_eye",
+        "emc_value": 7520
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:deathworm_chitin_red",
+        "emc_value": 6
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:deathworm_chitin_white",
+        "emc_value": 6
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:deathworm_chitin_yellow",
+        "emc_value": 6
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:deathworm_tounge",
+        "emc_value": 1895
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:dragonscales_blue",
+        "emc_value": 22105
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:dragonscales_electric",
+        "emc_value": 22105
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:dragonscales_red",
+        "emc_value": 22105
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:dread_key",
+        "emc_value": 2350
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:ectoplasm",
+        "emc_value": 280
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:fire_dragon_flesh",
+        "emc_value": 165790
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:fire_dragon_heart",
+        "emc_value": 232107
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:ghost_ingot",
+        "emc_value": 5595
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:gorgon_head",
+        "emc_value": 466
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:hydra_fang",
+        "emc_value": 30199
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:hydra_heart",
+        "emc_value": 1132456
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:ice_dragon_flesh",
+        "emc_value": 165790
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:ice_dragon_heart",
+        "emc_value": 232107
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:lightning_dragon_flesh",
+        "emc_value": 165790
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:lightning_dragon_heart",
+        "emc_value": 232107
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:pixie_dust",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:pixie_wings",
+        "emc_value": 1850
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:sea_serpent_fang",
+        "emc_value": 95
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:sea_serpent_scales_blue",
+        "emc_value": 95
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:stymphalian_bird_feather",
+        "emc_value": 38
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:troll_leather_forest",
+        "emc_value": 133
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:troll_leather_frost",
+        "emc_value": 199
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:troll_leather_mountain",
+        "emc_value": 150
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:troll_tusk",
+        "emc_value": 665
+      },
+      {
+        "type": "projecte:item",
+        "id": "irons_spellbooks:betrayer_signet",
+        "emc_value": 2246793
+      },
+      {
+        "type": "projecte:item",
+        "id": "irons_spellbooks:blood_staff",
+        "emc_value": 1123396
+      },
+      {
+        "type": "projecte:item",
+        "id": "irons_spellbooks:bone_key",
+        "emc_value": 280849
+      },
+      {
+        "type": "projecte:item",
+        "id": "irons_spellbooks:decrepit_key",
+        "emc_value": 561698
+      },
+      {
+        "type": "projecte:item",
+        "id": "irons_spellbooks:decrepit_scythe",
+        "emc_value": 2246793
+      },
+      {
+        "type": "projecte:item",
+        "id": "irons_spellbooks:icy_fang",
+        "emc_value": 964
+      },
+      {
+        "type": "projecte:item",
+        "id": "irons_spellbooks:necronomicon_spell_book",
+        "emc_value": 1123396
+      },
+      {
+        "type": "projecte:item",
+        "id": "irons_spellbooks:wicked_bone_ring",
+        "emc_value": 561698
+      },
+      {
+        "type": "projecte:item",
+        "id": "livingthings:banana",
+        "emc_value": 56
+      },
+      {
+        "type": "projecte:item",
+        "id": "livingthings:crab",
+        "emc_value": 31
+      },
+      {
+        "type": "projecte:item",
+        "id": "livingthings:crab_shell",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "livingthings:elephant",
+        "emc_value": 185
+      },
+      {
+        "type": "projecte:item",
+        "id": "livingthings:giraffe",
+        "emc_value": 56
+      },
+      {
+        "type": "projecte:item",
+        "id": "livingthings:lion",
+        "emc_value": 37
+      },
+      {
+        "type": "projecte:item",
+        "id": "livingthings:ostrich",
+        "emc_value": 62
+      },
+      {
+        "type": "projecte:item",
+        "id": "livingthings:shark_tooth",
+        "emc_value": 68
+      },
+      {
+        "type": "projecte:item",
+        "id": "meadow:raw_buffalo_meat",
+        "emc_value": 15
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:ancienttome",
+        "emc_value": 116
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:chiefsword",
+        "emc_value": 11192
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:firearrow",
+        "emc_value": 123
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:iron_scimitar",
+        "emc_value": 536
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:pharaoscepter",
+        "emc_value": 3484
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:pirate_boots",
+        "emc_value": 2682
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:pirate_cap",
+        "emc_value": 2682
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:pirate_chest",
+        "emc_value": 2682
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:pirate_hat",
+        "emc_value": 2682
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:pirate_leggins",
+        "emc_value": 2682
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:pirate_legs",
+        "emc_value": 2682
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:pirate_shoes",
+        "emc_value": 2682
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:pirate_top",
+        "emc_value": 2682
+      },
+      {
+        "type": "projecte:item",
+        "id": "minersdelight:bat_wing",
+        "emc_value": 11
+      },
+      {
+        "type": "projecte:item",
+        "id": "minersdelight:spider_leg",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:bluff_rod",
+        "emc_value": 416
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:earthrend_gauntlet",
+        "emc_value": 62910
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:geomancer_beads",
+        "emc_value": 314551
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:geomancer_belt",
+        "emc_value": 314551
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:geomancer_robe",
+        "emc_value": 314551
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:geomancer_sandals",
+        "emc_value": 314551
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:ice_crystal",
+        "emc_value": 112340
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:music_disc_petiole",
+        "emc_value": 112340
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:naga_fang",
+        "emc_value": 278
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:sculptor_staff",
+        "emc_value": 314551
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:sol_visage",
+        "emc_value": 67404
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:umvuthana_mask_bliss",
+        "emc_value": 111
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:umvuthana_mask_faith",
+        "emc_value": 111
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:umvuthana_mask_fear",
+        "emc_value": 111
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:umvuthana_mask_fury",
+        "emc_value": 111
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:umvuthana_mask_misery",
+        "emc_value": 111
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:umvuthana_mask_rage",
+        "emc_value": 111
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:wrought_axe",
+        "emc_value": 17974
+      },
+      {
+        "type": "projecte:item",
+        "id": "mowziesmobs:wrought_helmet",
+        "emc_value": 17974
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:amarok_essence",
+        "emc_value": 9556
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:ancient_copper_coin",
+        "emc_value": 588
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:core_of_abaddon",
+        "emc_value": 8565
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:fire_heart",
+        "emc_value": 2312
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:gargoyle_arm",
+        "emc_value": 5550
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:gargoyle_fragment",
+        "emc_value": 1850
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:gargoyle_head",
+        "emc_value": 5550
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:gargoyle_leg",
+        "emc_value": 5550
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:gargoyle_shard",
+        "emc_value": 1850
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:gargoyle_torso",
+        "emc_value": 5550
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:gargoyle_wing",
+        "emc_value": 5550
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:glacial_binding",
+        "emc_value": 1593
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:karakondjul_pelt",
+        "emc_value": 482
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:music_disc_cursed_rider",
+        "emc_value": 1717589
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:tenebrite_shard",
+        "emc_value": 858795
+      },
+      {
+        "type": "projecte:item",
+        "id": "naturalist:antler",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "naturalist:fat",
+        "emc_value": 106
+      },
+      {
+        "type": "projecte:item",
+        "id": "naturalist:fur",
+        "emc_value": 28
+      },
+      {
+        "type": "projecte:item",
+        "id": "naturalist:hide",
+        "emc_value": 111
+      },
+      {
+        "type": "projecte:item",
+        "id": "naturalist:scorpion_poison_gland",
+        "emc_value": 462
+      },
+      {
+        "type": "projecte:item",
+        "id": "naturalist:tooth",
+        "emc_value": 69
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:animus_mote",
+        "emc_value": 94
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:blight_marrow",
+        "emc_value": 385
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:cinder_heart_fragment",
+        "emc_value": 147
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:ectoplasmic_residue",
+        "emc_value": 143
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:frozen_marrow_shard",
+        "emc_value": 64011
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:gore_clotted_fang",
+        "emc_value": 96
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:hollow_gut",
+        "emc_value": 194
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:permafrost_core",
+        "emc_value": 40007
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:tainted_flesh",
+        "emc_value": 143
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:venomgland_sac",
+        "emc_value": 94
+      },
+      {
+        "type": "projecte:item",
+        "id": "occultism:demonic_meat",
+        "emc_value": 169
+      },
+      {
+        "type": "projecte:item",
+        "id": "oceansdelight:elder_guardian_slab",
+        "emc_value": 370
+      },
+      {
+        "type": "projecte:item",
+        "id": "oceansdelight:guardian",
+        "emc_value": 139
+      },
+      {
+        "type": "projecte:item",
+        "id": "oceansdelight:tentacles",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "pastel:lizard_meat",
+        "emc_value": 291
+      },
+      {
+        "type": "projecte:item",
+        "id": "pastel:moonstone_core",
+        "emc_value": 1110
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:crab_leg",
+        "emc_value": 95
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:crab_shell",
+        "emc_value": 379
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:diamond_heart",
+        "emc_value": 37
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:forgotten_hat",
+        "emc_value": 278
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:pathfinders_quill",
+        "emc_value": 462
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:soul_bead",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:butterfly_pollen",
+        "emc_value": 6
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:jellyfish_jelly",
+        "emc_value": 14
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:quill",
+        "emc_value": 7
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:raw_capybara_meat",
+        "emc_value": 62
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:raw_crocodile_meat",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:raw_giraffe_meat",
+        "emc_value": 185
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:raw_hedgehog_meat",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:raw_hippopotamus_meat",
+        "emc_value": 111
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:raw_kiwi_meat",
+        "emc_value": 18
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:raw_ostrich_meat",
+        "emc_value": 62
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:raw_pigeon_meat",
+        "emc_value": 18
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:raw_seal_meat",
+        "emc_value": 62
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:raw_starfish_caviar",
+        "emc_value": 18
+      },
+      {
+        "type": "projecte:item",
+        "id": "reanimal:sea_urchin_caviar",
+        "emc_value": 18
+      },
+      {
+        "type": "projecte:item",
+        "id": "rftoolsdim:common_essence",
+        "emc_value": 35
+      },
+      {
+        "type": "projecte:item",
+        "id": "rftoolsdim:legendary_essence",
+        "emc_value": 449359
+      },
+      {
+        "type": "projecte:item",
+        "id": "rftoolsdim:rare_essence",
+        "emc_value": 28085
+      },
+      {
+        "type": "projecte:item",
+        "id": "roots:antlers",
+        "emc_value": 69
+      },
+      {
+        "type": "projecte:item",
+        "id": "roots:carapace",
+        "emc_value": 23
+      },
+      {
+        "type": "projecte:item",
+        "id": "roots:pelt",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "roots:venison",
+        "emc_value": 35
+      },
+      {
+        "type": "projecte:item",
+        "id": "sgjourney:goauld_carcass",
+        "emc_value": 28
+      },
+      {
+        "type": "projecte:item",
+        "id": "somakespells:abyssium_core",
+        "emc_value": 39075
+      },
+      {
+        "type": "projecte:item",
+        "id": "somakespells:cursium_core",
+        "emc_value": 205142
+      },
+      {
+        "type": "projecte:item",
+        "id": "somakespells:elder_guardian_eye",
+        "emc_value": 370
+      },
+      {
+        "type": "projecte:item",
+        "id": "somakespells:glacium_core",
+        "emc_value": 22468
+      },
+      {
+        "type": "projecte:item",
+        "id": "somakespells:ignitium_core",
+        "emc_value": 87918
+      },
+      {
+        "type": "projecte:item",
+        "id": "somakespells:infernal_blaze_rod",
+        "emc_value": 185
+      },
+      {
+        "type": "projecte:item",
+        "id": "somakespells:soul_blaze_rod",
+        "emc_value": 185
+      },
+      {
+        "type": "projecte:item",
+        "id": "somakespells:tormented_spirit",
+        "emc_value": 185
+      },
+      {
+        "type": "projecte:item",
+        "id": "somakespells:witherite_star",
+        "emc_value": 193860
+      },
+      {
+        "type": "projecte:item",
+        "id": "spider_overhaul:cactus_spine",
+        "emc_value": 185
+      },
+      {
+        "type": "projecte:item",
+        "id": "spider_overhaul:crab_leg",
+        "emc_value": 65
+      },
+      {
+        "type": "projecte:item",
+        "id": "spider_overhaul:ice_shard",
+        "emc_value": 104
+      },
+      {
+        "type": "projecte:item",
+        "id": "sushigocrafting:raw_tuna",
+        "emc_value": 14
+      },
+      {
+        "type": "projecte:item",
+        "id": "totemic:buffalo_hide",
+        "emc_value": 58
+      },
+      {
+        "type": "projecte:item",
+        "id": "totemic:buffalo_meat",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "totemic:buffalo_tooth",
+        "emc_value": 116
+      },
+      {
+        "type": "projecte:item",
+        "id": "totemic:eagle_bone",
+        "emc_value": 31
+      },
+      {
+        "type": "projecte:item",
+        "id": "totemic:eagle_feather",
+        "emc_value": 23
+      },
+      {
+        "type": "projecte:item",
+        "id": "tropicraft:cool_shades",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "tropicraft:fresh_marlin",
+        "emc_value": 12
+      },
+      {
+        "type": "projecte:item",
+        "id": "tropicraft:frog_leg",
+        "emc_value": 12
+      },
+      {
+        "type": "projecte:item",
+        "id": "tropicraft:iguana_leather",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "tropicraft:poison_frog_skin",
+        "emc_value": 23
+      },
+      {
+        "type": "projecte:item",
+        "id": "tropicraft:raw_fish",
+        "emc_value": 23
+      },
+      {
+        "type": "projecte:item",
+        "id": "tropicraft:raw_ray",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "tropicraft:sea_urchin_roe",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "tropicraft:starfish",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "tropicraft:turtle_shell",
+        "emc_value": 139
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightdelight:helmet_crab_claw",
+        "emc_value": 57
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightdelight:omazeo",
+        "emc_value": 2820
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightdelight:raw_tomahawk_smeak",
+        "emc_value": 462
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightdelight:raw_tomahawk_smeaxe",
+        "emc_value": 53923
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightdelight:raw_yeti_meat",
+        "emc_value": 22468
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightdelight:redcanp",
+        "emc_value": 925
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightforest:alpha_yeti_trophy",
+        "emc_value": 89872
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightforest:diamond_minotaur_axe",
+        "emc_value": 53923
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightforest:hydra_trophy",
+        "emc_value": 161769
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightforest:knight_phantom_trophy",
+        "emc_value": 15728
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightforest:minoshroom_trophy",
+        "emc_value": 53923
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightforest:naga_trophy",
+        "emc_value": 53923
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightforest:phantom_chestplate",
+        "emc_value": 92515
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightforest:seeker_bow",
+        "emc_value": 179743
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightforest:snow_queen_trophy",
+        "emc_value": 89872
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightforest:triple_bow",
+        "emc_value": 179743
+      },
+      {
+        "type": "projecte:item",
+        "id": "twilightforest:ur_ghast_trophy",
+        "emc_value": 112340
+      },
+      {
+        "type": "projecte:item",
+        "id": "undergarden:denizen_mask",
+        "emc_value": 1850
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:disc_fragment_atlantis",
+        "emc_value": 2305
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:lionfish",
+        "emc_value": 37
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:perch",
+        "emc_value": 14
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:pike",
+        "emc_value": 56
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:thrasher_tooth",
+        "emc_value": 206
+      },
+      {
+        "type": "projecte:item",
+        "id": "wyrmroost:drake_backplate",
+        "emc_value": 2158
+      },
+      {
+        "type": "projecte:item",
+        "id": "wyrmroost:raw_apex_meat",
+        "emc_value": 92
+      },
+      {
+        "type": "projecte:item",
+        "id": "wyrmroost:raw_common_meat",
+        "emc_value": 37
+      },
+      {
+        "type": "projecte:item",
+        "id": "wyrmroost:raw_lowtier_meat",
+        "emc_value": 37
+      }
+    ]
+  }
+}

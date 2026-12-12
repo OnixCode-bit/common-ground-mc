@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/graham_cracker"
+    },
+    {
+      "tag": "c:foods/egg"
+    },
+    {
+      "tag": "c:items/sugar"
+    },
+    {
+      "tag": "c:foods/cream_cheese"
+    },
+    {
+      "tag": "c:foods/cream"
+    },
+    {
+      "tag": "c:items/salt"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:cheesecake"
+  }
+}

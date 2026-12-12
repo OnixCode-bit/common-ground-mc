@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "productivetrees:rubber",
+      "required": false
+    },
+    {
+      "id": "synergy:rubber",
+      "required": false
+    }
+  ]
+}

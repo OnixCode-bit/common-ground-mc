@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "oritech:machine_core_7"
+    },
+    "2": {
+      "item": "oritech:duratium_ingot"
+    },
+    "3": {
+      "item": "oritech:overcharged_crystal"
+    },
+    "4": {
+      "item": "enderstorage:ender_tank"
+    },
+    "5": {
+      "item": "dimstorage:dimensional_tank"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "mekanism:ultimate_chemical_tank"
+    },
+    "N": {
+      "item": "megacells:fluid_storage_cell_256m"
+    },
+    "O": {
+      "item": "sophisticatedstorage:netherite_tank"
+    },
+    "P": {
+      "item": "mekanism:ultimate_fluid_tank"
+    },
+    "Q": {
+      "item": "allthecompressed:unobtainium_block_2x"
+    },
+    "R": {
+      "item": "draconicevolution:chaotic_core"
+    },
+    "S": {
+      "item": "twilightforest:fiery_block"
+    },
+    "T": {
+      "item": "oritech:small_tank_block"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "excessive_utilities:bedrockium_drum"
+    }
+  },
+  "result": {
+    "id": "oritech:creative_tank_block",
+    "count": 1
+  }
+}

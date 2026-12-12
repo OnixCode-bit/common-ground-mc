@@ -1,0 +1,47 @@
+	[ArmorConfig.allthemodium]
+		armorValues = [4, 7, 9, 4]
+		toughness = 4
+		knockbackResistance = 0.0
+		maxMana = 200
+		spellPower = 0.2
+		manaRegen = 0.05
+		helmetPreventsDrowning = true
+		helmetPreventsElytraDamage = true
+		chestplatePreventsFire = true
+		chestplatePreventsDragonBreath = false
+		leggingsPreventWither = false
+		leggingsPreventLevitation = false
+		bootsPreventFallDamage = true
+		makesPiglinsNeutral = true
+
+	[ArmorConfig.vibranium]
+		armorValues = [6, 9, 11, 6]
+		toughness = 5
+		knockbackResistance = 0.0
+		maxMana = 325
+		spellPower = 0.3
+		manaRegen = 0.1
+		helmetPreventsDrowning = true
+		helmetPreventsElytraDamage = true
+		chestplatePreventsFire = true
+		chestplatePreventsDragonBreath = false
+		leggingsPreventWither = true
+		leggingsPreventLevitation = false
+		bootsPreventFallDamage = true
+		makesPiglinsNeutral = true
+
+	[ArmorConfig.unobtainium]
+		armorValues = [8, 11, 13, 8]
+		toughness = 6
+		knockbackResistance = 0.0
+		maxMana = 450
+		spellPower = 0.4
+		manaRegen = 0.15
+		helmetPreventsDrowning = true
+		helmetPreventsElytraDamage = true
+		chestplatePreventsFire = true
+		chestplatePreventsDragonBreath = true
+		leggingsPreventWither = true
+		leggingsPreventLevitation = true
+		bootsPreventFallDamage = true
+		makesPiglinsNeutral = true

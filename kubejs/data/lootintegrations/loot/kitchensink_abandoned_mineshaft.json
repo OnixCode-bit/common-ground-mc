@@ -1,0 +1,17 @@
+{
+  "loot_table": "minecraft:chests/abandoned_mineshaft",
+  "max_result_itemcount": 12,
+  "integrated_loot_tables": {
+    "friendsandfoes:chests/abandoned_mineshaft_music_disc": 2,
+    "repurposed_structures:chests/mineshafts/birch": 2,
+    "repurposed_structures:chests/mineshafts/dark_forest": 2,
+    "repurposed_structures:chests/mineshafts/desert": 2,
+    "repurposed_structures:chests/mineshafts/icy": 2,
+    "repurposed_structures:chests/mineshafts/jungle": 2,
+    "repurposed_structures:chests/mineshafts/ocean": 2,
+    "repurposed_structures:chests/mineshafts/savanna": 2,
+    "repurposed_structures:chests/mineshafts/stone": 2,
+    "repurposed_structures:chests/mineshafts/swamp": 2,
+    "repurposed_structures:chests/mineshafts/taiga": 2
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:popcorn",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:popcorn",
+      "required": false
+    },
+    {
+      "id": "extradelight:popcorn",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:popcornitem",
+      "required": false
+    }
+  ]
+}

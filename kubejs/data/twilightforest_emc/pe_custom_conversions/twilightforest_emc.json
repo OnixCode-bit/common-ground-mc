@@ -1,0 +1,548 @@
+{
+  "comment": "Sobrescrita do EMC for Twilight Forest 0.1.0 (decisão D6.6, 12/12): sem maze_wafer e shika_senbei, que têm receita do Twilight Delight mais barata que o valor fixo (64). Regra: item com receita vale o custo da receita. Os outros fixos do addon ficam. Atualizar se o addon mudar.",
+  "replace": true,
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "emc_value": 288,
+        "id": "twilightforest:ironwood_ingot"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 576,
+        "id": "twilightforest:knightmetal_ingot"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 288,
+        "id": "twilightforest:steeleaf_ingot"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 3840,
+        "id": "twilightforest:fiery_blood"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 3840,
+        "id": "twilightforest:fiery_tears"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "id": "twilightforest:liveroot"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "id": "twilightforest:liveroot_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "twilightforest:armor_shard"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "twilightforest:borer_essence"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 48,
+        "id": "twilightforest:raven_feather"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 48,
+        "id": "twilightforest:torchberries"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "id": "twilightforest:arctic_fur"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:maze_slime_ball"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "twilightforest:raw_meef"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "twilightforest:raw_venison"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "id": "twilightforest:hydra_chop"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "id": "twilightforest:maze_map_focus"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "twilightforest:ice_bomb"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "id": "twilightforest:exanimate_essence"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "id": "twilightforest:crown_splinter"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "twilightforest:emperors_cloth"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "id": "twilightforest:charm_of_life_1"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "id": "twilightforest:charm_of_keeping_1"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "id": "twilightforest:transformation_powder"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "twilightforest:magic_beans"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "twilightforest:uberous_soil"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "twilightforest:experiment_115"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:firefly"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:cicada"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "twilightforest:music_disc_findings"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "twilightforest:music_disc_home"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "twilightforest:music_disc_maker"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "twilightforest:music_disc_motion"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "twilightforest:music_disc_radiance"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "twilightforest:music_disc_steps"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "twilightforest:music_disc_superstitious"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "twilightforest:music_disc_thread"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "twilightforest:music_disc_wayfarer"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 24,
+        "id": "twilightforest:root"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 12,
+        "id": "twilightforest:root_strand"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 24,
+        "id": "twilightforest:mangrove_root"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "twilightforest:hedge"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "twilightforest:fiddlehead"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "twilightforest:clover_patch"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "twilightforest:fallen_leaves"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "twilightforest:moss_patch"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:mayapple"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:huge_lily_pad"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:huge_water_lily"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:mushgloom"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "twilightforest:huge_mushgloom"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "twilightforest:huge_mushgloom_stem"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 48,
+        "id": "twilightforest:torchberry_plant"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "twilightforest:trollvidr"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "twilightforest:huge_stalk"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:cinder_log"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:cinder_wood"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "twilightforest:giant_log"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "twilightforest:giant_leaves"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "twilightforest:giant_cobblestone"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "id": "twilightforest:giant_obsidian"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:fluffy_cloud"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:wispy_cloud"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:raspberry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:blueberry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:blackberry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:maloberry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:blightberry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:duskberry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:skyberry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:stingberry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:essence_berry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:raspberry_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:blueberry_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:blackberry_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:maloberry_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:blightberry_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:duskberry_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:skyberry_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:stingberry_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 14,
+        "id": "twilightforest:copper_berry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 28,
+        "id": "twilightforest:iron_berry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 227,
+        "id": "twilightforest:gold_berry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "twilightforest:copper_oreberry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "id": "twilightforest:iron_oreberry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "id": "twilightforest:gold_oreberry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "id": "twilightforest:essence_oreberry"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "twilightforest:nagastone"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "twilightforest:nagastone_pillar"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "twilightforest:etched_nagastone"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:nagastone_head"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "twilightforest:underbrick"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "twilightforest:mazestone"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:trollsteinn"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:aurora_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:auroralized_glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:deadrock"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:cracked_deadrock"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:weathered_deadrock"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "twilightforest:castle_brick"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:blue_castle_rune_brick"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:pink_castle_rune_brick"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:violet_castle_rune_brick"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:yellow_castle_rune_brick"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "twilightforest:smoker"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "twilightforest:fire_jet"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "twilightforest:coronation_carpet"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 48,
+        "id": "twilightforest:chiseled_canopy_bookshelf"
+      }
+    ]
+  }
+}

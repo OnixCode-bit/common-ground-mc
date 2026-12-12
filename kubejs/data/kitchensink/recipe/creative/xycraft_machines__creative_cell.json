@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "xycraft_machines:gauntlet_perfected"
+    },
+    "2": {
+      "item": "xycraft_world:xychorium_gem_blue"
+    },
+    "3": {
+      "item": "xycraft_machines:hover_pylon"
+    },
+    "4": {
+      "item": "fluxnetworks:flux_core"
+    },
+    "5": {
+      "item": "appflux:core_256m"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "xycraft_machines:hover_pack"
+    },
+    "N": {
+      "item": "xycraft_machines:fabricator"
+    },
+    "O": {
+      "item": "xycraft_machines:extractor"
+    },
+    "P": {
+      "item": "xycraft_machines:mekanical_condenser"
+    },
+    "Q": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "R": {
+      "item": "rftoolspower:power_core3"
+    },
+    "S": {
+      "item": "draconicevolution:chaotic_energy_core"
+    },
+    "T": {
+      "item": "xycraft_machines:charger"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "fluxnetworks:gargantuan_flux_storage"
+    }
+  },
+  "result": {
+    "id": "xycraft_machines:creative_cell",
+    "count": 1
+  }
+}

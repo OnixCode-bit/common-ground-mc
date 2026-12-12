@@ -1,0 +1,20 @@
+[large_heat_generator]
+	largeHeatGeneration = 1000
+	largeHeatGenerationLava = 350
+	largeHeatGenerationNether = 750
+	tankCapacity = 240000
+	largeHeatGenerationFluidRate = 10
+
+[large_gas_generator]
+	tankCapacity = 180000
+
+[large_wind_generator]
+	generationMin = 2250000
+	generationMax = 3750000
+
+[solar_heat_generator]
+	targetConversionTemperature = 1400.0
+	ratedGenerationTemperature = 242820.0
+	reflectorDamageThreshold = 50000.0
+	reflectorDamageRate = 5.0E-7
+	heatGainPerReflector = 15.0

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivebees"
+    }
+  ],
+  "type": "starbunclemania:fluid_sourcelink",
+  "fluid": "productivebees:honey",
+  "mb_to_source_ratio": 0.3
+}

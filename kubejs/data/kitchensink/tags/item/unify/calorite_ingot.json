@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:calorite_ingot",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:calorite_ingot",
+      "required": false
+    }
+  ]
+}

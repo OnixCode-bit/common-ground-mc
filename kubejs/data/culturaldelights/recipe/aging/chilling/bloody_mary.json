@@ -1,0 +1,32 @@
+{
+  "type": "culturaldelights:aging",
+  "cooktime": 200,
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/vodka"
+    },
+    {
+      "tag": "c:crops/tomato"
+    },
+    {
+      "item": "minecraft:ice"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "tag": "kitchensink:unify/vinegar"
+    },
+    {
+      "tag": "c:fruits/lemon"
+    }
+  ],
+  "temperature": "cold",
+  "container": {
+    "item": "minecraft:glass_bottle"
+  },
+  "result": {
+    "id": "culturaldelights:bloody_mary",
+    "count": 1
+  }
+}

@@ -1,0 +1,5 @@
+["Configs for End's Delight"]
+	allowedMobs = ["minecraft:enderman", "minecraft:endermite", "minecraft:ender_dragon", "minecraft:shulker"]
+	enableGristleTeleport = true
+	teleportRangeSize = 24
+	teleportMaxHeight = 32

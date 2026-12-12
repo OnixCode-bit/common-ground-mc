@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "culturaldelights:ice_cream",
+      "required": false
+    },
+    {
+      "id": "extradelight:ice_cream",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:icecreamitem",
+      "required": false
+    },
+    {
+      "id": "xycraft_machines:ice_cream",
+      "required": false
+    }
+  ]
+}

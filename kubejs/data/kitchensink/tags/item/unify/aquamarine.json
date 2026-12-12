@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "astralsorcery:aquamarine",
+      "required": false
+    },
+    {
+      "id": "silentgems:aquamarine",
+      "required": false
+    },
+    {
+      "id": "synergy:aquamarine_gem",
+      "required": false
+    }
+  ]
+}

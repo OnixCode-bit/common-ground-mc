@@ -1,0 +1,20 @@
+{
+  "type": "synergy:machine/macerator",
+  "energy": 500,
+  "input": {
+    "count": 1,
+    "tag": "kitchensink:unify/cotton"
+  },
+  "output": {
+    "count": 5,
+    "id": "minecraft:string"
+  },
+  "secondary_item": {
+    "chance": 0.75,
+    "item": {
+      "count": 2,
+      "id": "minecraft:string"
+    }
+  },
+  "ticks": 100
+}

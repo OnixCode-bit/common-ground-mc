@@ -1,0 +1,7 @@
+[meter]
+	default_interval = 5
+	allow_meter_connections = false
+
+[monitor]
+	max_width = 32
+	max_height = 18

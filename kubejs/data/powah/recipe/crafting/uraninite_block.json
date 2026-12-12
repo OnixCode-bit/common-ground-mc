@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/uraninite"
+    },
+    {
+      "tag": "kitchensink:unify/uraninite"
+    },
+    {
+      "tag": "kitchensink:unify/uraninite"
+    },
+    {
+      "tag": "kitchensink:unify/uraninite"
+    },
+    {
+      "tag": "kitchensink:unify/uraninite"
+    },
+    {
+      "tag": "kitchensink:unify/uraninite"
+    },
+    {
+      "tag": "kitchensink:unify/uraninite"
+    },
+    {
+      "tag": "kitchensink:unify/uraninite"
+    },
+    {
+      "tag": "kitchensink:unify/uraninite"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "powah:uraninite_block"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "oritech:reactor",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/uranium_pellet"
+    }
+  ],
+  "results": [],
+  "time": 4000
+}

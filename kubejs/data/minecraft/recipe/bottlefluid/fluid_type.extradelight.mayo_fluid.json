@@ -1,0 +1,10 @@
+{
+  "type": "extradelight:bottle_fluid",
+  "bottle": {
+    "tag": "kitchensink:unify/condiments_mayonaise"
+  },
+  "fluid": {
+    "amount": 250,
+    "fluid": "extradelight:mayo_fluid"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/passionfruit"
+    },
+    {
+      "tag": "kitchensink:unify/passionfruit"
+    },
+    {
+      "tag": "kitchensink:unify/passionfruit"
+    },
+    {
+      "tag": "kitchensink:unify/passionfruit"
+    },
+    {
+      "tag": "kitchensink:unify/passionfruit"
+    },
+    {
+      "tag": "kitchensink:unify/passionfruit"
+    },
+    {
+      "tag": "kitchensink:unify/passionfruit"
+    },
+    {
+      "tag": "kitchensink:unify/passionfruit"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:passionfruit_sapling"
+  }
+}

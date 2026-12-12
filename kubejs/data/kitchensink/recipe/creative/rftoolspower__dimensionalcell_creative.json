@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "rftoolspower:power_core3"
+    },
+    "2": {
+      "item": "rftoolsbase:dimensionalshard"
+    },
+    "3": {
+      "item": "rftoolsbase:machine_frame"
+    },
+    "4": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "5": {
+      "item": "pipez:ultimate_upgrade"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "rftoolspower:blazing_generator"
+    },
+    "N": {
+      "item": "rftoolspower:endergenic"
+    },
+    "O": {
+      "item": "rftoolspower:pearl_injector"
+    },
+    "P": {
+      "item": "oritech:machine_core_7"
+    },
+    "Q": {
+      "item": "advanced_ae:quantum_core"
+    },
+    "R": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "S": {
+      "item": "cataclysm:cursium_block"
+    },
+    "T": {
+      "item": "rftoolspower:dimensionalcell_advanced"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "minecraft:elytra"
+    }
+  },
+  "result": {
+    "id": "rftoolspower:dimensionalcell_creative",
+    "count": 1
+  }
+}

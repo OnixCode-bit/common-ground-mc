@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/olive"
+    },
+    {
+      "tag": "kitchensink:unify/olive"
+    },
+    {
+      "tag": "kitchensink:unify/olive"
+    },
+    {
+      "tag": "kitchensink:unify/olive"
+    },
+    {
+      "tag": "kitchensink:unify/olive"
+    },
+    {
+      "tag": "kitchensink:unify/olive"
+    },
+    {
+      "tag": "kitchensink:unify/olive"
+    },
+    {
+      "tag": "kitchensink:unify/olive"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:olive_sapling"
+  }
+}

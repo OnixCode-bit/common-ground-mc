@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "crabbersdelight:pearl",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:pearl",
+      "required": false
+    }
+  ]
+}

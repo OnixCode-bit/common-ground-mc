@@ -1,0 +1,76 @@
+[mobGearSpawnRate]
+	general = 0.1
+	weapon = 0.01
+	weaponHard = 0.05000000074505806
+
+	[mobGearSpawnRate.bronze]
+		canSpawnWeapon = true
+		swordWeight = 0.33
+		helmetChance = 1.0
+		chestplateChance = 1.0
+		leggingsChance = 1.0
+		bootsChance = 1.0
+		multiplePieceChance = 0.25
+		multiplePieceChanceHard = 0.1
+		weaponEnchantmentChance = 0.25
+		armorEnchantmentChance = 0.5
+
+	[mobGearSpawnRate.lapis_lazuli]
+		canSpawnWeapon = true
+		swordWeight = 0.33
+		helmetChance = 1.0
+		chestplateChance = 1.0
+		leggingsChance = 1.0
+		bootsChance = 1.0
+		multiplePieceChance = 0.25
+		multiplePieceChanceHard = 0.1
+		weaponEnchantmentChance = 0.25
+		armorEnchantmentChance = 0.5
+
+	[mobGearSpawnRate.osmium]
+		canSpawnWeapon = true
+		swordWeight = 0.33
+		helmetChance = 1.0
+		chestplateChance = 1.0
+		leggingsChance = 1.0
+		bootsChance = 1.0
+		multiplePieceChance = 0.25
+		multiplePieceChanceHard = 0.1
+		weaponEnchantmentChance = 0.25
+		armorEnchantmentChance = 0.5
+
+	[mobGearSpawnRate.refined_glowstone]
+		canSpawnWeapon = true
+		swordWeight = 0.33
+		helmetChance = 1.0
+		chestplateChance = 1.0
+		leggingsChance = 1.0
+		bootsChance = 1.0
+		multiplePieceChance = 0.25
+		multiplePieceChanceHard = 0.1
+		weaponEnchantmentChance = 0.25
+		armorEnchantmentChance = 0.5
+
+	[mobGearSpawnRate.refined_obsidian]
+		canSpawnWeapon = true
+		swordWeight = 0.33
+		helmetChance = 1.0
+		chestplateChance = 1.0
+		leggingsChance = 1.0
+		bootsChance = 1.0
+		multiplePieceChance = 0.25
+		multiplePieceChanceHard = 0.1
+		weaponEnchantmentChance = 0.25
+		armorEnchantmentChance = 0.5
+
+	[mobGearSpawnRate.steel]
+		canSpawnWeapon = true
+		swordWeight = 0.33
+		helmetChance = 1.0
+		chestplateChance = 1.0
+		leggingsChance = 1.0
+		bootsChance = 1.0
+		multiplePieceChance = 0.25
+		multiplePieceChanceHard = 0.1
+		weaponEnchantmentChance = 0.25
+		armorEnchantmentChance = 0.5

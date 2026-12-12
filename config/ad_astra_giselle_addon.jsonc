@@ -1,0 +1,122 @@
+{
+
+    "rconfig:version": 0,
+    "items": {
+        "oxygen_chargers": {
+
+            "distribution_interval": 10
+        },
+        "oxygen_can": {
+
+            "fluid_capacity": 500,
+
+            "fluid_transfer": 125
+        },
+        "netherite_oxygen_can": {
+
+            "fluid_capacity": 1000,
+
+            "fluid_transfer": 250
+        }
+    },
+    "machines": {
+        "fuel_loader": {
+
+            "fluid_capacity": 8000,
+
+            "fluid_transfer": 250,
+
+            "working_range": 2
+        },
+        "automation_nasa_workbench": {
+
+            "energy_capacity": 9600,
+
+            "energy_usage": 24,
+
+            "cook_time": 200
+        },
+        "gravity_normalizer": {
+
+            "energy_capacity": 9600,
+
+            "energy_per_blocks": 0.5,
+
+            "max_length": 31,
+
+            "proof_duration": 10
+        },
+        "rocket_sensor": {
+
+            "working_range": 2
+        }
+    },
+    "enchantments": {
+
+        "tooltip_enabled": true,
+
+        "tooltip_ignore": false,
+        "space_fire_proof": {
+
+            "energy_using": 10,
+
+            "durability_using": 1,
+
+            "durability_duration": 60
+        },
+        "acid_rain_proof": {
+
+            "energy_using": 10,
+
+            "durability_using": 1,
+
+            "durability_duration": 60
+        },
+        "gravity_normalizing": {
+
+            "energy_using": 10,
+
+            "durability_using": 1,
+
+            "durability_duration": 60
+        }
+    },
+    "compats": {
+        "mekanism": {
+            "modules_space_breathing": {
+
+                "energy_using_produce": 200
+            },
+            "modules_space_fire_proof": {
+
+                "energy_using_proof": 100
+            },
+            "modules_acid_rain_proof": {
+
+                "energy_using_proof": 100
+            },
+            "modules_gravity_normalizing": {
+
+                "energy_using_proof": 100
+            }
+        },
+        "pneumaticcraft": {
+            "upgades_space_breathing": {
+
+                "air_using": 150
+            },
+            "upgades_space_fire_proof": {
+
+                "air_using": 50
+            },
+            "upgades_acid_rain_proof": {
+
+                "air_using": 50
+            },
+            "upgades_gravity_normalizing": {
+
+                "air_using": 50
+            }
+        }
+    }
+}

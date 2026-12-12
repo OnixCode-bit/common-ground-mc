@@ -1,0 +1,114 @@
+[failure]
+	disableAllCannonFailure = false
+	squibChance = 0.25
+	barrelChargeBurstChance = 0.20000000298023224
+	failureExplosionPower = 2.0
+	overloadBurstChance = 0.5
+	interruptedIgnitionChance = 0.33000001311302185
+
+[munitions]
+	projectilesCanBounce = true
+	baseProjectileBounceChance = 0.33000001311302185
+	baseProjectileFluidBounceChance = 0.8999999761581421
+	minimumVelocityForPenetrationBonus = 1.0
+	penetrationBonusScale = 0.10000000149011612
+	damageRestriction = "ALL_DAMAGE"
+	projectilesChangeSurroundings = true
+	munitionBlocksCanExplode = true
+
+	[munitions.dampBigCannonPropellant]
+		dampPropellantBlocksStartingIgnition = true
+		dampPropellantWeakensPropellant = true
+
+	[munitions.chunkloading]
+		projectilesCanChunkload = true
+		smokeCloudsCanChunkload = true
+
+	[munitions.bigCannonMunitions]
+		trailType = "SHORT"
+		allBigCannonProjectilesAreTracers = false
+		quickFiringBreechItemPickupDelay = 20
+		quickFiringBreechItemGoesToInventory = false
+		bigCannonProjectileImpactForceMultiplier = 1.0
+
+	[munitions.fuzes]
+		impactFuzeDetonationChance = 0.6700000166893005
+		impactFuzeDurability = 3
+		inertiaFuzeDetonationChance = 0.8999999761581421
+		inertiaFuzeDurability = 3
+		proximityFuzeArmingTime = 5
+		proximityFuzeScale = 5
+		proximityFuzeSpacing = 1.5
+
+	[munitions.groupedMunitions]
+		fluidBlobBlockEffectChance = 0.5
+
+	[munitions.autocannonMunitions]
+		trailType = "SHORT"
+		allAutocannonProjectilesAreTracers = false
+		autocannonAmmoContainerAutocannonRoundCapacity = 64
+		autocannonAmmoContainerMachineGunRoundCapacity = 128
+		autocannonProjectileImpactForceMultiplier = 0.10000000149011612
+		machineGunProjectileImpactForceMultiplier = 0.009999999776482582
+
+[cannons]
+	maxCannonLength = 64
+	quickfiringBreechLoadingCooldown = 40
+	quickfiringBreechOpeningCooldown = 5
+	bigCannonRecoilScale = 1.0
+	autocannonRecoilScale = 0.5
+
+	[cannons.dropMortar]
+		dropMortarDelay = 5
+		dropMortarItemCooldown = 40
+
+	[cannons.loadingTools]
+		deployersCanUseLoadingTools = false
+		ramRodReach = 5
+		ramRodStrength = 3
+		wormReach = 5
+		loadingToolHungerConsumption = 2.5
+		loadingToolCooldown = 20
+
+	[cannons.carriage]
+		carriageSpeed = 0.03999999910593033
+		carriageTurnRate = 1.0
+		cannonWeightAffectsCarriageSpeed = true
+
+	[cannons.displayLink]
+		shouldDisplayCannonRotation = true
+		shouldDisplayContainedMunitions = true
+
+	[cannons.bigCannonScreenShake]
+		blastDistanceMultiplier = 8.0
+
+[kinetics]
+	maxLoaderLength = 64
+	enableIntersectionLoading = false
+
+		[kinetics.stressValues.v2]
+
+			[kinetics.stressValues.v2.impact]
+				steel_sliding_breech = 32.0
+				cannon_drill = 8.0
+				nethersteel_screw_breech = 40.0
+				steel_screw_breech = 16.0
+				bronze_sliding_breech = 12.0
+				cannon_loader = 4.0
+				cannon_builder = 8.0
+				cast_iron_sliding_breech = 16.0
+
+[crafting]
+	maxCannonCastHeight = 32
+	maxCannonDrillLength = 32
+	maxCannonBuilderLength = 32
+	maxCannonBuilderRange = 32
+	builtUpCannonHeatingTime = 6000
+
+[compat]
+
+	[compat.sable]
+		sableRecoilMultiplier = 40.0
+		sableImpactForceMultiplier = 40.0
+		sableProjectilesInheritPhysicsObjectVelocity = true
+		sableFuzedProjectilesCanExplodeAsPhysicsObject = true

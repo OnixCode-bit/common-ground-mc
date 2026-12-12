@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "kitchensink:unify/aquamarine"
+    },
+    "C": {
+      "item": "synergy:chip"
+    },
+    "R": {
+      "item": "synergy:condenser"
+    },
+    "S": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    " B ",
+    "CSC",
+    " R "
+  ],
+  "result": {
+    "components": {
+      "synergy:upgrade_components": {
+        "energy": 125,
+        "speed": 20
+      }
+    },
+    "count": 1,
+    "id": "synergy:speed_upgrade"
+  }
+}

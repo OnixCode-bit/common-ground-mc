@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/nutmeg"
+    },
+    {
+      "tag": "kitchensink:unify/nutmeg"
+    },
+    {
+      "tag": "kitchensink:unify/nutmeg"
+    },
+    {
+      "tag": "kitchensink:unify/nutmeg"
+    },
+    {
+      "tag": "kitchensink:unify/nutmeg"
+    },
+    {
+      "tag": "kitchensink:unify/nutmeg"
+    },
+    {
+      "tag": "kitchensink:unify/nutmeg"
+    },
+    {
+      "tag": "kitchensink:unify/nutmeg"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:nutmeg_sapling"
+  }
+}

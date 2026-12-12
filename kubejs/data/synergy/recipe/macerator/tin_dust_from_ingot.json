@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/tin"
+      }
+    }
+  ],
+  "type": "synergy:machine/macerator",
+  "energy": 500,
+  "input": {
+    "count": 1,
+    "tag": "c:ingots/tin"
+  },
+  "output": {
+    "count": 1,
+    "id": "alltheores:tin_dust"
+  },
+  "ticks": 100
+}

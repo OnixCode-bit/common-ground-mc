@@ -1,0 +1,10 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "tag": "c:storage_blocks/gold"
+  },
+  "output": {
+    "count": 9,
+    "item": "alltheores:gold_plate"
+  }
+}

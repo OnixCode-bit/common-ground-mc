@@ -1,0 +1,15 @@
+["Miscellaneous Settings"]
+	extended_debug = false
+
+["World Generation"]
+	solid = false
+	tick_falling_blocks = true
+
+["Dungeon Settings"]
+	secret_rooms = true
+	overwrite_entity_loot_tables = true
+	no_nether_blocks = false
+	spawner_activation_range = 12
+	spawner_entities = 6
+	custom_spawners = true
+	natural_despawn = true

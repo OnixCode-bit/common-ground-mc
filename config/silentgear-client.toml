@@ -1,0 +1,7 @@
+[gear]
+	allow_enchanted_effect = false
+
+[tooltip]
+	show_material_tooltips = true
+	show_part_tooltips = true
+	vanilla_style_tooltips = false

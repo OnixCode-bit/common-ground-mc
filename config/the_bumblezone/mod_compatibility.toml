@@ -1,0 +1,63 @@
+["Misc Compat Options"]
+	alternativeFluidToReplaceHoneyFluid = ""
+
+["Pokecube Compat"]
+	spawnPokecubeBeePokemon = true
+	beePokemonGetsProtectionEffect = true
+	spawnrateOfPokecubeBeePokemon = 0.05
+
+["Tropicraft Compat"]
+	spawnTropicraftBeesMob = true
+	spawnrateOfTropicraftBeesMobs = 0.025
+	allowTropicraftSpawnFromDispenserFedBroodBlock = true
+
+["Resourceful Bees Compat"]
+	spawnResourcefulBeesBeesMob = true
+	spawnrateOfResourcefulBeesMobsBrood = 0.03
+	spawnrateOfResourcefulBeesMobsOther = 0.008
+	RBOreHoneycombSpawnRateBeeDungeon = 0.06
+	RBOreHoneycombSpawnRateSpiderBeeDungeon = 0.12
+	spawnResourcefulBeesHoneycombVeins = true
+	allowResourcefulBeesBeeJarRevivingEmptyBroodBlock = true
+	allowResourcefulBeesSpawnFromDispenserFedBroodBlock = true
+
+["Productive Bees Compat"]
+	spawnProductiveBeesBeesMob = true
+	allowedBees = ["productivebees:iron", "productivebees:coal", "productivebees:redstone", "productivebees:copper", "productivebees:lapis", "productivebees:gold", "productivebees:emerald", "productivebees:obsidian", "productivebees:experience", "productivebees:magmatic", "productivebees:amethyst", "productivebees:prismarine", "productivebees:crystalline", "productivebees:sugarbag", "productivebees:glowing", "productivebees:frosty", "productivebees:slimy", "productivebees:silky", "productivebees:blazing", "productivebees:ender", "productivebees:skeletal", "productivebees:ghostly", "productivebees:zombie"]
+	spawnrateOfProductiveBeesMobs = 0.03
+	spawnProductiveBeesHoneycombVariants = true
+	allowedCombsForDungeons = ["productivebees:diamond", "productivebees:iron", "productivebees:coal", "productivebees:redstone", "productivebees:copper", "productivebees:lapis", "productivebees:gold", "productivebees:emerald", "productivebees:obsidian", "productivebees:experience", "productivebees:magmatic", "productivebees:amethyst", "productivebees:prismarine", "productivebees:crystalline", "productivebees:sugarbag", "productivebees:glowing", "productivebees:frosty", "productivebees:slimy", "productivebees:silky", "productivebees:blazing", "productivebees:ender", "productivebees:skeletal", "productivebees:ghostly", "productivebees:zombie"]
+	allowProductiveBeesBeeCageRevivingEmptyBroodBlock = true
+	allowProductiveBeesSpawnFromDispenserFedBroodBlock = true
+	PBOreHoneycombSpawnRateBeeDungeon = 0.125
+	PBOreHoneycombSpawnRateSpiderBeeDungeon = 0.25
+
+["Friends and Foes Compat"]
+	allowFriendsAndFoesBeekeeperTradesCompat = true
+
+["Quark Compat"]
+	injectBzItemsIntoQuarkEnchantmentTooltipsCompat = true
+
+["Buzzier Bees Compat"]
+	allowBeeBottleRevivingEmptyBroodBlock = true
+
+["Forbidden Arcanus Compat"]
+	allowBeeBucketRevivingEmptyBroodBlock = true
+
+["Potion of Bees Compat"]
+	allowPotionOfBeesRevivingEmptyBroodBlock = true
+
+["Goodall Compat"]
+	allowGoodallBottledBeesRevivingEmptyBroodBlock = true
+
+["Beekeeper Compat"]
+	allowBeekeeperTradesCompat = true
+
+["Lootr Compat"]
+	allowLootrCompat = true
+
+["Create Compat"]
+	allowCreateLimestoneForHoneyLavaCompat = true
+
+["Forestry Compat"]
+	allowForestryCompat = true

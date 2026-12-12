@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "tag": "kitchensink:unify/nuts_almond"
+  },
+  "result": {
+    "id": "pamhc2trees:roastedalmonditem"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

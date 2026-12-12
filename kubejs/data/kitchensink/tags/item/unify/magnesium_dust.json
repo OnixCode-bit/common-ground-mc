@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:magnesium_dust",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:dust_magnesium",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+	[item.blueprint]
+		types_allowed = "BOTH"
+		spawn_with_starter_blueprints = true
+
+	[item.material_book]
+		spawn_with_material_book = false
+
+	[item.repair_kits]
+
+		[item.repair_kits.capacity]
+			very_crude = 8
+			crude = 16
+			sturdy = 32
+			crimson = 48
+			azure = 64
+
+		[item.repair_kits.efficiency]
+			very_crude = 0.30000001192092896
+			crude = 0.3499999940395355
+			sturdy = 0.4000000059604645
+			crimson = 0.44999998807907104
+			azure = 0.5
+			missing = 0.0
+
+[nerfed_items]
+	enabled = false
+	durability_multiplier = 0.05
+	harvest_speed_multiplier = 0.5
+	items = ["diamond_axe", "iron_axe", "golden_axe", "stone_axe", "wooden_axe", "diamond_hoe", "iron_hoe", "golden_hoe", "stone_hoe", "wooden_hoe", "diamond_pickaxe", "iron_pickaxe", "golden_pickaxe", "stone_pickaxe", "wooden_pickaxe", "diamond_shovel", "iron_shovel", "golden_shovel", "stone_shovel", "wooden_shovel", "diamond_sword", "iron_sword", "golden_sword", "stone_sword", "wooden_sword"]
+
+[compounds]
+
+	[compounds.crude_mixer]
+		property_multiplier = 0.8
+
+[gear]
+	allow_conversion_recipes = true
+	send_broken_message = true
+	damage_factor_levels = 10
+	breaks_permanently = false
+
+	[gear.enchanting]
+		allow_enchanting = true
+		force_remove_enchantments = false
+
+	[gear.prospector_hammer]
+		range = 16
+
+	[gear.saw]
+		recursion_depth = 200
+
+	[gear.aoe_tool]
+
+		[gear.aoe_tool.match_mode]
+			standard = "MODERATE"
+			ores = "STRICT"
+
+	[gear.repairs]
+		anvil_effectiveness = 0.5
+
+	[gear.upgrades]
+		apply_in_anvil_only = false
+		destroy_swapped_parts = false
+
+	[trait.item_magnet]
+		disable_on_crouch = true
+
+[material_grader]
+	median_grade = "C"
+	standard_deviation = 1.5
+	can_grade_parts = false
+
+[salvager]
+	break_down_parts_with_gear = false
+
+	[salvager.part_loss_rate]
+		min = 0.0
+		max = 0.5
+
+[starlight_charger]
+	charge_rate = 100
+	max_charge = 1000000
+	work_time = "NIGHTTIME"
+	requires_view_of_sky = true
+	can_charge_parts = false
+
+	[debug.logging]
+		properties = false
+
+[other]
+	show_wip_text = true

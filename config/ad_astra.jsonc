@@ -1,0 +1,78 @@
+{
+
+    "rconfig:version": 0,
+
+    "allowFlagImages": true,
+
+    "launchAnywhere": false,
+
+    "planetRandomTickSpeed": 20,
+
+    "forcePlanetTick": false,
+
+    "atmosphereLeave": 600,
+
+    "disabledPlanets": "",
+
+    "disableOxygen": false,
+
+    "disableTemperature": false,
+
+    "disableGravity": false,
+
+    "disableAirVortexes": false,
+
+    "launchFuelCost": 3000,
+
+    "launchEfficientFuelCost": 1000,
+    "config.ad_astra.machines": {
+        "ironTier": {
+
+            "maxEnergyInOut": 100,
+
+            "energyCapacity": 10000,
+
+            "fluidCapacity": 0
+        },
+        "steelTier": {
+
+            "maxEnergyInOut": 150,
+
+            "energyCapacity": 20000,
+
+            "fluidCapacity": 3000
+        },
+        "deshTier": {
+
+            "maxEnergyInOut": 250,
+
+            "energyCapacity": 50000,
+
+            "fluidCapacity": 5000
+        },
+        "ostrumTier": {
+
+            "maxEnergyInOut": 500,
+
+            "energyCapacity": 100000,
+
+            "fluidCapacity": 10000
+        },
+
+        "coalGeneratorEnergyGenerationPerTick": 20,
+
+        "etrionicBlastFurnaceBlastingEnergyPerItem": 10,
+
+        "waterPumpEnergyPerTick": 20,
+
+        "waterPumpFluidGenerationPerTick": 50,
+
+        "energizerEnergyCapacity": 2000000,
+
+        "maxDistributionBlocks": 6000,
+
+        "distributionRefreshRate": 100,
+
+        "pipeRefreshRate": 50
+    }
+}

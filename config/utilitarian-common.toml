@@ -1,0 +1,10 @@
+noStartupMessagesEnabled = true
+noStartupMessagesMessages = ["This game is using an alpha build of Ender IO"]
+disableRecipeAdvancements = true
+enableDingDongStartupSound = true
+dingDongSound = "entity.experience_orb.pickup"
+logSuppressorEnabled = false
+logSuppressorStartsWithMessages = []
+logSuppressorEndsWithMessages = []
+logSuppressorContainsMessages = []
+logSuppressorRegexMessages = []

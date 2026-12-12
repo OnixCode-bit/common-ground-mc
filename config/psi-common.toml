@@ -1,0 +1,4 @@
+[common]
+	magiPsiClientSide = false
+	spellCacheSize = 200
+	cadHarvestLevel = 3

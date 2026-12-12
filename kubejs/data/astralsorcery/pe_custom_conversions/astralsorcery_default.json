@@ -1,0 +1,91 @@
+{
+  "replace": true,
+  "comment": "Sobrescrita (replace) de data/astralsorcery/pe_custom_conversions/astralsorcery_default.json do ProjectE_Integration-1.21.1-8.4.0.jar (08/12): igual ao original, com valores no CUSTO DA RECEITA do pack onde o valor fixo ficava mais de 10 EMC acima de uma receita mais barata (\"EMC Exploit\" no log). Entradas de item no fim vencem a tag do mesmo arquivo (o ProjectE aplica values.before em ordem; o último vence). Madeira infundida: tábuas 32 -> 8 (1 tronco -> 4), coluna 32 -> 4 (2 tábuas -> 4). Atualizar se o mod mudar o arquivo. Gravada e arco 32 -> 8 (tábuas 1:1).",
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:gems/aquamarine"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "tag": "c:marbles"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "tag": "astralsorcery:infused_woods"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "astralsorcery:rock_crystal"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "id": "astralsorcery:celestial_crystal"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "astralsorcery:infused_wood_planks"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "astralsorcery:infused_wood_column"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "astralsorcery:infused_wood_engraved"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "astralsorcery:infused_wood_arch"
+      }
+    ],
+    "conversion": [
+      {
+        "ingredients": [
+          {
+            "type": "projecte:item",
+            "id": "minecraft:iron_ingot"
+          }
+        ],
+        "output": {
+          "type": "projecte:item",
+          "id": "astralsorcery:starmetal_ingot"
+        }
+      },
+      {
+        "ingredients": [
+          {
+            "type": "projecte:item",
+            "id": "astralsorcery:starmetal_ingot"
+          }
+        ],
+        "output": {
+          "type": "projecte:item",
+          "id": "astralsorcery:stardust"
+        }
+      },
+      {
+        "ingredients": [
+          {
+            "type": "projecte:item",
+            "id": "astralsorcery:celestial_crystal"
+          }
+        ],
+        "output": {
+          "type": "projecte:item",
+          "id": "astralsorcery:attuned_celestial_crystal"
+        }
+      }
+    ]
+  }
+}

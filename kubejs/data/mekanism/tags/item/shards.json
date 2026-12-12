@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:aluminum_shard",
+      "required": false
+    },
+    {
+      "id": "alltheores:iridium_shard",
+      "required": false
+    },
+    {
+      "id": "alltheores:nickel_shard",
+      "required": false
+    },
+    {
+      "id": "alltheores:platinum_shard",
+      "required": false
+    },
+    {
+      "id": "alltheores:zinc_shard",
+      "required": false
+    }
+  ]
+}

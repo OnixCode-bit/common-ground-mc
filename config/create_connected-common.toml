@@ -1,0 +1,46 @@
+migrateCopycatsOnBlockUpdate = true
+migrateCopycatsOnInitialize = true
+
+[features]
+	kinetic_bridge = true
+	fluid_vessel = true
+	cross_connector = true
+	item_silo = true
+	inverted_clutch = true
+	empty_fan_catalyst = true
+	parallel_gearbox = true
+	redstone_link_wildcard = true
+	kinetic_battery = true
+	inventory_access_port = true
+	centrifugal_clutch = true
+	copycat_slab = true
+	brass_chute = true
+	overstress_clutch = true
+	brake = true
+	copycat_block = true
+	copycat_fence_gate = true
+	copycat_stairs = true
+	large_crank_wheel = true
+	brass_gearbox = true
+	copycat_vertical_step = false
+	copycat_wall = true
+	six_way_gearbox = true
+	crank_wheel = true
+	encased_chain_cogwheel = true
+	sequenced_pulse_generator = true
+	freewheel_clutch = true
+	dashboard = true
+	shear_pin = true
+	inverted_gearshift = true
+	linked_transmitter = true
+	copycat_beam = false
+	copycat_board = false
+	inventory_bridge = true
+	copycat_fence = true
+
+[feature_categories]
+	kinetic = true
+	redstone = true
+	logistics = true
+	copycats = true
+	palette = true

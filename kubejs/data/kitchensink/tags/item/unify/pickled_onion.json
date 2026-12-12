@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:pickled_onion_item",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:pickledonionsitem",
+      "required": false
+    }
+  ]
+}

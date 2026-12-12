@@ -1,0 +1,53 @@
+[paraglider]
+
+	[paraglider.ascending]
+		staminaDelta = -3.0
+		recoveryDelay = 10
+
+	[paraglider.breathing_underwater]
+		staminaDelta = 20.0
+		recoveryDelay = 0
+
+	[paraglider.creative_flying]
+		staminaDelta = 20.0
+		recoveryDelay = 0
+
+	[paraglider.elytra_flying]
+		staminaDelta = 0.0
+		recoveryDelay = 0
+
+	[paraglider.flying]
+		staminaDelta = 20.0
+		recoveryDelay = 0
+
+	[paraglider.idle]
+		staminaDelta = 20.0
+		recoveryDelay = 0
+
+	[paraglider.midair]
+		staminaDelta = 0.0
+		recoveryDelay = 0
+
+	[paraglider.on_vehicle]
+		staminaDelta = 20.0
+		recoveryDelay = 0
+
+	[paraglider.panic_paragliding]
+		staminaDelta = -3.0
+		recoveryDelay = 10
+
+	[paraglider.paragliding]
+		staminaDelta = -3.0
+		recoveryDelay = 10
+
+	[paraglider.running]
+		staminaDelta = -10.0
+		recoveryDelay = 10
+
+	[paraglider.swimming]
+		staminaDelta = -6.0
+		recoveryDelay = 10
+
+	[paraglider.underwater]
+		staminaDelta = 3.0
+		recoveryDelay = 0

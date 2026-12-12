@@ -1,0 +1,5 @@
+[chisels]
+	celestigem_chisel_max_energy_storage = 1000
+	celestigem_chisel_energy_every_tick = 1
+	eclipse_alloy_chisel_max_energy_storage = 10000
+	eclipse_alloy_chisel_energy_every_tick = 10

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:apple_popsicle",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:applepopsicleitem",
+      "required": false
+    }
+  ]
+}

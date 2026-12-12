@@ -1,0 +1,14 @@
+{
+	"frostmaw_spawns": {
+		"frostmaw_spawn": true
+	},
+	"monasteries": {
+		"monastery": true
+	},
+	"umvuthana_groves": {
+		"umvuthana_grove": true
+	},
+	"wrought_chambers": {
+		"wrought_chamber": true
+	}
+}

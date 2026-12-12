@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:walnut",
+      "required": false
+    },
+    {
+      "id": "ecologics:walnut",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:walnutitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:walnut",
+      "required": false
+    }
+  ]
+}

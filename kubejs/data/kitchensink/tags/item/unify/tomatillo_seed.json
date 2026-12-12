@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:tomatillo_seed",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:tomatilloseeditem",
+      "required": false
+    }
+  ]
+}

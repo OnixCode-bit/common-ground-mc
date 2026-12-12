@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ae2:silicon",
+      "required": false
+    },
+    {
+      "id": "enderio:silicon",
+      "required": false
+    },
+    {
+      "id": "oritech:silicon",
+      "required": false
+    }
+  ]
+}

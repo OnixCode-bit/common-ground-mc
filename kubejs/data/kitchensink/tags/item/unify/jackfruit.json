@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pamhc2trees:jackfruititem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:jackfruit",
+      "required": false
+    }
+  ]
+}

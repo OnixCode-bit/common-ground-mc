@@ -1,0 +1,19 @@
+{
+  "type":"minecraft:crafting_shaped",
+  
+  "group": "pilots",
+  "pattern": [
+    " I ",
+    "# #",
+    "III"
+  ],
+  "key":{
+    "#":{
+      "item":"alltheores:iron_plate"
+    },
+    "I":{
+      "item":"iron_nugget"
+    }
+  },
+  "result":{"id":"bellsandwhistles:metal_pilot"}
+}

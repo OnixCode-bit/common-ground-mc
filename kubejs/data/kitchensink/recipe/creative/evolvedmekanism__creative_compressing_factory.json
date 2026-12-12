@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1K3ETE3K1",
+    "43L2F2L34",
+    "2E25T52E2",
+    "VTFTBTFTR",
+    "2E25T52E2",
+    "43L2F2L34",
+    "1K3ETE3K1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "evolvedmekanism:alloy_singular"
+    },
+    "2": {
+      "item": "mekanism:alloy_atomic"
+    },
+    "3": {
+      "item": "mekanism:pellet_polonium"
+    },
+    "4": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "5": {
+      "item": "pipez:ultimate_upgrade"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "mekanism:sps_casing"
+    },
+    "N": {
+      "item": "mekanism:supercharged_coil"
+    },
+    "O": {
+      "item": "mekanismgenerators:fusion_reactor_controller"
+    },
+    "P": {
+      "item": "mekanism:antiprotonic_nucleosynthesizer"
+    },
+    "Q": {
+      "item": "draconicevolution:chaotic_core"
+    },
+    "R": {
+      "item": "evolvedmekanism:multiversal_control_circuit"
+    },
+    "S": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "T": {
+      "item": "evolvedmekanism:multiversal_compressing_factory"
+    },
+    "V": {
+      "item": "advanced_ae:quantum_core"
+    }
+  },
+  "result": {
+    "id": "evolvedmekanism:creative_compressing_factory",
+    "count": 1
+  }
+}

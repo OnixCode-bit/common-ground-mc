@@ -1,0 +1,24 @@
+[General]
+	inferiumDropChance = 0.2
+	infusionCrystalUses = 1000
+	growthAcceleratorCooldown = 10
+	fertilizedEssenceChance = 0.1
+	secondarySeedDrops = true
+	requiresEffectiveFarmland = false
+	witherDropsEssence = true
+	witherDropsCognizant = true
+	dragonDropsEssence = true
+	dragonDropsCognizant = true
+	essenceFarmlandConversion = true
+	seedCraftingRecipes = false
+	enchantableSupremiumTools = true
+	enchantableSupremiumArmor = true
+	unbreakableSupremiumArmor = false
+	fakePlayerWatering = true
+	awakenedSupremiumSetBonus = true
+
+[World]
+	generateProsperityOre = true
+	generateInferiumOre = true
+	generateSoulstone = true
+	souliumOreChance = 0.05

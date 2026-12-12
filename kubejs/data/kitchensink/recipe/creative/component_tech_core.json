@@ -1,0 +1,54 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "N12321N",
+    "4EFFFE4",
+    "5F6Q6F5",
+    "7FQXQF7",
+    "5F6Q6F5",
+    "4EFFFE4",
+    "N12321N"
+  ],
+  "key": {
+    "1": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "2": {
+      "item": "evolvedmekanism:alloy_exoversal"
+    },
+    "3": {
+      "item": "ae2:singularity"
+    },
+    "4": {
+      "item": "allthecompressed:nitro_crystal_block_2x"
+    },
+    "5": {
+      "item": "bigreactors:insanite_block"
+    },
+    "6": {
+      "item": "industrialforegoing:machine_frame_supreme"
+    },
+    "7": {
+      "item": "oritech:unholy_intelligence"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "N": {
+      "item": "allthecompressed:nether_star_block_2x"
+    },
+    "Q": {
+      "item": "fluxnetworks:gargantuan_flux_storage"
+    },
+    "X": {
+      "item": "draconicevolution:chaotic_core"
+    }
+  },
+  "result": {
+    "id": "kitchensink:tech_core",
+    "count": 1
+  }
+}

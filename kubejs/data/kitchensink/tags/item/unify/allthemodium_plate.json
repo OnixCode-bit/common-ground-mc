@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "allthemodium:allthemodium_plate",
+      "required": false
+    },
+    {
+      "id": "create_redline:allthemodium_sheet",
+      "required": false
+    }
+  ]
+}

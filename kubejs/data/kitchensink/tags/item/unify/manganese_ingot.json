@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:manganese_ingot",
+      "required": false
+    },
+    {
+      "id": "tropicraft:manganese_ingot",
+      "required": false
+    }
+  ]
+}

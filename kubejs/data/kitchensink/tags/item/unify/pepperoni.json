@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:pepperoni",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:pepperoni",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:pepperoniitem",
+      "required": false
+    }
+  ]
+}

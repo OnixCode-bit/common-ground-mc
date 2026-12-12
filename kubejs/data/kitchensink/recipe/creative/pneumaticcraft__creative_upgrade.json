@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1K3ETE3K1",
+    "43L2F2L34",
+    "2E25T52E2",
+    "VTFTBTFTR",
+    "2E25T52E2",
+    "43L2F2L34",
+    "1K3ETE3K1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "pneumaticcraft:printed_circuit_board"
+    },
+    "2": {
+      "item": "pneumaticcraft:ingot_iron_compressed"
+    },
+    "3": {
+      "item": "pneumaticcraft:logistics_core"
+    },
+    "4": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "5": {
+      "item": "pipez:ultimate_upgrade"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "pneumaticcraft:flux_compressor"
+    },
+    "N": {
+      "item": "pneumaticcraft:electrostatic_compressor"
+    },
+    "O": {
+      "item": "pneumaticcraft:pressure_chamber_interface"
+    },
+    "P": {
+      "item": "pneumaticcraft:drone"
+    },
+    "Q": {
+      "item": "sfm:manager"
+    },
+    "R": {
+      "item": "oritech:machine_core_7"
+    },
+    "S": {
+      "item": "draconicevolution:chaotic_core"
+    },
+    "T": {
+      "item": "pneumaticcraft:speed_upgrade"
+    },
+    "V": {
+      "item": "mekanism:ultimate_control_circuit"
+    }
+  },
+  "result": {
+    "id": "pneumaticcraft:creative_upgrade",
+    "count": 1
+  }
+}

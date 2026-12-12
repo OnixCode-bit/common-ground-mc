@@ -1,0 +1,16 @@
+[Client]
+    tooltipStyle = "NUMBERS"
+
+    showTooltipHint = true
+
+    tooltipColorStyle = "VARYING"
+
+    baseTooltipColor = "GRAY"
+
+    onlyVanillaTools = false
+
+    showWhenFull = true
+
+    showWhenBroken = true
+
+    blackListedMods = "tconstruct,supplementaries"

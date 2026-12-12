@@ -1,0 +1,41 @@
+{
+  "type": "occultism:ritual",
+  "activation_item": {
+    "item": "occultism:brush"
+  },
+  "duration": 780,
+  "entity_to_sacrifice": {
+    "display_name": "ritual.occultism.sacrifice.sheep",
+    "tag": "c:sheep"
+  },
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/chalk_honey"
+    },
+    {
+      "tag": "kitchensink:unify/chalk_mint"
+    },
+    {
+      "tag": "kitchensink:unify/chalk_ultramarine"
+    },
+    {
+      "tag": "kitchensink:unify/chalk_rose"
+    },
+    {
+      "tag": "kitchensink:unify/chalk_cherenkov"
+    },
+    {
+      "tag": "kitchensink:unify/chalk_persimmon"
+    }
+  ],
+  "pentacle_id": "occultism:contact_eldritch_spirit",
+  "result": {
+    "count": 1,
+    "id": "occultism_dyenamics:chalk_multicolored"
+  },
+  "ritual_dummy": {
+    "count": 1,
+    "id": "occultism_dyenamics:ritual_dummy/misc_chalk_multicolored"
+  },
+  "ritual_type": "occultism:craft"
+}

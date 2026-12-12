@@ -1,0 +1,6 @@
+[1-compat]
+	disable_ae2 = false
+	disable_extendedae = false
+	disable_phasoritenetworks = false
+	disable_geore = false
+	disable_chisel_modern = false

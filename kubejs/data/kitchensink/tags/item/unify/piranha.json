@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aquaculture:piranha",
+      "required": false
+    },
+    {
+      "id": "naturalist:piranha",
+      "required": false
+    }
+  ]
+}

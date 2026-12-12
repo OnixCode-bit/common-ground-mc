@@ -1,0 +1,26 @@
+{
+  "type": "immersiveengineering:cloche",
+  "fluid": {
+    "tag": "c:water"
+  },
+  "input": {
+    "tag": "kitchensink:unify/cabbage_seeds"
+  },
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "farmersdelight:cabbages"
+  },
+  "results": [
+    {
+      "count": 2,
+      "id": "farmersdelight:cabbage"
+    },
+    {
+      "id": "farmersdelight:cabbage_seeds"
+    }
+  ],
+  "soil": {
+    "item": "farmersdelight:rich_soil"
+  },
+  "time": 800
+}

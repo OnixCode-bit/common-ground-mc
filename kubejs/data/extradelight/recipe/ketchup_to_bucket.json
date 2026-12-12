@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/ketchup"
+    },
+    {
+      "tag": "kitchensink:unify/ketchup"
+    },
+    {
+      "tag": "kitchensink:unify/ketchup"
+    },
+    {
+      "tag": "kitchensink:unify/ketchup"
+    },
+    {
+      "item": "minecraft:bucket"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:ketchup_fluid_bucket"
+  }
+}

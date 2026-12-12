@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:titanium_dust",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:dust_titanium",
+      "required": false
+    }
+  ]
+}

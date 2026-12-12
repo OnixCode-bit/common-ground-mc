@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "instrumentus:config_feature_enabled",
+      "feature": "KNIVES"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "instrumentus",
+  "key": {
+    "X": {
+      "tag": "kitchensink:unify/plant_fiber"
+    }
+  },
+  "pattern": [
+    " X ",
+    "XXX",
+    " X "
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:string"
+  }
+}

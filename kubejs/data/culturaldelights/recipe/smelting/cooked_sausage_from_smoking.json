@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "tag": "kitchensink:unify/raw_sausage"
+  },
+  "result": {
+    "id": "culturaldelights:cooked_sausage"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

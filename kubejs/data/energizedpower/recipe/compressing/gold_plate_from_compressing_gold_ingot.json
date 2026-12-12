@@ -1,0 +1,9 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "tag": "c:ingots/gold"
+  },
+  "output": {
+    "item": "alltheores:gold_plate"
+  }
+}

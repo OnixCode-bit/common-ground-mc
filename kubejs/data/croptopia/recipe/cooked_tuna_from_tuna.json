@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.2,
+  "ingredient": {
+    "tag": "kitchensink:unify/tuna"
+  },
+  "result": {
+    "count": 1,
+    "id": "croptopia:cooked_tuna"
+  }
+}

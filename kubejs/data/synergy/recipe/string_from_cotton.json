@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "cotton",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/cotton"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "minecraft:string"
+  }
+}

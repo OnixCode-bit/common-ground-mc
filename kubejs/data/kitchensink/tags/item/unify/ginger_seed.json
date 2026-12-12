@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:ginger_seed",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:gingerseeditem",
+      "required": false
+    }
+  ]
+}

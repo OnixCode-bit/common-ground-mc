@@ -1,0 +1,11 @@
+{
+  "name": "singularity.kitchensink.uranium",
+  "colors": [
+    "8fd14f",
+    "4c7a2a"
+  ],
+  "materialCount": 10000,
+  "ingredient": {
+    "tag": "c:ingots/uranium"
+  }
+}

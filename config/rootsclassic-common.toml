@@ -1,0 +1,16 @@
+[items]
+	oldRootDropChance = 40
+	verdantSprigDropChance = 30
+	infernalStemDropChance = 20
+	dragonsEyeDropChance = 10
+	berriesDropChance = 25
+	barkKnifeBlockStripChance = 0.3
+
+[magic]
+	staffChargeTicks = 20
+	staffUses = 65
+	efficiencyBonusUses = 32
+	disablePVP = false
+	ticksPerManaRegen = 15
+	staffUsesBasic = 15
+	staffUsesEfficiency = 15

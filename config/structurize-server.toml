@@ -1,0 +1,15 @@
+[gameplay]
+	ignoreSchematicsFromJar = false
+	allowPlayerSchematics = false
+	maxOperationsPerTick = 1000
+	maxCachedChanges = 50
+	maxCachedSchematics = 100
+	maxBlocksChecked = 1000
+	schematicBlockLimit = 100000
+	iteratorType = "default"
+
+[teleport]
+	teleportAllowed = true
+	teleportBuildDirection = "SOUTH"
+	teleportBuildDistance = 3
+	teleportSafety = true

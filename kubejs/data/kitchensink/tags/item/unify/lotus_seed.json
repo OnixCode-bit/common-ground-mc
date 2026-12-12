@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "delighto_flight:lotus_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:lotusseeditem",
+      "required": false
+    }
+  ]
+}

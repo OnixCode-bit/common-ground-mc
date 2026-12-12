@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "createaddition:gold_wire",
+      "required": false
+    },
+    {
+      "id": "energizedpower:gold_wire",
+      "required": false
+    }
+  ]
+}

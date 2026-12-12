@@ -1,0 +1,6 @@
+[Config]
+	amountUpgrades = 63
+	speedUpgrades = 38
+	baseItemTransferAmount = 1
+	fluidTransferMultiplier = 100
+	filterSlots = 20

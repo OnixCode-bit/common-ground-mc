@@ -1,0 +1,30 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "crabbersdelight:clawster"
+    },
+    {
+      "tag": "kitchensink:unify/shrimp"
+    },
+    {
+      "tag": "kitchensink:unify/onion"
+    },
+    {
+      "tag": "kitchensink:unify/rice"
+    },
+    {
+      "item": "minecraft:porkchop"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:seafood_gumbo"
+  }
+}

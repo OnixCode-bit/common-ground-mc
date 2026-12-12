@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/coffee"
+    },
+    {
+      "tag": "kitchensink:unify/coffee"
+    },
+    {
+      "tag": "kitchensink:unify/coffee"
+    },
+    {
+      "tag": "kitchensink:unify/coffee"
+    },
+    {
+      "item": "minecraft:bucket"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:coffee_fluid_bucket"
+  }
+}

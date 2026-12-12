@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "oritech:uranium_pellet",
+      "required": false
+    },
+    {
+      "id": "synergy:uranium_pellet",
+      "required": false
+    }
+  ]
+}

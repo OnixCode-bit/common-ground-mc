@@ -1,0 +1,18 @@
+	[MachineGeneratorConfig.BiofuelGeneratorConfig]
+		maxProgress = 100
+		powerPerTick = 160
+		maxStoredPower = 1000000
+		extractionRate = 500
+		maxBiofuelTankSize = 4000
+
+	[MachineGeneratorConfig.BioReactorConfig]
+		maxProgress = 100
+		powerPerOperation = 400
+		maxStoredPower = 10000
+		maxWaterTankStorage = 16000
+		maxBioFuelTankStorage = 16000
+
+	[MachineGeneratorConfig.PitifulGeneratorConfig]
+		powerPerTick = 30
+		maxStoredPower = 100000
+		extractionRate = 1000

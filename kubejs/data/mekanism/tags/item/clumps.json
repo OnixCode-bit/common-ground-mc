@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:aluminum_clump",
+      "required": false
+    },
+    {
+      "id": "alltheores:iridium_clump",
+      "required": false
+    },
+    {
+      "id": "alltheores:nickel_clump",
+      "required": false
+    },
+    {
+      "id": "alltheores:platinum_clump",
+      "required": false
+    },
+    {
+      "id": "alltheores:zinc_clump",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+waila_shift_for_info = false
+
+[hudPositions]
+	sojournerStaff = "BOTTOM_RIGHT"
+	handgun = "BOTTOM_RIGHT"
+	alkahestryTome = "BOTTOM_RIGHT"
+	destructionCatalyst = "BOTTOM_RIGHT"
+	enderStaff = "BOTTOM_RIGHT"
+	iceMagusRod = "BOTTOM_RIGHT"
+	glacialStaff = "BOTTOM_RIGHT"
+	voidTear = "BOTTOM_RIGHT"
+	midasTouchstone = "BOTTOM_RIGHT"
+	harvestRod = "BOTTOM_RIGHT"
+	infernalChalice = "BOTTOM_RIGHT"
+	heroMedallion = "BOTTOM_RIGHT"
+	pyromancerStaff = "BOTTOM_RIGHT"
+	rendingGale = "BOTTOM_RIGHT"
+	mobCharm = "RIGHT"

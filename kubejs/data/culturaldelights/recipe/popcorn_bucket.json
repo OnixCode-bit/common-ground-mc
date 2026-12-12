@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bucket"
+    },
+    {
+      "tag": "kitchensink:unify/popcorn"
+    },
+    {
+      "tag": "kitchensink:unify/popcorn"
+    },
+    {
+      "tag": "kitchensink:unify/popcorn"
+    },
+    {
+      "tag": "kitchensink:unify/popcorn"
+    },
+    {
+      "tag": "kitchensink:unify/popcorn"
+    },
+    {
+      "tag": "kitchensink:unify/popcorn"
+    },
+    {
+      "tag": "kitchensink:unify/butter"
+    }
+  ],
+  "result": {
+    "id": "culturaldelights:popcorn_bucket",
+    "count": 1
+  }
+}

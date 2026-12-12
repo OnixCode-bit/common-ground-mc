@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "alltheores:ruby_block"
+    }
+  ],
+  "result": {
+    "id": "alltheores:ruby",
+    "count": 9
+  }
+}

@@ -1,0 +1,71 @@
+[gameplay]
+	initialcitizenamount = 4
+	allowinfinitesupplychests = false
+	allowinfinitecolonies = false
+	allowotherdimcolonies = true
+	maxcitizenpercolony = 250
+	enableindevelopmentfeatures = false
+	alwaysrendernametag = true
+	workersalwaysworkinrain = false
+	luckyblockchance = 1
+	minthleveltoteleport = 3
+	foodmodifier = 1.0
+	diseasemodifier = 5
+	forceloadcolony = true
+	loadtime = 20
+	colonyloadstrictness = 3
+	maxtreesize = 400
+	nosupplyplacementrestrictions = false
+	skyraiders = false
+
+[research]
+	researchcreativecompletion = true
+	researchdebuglog = false
+	researchresetcost = ["minecolonies:ancienttome:1"]
+
+[commands]
+	canplayerusertpcommand = false
+	canplayerusecolonytpcommand = false
+	canplayeruseallytownhallteleport = true
+	canplayerusehometpcommand = false
+	canplayeruseshowcolonyinfocommand = true
+	canplayerusekillcitizenscommand = false
+	canplayerusemodifycitizenscommand = false
+	canplayeruseaddofficercommand = true
+	canplayerusedeletecolonycommand = false
+	canplayeruseresetcommand = false
+
+[claims]
+	maxColonySize = 20
+	minColonyDistance = 8
+	initialColonySize = 4
+	maxdistancefromworldspawn = 30000
+	mindistancefromworldspawn = 0
+
+[combat]
+	enablecolonyraids = true
+	raidDifficulty = 5
+	maxRaiders = 80
+	raidersbreakblocks = true
+	averagenumberofnightsbetweenraids = 14
+	minimumnumberofnightsbetweenraids = 10
+	mobattackcitizens = true
+	raidersbreakdoors = true
+	guardDamageMultiplier = 1.0
+	guardhealthmult = 1.0
+	pvp_mode = false
+
+[permissions]
+	enablecolonyprotection = true
+	turnoffexplosionsincolonies = "DAMAGE_ENTITIES"
+	permissioneventbypassminpermlevel = 2
+
+[compatibility]
+	auditcraftingtags = false
+	debuginventories = false
+	blueprintbuildmode = false
+	pathNodeLimitMultiplier = 1.0
+	minimumrailstopath = 8
+
+[requestSystem]
+	creativeresolve = false

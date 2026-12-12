@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:wine",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:wine",
+      "required": false
+    }
+  ]
+}

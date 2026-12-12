@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "productivetrees:papaya",
+      "required": false
+    },
+    {
+      "id": "tropicraft:papaya",
+      "required": false
+    }
+  ]
+}

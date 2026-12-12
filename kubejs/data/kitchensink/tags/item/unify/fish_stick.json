@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "crabbersdelight:fish_stick",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:fishsticksitem",
+      "required": false
+    }
+  ]
+}

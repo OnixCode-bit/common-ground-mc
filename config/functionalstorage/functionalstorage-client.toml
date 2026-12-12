@@ -1,0 +1,3 @@
+[FunctionalStorageClientConfig]
+	DRAWER_RENDER_RANGE = 16
+	DRAWER_RENDER_THICKNESS = 0.125

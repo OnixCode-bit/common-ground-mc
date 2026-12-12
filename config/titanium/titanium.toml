@@ -1,0 +1,10 @@
+[TitaniumConfig]
+	thisIsABoolean = true
+	NOT_BOOLEAN = false
+	intAngery = 7
+
+	[TitaniumConfig.Dabber]
+		dabby = "lil dab"
+
+	[TitaniumConfig.TestBlock]
+		DUMB_VALUE = 135

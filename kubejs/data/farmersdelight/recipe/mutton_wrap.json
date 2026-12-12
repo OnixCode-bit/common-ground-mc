@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/tortilla"
+    },
+    {
+      "tag": "c:foods/cooked_mutton"
+    },
+    {
+      "tag": "c:foods/leafy_green"
+    },
+    {
+      "tag": "kitchensink:unify/refried_beans"
+    }
+  ],
+  "result": {
+    "id": "farmersdelight:mutton_wrap",
+    "count": 1
+  }
+}

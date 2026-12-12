@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "merrymaking:quartz_platter"
+    },
+    {
+      "tag": "kitchensink:unify/sweet_potato"
+    },
+    {
+      "tag": "kitchensink:unify/corn"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "minecraft:beetroot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "merrymaking:stuffed_poultry_dinner"
+  }
+}

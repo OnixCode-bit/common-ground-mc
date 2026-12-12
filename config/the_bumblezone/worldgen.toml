@@ -1,0 +1,5 @@
+["Dungeon Options"]
+	beeDungeonRarity = 1
+	treeDungeonRarity = 2
+	spiderInfestedBeeDungeonRarity = 5
+	spawnerRateSpiderBeeDungeon = 0.2

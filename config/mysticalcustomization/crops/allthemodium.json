@@ -1,0 +1,8 @@
+{
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "tag": "c:ingots/allthemodium"
+  },
+  "color": "#F5C542"
+}

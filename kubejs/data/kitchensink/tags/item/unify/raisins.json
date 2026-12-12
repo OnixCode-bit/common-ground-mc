@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:raisins",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:raisinsitem",
+      "required": false
+    }
+  ]
+}

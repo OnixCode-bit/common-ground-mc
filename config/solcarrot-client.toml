@@ -1,0 +1,9 @@
+["milestone celebration"]
+	shouldPlayMilestoneSounds = true
+	shouldSpawnIntermediateParticles = true
+	shouldSpawnMilestoneParticles = true
+
+[miscellaneous]
+	isFoodTooltipEnabled = true
+	shouldShowProgressAboveHotbar = true
+	shouldShowUneatenFoods = true

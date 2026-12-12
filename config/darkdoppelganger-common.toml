@@ -1,0 +1,58 @@
+[dark_doppelganger]
+	health = 1500.0
+	attack_damage = 10.0
+	movement_speed = 0.2
+	knockback_resistance = 0.6
+	armor = 10.0
+	follow_range = 64.0
+	hard_mode = false
+	copy_player_armor = true
+	copied_armor_effectiveness = 0.5
+	copy_player_mainhand = true
+	copy_player_offhand = true
+	bow_damage_multiplier = 2.0
+	health_per_extra_player = 0.5
+	max_copied_spell_power = 0.0
+	default_mainhand = "minecraft:netherite_sword"
+	default_helmet = "irons_spellbooks:netherite_mage_helmet"
+	default_chestplate = "irons_spellbooks:netherite_mage_chestplate"
+	default_leggings = "irons_spellbooks:netherite_mage_leggings"
+	default_boots = "irons_spellbooks:netherite_mage_boots"
+	banned_armor = []
+	introCutscene = true
+	doppelgangerSpellPowerMultiplier = 1.25
+
+	[dark_doppelganger.phase1]
+		spells_a = ["irons_spellbooks:magic_missile", "irons_spellbooks:magic_missile", "irons_spellbooks:firebolt", "irons_spellbooks:icicle", "irons_spellbooks:blood_slash", "irons_spellbooks:fang_strike"]
+		spells_b = ["irons_spellbooks:fang_ward", "irons_spellbooks:gust", "irons_spellbooks:blood_step"]
+		spells_c = ["irons_spellbooks:blood_step", "irons_spellbooks:burning_dash"]
+		spells_d = ["irons_spellbooks:blight", "irons_spellbooks:haste"]
+
+	[dark_doppelganger.phase2]
+		spells_a = ["irons_spellbooks:ice_spikes", "irons_spellbooks:ice_spikes", "irons_spellbooks:icicle", "irons_spellbooks:chain_lightning", "irons_spellbooks:ball_lightning", "irons_spellbooks:lightning_lance"]
+		spells_b = ["irons_spellbooks:frostwave", "irons_spellbooks:shockwave", "irons_spellbooks:frost_step"]
+		spells_c = ["irons_spellbooks:frost_step", "irons_spellbooks:volt_strike"]
+		spells_d = ["irons_spellbooks:echoing_strikes", "irons_spellbooks:charge"]
+
+	[dark_doppelganger.phase3]
+		spells_a = ["irons_spellbooks:eldritch_blast", "irons_spellbooks:wither_skull", "irons_spellbooks:wither_skull", "irons_spellbooks:lightning_lance", "irons_spellbooks:fang_strike", "irons_spellbooks:magic_arrow"]
+		spells_b = ["irons_spellbooks:shockwave", "irons_spellbooks:fang_ward", "irons_spellbooks:blood_step"]
+		spells_c = ["irons_spellbooks:blood_step", "irons_spellbooks:ascension"]
+		spells_d = ["irons_spellbooks:echoing_strikes", "irons_spellbooks:thunderstorm"]
+
+	[dark_doppelganger.final]
+		spells_a = ["irons_spellbooks:sonic_boom", "irons_spellbooks:eldritch_blast", "irons_spellbooks:wither_skull", "irons_spellbooks:lightning_lance", "irons_spellbooks:ice_spikes", "irons_spellbooks:fang_strike"]
+		spells_b = ["irons_spellbooks:shockwave", "irons_spellbooks:frostwave", "irons_spellbooks:blood_step"]
+		spells_c = ["irons_spellbooks:blood_step", "irons_spellbooks:volt_strike", "irons_spellbooks:ascension"]
+		spells_d = ["irons_spellbooks:echoing_strikes", "irons_spellbooks:thunderstorm", "irons_spellbooks:haste"]
+
+[summoning]
+	altar_end_only = true
+
+[minion]
+	health = 40.0
+	attack_damage = 6.0
+	movement_speed = 0.28
+	armor = 4.0
+	barrage_spell = "irons_spellbooks:devour"
+	spells = ["irons_spellbooks:guiding_bolt", "irons_spellbooks:blood_needles", "irons_spellbooks:blood_slash", "irons_spellbooks:fang_ward", "irons_spellbooks:gust", "irons_spellbooks:burning_dash", "irons_spellbooks:blight", "irons_spellbooks:invisibility"]

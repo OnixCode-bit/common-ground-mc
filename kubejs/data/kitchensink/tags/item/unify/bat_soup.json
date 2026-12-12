@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "forbidden_arcanus:bat_soup",
+      "required": false
+    },
+    {
+      "id": "minersdelight:bat_soup",
+      "required": false
+    }
+  ]
+}

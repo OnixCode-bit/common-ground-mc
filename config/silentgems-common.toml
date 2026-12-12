@@ -1,0 +1,7 @@
+[glowrose]
+	normalLight = 10
+	pottedLight = 15
+
+[features]
+	rabbitsProduceCoffee = true
+	rabbitCoffeeDelay = 12000

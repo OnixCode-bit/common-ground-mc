@@ -1,0 +1,54 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "N12321N",
+    "4EFFFE4",
+    "5F6Q6F5",
+    "7FQXQF7",
+    "5F6Q6F5",
+    "4EFFFE4",
+    "N12321N"
+  ],
+  "key": {
+    "1": {
+      "item": "projecte:red_matter_block"
+    },
+    "2": {
+      "item": "projecte:dark_matter_block"
+    },
+    "3": {
+      "item": "projecte:klein_star_omega"
+    },
+    "4": {
+      "item": "projecte:gem_of_eternal_density"
+    },
+    "5": {
+      "item": "projecte:archangel_smite"
+    },
+    "6": {
+      "item": "projectexpansion:colossal_star_omega"
+    },
+    "7": {
+      "item": "projecte:philosophers_stone"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "N": {
+      "item": "allthecompressed:nether_star_block_2x"
+    },
+    "Q": {
+      "item": "projecte:rm_furnace"
+    },
+    "X": {
+      "item": "projectexpansion:final_star"
+    }
+  },
+  "result": {
+    "id": "kitchensink:primordial_matter",
+    "count": 1
+  }
+}

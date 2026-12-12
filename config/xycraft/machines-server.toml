@@ -1,0 +1,41 @@
+[Blocks]
+	water_block_fills_container = true
+	fluid_void_empties_container = true
+	planter_limit = 16
+	balloon_on_a_stick_radius = 9
+	hover_pylon_range = 16
+	collector_pickup_range = 3
+
+	[Blocks.LightField]
+		light_field_range = 24
+		light_field_siege_prevention = true
+		light_field_ender_warp_prevention = true
+
+	[Blocks.HydroPump]
+		hydro_pump_fluid_push_amount = 100
+		hydro_pump_fluid_push_amount_water_logged = 1000
+		hydro_pump_fluid_external_pull_amount = 1000000000
+
+	[Blocks.VoidContainment]
+		void_containment_item_pull_amount = 8
+		void_containment_fluid_pull_amount = 1000
+		void_containment_power_pull_amount = 100
+
+	[Blocks.Selector]
+		selector_item_amount = 64
+		selector_fluid_amount = 1000000000
+
+	[MultiBlocks.Tank]
+		tank_size_limit = 13
+		tank_storage_per_block = 8000
+
+[PowerItems]
+	durable_cell_capacity = 500
+	flare_rod_cost = 5
+
+[Internals]
+	extractor_buffer = 1000
+
+["Compat Content"]
+	max_condenser_rate = 250
+	max_evaporator_rate = 250

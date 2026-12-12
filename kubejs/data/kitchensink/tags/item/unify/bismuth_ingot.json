@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:bismuth_ingot",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:bismuth_ingot",
+      "required": false
+    }
+  ]
+}

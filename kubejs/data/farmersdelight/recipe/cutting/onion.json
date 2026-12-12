@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/onion"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 4,
+        "id": "herbsandharvest:minced_onion"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

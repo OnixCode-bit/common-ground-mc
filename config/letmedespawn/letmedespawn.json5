@@ -1,0 +1,24 @@
+{
+
+  "mobNames": [
+    "corpse:corpse"
+  ],
+
+  "persistenceEnablers": [],
+
+  "enableStandardSpawnerDespawn": true,
+
+  "enableTrialSpawnerDespawn": true,
+
+  "menuBackground": "",
+
+  "menuBackgroundBlurPercent": 0,
+
+  "menuBackgroundDimPercent": 55,
+
+  "menuBackgroundFps": 30,
+
+  "menuMusic": "",
+
+  "menuMusicVolumePercent": 30
+}

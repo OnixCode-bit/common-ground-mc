@@ -1,0 +1,48 @@
+[mailing]
+	maxMailboxesPerPlayer = 16
+	mailboxInventoryRows = 1
+	deliveryQueueSize = 32
+	banSendingItemsWithInventories = true
+	bannedItems = []
+	allowedDimensions = []
+
+[electricity]
+	powerableAreaRadius = 80
+	maximumLinksPerElectricityNode = 6
+	maximumLinksPerElectricityGenerator = 12
+	fuelToPowerRatio = 16
+	maximumNodesInNetwork = 64
+
+	[electricity.cheats]
+		freeGeneratorPower = false
+		everythingIsPowered = false
+
+[recycleBin]
+	processingTime = 10
+	experiencePerItem = 0.05
+	maximumExperienceLevels = 5
+
+[trampoline]
+	maxBounceHeight = 8.0
+
+[kitchenSink]
+	fluidCapacity = 3000
+	dispenseWater = true
+
+[basin]
+	fluidCapacity = 1000
+	dispenseWater = true
+
+[bath]
+	fluidCapacity = 10000
+	dispenseWater = true
+
+[toilet]
+	fluidCapacity = 1000
+	dispenseWater = true
+
+[recipes]
+	inheritCampfireRecipes = true
+
+[television]
+	looseSignalDuringThunderstorm = true

@@ -1,0 +1,11 @@
+{
+  "name": "singularity.kitchensink.vibranium",
+  "colors": [
+    "6fe3c3",
+    "2c8f78"
+  ],
+  "materialCount": 1000,
+  "ingredient": {
+    "tag": "c:ingots/vibranium"
+  }
+}

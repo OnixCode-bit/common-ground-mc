@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_cuttingboard"
+    },
+    {
+      "tag": "kitchensink:unify/fried_chicken"
+    },
+    {
+      "item": "pamhc2foodextended:biscuititem"
+    },
+    {
+      "tag": "c:condiments/bbqsauce"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:bbqchickenbiscuititem",
+    "count": 1
+  }
+}

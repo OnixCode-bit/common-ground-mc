@@ -1,0 +1,8 @@
+mob_wear_christmas_armor = true
+mob_drop_christmas_armor = true
+christmas_creeper_spawn = true
+show_all_armors_in_tab = true
+change_stairs_with_snowfall = true
+jingle_the_bells = true
+jingle_bells_interval = 6
+sleigh_flight = true

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "moremekanismprocessing:dust_crimson_iron",
+      "required": false
+    },
+    {
+      "id": "silentgear:crimson_iron_dust",
+      "required": false
+    }
+  ]
+}

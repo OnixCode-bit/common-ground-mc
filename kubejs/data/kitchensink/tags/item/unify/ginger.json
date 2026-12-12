@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:ginger",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:ginger",
+      "required": false
+    },
+    {
+      "id": "extradelight:ginger",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:gingeritem",
+      "required": false
+    },
+    {
+      "id": "snowyspirit:ginger",
+      "required": false
+    }
+  ]
+}

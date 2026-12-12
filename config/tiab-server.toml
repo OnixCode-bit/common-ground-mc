@@ -1,0 +1,4 @@
+max_stored_time = 622080000
+ticks_const = 20
+each_use_duration = 30
+max_rate_multi = 8

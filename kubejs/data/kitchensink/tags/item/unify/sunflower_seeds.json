@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "culturaldelights:sunflower_seeds",
+      "required": false
+    },
+    {
+      "id": "extradelight:sunflower_seeds",
+      "required": false
+    }
+  ]
+}

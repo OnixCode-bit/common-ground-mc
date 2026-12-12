@@ -1,0 +1,28 @@
+[General]
+	blockWearingCopies = []
+
+[VertebraX]
+	excludedEffects = ["minecraft:levitation"]
+	oppositeEffectMappings = ["minecraft:weakness|minecraft:strength", "minecraft:slowness|minecraft:speed", "minecraft:unluck|minecraft:luck", "minecraft:blindness|minecraft:night_vision", "minecraft:mining_fatigue|minecraft:haste", "morerelics:vulnerability|minecraft:resistance"]
+
+["Mass Gauntlet"]
+	massGauntletCooldown = 0.2
+	massGauntletDamageCap = 1.7976931348623157E308
+	massGauntletOnlyMelee = false
+
+[Moodworm]
+	moodwormMoodChangeDuration = 600
+
+["Bionic Eye"]
+	bionicVulLevel = 0
+	bionicIncreasedVulLevel = 1
+
+["Eject Button"]
+	ejectButtonHealthPerch = 20.0
+
+[Loot]
+	slumberingAmuletLoot = ["minecraft:chests/buried_treasure|0.75"]
+	convergingOrbLoot = ["minecraft:chests/woodland_mansion|0.15"]
+	twinFangsLoot = ["minecraft:chests/woodland_mansion|0.05", "minecraft:chests/pillager_outpost|0.10"]
+	epochAppleLoot = ["minecraft:chests/simple_dungeon|0.10"]
+	homesickLoot = ["minecraft:chests/end_city_treasure|0.08"]

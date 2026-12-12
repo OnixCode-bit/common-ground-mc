@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:strawberry_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:strawberry_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:strawberryseeditem",
+      "required": false
+    }
+  ]
+}

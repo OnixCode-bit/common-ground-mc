@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_skillet"
+    },
+    {
+      "item": "pamhc2foodcore:hotdogitem"
+    },
+    {
+      "tag": "kitchensink:unify/chili"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:chilidogitem",
+    "count": 1
+  }
+}

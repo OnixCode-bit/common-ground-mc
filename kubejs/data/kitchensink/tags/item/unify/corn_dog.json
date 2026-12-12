@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "culturaldelights:corn_dog",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:corndogitem",
+      "required": false
+    }
+  ]
+}

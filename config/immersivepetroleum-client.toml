@@ -1,0 +1,9 @@
+[GridColors]
+	normal_pipe_color = "A5A5A5"
+	perforated_pipe_color = "54FF54"
+	fixed_perforated_pipe_color = "FF515A"
+
+[DerrickConsole]
+	old_school = false
+	text_color_normal = "FF9900"
+	text_color_error = "EF0000"

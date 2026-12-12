@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:palladium_ingot",
+      "required": false
+    },
+    {
+      "id": "galosphere:palladium_ingot",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:palladium_ingot",
+      "required": false
+    }
+  ]
+}

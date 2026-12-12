@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.35,
+  "ingredient": {
+    "tag": "kitchensink:unify/raw_fishes_fugu"
+  },
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:cooked_pufferfish_slice"
+  }
+}

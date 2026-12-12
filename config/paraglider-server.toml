@@ -1,0 +1,26 @@
+updraft = true
+paraglidingSpeed = 1.0
+paragliderDurability = 0
+paragliderInTowersOfTheWild = "DEFAULT"
+
+[spiritOrbs]
+	enderDragonDropsVessel = true
+	enderDragonVesselSpawnsOnPodium = true
+	witherDropsVessel = true
+	raidGivesVessel = true
+	elderGuardianDropsSpiritOrb = true
+	spawnerSpiritOrbDrops = 1.0
+	trialSpiritOrbDrops = 2.0
+	ominousTrialSpiritOrbDrops = 4.0
+	spiritOrbLoots = true
+
+[vessels]
+	startingHearts = 10
+	maxHeartContainers = 20
+	startingStamina = 1000
+	maxStaminaVessels = 10
+	staminaIncreasePerVessel = 200
+
+[stamina]
+	paraglidingConsumesStamina = true
+	runningAndSwimmingConsumesStamina = false

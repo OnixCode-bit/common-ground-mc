@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/juices_orange_juice"
+    },
+    {
+      "tag": "kitchensink:unify/juices_orange_juice"
+    },
+    {
+      "tag": "kitchensink:unify/juices_orange_juice"
+    },
+    {
+      "tag": "kitchensink:unify/juices_orange_juice"
+    },
+    {
+      "item": "minecraft:bucket"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:orange_juice_fluid_bucket"
+  }
+}

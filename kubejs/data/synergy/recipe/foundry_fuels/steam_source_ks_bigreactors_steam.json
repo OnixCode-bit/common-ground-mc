@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bigreactors"
+    }
+  ],
+  "type": "synergy:foundry_fuels",
+  "fluid": {
+    "amount": 1000,
+    "id": "bigreactors:steam"
+  },
+  "speed": 1.0,
+  "usage": 2.0
+}

@@ -1,0 +1,6 @@
+	[stressValues.v2]
+		"Phlogiport Range" = 128
+
+		[stressValues.v2.impact]
+			mechanical_chamber = 4.0
+			mechanical_pulverizer = 4.0

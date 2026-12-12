@@ -1,0 +1,9 @@
+	[core.general]
+		crashOnModCompatCrash = false
+		crashOnInvalidRecipe = false
+		analytics = false
+		debugLogUnequalItemDataComponents = false
+		versionChecker = false
+
+	[machine.general]
+		ignoreDataComponentsForEqualityFilters = []

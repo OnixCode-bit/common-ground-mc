@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "immersiveengineering:slag",
+      "required": false
+    },
+    {
+      "id": "xycraft_machines:slag",
+      "required": false
+    }
+  ]
+}

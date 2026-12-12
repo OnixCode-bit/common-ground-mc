@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","key":{"#":{"tag":"c:ingots/lead"},"P":{"item":"alltheores:lead_ingot"}},"pattern":["###","#P#","###"],"result":{"count":1,"id":"alltheores:lead_block"}}

@@ -1,0 +1,11 @@
+[General]
+	allowTeleport = true
+	maxNextSearches = 25
+	displayCoordinates = true
+	radiusModifier = 2500
+	sampleSpaceModifier = 16
+	biomeBlacklist = []
+	defaultXpLevels = 0
+	perBiomeXpLevels = []
+	maxSamples = 50000
+	compassDurability = 0

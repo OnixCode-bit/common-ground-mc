@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "createaddition:electrum_wire",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:wire_electrum",
+      "required": false
+    }
+  ]
+}

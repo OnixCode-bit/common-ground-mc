@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "allthemodium"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "xycraft_world"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "allthemodium:mining",
+  "features": "kitchensink:mining/xycraft_world__ore_xy_red",
+  "step": "underground_ores"
+}

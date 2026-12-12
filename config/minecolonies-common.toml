@@ -1,0 +1,5 @@
+[gameplay]
+	generatesupplyloot = true
+
+[requestsystem]
+	enabledebuglogging = false

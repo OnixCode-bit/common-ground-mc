@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/grain"
+    },
+    {
+      "tag": "c:foods/butter"
+    },
+    {
+      "tag": "c:foods/milk"
+    },
+    {
+      "tag": "kitchensink:unify/peach"
+    },
+    {
+      "tag": "c:items/sugar"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "tag": "kitchensink:unify/ground_ginger"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:peach_pie"
+  }
+}

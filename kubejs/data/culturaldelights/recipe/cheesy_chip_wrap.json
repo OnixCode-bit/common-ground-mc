@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/tortilla"
+    },
+    {
+      "tag": "culturaldelights:cheese_wedges"
+    },
+    {
+      "item": "culturaldelights:tortilla_chips"
+    },
+    {
+      "item": "culturaldelights:tortilla_chips"
+    }
+  ],
+  "result": {
+    "id": "culturaldelights:cheesy_chip_wrap",
+    "count": 1
+  }
+}

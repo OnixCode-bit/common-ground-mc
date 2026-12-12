@@ -1,0 +1,4 @@
+[conduits]
+	canMixEnergyConduitTiers = true
+	canMixFluidConduitTiers = true
+	canMixItemConduitTiers = true

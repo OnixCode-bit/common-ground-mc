@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:soy_milk",
+      "required": false
+    },
+    {
+      "id": "doggytalents:soy_milk",
+      "required": false
+    },
+    {
+      "id": "extradelight:soy_milk",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:soymilkitem",
+      "required": false
+    }
+  ]
+}

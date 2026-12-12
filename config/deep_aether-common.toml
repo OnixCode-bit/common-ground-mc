@@ -1,0 +1,20 @@
+[Gameplay]
+	"Slider Flawless Boss Drop" = "deep_aether:slider_eye"
+	"Valkyrie Queen Flawless Boss Drop" = "deep_aether:medal_of_honor"
+	"Sun Spirit Flawless Boss Drop" = "deep_aether:sun_core"
+	"Eye of the Storm Flawless Boss Drop" = "deep_aether:floaty_scarf"
+	"Aerwhale King Flawless Boss Drop" = "deep_aether:aerwhale_saddle"
+	"Slider Host Mimic Flawless Boss Drop" = "deep_aether:mimic_eye"
+	"Sentry Guardian Flawless Boss Drop" = "deep_aether:sentry_alarm"
+	"Labyrinth Eye Flawless Boss Drop" = "deep_aether:magnetic_cog"
+	"Eye of The Storm Multiplier" = 1.0
+
+[Biomes]
+	"Deep Aether Biome Weight" = 15
+	"Disable Roseroot Forest Biomes" = false
+	"Disable Yagroot Swamp Biomes" = false
+	"Disable Golden Heights Biomes" = false
+	"Disable Aerlavender Fields Biomes" = false
+	"Disable Sacred Lands Biomes" = false
+	"Disable Storm Cloud And Skyroot Rainforest Biomes" = false
+	"Storm Cloud Biome Weight" = 1

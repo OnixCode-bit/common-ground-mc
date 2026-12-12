@@ -1,0 +1,58 @@
+[client]
+
+	[client.visual_options]
+		name_separator = true
+		show_separator_for_empty = true
+		borders_match_rarity = true
+		tooltip_shadow = true
+		shine_effect = true
+		centered_title = true
+		enforce_minimum_width = false
+		compact_tooltips = true
+		render_item_model = "EQUIPMENT"
+		model_rotation_speed = 12.0
+		fix_mc271840 = true
+		max_tooltip_width = 0
+		max_tooltip_height = 0
+		enable_tooltip_scrolling = "NEVER"
+		scroll_speed = 10.0
+
+	[client.definitions]
+		level0_entries = ["!epic", "!rare"]
+		level1_entries = []
+		level2_entries = []
+		level3_entries = []
+		level4_entries = []
+		level5_entries = []
+		level6_entries = []
+		level7_entries = []
+		level8_entries = []
+		level9_entries = []
+		level10_entries = []
+		level11_entries = []
+		level12_entries = []
+		level13_entries = []
+		level14_entries = []
+		level15_entries = []
+		blacklist = []
+
+	[client.priorities]
+		priorities = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+
+	[client.colors]
+		level0_colors = [-6723294, -10864099, -266991104, -401208832]
+		level1_colors = ["auto", "auto", "auto", "auto"]
+		level2_colors = ["auto", "auto", "auto", "auto"]
+		level3_colors = ["auto", "auto", "auto", "auto"]
+		level4_colors = ["auto", "auto", "auto", "auto"]
+		level5_colors = ["auto", "auto", "auto", "auto"]
+		level6_colors = ["auto", "auto", "auto", "auto"]
+		level7_colors = ["auto", "auto", "auto", "auto"]
+		level8_colors = ["auto", "auto", "auto", "auto"]
+		level9_colors = ["auto", "auto", "auto", "auto"]
+		level10_colors = ["auto", "auto", "auto", "auto"]
+		level11_colors = ["auto", "auto", "auto", "auto"]
+		level12_colors = ["auto", "auto", "auto", "auto"]
+		level13_colors = ["auto", "auto", "auto", "auto"]
+		level14_colors = ["auto", "auto", "auto", "auto"]
+		level15_colors = ["auto", "auto", "auto", "auto"]

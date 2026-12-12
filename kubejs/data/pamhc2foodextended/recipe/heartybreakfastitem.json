@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_skillet"
+    },
+    {
+      "tag": "c:rawpork"
+    },
+    {
+      "tag": "c:boiledegg"
+    },
+    {
+      "tag": "c:toast"
+    },
+    {
+      "item": "pamhc2foodextended:potatocakesitem"
+    },
+    {
+      "tag": "kitchensink:unify/chocolate_milk"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:heartybreakfastitem",
+    "count": 1
+  }
+}

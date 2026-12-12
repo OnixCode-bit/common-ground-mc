@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "butchercraft"
+    }
+  ],
+  "type": "evilcraft:blood_infuser",
+  "input_item": {
+    "item": "minecraft:wheat_seeds"
+  },
+  "input_fluid": {
+    "id": "butchercraft:blood_fluid",
+    "amount": 5000
+  },
+  "output_item": {
+    "id": "minecraft:nether_wart"
+  },
+  "duration": 1000,
+  "xp": 0.1,
+  "tier": 3
+}

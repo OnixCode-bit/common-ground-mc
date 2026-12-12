@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "createaddition:cake_base",
+      "required": false
+    },
+    {
+      "id": "xycraft_machines:cake_base",
+      "required": false
+    }
+  ]
+}

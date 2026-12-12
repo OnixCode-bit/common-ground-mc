@@ -1,0 +1,142 @@
+{
+  "comment": "EMC fixo SÓ de metais sem custo de receita (regra do usuário, 07/12: item com receita vale o custo da receita). Pó dos metais base = lingote (06/12), urânio incluído (lingote = 4096, padrão do ProjectE); irídio 8192 (metal base de minério, sem receita: em 07/12 saiu por engano e ficou sem EMC). Allthemodium, vibranium e unobtainium: lingote e pó (valores de 29/11), bloco/pepita/placa derivam pelas receitas. Ligas (aço, latão, bronze, constantan, electrum, invar, signalum, lumium, enderium) saíram em 07/12: o ProjectE calcula pela receita mais barata (com valor fixo, a receita saía por metade e dava EMC infinito). Gemas, sal e enxofre ficam em server_scripts/emc_ato_materials.js. 08/12: gemas (rubi, safira, peridoto 2048; cinábrio, fluorita 256), enxofre 64 e sal 32 (valores aprovados em 06/12) saíram do setEMC de emc_ato_materials.js para values.before por tag: a sobrescrita de c:raw_materials (kubejs/data/c/tags/item/raw_materials.json) tira as tags de gema/pó que o ATO põe lá, então o Raw-Ore-Blacklist não as zera mais e o valor propaga nas receitas.",
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "tag": "c:dusts/iron"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:dusts/gold"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:dusts/copper"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:dusts/aluminum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:dusts/lead"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "tag": "c:dusts/nickel"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:dusts/osmium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:dusts/platinum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:dusts/silver"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:dusts/uranium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "tag": "c:dusts/tin"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:dusts/zinc"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8192,
+        "tag": "c:ingots/iridium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8192,
+        "tag": "c:dusts/iridium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65536,
+        "tag": "c:ingots/allthemodium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 262144,
+        "tag": "c:ingots/vibranium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1048576,
+        "tag": "c:ingots/unobtainium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65536,
+        "tag": "c:dusts/allthemodium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 262144,
+        "tag": "c:dusts/vibranium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1048576,
+        "tag": "c:dusts/unobtainium"
+      },
+      {
+        "type": "projecte:item",
+        "tag": "c:gems/ruby",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "tag": "c:gems/sapphire",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "tag": "c:gems/peridot",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "tag": "c:gems/cinnabar",
+        "emc_value": 256
+      },
+      {
+        "type": "projecte:item",
+        "tag": "c:gems/fluorite",
+        "emc_value": 256
+      },
+      {
+        "type": "projecte:item",
+        "tag": "c:dusts/sulfur",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "tag": "c:dusts/salt",
+        "emc_value": 32
+      }
+    ]
+  }
+}

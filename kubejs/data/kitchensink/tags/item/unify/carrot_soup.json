@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:carrot_soup",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:carrotsoupitem",
+      "required": false
+    }
+  ]
+}

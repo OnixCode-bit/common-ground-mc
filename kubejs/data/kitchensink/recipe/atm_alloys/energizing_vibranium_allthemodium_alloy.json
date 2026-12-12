@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    }
+  ],
+  "type": "powah:energizing",
+  "energy": 10000000,
+  "ingredients": [
+    {
+      "tag": "c:ingots/vibranium"
+    },
+    {
+      "tag": "c:ingots/allthemodium"
+    },
+    {
+      "item": "allthemodium:piglich_heart"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "allthemodium:vibranium_allthemodium_alloy_ingot"
+  }
+}

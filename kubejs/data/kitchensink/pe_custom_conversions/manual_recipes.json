@@ -1,0 +1,512 @@
+{
+  "comment": "Receitas que o ProjectE não consegue ler e que não cabem num gerador (07/12). Editado à mão; cada conversão segue o custo da receita.",
+  "groups": {
+    "bancada": {
+      "comment": "Cristal de lava do Neo Vitae: receita de bancada com o orbe de sangue (ingrediente neovitae:orb_tier, que o ProjectE não entende). O orbe não é gasto; os 3 baldes de lava devolvem os baldes.",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glass",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:lava_bucket",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:obsidian",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:diamond"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bucket",
+              "amount": -3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:lava_crystal"
+          }
+        }
+      ]
+    },
+    "mundo": {
+      "comment": "Receitas feitas no mundo, sem JSON. Pó de fluxo (Flux Networks): redstone jogada sobre obsidiana em cima de bedrock vira pó de fluxo, 1 para 1. Powah (11/12, antes vinham do EMC for Powah): lente do ender = painel fotoelétrico usado num enderman/endermite; cartão de ligação dimensional = cartão de ligação usado num enderman/endermite; pérola aérea de jogador = pérola aérea usada num zumbi/husk. 1 para 1.",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "fluxnetworks:flux_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "powah:photoelectric_pane"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "powah:lens_of_ender"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "powah:binding_card"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "powah:binding_card_dim"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "powah:aerial_pearl"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "powah:player_aerial_pearl"
+          }
+        }
+      ]
+    },
+    "liga_criativa": {
+      "comment": "Fragmento Dimensional (componente da Liga Criativa, mesa 7x7 do Extended Crafting): o ExtendedCraftingTableMapper não o valorizou (07/12, sem aviso no log), embora os outros 7 componentes, de mesma estrutura, funcionem. Mesmas entradas da receita (estrela do Ender pela do Actually Additions, mesmo EMC da do Extended Crafting).",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:calorite_engine",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:calorite_block",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "rftoolsbase:dimensionalshard",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "dimstorage:solid_dim_core",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "deeperdarker:soul_elytra",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:golem_steel_block",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "occultism:mining_dim_core",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "actuallyadditions:ender_star",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "extendedcrafting:flux_star",
+              "amount": 12
+            },
+            {
+              "type": "projecte:item",
+              "id": "allthecompressed:nether_star_block_2x",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:enchanted_gravitite",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "allthecompressed:unobtainium_block_2x"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "kitchensink:dimensional_shard"
+          }
+        }
+      ]
+    },
+    "goo_just_dire_things": {
+      "comment": "Gosma do Just Dire Things (justdirethings:goospread): o bloco vira minério, que dropa 3-4 (média 3,5) brutos/itens; o bruto funde 1:1. O ProjectE não lê a gosma, e minério/bruto ficam sem EMC pelo blacklist do ProjectE: a conversão vai direto do bloco ao item final (2 blocos -> 7).",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:iron_block",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:ferricore_ingot"
+          },
+          "count": 7
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:gold_block",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:blazegold_ingot"
+          },
+          "count": 7
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:diamond_block",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:celestigem"
+          },
+          "count": 7
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:netherite_block",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:eclipsealloy_ingot"
+          },
+          "count": 7
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:coal_block",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:coal_t1"
+          },
+          "count": 7
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "justdirethings:charcoal",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:coal_t1"
+          },
+          "count": 7
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mekanism:block_charcoal",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:coal_t1"
+          },
+          "count": 7
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "justdirethings:coalblock_t1",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:coal_t2"
+          },
+          "count": 7
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "justdirethings:coalblock_t2",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:coal_t3"
+          },
+          "count": 7
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "justdirethings:coalblock_t3",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:coal_t4"
+          },
+          "count": 7
+        }
+      ]
+    },
+    "mesa_extended_crafting": {
+      "comment": "Receitas de mesa do Extended Crafting que o ExtendedCraftingTableMapper não valorizou (07/12). Lingote de cristaltina 8x8: mesmas entradas, cada tag c:gems/* pelo membro mais barato. A causa era o rubi/safira/peridoto/cinábrio/fluorita do ATO zerados durante o mapeamento (tag c:raw_materials; corrigido em 08/12); a conversão fica como garantia. Regerar se a receita mudar.",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "actuallyadditions:black_quartz"
+            },
+            {
+              "type": "projecte:item",
+              "id": "ae2:certus_quartz_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "ae2:fluix_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "alltheores:cinnabar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "alltheores:fluorite"
+            },
+            {
+              "type": "projecte:item",
+              "id": "alltheores:peridot"
+            },
+            {
+              "type": "projecte:item",
+              "id": "alltheores:ruby"
+            },
+            {
+              "type": "projecte:item",
+              "id": "alltheores:sapphire"
+            },
+            {
+              "type": "projecte:item",
+              "id": "appflux:charged_redstone"
+            },
+            {
+              "type": "projecte:item",
+              "id": "appflux:redstone_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "ars_nouveau:source_gem"
+            },
+            {
+              "type": "projecte:item",
+              "id": "astralsorcery:aquamarine"
+            },
+            {
+              "type": "projecte:item",
+              "id": "enderio:ender_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "enderio:pulsating_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "enderio:vibrant_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:thioquartz_cluster",
+              "amount": 9
+            },
+            {
+              "type": "projecte:item",
+              "id": "evilcraft:dark_gem"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extendedae:entro_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "forbidden_arcanus:arcane_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:amethyst_shard",
+              "amount": 9
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:diamond",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:emerald"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:lapis_lazuli",
+              "amount": 12
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:nether_star",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:prismarine_crystals"
+            },
+            {
+              "type": "projecte:item",
+              "id": "mysticalagriculture:inferium_gemstone"
+            },
+            {
+              "type": "projecte:item",
+              "id": "mysticalagriculture:prudentium_gemstone"
+            },
+            {
+              "type": "projecte:item",
+              "id": "oritech:fluxite"
+            },
+            {
+              "type": "projecte:item",
+              "id": "twilightforest:carminite"
+            },
+            {
+              "type": "projecte:item",
+              "id": "undergarden:regalium_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "undergarden:utherium_crystal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extendedcrafting:crystaltine_ingot"
+          },
+          "count": 4
+        }
+      ]
+    },
+    "amadron": {
+      "comment": "Itens que só se compram na Amadron (PneumaticCraft), pelo preço em esmeraldas da oferta do mod. O mapeador de trocas da Amadron está desligado (08/12): as trocas de venda (singularidade -> 99 esmeraldas, lubrificante -> esmeralda) davam esmeralda barata.",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:emerald",
+              "amount": 8
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pneumaticcraft:pcb_blueprint"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:emerald",
+              "amount": 8
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pneumaticcraft:assembly_program_drill"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:emerald",
+              "amount": 8
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pneumaticcraft:assembly_program_laser"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:emerald",
+              "amount": 14
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pneumaticcraft:assembly_program_drill_laser"
+          }
+        }
+      ]
+    }
+  }
+}

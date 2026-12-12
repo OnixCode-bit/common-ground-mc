@@ -1,0 +1,1046 @@
+{
+  "comment": "Itens SEM receita (ou só com mecânica no mundo) com valor decidido pelo usuário: as âncoras. Editado à mão. Item com receita nunca entra aqui: vale o custo da receita. 07/12: totem 4.096 (drop do evocador, abaixo do diamante). Metais de mod (lingote e bruto; minério sem EMC, como no ATO): desh 1.024 (Lua), ostrum 2.048 (Marte), calorite 4.096 (Vênus), deepsilver 512 (= prata), ouro ctônico 2.048 (= ouro), gravitita encantada 4.096 (minério mais raro do Aether). Drops/mecânica: caveira de wither 32.768 (3 ficam abaixo da estrela do Nether), élitro 32.768 (1 por navio do End), fragmento de entro 24 (07/12: era 256 = certus; o cristal custa 194 pela câmara de reação do Advanced AE — 32 pós + 32 fluix + energia -> 64 cristais — e 8 fragmentos fazem 1 cristal, então fragmento = 194/8), cristal do tempo 1.024, núcleo da dimensão de mineração 8.192, pellets de polônio e plutônio 32.768 (resíduo nuclear), gás éter 64 por mB (broca laser no wither). Coração de piglich = 16.777.216 (07/12; substitui os 1.024 do ProjectE Integration): o Piglich tem 9.999 de vida, 24 de armadura e 24 de resistência e invoca reforços; o dano efetivo para matá-lo é ~140x o do wither (estrela = 139.264). Aprovados em 07/12 (2ª lista): slime rosa 1 por mB e rossinita 4 por mB (fluidos); cristal de benitoíta 2.048 (minério); espíritos do Malum 64 (eldritch e umbral 256), que saem pela foice e não pela tabela de loot. LP do Neo Vitae: 10 LP = 1 EMC, no emc-energy. Sopro infundido = 1 (exceção do ProjectE: a receita custa 2/3 de EMC, 1 sopro de dragão (2) -> 3, e fração vira 0). Brutos de desh/ostrum/calorite/deepsilver e o ouro ctônico estão em c:raw_materials (zerados pelo Raw-Ore-Blacklist): valor via setEMC em emc_fixes.js; o chumbo maligno usa o fake ks_cthonic_gold. Aprovados em 07/12 (3ª lista): pedra-alma refinada 256 (Malum, = ferro; só sai do minério/bruto zerados), cristal de anglesita 2.048 (Extreme Reactors, = benitoíta), lingote de magentita 4.096 (Extreme Reactors, sem origem achada além das abelhas), lingote de aço de golem oxidado 1.024 (Eternal Starlight: minerado do dimslag, baú e chefe). Aprovados em 07/12 (4ª lista): pedras, pedregulhos, terras, lamas e areias naturais de mod = 1 (como pedra/terra/areia; as receitas que elas têm são de máquina a partir de outras formas zeradas, sem custo real), sais do Galosphere = 1, frutas e nozes do Productive Trees = 128 (= maçã, caem das folhas), gemas de xychorium = 128 (o minério dá 1-3, média 2, contra 1 quartzo de 256), balde de leite = 832 (balde 768 + 64 pelo leite). Aprovados em 08/12 (5ª lista): gemas do Silent Gems sem equivalente no ATO = 2048 (= rubi/safira/peridoto), diamantes negro e branco = 8192 (= diamante); ambrósio 128 (= carvão), zanita 256 (= ferro), skyjade 512; geodos do Wyrmroost azul 2048 (Overworld), vermelho 4096 (Nether), roxo 8192 (End); fragmentos de allurita/lumiere 32 (= ametista), quartzo flamejante 256 (= quartzo), essência do caos 1024, bola de silte 8 (silte/4), canela 32, concha de caracol 32. Aprovados em 08/12 (6ª lista): plantas — tau fraco 32 e forte 64 (Neo Vitae), soja/trigo duro/milho 32 (MineColonies), mostarda 16, tomilho e coentro 32, suculenta de chorus 96 (= flor de chorus), broto de taboa 16, flor aerglow 16; minerais — aglomerado de ametista 128 (= 4 fragmentos) e brotos 32, aglomerado de prismarita e ametista abissal 128, thermal springstone/tijolo doomeden/flowglaze bruto 1 (pedra), fragmento poeirento 4 (sílex), mel petrificado 188 (= bloco de mel), âmbar dourado 32, pollen puff 15 (favo); petróleo — parafina 32, betume 16. 08/12 (7ª lista, aprovada): salsa e sálvia frescas 32, flare brick 1. As plantas do Nether aprovadas na mesma lista já têm valor fixo em outro arquivo (defaults.json do ProjectE: 1 e 8) e não entram aqui (duas fontes = ordem imprevisível). Icestone 128 entrou aqui em 11/12: o arquivo do EMC for The Aether nunca foi lido (o ProjectE recusa o arquivo inteiro: 'Not a json array' no campo after), então ele estava sem EMC. 08/12: lingote de paládio (Galosphere) 2.048, igual ao ouro (aprovado); o bruto vai por setEMC em emc_fixes.js.",
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "id": "minecraft:totem_of_undying",
+        "emc_value": 4096
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:desh_ingot",
+        "emc_value": 1024
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:ostrum_ingot",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:calorite_ingot",
+        "emc_value": 4096
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:deepsilver_ingot",
+        "emc_value": 512
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:enchanted_gravitite",
+        "emc_value": 4096
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:wither_skeleton_skull",
+        "emc_value": 32768
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:elytra",
+        "emc_value": 32768
+      },
+      {
+        "type": "projecte:item",
+        "id": "extendedae:entro_shard",
+        "emc_value": 24
+      },
+      {
+        "type": "projecte:item",
+        "id": "justdirethings:time_crystal",
+        "emc_value": 1024
+      },
+      {
+        "type": "projecte:item",
+        "id": "occultism:mining_dim_core",
+        "emc_value": 8192
+      },
+      {
+        "type": "projecte:item",
+        "id": "mekanism:pellet_polonium",
+        "emc_value": 32768
+      },
+      {
+        "type": "projecte:item",
+        "id": "mekanism:pellet_plutonium",
+        "emc_value": 32768
+      },
+      {
+        "type": "projecte:fluid",
+        "id": "industrialforegoing:ether_gas",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "allthemodium:piglich_heart",
+        "emc_value": 16777216
+      },
+      {
+        "type": "projecte:fluid",
+        "id": "industrialforegoing:pink_slime",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:fluid",
+        "id": "bigreactors:rossinite",
+        "emc_value": 4
+      },
+      {
+        "type": "projecte:item",
+        "id": "bigreactors:benitoite_crystal",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "malum:sacred_spirit",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "malum:wicked_spirit",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "malum:arcane_spirit",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "malum:earthen_spirit",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "malum:infernal_spirit",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "malum:aerial_spirit",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "malum:aqueous_spirit",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "malum:eldritch_spirit",
+        "emc_value": 256
+      },
+      {
+        "type": "projecte:item",
+        "id": "malum:umbral_spirit",
+        "emc_value": 256
+      },
+      {
+        "type": "projecte:item",
+        "id": "apothic_enchanting:infused_breath",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:fake",
+        "description": "ks_cthonic_gold",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "malum:refined_soulstone",
+        "emc_value": 256
+      },
+      {
+        "type": "projecte:item",
+        "id": "bigreactors:anglesite_crystal",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "bigreactors:magentite_ingot",
+        "emc_value": 4096
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:oxidized_golem_steel_ingot",
+        "emc_value": 1024
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:holystone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:aether_dirt",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:quicksoil",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:cobbled_aseterite",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:aether_mud",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:moon_cobblestone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:mars_cobblestone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:mercury_cobblestone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:venus_cobblestone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:glacio_cobblestone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:moon_sand",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:mars_sand",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:moon_deepslate",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:permafrost",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:springstone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:nightfall_dirt",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:nightfall_mud",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:crystallized_sand",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:pink_salt",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:pastel_pink_salt",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:rose_pink_salt",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:pink_salt_shard",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "meadow:cobbled_limestone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:dacite_cobblestone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:white_dacite_cobblestone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:red_rock",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:lush_dirt",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:quicksand",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:red_quicksand",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:cracked_sand",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:cracked_red_sand",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "occultism:otherstone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "occultism:otherrock",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "occultism:othercobblestone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "xycraft_world:kivi",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:almond",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:apricot",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:asai_berry",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:avocado",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:banana",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:baobab_fruit",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:beechnut",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:black_cherry",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:brazil_nut",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:breadfruit",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:buddhas_hand",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:butternut",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:candlenut",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:cashew",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:cempedak",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:cherry_plum",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:chestnut",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:citron",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:coconut",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:copoazu",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:date",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:elderberry",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:fig",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:finger_lime",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:flowering_crabapple",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:ginkgo_nut",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:grapefruit",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:hala_fruit",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:haw",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:hazelnut",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:jackfruit",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:juniper_berry",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:key_lime",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:kumquat",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:lemon",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "tropicraft:lemon",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:lime",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:mandarin",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:mango",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:nectarine",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:olive",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:orange",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:osage_orange",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:papaya",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:peach",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:pear",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:pecan",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:persimmon",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:pistachio",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:plantain",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:plum",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:pomegranate",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:pomelo",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:prairie_crabapple",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:red_banana",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:rowan",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:sand_pear",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:satsuma",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:sloe",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:snake_fruit",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:sour_cherry",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:soursop",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:sparkling_cherry",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:star_fruit",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:sweet_crabapple",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:sweetsop",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:tangerine",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:walnut",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivetrees:wild_cherry",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "xycraft_world:xychorium_gem_blue",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "xycraft_world:xychorium_gem_dark",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "xycraft_world:xychorium_gem_green",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "xycraft_world:xychorium_gem_light",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "xycraft_world:xychorium_gem_red",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:milk_bucket",
+        "emc_value": 832
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:alexandrite",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:ammolite",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:black_diamond",
+        "emc_value": 8192
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:carnelian",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:citrine",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:garnet",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:heliodor",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:iolite",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:kyanite",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:moldavite",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:opal",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:pearl",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:rose_quartz",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:tanzanite",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:topaz",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:turquoise",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:white_diamond",
+        "emc_value": 8192
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:ambrosium_shard",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:zanite_gemstone",
+        "emc_value": 256
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:skyjade",
+        "emc_value": 512
+      },
+      {
+        "type": "projecte:item",
+        "id": "wyrmroost:blue_geode",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "wyrmroost:red_geode",
+        "emc_value": 4096
+      },
+      {
+        "type": "projecte:item",
+        "id": "wyrmroost:purple_geode",
+        "emc_value": 8192
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:allurite_shard",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:lumiere_shard",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "malum:blazing_quartz",
+        "emc_value": 256
+      },
+      {
+        "type": "projecte:item",
+        "id": "silentgems:chaos_essence",
+        "emc_value": 1024
+      },
+      {
+        "type": "projecte:item",
+        "id": "twigs:silt_ball",
+        "emc_value": 8
+      },
+      {
+        "type": "projecte:item",
+        "id": "herbsandharvest:cinnamon",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "naturalist:snail_shell",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:weak_tau",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "neovitae:strong_tau",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:soybean",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:durum",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecolonies:corn",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "herbsandharvest:mustard_seeds",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "herbsandharvest:fresh_thyme",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "herbsandharvest:fresh_cilantro",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "ends_delight:chorus_succulent",
+        "emc_value": 96
+      },
+      {
+        "type": "projecte:item",
+        "id": "biomeswevegone:cattail_sprout",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:aerglow_blossom",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:amethyst_cluster",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:small_amethyst_bud",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:medium_amethyst_bud",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:large_amethyst_bud",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:prismarite_cluster",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "aquamirae:abyssal_amethyst",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:thermal_springstone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:doomeden_bricks",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:raw_flowglaze",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:dusted_shard",
+        "emc_value": 4
+      },
+      {
+        "type": "projecte:item",
+        "id": "productivebees:petrified_honey",
+        "emc_value": 188
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:golden_amber",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "the_bumblezone:pollen_puff",
+        "emc_value": 15
+      },
+      {
+        "type": "projecte:item",
+        "id": "immersivepetroleum:paraffin_wax",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "immersivepetroleum:bitumen",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "herbsandharvest:fresh_parsley",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "herbsandharvest:fresh_sage",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:flare_brick",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "galosphere:palladium_ingot",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:icestone",
+        "emc_value": 128
+      }
+    ]
+  },
+  "groups": {
+    "bruto_bloqueado": {
+      "comment": "Ouro ctônico (Malum) está em c:raw_materials e o Raw-Ore-Blacklist do ProjectE o zera; o valor dele (2.048, setEMC em emc_fixes.js) entra por este nó fake nas receitas que o usam. Poço do vazio: 1 ouro ctônico -> 1 chumbo maligno.",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "ks_cthonic_gold"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "malum:malignant_lead"
+          }
+        }
+      ]
+    }
+  }
+}

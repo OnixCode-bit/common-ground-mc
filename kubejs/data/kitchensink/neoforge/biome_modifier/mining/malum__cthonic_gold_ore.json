@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "allthemodium"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "malum"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "allthemodium:mining",
+  "features": "kitchensink:mining/malum__cthonic_gold_ore",
+  "step": "underground_ores"
+}

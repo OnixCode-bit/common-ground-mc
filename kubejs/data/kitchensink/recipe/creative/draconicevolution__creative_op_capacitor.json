@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "draconicevolution:chaotic_core"
+    },
+    "2": {
+      "item": "draconicevolution:awakened_draconium_block"
+    },
+    "3": {
+      "item": "draconicevolution:chaotic_energy_core"
+    },
+    "4": {
+      "item": "fluxnetworks:flux_core"
+    },
+    "5": {
+      "item": "appflux:core_256m"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "draconicevolution:draconic_capacitor"
+    },
+    "N": {
+      "item": "draconicevolution:reactor_core"
+    },
+    "O": {
+      "item": "draconicevolution:energy_core_stabilizer"
+    },
+    "P": {
+      "item": "draconicevolution:draconic_io_crystal"
+    },
+    "Q": {
+      "item": "draconicevolution:awakened_core"
+    },
+    "R": {
+      "item": "appflux:fe_256m_cell"
+    },
+    "S": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "T": {
+      "item": "draconicevolution:chaotic_capacitor"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "fluxnetworks:gargantuan_flux_storage"
+    }
+  },
+  "result": {
+    "id": "draconicevolution:creative_op_capacitor",
+    "count": 1
+  }
+}

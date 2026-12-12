@@ -1,0 +1,18 @@
+[gameplay]
+	infinite_screwdriver = false
+	gate_sounds = true
+
+[performance]
+	gate_lights = true
+	gate_min_timer_ticks = 4
+	frame_move_limit = 1024
+	auto_compile_tile_limit = 20
+
+[world_gen]
+	ruby_ore = true
+	sapphire_ore = true
+	peridot_ore = true
+	tin_ore = true
+	silver_ore = true
+	electrotine_ore = true
+	marble_cave = true

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "createbigcannons:cast_iron_ingot",
+      "required": false
+    },
+    {
+      "id": "synergy:cast_iron_ingot",
+      "required": false
+    }
+  ]
+}

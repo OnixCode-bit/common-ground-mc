@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:tungsten_nugget",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:tungsten_nugget",
+      "required": false
+    }
+  ]
+}

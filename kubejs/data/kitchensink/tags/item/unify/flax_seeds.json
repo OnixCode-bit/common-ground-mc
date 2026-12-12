@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "actuallyadditions:flax_seeds",
+      "required": false
+    },
+    {
+      "id": "silentgear:flax_seeds",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flax_seeds",
+      "required": false
+    }
+  ]
+}

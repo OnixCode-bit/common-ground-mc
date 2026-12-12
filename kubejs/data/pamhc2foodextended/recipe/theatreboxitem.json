@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_cuttingboard"
+    },
+    {
+      "tag": "c:chocolatebar"
+    },
+    {
+      "tag": "c:sodas"
+    },
+    {
+      "tag": "kitchensink:unify/popcorn"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:theatreboxitem",
+    "count": 1
+  }
+}

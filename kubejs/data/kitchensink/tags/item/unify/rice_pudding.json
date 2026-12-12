@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:rice_pudding",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:ricepuddingitem",
+      "required": false
+    }
+  ]
+}

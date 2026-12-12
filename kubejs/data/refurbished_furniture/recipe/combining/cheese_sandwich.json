@@ -1,0 +1,18 @@
+{
+  "type": "refurbished_furniture:cutting_board_combining",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/bread_slice"
+    },
+    {
+      "tag": "kitchensink:unify/cheese"
+    },
+    {
+      "tag": "kitchensink:unify/bread_slice"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "refurbished_furniture:cheese_sandwich"
+  }
+}

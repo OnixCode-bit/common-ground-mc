@@ -1,0 +1,14 @@
+{
+  "type": "synergy:machine/compressor",
+  "consume_catalyst": false,
+  "energy": 500,
+  "input": {
+    "count": 1,
+    "tag": "kitchensink:unify/amethyst_dust"
+  },
+  "output": {
+    "count": 1,
+    "id": "minecraft:amethyst_shard"
+  },
+  "ticks": 80
+}

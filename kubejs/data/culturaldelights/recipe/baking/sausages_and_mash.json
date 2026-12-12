@@ -1,0 +1,29 @@
+{
+  "type": "culturaldelights:baking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "kitchensink:unify/raw_sausage"
+    },
+    {
+      "tag": "kitchensink:unify/raw_sausage"
+    },
+    {
+      "tag": "c:crops/potato"
+    },
+    {
+      "tag": "c:crops/potato"
+    },
+    {
+      "item": "culturaldelights:bean_pod"
+    }
+  ],
+  "result": {
+    "id": "culturaldelights:sausages_and_mash",
+    "count": 1
+  }
+}

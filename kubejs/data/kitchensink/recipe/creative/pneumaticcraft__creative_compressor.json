@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "pneumaticcraft:printed_circuit_board"
+    },
+    "2": {
+      "item": "pneumaticcraft:ingot_iron_compressed"
+    },
+    "3": {
+      "item": "pneumaticcraft:logistics_core"
+    },
+    "4": {
+      "item": "fluxnetworks:flux_core"
+    },
+    "5": {
+      "item": "appflux:core_256m"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "pneumaticcraft:flux_compressor"
+    },
+    "N": {
+      "item": "pneumaticcraft:electrostatic_compressor"
+    },
+    "O": {
+      "item": "pneumaticcraft:pressure_chamber_interface"
+    },
+    "P": {
+      "item": "pneumaticcraft:drone"
+    },
+    "Q": {
+      "item": "powah:nitro_crystal_block"
+    },
+    "R": {
+      "item": "draconicevolution:awakened_core"
+    },
+    "S": {
+      "item": "rftoolspower:power_core3"
+    },
+    "T": {
+      "item": "pneumaticcraft:advanced_air_compressor"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "fluxnetworks:gargantuan_flux_storage"
+    }
+  },
+  "result": {
+    "id": "pneumaticcraft:creative_compressor",
+    "count": 1
+  }
+}

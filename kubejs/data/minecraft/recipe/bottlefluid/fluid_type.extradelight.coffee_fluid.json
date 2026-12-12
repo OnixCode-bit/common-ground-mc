@@ -1,0 +1,10 @@
+{
+  "type": "extradelight:bottle_fluid",
+  "bottle": {
+    "tag": "kitchensink:unify/coffee"
+  },
+  "fluid": {
+    "amount": 250,
+    "fluid": "extradelight:coffee_fluid"
+  }
+}

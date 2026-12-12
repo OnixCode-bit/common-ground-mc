@@ -1,0 +1,34 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "cookingtime": 400,
+  "experience": 8.0,
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/rice"
+    },
+    {
+      "item": "enigmaticdelicacy:astral_petal"
+    },
+    {
+      "item": "enigmaticdelicacy:astral_petal"
+    },
+    {
+      "item": "enigmaticdelicacy:astral_leaf"
+    },
+    {
+      "item": "enigmaticdelicacy:astral_leaf"
+    },
+    {
+      "tag": "c:drinks/milk"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "enigmaticdelicacy:astral_rice"
+  }
+}

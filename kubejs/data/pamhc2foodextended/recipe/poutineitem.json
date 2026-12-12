@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_mixingbowl"
+    },
+    {
+      "item": "pamhc2foodcore:friesitem"
+    },
+    {
+      "tag": "c:cheese"
+    },
+    {
+      "tag": "kitchensink:unify/gravy"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:poutineitem",
+    "count": 1
+  }
+}

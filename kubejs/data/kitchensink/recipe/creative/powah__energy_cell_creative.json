@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "powah:crystal_nitro"
+    },
+    "2": {
+      "item": "powah:crystal_spirited"
+    },
+    "3": {
+      "item": "powah:ender_core"
+    },
+    "4": {
+      "item": "fluxnetworks:flux_core"
+    },
+    "5": {
+      "item": "appflux:core_256m"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "powah:reactor_nitro"
+    },
+    "N": {
+      "item": "powah:solar_panel_nitro"
+    },
+    "O": {
+      "item": "powah:thermo_generator_nitro"
+    },
+    "P": {
+      "item": "powah:ender_gate_nitro"
+    },
+    "Q": {
+      "item": "rftoolspower:power_core3"
+    },
+    "R": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "S": {
+      "item": "bigreactors:insanite_block"
+    },
+    "T": {
+      "item": "powah:energy_cell_nitro"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "draconicevolution:awakened_core"
+    }
+  },
+  "result": {
+    "id": "powah:energy_cell_creative",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aquaculturedelight:crispy_fried_perch"
+    },
+    {
+      "item": "aquaculturedelight:crispy_fried_perch"
+    },
+    {
+      "tag": "kitchensink:unify/cooked_rice"
+    }
+  ],
+  "result": {
+    "id": "aquaculturedelight:fried_perch_roll",
+    "count": 2
+  }
+}

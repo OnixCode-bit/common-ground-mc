@@ -1,0 +1,109 @@
+[energy_cubes]
+	overclockedCapacity = 1024000000
+	overclockedOutput = 1024000
+	quantumCapacity = 4096000000
+	quantumOutput = 4096000
+	denseCapacity = 16384000000
+	denseOutput = 16384000
+	multiversalCapacity = 65536000000
+	multiversalOutput = 65536000
+
+[fluid_tanks]
+	overclockedCapacity = 512000
+	overclockedOutput = 256000
+	quantumCapacity = 1024000
+	quantumOutput = 1024000
+	denseCapacity = 2048000
+	denseOutput = 4096000
+	multiversalCapacity = 4096000
+	multiversalOutput = 16384000
+
+[chemical_tanks]
+	overclockedCapacity = 65536000
+	overclockedOutput = 2048000
+	quantumCapacity = 524288000
+	quantumOutput = 8192000
+	denseCapacity = 4194304000
+	denseOutput = 32768000
+	multiversalCapacity = 33554432000
+	multiversalOutput = 131072000
+
+[bins]
+	overclockedCapacity = 2097152
+	quantumCapacity = 16777216
+	denseCapacity = 134217728
+	multiversalCapacity = 1073741824
+
+[induction]
+	cellOverclockedCapacity = 32000000000000
+	cellQuantumCapacity = 256000000000000
+	cellDenseCapacity = 2048000000000000
+	cellMultiversalCapacity = 16384000000000000
+	cellCreativeCapacity = 9223372036854775807
+	providerOverclockedOutput = 1048576000
+	providerQuantumOutput = 8388608000
+	providerDenseOutput = 67108864000
+	providerMultiversalOutput = 536870912000
+	providerCreativeOutput = 9223372036854775807
+
+[transmitters]
+
+	[transmitters.energy]
+		overclockedCapacity = 65536000
+		quantumCapacity = 524288000
+		denseCapacity = 4194304000
+		multiversalCapacity = 33554432000
+		creativeCapacity = 268435456000
+
+	[transmitters.fluid]
+		overclockedCapacity = 1024000
+		overclockedPullAmount = 256000
+		quantumCapacity = 8192000
+		quantumPullAmount = 2048000
+		denseCapacity = 65536000
+		densePullAmount = 16384000
+		multiversalCapacity = 524288000
+		multiversalPullAmount = 131072000
+		creativeCapacity = 2147483647
+		creativePullAmount = 2147483647
+
+	[transmitters.chemical]
+		overclockedCapacity = 8192000
+		overclockedPullAmount = 2048000
+		quantumCapacity = 65536000
+		quantumPullAmount = 16384000
+		denseCapacity = 524288000
+		densePullAmount = 131072000
+		multiversalCapacity = 4194304000
+		multiversalPullAmount = 1048576000
+		creativeCapacity = 9223372036854775807
+		creativePullAmount = 9223372036854775807
+
+	[transmitters.items]
+		overclockedPullAmount = 128
+		overclockedSpeed = 75
+		quantumPullAmount = 256
+		quantumSpeed = 100
+		densePullAmount = 512
+		denseSpeed = 150
+		multiversalPullAmount = 1024
+		multiversalSpeed = 200
+		creativePullAmount = 2147483647
+		creativeSpeed = 2147483647
+
+	[transmitters.heat]
+		overclockedInverseConduction = 5.0
+		overclockedHeatCapacity = 1.0
+		overclockedInsulation = 8192000.0
+		quantumInverseConduction = 5.0
+		quantumHeatCapacity = 1.0
+		quantumInsulation = 6.5536E7
+		denseInverseConduction = 5.0
+		denseHeatCapacity = 1.0
+		denseInsulation = 5.24288E8
+		multiversalInverseConduction = 5.0
+		multiversalHeatCapacity = 1.0
+		multiversalInsulation = 4.194304E9
+		creativeInverseConduction = 5.0
+		creativeHeatCapacity = 1.0
+		creativeInsulation = 1.7976931348623157E308

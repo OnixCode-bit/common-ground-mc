@@ -1,0 +1,18 @@
+{
+  "type": "synergy:machine/casting_factory",
+  "consume_item": false,
+  "energy": 500,
+  "input_fluid": {
+    "amount": 180,
+    "fluid": "synergy:molten_gold_source"
+  },
+  "input_item": {
+    "count": 1,
+    "item": "synergy:gear_mold"
+  },
+  "output": {
+    "count": 1,
+    "id": "alltheores:gold_gear"
+  },
+  "ticks": 10
+}

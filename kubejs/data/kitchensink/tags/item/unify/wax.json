@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "forbidden_arcanus:wax",
+      "required": false
+    },
+    {
+      "id": "productivebees:wax",
+      "required": false
+    }
+  ]
+}

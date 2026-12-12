@@ -1,0 +1,4 @@
+[qol]
+	enableSmoothZoom = true
+	storeLastOpenPageWhenClosingEntry = false
+	fontFallbackLocales = ["zh_cn", "ja_jp", "ko_kr"]

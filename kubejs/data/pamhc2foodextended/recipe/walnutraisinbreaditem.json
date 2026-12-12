@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_bakeware"
+    },
+    {
+      "tag": "c:crops/walnut"
+    },
+    {
+      "tag": "kitchensink:unify/raisins"
+    },
+    {
+      "tag": "c:dough"
+    },
+    {
+      "tag": "c:spices/groundcinnamon"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:walnutraisinbreaditem",
+    "count": 1
+  }
+}

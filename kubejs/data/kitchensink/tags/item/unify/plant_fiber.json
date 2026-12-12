@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "floralis:plant_fibers",
+      "required": false
+    },
+    {
+      "id": "instrumentus:plant_fiber",
+      "required": false
+    }
+  ]
+}

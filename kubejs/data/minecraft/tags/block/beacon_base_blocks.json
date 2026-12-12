@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:aluminum_block",
+      "required": false
+    },
+    {
+      "id": "alltheores:brass_block",
+      "required": false
+    },
+    {
+      "id": "alltheores:bronze_block",
+      "required": false
+    },
+    {
+      "id": "alltheores:electrum_block",
+      "required": false
+    },
+    {
+      "id": "alltheores:lead_block",
+      "required": false
+    },
+    {
+      "id": "alltheores:osmium_block",
+      "required": false
+    },
+    {
+      "id": "alltheores:silver_block",
+      "required": false
+    },
+    {
+      "id": "alltheores:steel_block",
+      "required": false
+    },
+    {
+      "id": "alltheores:tin_block",
+      "required": false
+    },
+    {
+      "id": "alltheores:uranium_block",
+      "required": false
+    },
+    {
+      "id": "alltheores:zinc_block",
+      "required": false
+    }
+  ]
+}

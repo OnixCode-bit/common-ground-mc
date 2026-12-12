@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "tag": "kitchensink:unify/raw_ostrich_meat"
+  },
+  "result": {
+    "id": "livingthings:cooked_ostrich"
+  },
+  "experience": 0.3,
+  "cookingtime": 100
+}

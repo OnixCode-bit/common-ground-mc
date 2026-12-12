@@ -1,0 +1,223 @@
+	[burning_magma.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 50
+		targetMobId = "minecraft:blaze"
+		targetMobKillsRequired = 25
+		finalMobId = "irons_spellbooks:pyromancer"
+		finalMobKillsRequired = 1
+
+	[burning_magma.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 100
+		targetMobId = "cataclysm:ignited_berserker"
+		targetMobKillsRequired = 20
+		finalMobId = "cataclysm:ignis"
+		finalMobKillsRequired = 1
+
+	[tidebound.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 50
+		targetMobId = "minecraft:guardian"
+		targetMobKillsRequired = 25
+		finalMobId = "minecraft:elder_guardian"
+		finalMobKillsRequired = 1
+
+	[tidebound.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 100
+		targetMobId = "cataclysm:hippocamtus"
+		targetMobKillsRequired = 20
+		finalMobId = "cataclysm:scylla"
+		finalMobKillsRequired = 1
+
+	[starless_grimoire.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 25
+		targetMobId = "minecraft:enderman"
+		targetMobKillsRequired = 5
+		finalMobId = "minecraft:shulker"
+		finalMobKillsRequired = 1
+
+	[starless_grimoire.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 60
+		targetMobId = "minecraft:shulker"
+		targetMobKillsRequired = 8
+		finalMobId = "minecraft:warden"
+		finalMobKillsRequired = 1
+
+	[voidbound_codex.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 50
+		targetMobId = "minecraft:enderman"
+		targetMobKillsRequired = 25
+		finalMobId = "born_in_chaos_v1:phantom_creeper"
+		finalMobKillsRequired = 1
+
+	[voidbound_codex.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 100
+		targetMobId = "cataclysm:endermaptera"
+		targetMobKillsRequired = 20
+		finalMobId = "cataclysm:ender_guardian"
+		finalMobKillsRequired = 1
+
+	[invoker_canon.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 50
+		targetMobId = "minecraft:pillager"
+		targetMobKillsRequired = 25
+		finalMobId = "born_in_chaos_v1:missioner"
+		finalMobKillsRequired = 5
+
+	[invoker_canon.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 100
+		targetMobId = "minecraft:evoker"
+		targetMobKillsRequired = 20
+		finalMobId = "born_in_chaos_v1:lifestealer"
+		finalMobKillsRequired = 5
+
+	[dawnlit_gospel.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 50
+		targetMobId = "minecraft:zombie"
+		targetMobKillsRequired = 25
+		finalMobId = "irons_spellbooks:priest"
+		finalMobKillsRequired = 1
+
+	[dawnlit_gospel.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 100
+		targetMobId = "minecraft:zombie"
+		targetMobKillsRequired = 50
+		finalMobId = "irons_spellbooks:priest"
+		finalMobKillsRequired = 5
+
+	[frostvein_codex.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 20
+		targetMobId = "minecraft:stray"
+		targetMobKillsRequired = 5
+		finalMobId = "minecraft:polar_bear"
+		finalMobKillsRequired = 1
+
+	[frostvein_codex.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 50
+		targetMobId = "minecraft:stray"
+		targetMobKillsRequired = 12
+		finalMobId = "minecraft:polar_bear"
+		finalMobKillsRequired = 5
+
+	[stormcaller_lexicon.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 50
+		targetMobId = "minecraft:creeper"
+		targetMobKillsRequired = 25
+		finalMobId = "minecraft:breeze"
+		finalMobKillsRequired = 5
+
+	[stormcaller_lexicon.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 100
+		targetMobId = "minecraft:creeper"
+		targetMobKillsRequired = 50
+		finalMobId = "cataclysm:scylla"
+		finalMobKillsRequired = 1
+
+	[verdant_testament.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 50
+		targetMobId = "minecraft:cave_spider"
+		targetMobKillsRequired = 25
+		finalMobId = "minecraft:bogged"
+		finalMobKillsRequired = 1
+
+	[verdant_testament.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 100
+		targetMobId = "minecraft:cave_spider"
+		targetMobKillsRequired = 50
+		finalMobId = "cataclysm:amethyst_crab"
+		finalMobKillsRequired = 1
+
+	[sanguine_testament.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 50
+		targetMobId = "minecraft:bat"
+		targetMobKillsRequired = 25
+		finalMobId = "born_in_chaos_v1:bloody_gadfly"
+		finalMobKillsRequired = 5
+
+	[sanguine_testament.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 100
+		targetMobId = "born_in_chaos_v1:bloody_gadfly"
+		targetMobKillsRequired = 20
+		finalMobId = "irons_spellbooks:dead_king"
+		finalMobKillsRequired = 1
+
+	[soullit_testament.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 20
+		targetMobId = "minecraft:phantom"
+		targetMobKillsRequired = 5
+		finalMobId = "minecraft:vex"
+		finalMobKillsRequired = 1
+
+	[soullit_testament.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 50
+		targetMobId = "minecraft:ghast"
+		targetMobKillsRequired = 8
+		finalMobId = "minecraft:wither_skeleton"
+		finalMobKillsRequired = 10
+
+	[axiomatic_codex.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 25
+		targetMobId = "minecraft:phantom"
+		targetMobKillsRequired = 5
+		finalMobId = "minecraft:enderman"
+		finalMobKillsRequired = 1
+
+	[axiomatic_codex.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 60
+		targetMobId = "minecraft:enderman"
+		targetMobKillsRequired = 8
+		finalMobId = "minecraft:warden"
+		finalMobKillsRequired = 1
+
+	[stoneheart_codex.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 25
+		targetMobId = "minecraft:iron_golem"
+		targetMobKillsRequired = 3
+		finalMobId = "minecraft:ravager"
+		finalMobKillsRequired = 1
+
+	[stoneheart_codex.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 60
+		targetMobId = "minecraft:iron_golem"
+		targetMobKillsRequired = 8
+		finalMobId = "minecraft:ravager"
+		finalMobKillsRequired = 2
+
+	[resonance_canticle.tier1]
+		castsRequired = 120
+		conditionalKillsRequired = 25
+		targetMobId = "minecraft:bat"
+		targetMobKillsRequired = 12
+		finalMobId = "minecraft:warden"
+		finalMobKillsRequired = 1
+
+	[resonance_canticle.tier2]
+		castsRequired = 280
+		conditionalKillsRequired = 60
+		targetMobId = "minecraft:bat"
+		targetMobKillsRequired = 32
+		finalMobId = "minecraft:warden"
+		finalMobKillsRequired = 1

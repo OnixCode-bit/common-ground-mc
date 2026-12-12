@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/squash"
+    },
+    {
+      "tag": "kitchensink:unify/zucchini"
+    },
+    {
+      "tag": "kitchensink:unify/turnip"
+    },
+    {
+      "tag": "c:foods/carrot"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:vegetable_medley"
+  }
+}

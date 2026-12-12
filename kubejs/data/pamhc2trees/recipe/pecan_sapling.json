@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/nuts_pecan"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pecan"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pecan"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pecan"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pecan"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pecan"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pecan"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_pecan"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:pecan_sapling"
+  }
+}

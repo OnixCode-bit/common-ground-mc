@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/sushi"
+    },
+    {
+      "tag": "kitchensink:unify/sushi"
+    },
+    {
+      "tag": "kitchensink:unify/sushi"
+    },
+    {
+      "item": "aquaculturedelight:raw_fish_fillet_roll"
+    },
+    {
+      "item": "aquaculturedelight:raw_fish_fillet_roll"
+    },
+    {
+      "item": "aquaculturedelight:fried_perch_roll"
+    },
+    {
+      "item": "aquaculturedelight:fried_perch_roll"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "id": "aquaculturedelight:fish_roll_medley",
+    "count": 1
+  }
+}

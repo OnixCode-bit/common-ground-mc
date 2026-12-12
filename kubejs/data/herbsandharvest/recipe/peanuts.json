@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "seeds",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/peanut"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:peanuts"
+  }
+}

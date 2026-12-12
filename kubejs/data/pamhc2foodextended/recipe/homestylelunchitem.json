@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_cuttingboard"
+    },
+    {
+      "tag": "kitchensink:unify/grilled_cheese"
+    },
+    {
+      "item": "pamhc2foodextended:tomatosoupitem"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:homestylelunchitem",
+    "count": 1
+  }
+}

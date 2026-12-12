@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "create:wheat_flour",
+      "required": false
+    },
+    {
+      "id": "croptopia:flour",
+      "required": false
+    },
+    {
+      "id": "extradelight:flour",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:flouritem",
+      "required": false
+    },
+    {
+      "id": "pneumaticcraft:wheat_flour",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:wheat_flour",
+      "required": false
+    },
+    {
+      "id": "roots:flour",
+      "required": false
+    },
+    {
+      "id": "synergy:flour",
+      "required": false
+    },
+    {
+      "id": "tmted:wheat_flour",
+      "required": false
+    },
+    {
+      "id": "xycraft_machines:flour",
+      "required": false
+    }
+  ]
+}

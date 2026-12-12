@@ -1,0 +1,8 @@
+["Info Tooltips"]
+	enableImprovedTooltips = true
+	enableRarityColors = true
+	showItemInfo = true
+	showArmorSetInfo = true
+	enableAttributeIcons = true
+	showBlockNotices = true
+	showTutorials = false

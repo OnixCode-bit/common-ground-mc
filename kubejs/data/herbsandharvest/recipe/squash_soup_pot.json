@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "herbsandharvest:empty_pot"
+    },
+    {
+      "tag": "c:foods/squash"
+    },
+    {
+      "tag": "c:foods/cream"
+    },
+    {
+      "tag": "c:foods/onion"
+    },
+    {
+      "tag": "c:items/salt"
+    },
+    {
+      "tag": "c:items/pepper"
+    },
+    {
+      "item": "herbsandharvest:chopped_sage"
+    },
+    {
+      "item": "herbsandharvest:chopped_thyme"
+    },
+    {
+      "tag": "kitchensink:unify/ground_ginger"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:squash_soup_pot"
+  }
+}

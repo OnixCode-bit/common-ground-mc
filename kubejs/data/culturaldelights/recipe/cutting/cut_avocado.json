@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/avocado"
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  },
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "culturaldelights:cut_avocado"
+      }
+    },
+    {
+      "item": {
+        "count": 1,
+        "id": "culturaldelights:avocado_pit"
+      }
+    }
+  ]
+}

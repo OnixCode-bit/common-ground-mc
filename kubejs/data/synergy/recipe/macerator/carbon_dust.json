@@ -1,0 +1,20 @@
+{
+  "type": "synergy:machine/macerator",
+  "energy": 500,
+  "input": {
+    "count": 1,
+    "tag": "minecraft:coals"
+  },
+  "output": {
+    "count": 2,
+    "id": "synergy:carbon_dust"
+  },
+  "secondary_item": {
+    "chance": 0.25,
+    "item": {
+      "count": 1,
+      "id": "alltheores:sulfur"
+    }
+  },
+  "ticks": 80
+}

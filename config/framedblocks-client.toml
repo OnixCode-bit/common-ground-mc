@@ -1,0 +1,32 @@
+[general]
+	showGhostBlocks = true
+	altGhostRenderer = false
+	ghostRenderOpacity = 170
+	fancyHitboxes = true
+	detailedCulling = true
+	discreteUVSteps = true
+	conTexMode = "DETAILED"
+	conTexDisabled = []
+	camoMessageVerbosity = "DEFAULT"
+	forceAoOnGlowingBlocks = true
+	renderItemModelsWithCamo = true
+	showAllRecipePermutationsInEmi = true
+	solidFrameMode = "DEFAULT"
+	showButtonPlateTypeOverlay = true
+	showSpecialCubeTypeOverlay = true
+	renderCamoInJade = true
+	showCamoCraftingInJei = true
+
+[overlay]
+	maxOverlayMode = "DETAILED"
+	stateLockMode = "DETAILED"
+	toggleWaterlogMode = "DETAILED"
+	toggleYSlopeMode = "DETAILED"
+	reinforcedMode = "DETAILED"
+	prismOffsetMode = "DETAILED"
+	splitLineMode = "DETAILED"
+	oneWayWindowMode = "DETAILED"
+	itemFrameBackgroundMode = "DETAILED"
+	camoRotationMode = "DETAILED"
+	trapdoorTextureRotationMode = "DETAILED"
+	copycatStyleMode = "DETAILED"

@@ -1,0 +1,6 @@
+[screen]
+	useTruetype = false
+	forceNoTruetype = false
+	fontName = "rftoolsutility:ubuntu"
+	fontSize = 40.0
+	additionalCharacters = ""

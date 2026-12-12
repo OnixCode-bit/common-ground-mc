@@ -1,0 +1,9 @@
+sticky_note_tooltip_view_scale = 0.5
+floppy_disk_view_linger_time = 40
+microchip_wire_pathfinding_threads = 2
+sticky_note_in_world_view_linger_time = 40
+
+[sticky_note_in_world_view]
+	size = 90
+	x = 0.01
+	y = 0.01

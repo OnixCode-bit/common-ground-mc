@@ -1,0 +1,328 @@
+[modules]
+
+	[modules.actuallyadditions]
+		allow_actuallyadditions_module = true
+		empowering = true
+		atomicReconstruction = true
+
+		[modules.actuallyadditions.atomicEmpoweringMatrix]
+			enabled = true
+			autoRequest = true
+			energyCostPercent = 100
+			chargeRate = 40000
+			energyCapacity = 320000
+			atomicReconstructionCraftTicks = 4
+			empoweringCraftTicks = 20
+			meNetworkCharge = true
+			meNetworkDrain = 500
+			idleMeNetworkDrain = 10
+			meNetworkChannels = 15
+
+	[modules.apothic_enchanting]
+		allow_apothic_enchanting_module = true
+
+		[modules.apothic_enchanting.infusion]
+			enabled = true
+			experiencePerBottle = 70
+			preferExperienceFluid = true
+			millibucketsPerExperience = 20
+
+	[modules.compactcrafting]
+		allow_compactcrafting_module = true
+
+		[modules.compactcrafting.miniaturizationController]
+			enabled = true
+			autoRequest = true
+			blocksPerTick = 1
+			meNetworkDrain = 500
+			idleMeNetworkDrain = 10
+			meNetworkChannels = 7
+
+		[modules.compactcrafting.miniaturizationMatrix]
+			enabled = true
+			autoRequest = true
+			craftTimePercent = 100
+			maximumFieldSize = "absurd"
+			meNetworkDrain = 500
+			idleMeNetworkDrain = 10
+			meNetworkChannels = 15
+
+	[modules.create]
+		allow_create_module = true
+		filling = true
+
+		[modules.create.deploying]
+			enabled = true
+			logStripping = true
+
+		[modules.create.mechanicalCrafting]
+			enabled = true
+			allowRegularCrafting = true
+
+		[modules.create.sequencedAssembly]
+			enabled = true
+			linkRange = 16
+			autoRequest = true
+			tankCapacity = 64000
+			haltGrace = 100
+			reclaimGrace = 200
+			meNetworkChannels = 7
+
+		[modules.create.sequencedAssemblyMatrix]
+			enabled = true
+			guaranteedResults = false
+			autoRequest = true
+			meNetworkDrain = 500
+			idleMeNetworkDrain = 10
+			stressUnits = 294912
+			stressUnitsMinimum = 8192
+			minimumSpeed = 32
+			craftTicks = 5
+			tankCapacity = 64000
+			energyCapacity = 1000000
+			chargeRate = 100000
+			meNetworkCharge = true
+			meNetworkChannels = 15
+
+	[modules.draconicevolution]
+		allow_draconicevolution_module = true
+		fusionCrafting = true
+
+		[modules.draconicevolution.fusionMatrix]
+			enabled = true
+			autoRequest = true
+			energyCostPercent = 100
+			chargeRate = 10000000
+			energyCapacity = 2000000
+			craftTicks = 20
+			meNetworkCharge = true
+			meNetworkDrain = 500
+			idleMeNetworkDrain = 10
+			meNetworkChannels = 15
+			maximumTier = "chaotic"
+
+			[modules.draconicevolution.fusionMatrix.upgrades]
+				maxCores = 16
+				coreSwapGrace = 100
+				wyvernCapacity = 50000000
+				draconicCapacity = 256000000
+				draconicCraftTimeReductionPercent = 38
+				chaoticCapacity = 1024000000
+				chaoticEnergyCostReductionPercent = 50
+				chaoticMinimumCraftTicks = 4
+
+	[modules.mysticalagriculture]
+		allow_mysticalagriculture_module = true
+		infusion = true
+		awakening = true
+
+		[modules.mysticalagriculture.infusedAwakeningMatrix]
+			enabled = true
+			autoRequest = true
+			craftTicks = 20
+			essenceTankCapacity = 40
+			meNetworkDrain = 500
+			idleMeNetworkDrain = 10
+			meNetworkChannels = 15
+
+	[modules.malum]
+		allow_malum_module = true
+		spiritInfusion = true
+		spiritFocusing = true
+		runeworking = true
+		pureSpiritDropChance = 5
+
+		[modules.malum.riteOfReaping]
+			reapingRiteKillRange = 8
+			executionThresholdPercent = 25
+			networkRange = 8
+			sweepTicks = 20
+			sparks = true
+
+		[modules.malum.focusedSpiritMatrix]
+			enabled = true
+			runeworking = true
+			autoRequest = true
+			craftTicks = 90
+			meNetworkDrain = 500
+			idleMeNetworkDrain = 10
+			meNetworkChannels = 15
+			spiritStock = 64
+
+			[modules.malum.focusedSpiritMatrix.upgrades]
+				obeliskSlot = true
+				maxObelisks = 32
+				obeliskMinimumCraftTicks = 5
+
+			[modules.malum.focusedSpiritMatrix.focusing]
+				enabled = true
+				impetusDurability = 1600
+				consumeImpetusDurability = true
+				catalyzerSlot = true
+				maxCatalyzers = 4
+				catalyzerCraftTimeReductionPercent = 75
+				catalyzerRestorationPercent = 50
+				catalyzerChainFocusingPercent = 25
+				catalyzerFortunePercent = 25
+
+	[modules.ars_nouveau]
+		allow_ars_nouveau_module = true
+		enchantingApparatus = true
+		imbuementChamber = true
+
+		[modules.ars_nouveau.arcaneLectern]
+			enabled = true
+			maximumItemTypes = 1024
+			idleMeNetworkDrain = 10
+			scribesTableRange = 8
+
+		[modules.ars_nouveau.ritualConductor]
+			enabled = true
+			brazierRange = 4
+			interval = 20
+			collectionRadius = 4
+			idleMeNetworkDrain = 10
+
+		[modules.ars_nouveau.arcaneEnchantingMatrix]
+			enabled = true
+			autoRequest = true
+			apparatusCraftTicks = 210
+			imbuementCraftTicks = 100
+			sourceJarRange = 10
+			meNetworkSource = true
+			maxAccelerateGlyphs = 16
+			accelerateMinimumCraftTicks = 10
+			maxDampenGlyphs = 16
+			dampenSourceDiscountPercent = 50
+			meNetworkDrain = 500
+			idleMeNetworkDrain = 10
+			meNetworkChannels = 15
+
+	[modules.occultism]
+		allow_occultism_module = true
+
+		[modules.occultism.boundSpiritMatrix]
+			enabled = true
+			autoRequest = true
+			spiritFireCraftTicks = 20
+			craftTimePercent = 100
+			meNetworkDrain = 500
+			idleMeNetworkDrain = 10
+			meNetworkChannels = 15
+
+		[modules.occultism.spiritProvider]
+			enabled = true
+			searchRange = 16
+			queueLimit = 8
+
+		[modules.occultism.ritualController]
+			enabled = true
+			autoRequest = true
+			bowlRange = 4
+			tierSpeedPercent = 50
+			repair = true
+			sacrificeStandIns = true
+			meNetworkDrain = 100
+			idleMeNetworkDrain = 10
+			meNetworkChannels = 7
+
+	[modules.oritech]
+		allow_oritech_module = true
+		particleCollision = true
+
+		[modules.oritech.particleCollisionMatrix]
+			enabled = true
+			autoRequest = true
+			energyCostPercent = 100
+			chargeRate = 1000000
+			energyCapacity = 10000000
+			craftTicks = 10
+			meNetworkCharge = true
+			meNetworkDrain = 500
+			idleMeNetworkDrain = 10
+			meNetworkChannels = 15
+
+		[modules.oritech.particleCollisionController]
+			enabled = true
+			autoRequest = true
+			linkRange = 64
+			collisionTimeout = 1200
+			meNetworkDrain = 100
+			idleMeNetworkDrain = 10
+			meNetworkChannels = 7
+
+	[modules.pneumaticcraft]
+		allow_pneumaticcraft_module = true
+		thermoPlant = true
+		fluidMixer = true
+		refinery = true
+		assemblyLine = true
+
+		[modules.pneumaticcraft.controllers]
+			pressureChamber = true
+			amadron = true
+			autoRequest = true
+			linkRange = 64
+			meNetworkDrain = 20
+			idleMeNetworkDrain = 5
+			meNetworkChannels = 1
+
+		[modules.pneumaticcraft.matrices]
+			pressureMatrix = true
+			autoRequest = true
+			craftTicks = 20
+			airCostPercent = 100
+			chamberAirPerBar = 1000
+			pcbAir = 2000
+			uvExposure = 90
+			tankCapacity = 16000
+			meNetworkDrain = 500
+			idleMeNetworkDrain = 10
+			meNetworkChannels = 15
+			etchingSlots = 25
+			etchingUsesHeat = true
+			thermoPlant = true
+			thermoPlantUsesHeat = true
+			mixerRecipeTime = true
+
+[patterns]
+	processingPatternConversion = true
+
+[machines]
+	manualCrafting = true
+
+[machineHub]
+	enabled = true
+	linkRange = 16
+	maximumLinks = 24
+	scanBudget = 128
+	casingDepth = 3
+	scanWhitelist = []
+	scanBlacklist = []
+	linkBlacklist = []
+	meNetworkChannels = 11
+	meNetworkChannelsPerLink = 1
+
+[patternDecoder]
+	requireDecoder = false
+	meNetworkChannels = 1
+	idleMeNetworkDrain = 5
+
+	[patternDecoder.mods]
+		actuallyadditions = true
+		apothic_enchanting = true
+		ars_nouveau = true
+		compactcrafting = true
+		create = true
+		draconicevolution = true
+		malum = true
+		mysticalagriculture = true
+		oritech = true
+		occultism = true
+		pneumaticcraft = true
+
+[provider]
+	importCardGrace = 200
+
+[debug]
+	verbose_logging = false

@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/chicken_pot_pie"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 8,
+        "id": "herbsandharvest:chicken_pie_slice"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

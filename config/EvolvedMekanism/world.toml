@@ -1,0 +1,36 @@
+enableRegeneration = false
+
+[noctis_rozuli]
+	shouldGenerate = true
+
+	[noctis_rozuli.normal]
+		shouldGenerate = true
+		perChunk = 2
+		maxVeinSize = 7
+		discardChanceOnAirExposure = 0.0
+		shape = "TRAPEZOID"
+		plateau = 0
+
+		[noctis_rozuli.normal.minInclusive]
+			type = "ABSOLUTE"
+			value = -32
+
+		[noctis_rozuli.normal.maxInclusive]
+			type = "ABSOLUTE"
+			value = 32
+
+	[noctis_rozuli.buried]
+		shouldGenerate = true
+		perChunk = 4
+		maxVeinSize = 7
+		discardChanceOnAirExposure = 0.5
+		shape = "TRAPEZOID"
+		plateau = 0
+
+		[noctis_rozuli.buried.minInclusive]
+			type = "ABOVE_BOTTOM"
+			value = 0
+
+		[noctis_rozuli.buried.maxInclusive]
+			type = "ABSOLUTE"
+			value = 64

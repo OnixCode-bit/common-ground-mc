@@ -1,0 +1,10 @@
+{
+
+	"shrinkingDeviceCapacity": 100000,
+
+	"shrinkingDeviceCost": 100,
+
+	"maxSize": 10.0,
+
+	"minSize": -1.0
+}

@@ -1,0 +1,41 @@
+wireless_charge_rate = 2500000
+module_damage_mode = "HALF_BASE_DAMAGE"
+module_damage_custom = 32
+
+[meka_tana]
+	base_damage = 32
+	attack_speed = -2.4
+	energy_usage = 625000
+	sweeping_attack_energy_usage = 125000
+	teleport_energy_usage = 5000
+	max_teleport_reach = 100
+	looting_energy_usage = 125000
+	base_energy_capacity = 16000000
+	base_charge_rate = 350000
+	enchantments = false
+
+[meka_bow]
+	base_damage = 32
+	energy_usage = 625000
+	energy_arrow_usage = 625000
+	autofire_energy_usage = 125000
+	draw_speed_usage = 125000
+	gravity_dampener_usage = 125000
+	looting_energy_usage = 125000
+	base_energy_capacity = 16000000
+	base_charge_rate = 350000
+	enchantments = false
+
+[meka_gun]
+	base_damage = 32
+	energy_usage = 625000
+	beam_length = 20
+	looting_energy_usage = 125000
+	max_heat = 100
+	heat_per_shot = 5
+	heat_loss_per_second = 5
+	cooldown_delay_ticks = 20
+	fire_interval = 5
+	base_energy_capacity = 16000000
+	base_charge_rate = 350000
+	enchantments = false

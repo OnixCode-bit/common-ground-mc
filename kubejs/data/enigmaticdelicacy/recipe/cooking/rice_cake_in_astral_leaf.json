@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "enigmaticdelicacy:astral_leaf"
+  },
+  "cookingtime": 400,
+  "experience": 8.0,
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/dough"
+    },
+    {
+      "item": "enigmaticdelicacy:astral_petal"
+    },
+    {
+      "item": "enigmaticdelicacy:astral_petal"
+    },
+    {
+      "item": "enigmaticlegacyplus:astral_dust"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "enigmaticdelicacy:rice_cake_in_astral_leaf"
+  }
+}

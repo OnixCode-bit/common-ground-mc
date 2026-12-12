@@ -1,0 +1,6 @@
+baseGeneratorVolume = 1.0
+loopVolumeFactor = 1.0
+radiationOverlayColor = -65536
+radiationOverlayColorNoRadiation = -16711936
+radiationOverlayX = 10
+radiationOverlayY = 10

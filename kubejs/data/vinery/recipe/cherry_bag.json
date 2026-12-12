@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "grape_bag",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "kitchensink:unify/cherry"
+    }
+  },
+  "result": {
+    "id": "vinery:cherry_bag"
+  }
+}

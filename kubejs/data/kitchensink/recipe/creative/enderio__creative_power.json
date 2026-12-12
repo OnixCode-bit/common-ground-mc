@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "enderio:prescient_crystal"
+    },
+    "2": {
+      "item": "enderio:vibrant_alloy_block"
+    },
+    "3": {
+      "item": "enderio:end_steel_block"
+    },
+    "4": {
+      "item": "fluxnetworks:flux_core"
+    },
+    "5": {
+      "item": "appflux:core_256m"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "enderio:soul_binder"
+    },
+    "N": {
+      "item": "enderio:vat"
+    },
+    "O": {
+      "item": "enderio:stirling_generator"
+    },
+    "P": {
+      "item": "enderio:weather_crystal"
+    },
+    "Q": {
+      "item": "powah:nitro_crystal_block"
+    },
+    "R": {
+      "item": "draconicevolution:chaotic_energy_core"
+    },
+    "S": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "T": {
+      "item": "enderio:vibrant_capacitor_bank"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "bigreactors:insanite_block"
+    }
+  },
+  "result": {
+    "id": "enderio:creative_power",
+    "count": 1
+  }
+}

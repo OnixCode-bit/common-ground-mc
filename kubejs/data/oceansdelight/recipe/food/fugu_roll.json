@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/raw_fishes_fugu"
+    },
+    {
+      "tag": "kitchensink:unify/raw_fishes_fugu"
+    },
+    {
+      "tag": "kitchensink:unify/cooked_rice"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "oceansdelight:fugu_roll"
+  }
+}

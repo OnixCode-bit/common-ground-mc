@@ -1,0 +1,27 @@
+{
+  "type": "actuallyadditions:empowering",
+  "base": {
+    "item": "actuallyadditions:crystallized_canola_seed"
+  },
+  "color": 16735052,
+  "energy": 1000,
+  "modifiers": [
+    {
+      "tag": "kitchensink:unify/canola_seed"
+    },
+    {
+      "tag": "kitchensink:unify/canola_seed"
+    },
+    {
+      "tag": "kitchensink:unify/canola_seed"
+    },
+    {
+      "tag": "kitchensink:unify/canola_seed"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "actuallyadditions:empowered_canola_seed"
+  },
+  "time": 30
+}

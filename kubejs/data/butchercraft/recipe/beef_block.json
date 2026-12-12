@@ -1,0 +1,91 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:beef/raw"
+      },
+      "subtracted": {
+        "tag": "kitchensink:unify/beef_ground_raw"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:beef/raw"
+      },
+      "subtracted": {
+        "tag": "kitchensink:unify/beef_ground_raw"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:beef/raw"
+      },
+      "subtracted": {
+        "tag": "kitchensink:unify/beef_ground_raw"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:beef/raw"
+      },
+      "subtracted": {
+        "tag": "kitchensink:unify/beef_ground_raw"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:beef/raw"
+      },
+      "subtracted": {
+        "tag": "kitchensink:unify/beef_ground_raw"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:beef/raw"
+      },
+      "subtracted": {
+        "tag": "kitchensink:unify/beef_ground_raw"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:beef/raw"
+      },
+      "subtracted": {
+        "tag": "kitchensink:unify/beef_ground_raw"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:beef/raw"
+      },
+      "subtracted": {
+        "tag": "kitchensink:unify/beef_ground_raw"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:beef/raw"
+      },
+      "subtracted": {
+        "tag": "kitchensink:unify/beef_ground_raw"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "butchercraft:beef_block_item"
+  }
+}

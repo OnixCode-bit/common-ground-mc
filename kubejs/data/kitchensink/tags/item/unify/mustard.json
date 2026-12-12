@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:mustard",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:mustard",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:mustarditem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:ketchup_jar_item",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:ketchup",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:ketchupitem",
+      "required": false
+    }
+  ]
+}

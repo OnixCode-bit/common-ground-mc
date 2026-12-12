@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:burrito",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:burrito",
+      "required": false
+    }
+  ]
+}

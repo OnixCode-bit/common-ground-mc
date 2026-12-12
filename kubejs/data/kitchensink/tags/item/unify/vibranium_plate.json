@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "allthemodium:vibranium_plate",
+      "required": false
+    },
+    {
+      "id": "create_redline:vibranium_sheet",
+      "required": false
+    }
+  ]
+}

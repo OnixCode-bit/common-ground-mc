@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:blackberry_jam",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:blackberry_jam",
+      "required": false
+    }
+  ]
+}

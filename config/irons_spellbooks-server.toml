@@ -1,0 +1,48 @@
+[Blocks]
+	portalFrameRestrictDye = true
+	portalFrameRestrictBreaking = false
+
+[Misc]
+	rarityConfig = [0.3, 0.25, 0.2, 0.15, 0.1]
+	swordsConsumeMana = true
+	swordsCooldownMultiplier = 0.5
+	canAttackOwnSummons = false
+	maxUpgrades = 3
+	manaSpawnPercent = 0.0
+	scrollRecycleChance = 0.5
+	allowCauldronBrewing = true
+	furledMapSkipsExistingChunks = true
+	applyAllMultihandAttributes = true
+	betterCreeperThunderHit = true
+	spellGriefing = false
+	additionalWanderingTraderTrades = true
+	disableAdventureModeCasting = false
+	hoglinOffspringProtection = true
+	manaRegenMultiplier = 1.0
+	scrollMerging = true
+	creativeMana = false
+	creativeCooldowns = false
+
+["Upgrade Overrides"]
+	upgradeWhitelist = []
+	upgradeBlacklist = []
+
+["Imbue Overrides"]
+	imbueWhitelist = []
+	imbueBlacklist = []
+
+[Worldgen]
+	priestHouseWeight = 4
+	aquiferDetection = true
+	iceSpiderPatrols = true
+
+	["Boss Config".Tyros]
+		additionalHealth = 0.0
+		additionalAttackDamage = 0.0
+		additionalSpellPower = 0.0
+		tyrosOminousEnabled = false
+
+	["Boss Config"."Dead King"]
+		additionalHealth = 0.0
+		additionalAttackDamage = 0.0
+		additionalSpellPower = 0.0

@@ -1,0 +1,19 @@
+[device]
+	extended_io_bus_multiplier = 8
+	wireless_connector_max_range = 1000.0
+	wireless_connector_power_multiplier = 1.0
+	oversize_interface_multiplier = 16
+	custom_oversize_interface_multiplier = ["appbot:mana 2", "appflux:flux 4"]
+	enable_crystal_assembler_inscribe_processors = true
+	assembler_matrix_max_size = 6
+
+[item]
+	infinity_cell_energy_cost = 8.0
+	pattern_modifier_multipliers = [2, 3, 5, 7]
+	me_packing_tape_whitelist = ["extendedae:ex_interface_part", "extendedae:ex_pattern_provider_part", "extendedae:ex_interface", "extendedae:ex_pattern_provider", "extendedae:ex_drive", "extendedae:oversize_interface", "extendedae:oversize_interface_part", "ae2:cable_interface", "ae2:cable_pattern_provider", "ae2:interface", "ae2:pattern_provider", "ae2:drive"]
+
+[client]
+	disable_inscriber_item_render = false
+
+[misc]
+	debug_mode = false

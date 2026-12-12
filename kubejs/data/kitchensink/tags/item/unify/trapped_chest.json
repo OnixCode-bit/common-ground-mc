@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ascended_quark:trapped_skyroot_chest",
+      "required": false
+    },
+    {
+      "id": "minecraft:trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:canopy_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:dark_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:mangrove_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:mining_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:sorting_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:time_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:transformation_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "twilightforest:twilight_oak_trapped_chest",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:trapped_driftwood_chest",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:trapped_river_chest",
+      "required": false
+    }
+  ]
+}

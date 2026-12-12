@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:fried_mushrooms",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:fried_mushrooms",
+      "required": false
+    }
+  ]
+}

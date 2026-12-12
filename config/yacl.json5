@@ -1,0 +1,6 @@
+{
+
+	showColorPickerIndicator: true,
+
+	preloadComplexImageFormats: false
+}

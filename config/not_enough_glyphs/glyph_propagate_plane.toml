@@ -1,0 +1,9 @@
+[general]
+	enabled = true
+	cost = 200
+	starter = false
+	per_spell_limit = 1
+	glyph_tier = 2
+	augment_limits = []
+	augment_cost_overrides = ["ars_nouveau:glyph_sensitive=100"]
+	invalid_combos = ["ars_nouveau:glyph_wall", "toomanyglyphs:glyph_chaining", "ars_nouveau:glyph_burst", "ars_nouveau:glyph_linger"]

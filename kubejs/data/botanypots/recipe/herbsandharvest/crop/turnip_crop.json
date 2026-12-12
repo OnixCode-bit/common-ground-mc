@@ -1,0 +1,7 @@
+{
+  "type": "botanypots:block_derived_crop",
+  "block": "herbsandharvest:turnip_crop",
+  "input": {
+    "tag": "kitchensink:unify/turnip_seeds"
+  }
+}

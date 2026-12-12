@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "mysticalagriculture:awakened_supremium_ingot"
+    },
+    "2": {
+      "item": "mysticalagradditions:insanium_ingot"
+    },
+    "3": {
+      "item": "mysticalagradditions:nitro_crystal_crux"
+    },
+    "4": {
+      "item": "malum:soul_stained_steel_ingot"
+    },
+    "5": {
+      "item": "forbidden_arcanus:quantum_core"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "irons_spellbooks:legendary_ink"
+    },
+    "N": {
+      "item": "projecte:red_matter_block"
+    },
+    "O": {
+      "item": "malum:block_of_soul_stained_steel"
+    },
+    "P": {
+      "item": "malum:block_of_malignant_pewter"
+    },
+    "Q": {
+      "item": "astralsorcery:attuned_celestial_crystal"
+    },
+    "R": {
+      "item": "occultism:dimensional_matrix"
+    },
+    "S": {
+      "item": "neovitae:prismatic_spiritus_gem"
+    },
+    "T": {
+      "item": "mysticalagradditions:insanium_block"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "forbidden_arcanus:deorum_ingot"
+    }
+  },
+  "result": {
+    "id": "mysticalagradditions:creative_essence",
+    "count": 1
+  }
+}

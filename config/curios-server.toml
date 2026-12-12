@@ -1,0 +1,5 @@
+keepCurios = "DEFAULT"
+
+[menu]
+	minimumColumns = 1
+	maxSlotsPerPage = 48

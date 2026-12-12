@@ -1,0 +1,8 @@
+{
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagradditions:6",
+  "ingredient": {
+    "tag": "c:ingots/vibranium"
+  },
+  "color": "#3ED7A0"
+}

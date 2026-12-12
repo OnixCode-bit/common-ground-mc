@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "synergy"
+    }
+  ],
+  "type": "oritech:centrifuge_fluid",
+  "fluidInput": {
+    "fluid": "synergy:sulfuric_acid_source"
+  },
+  "fluidOutputs": [
+    {
+      "amount": 250,
+      "fluid": "oritech:still_mineral_slurry"
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "c:clumps/iron"
+    }
+  ],
+  "results": [
+    {
+      "count": 3,
+      "id": "oritech:iron_gem"
+    }
+  ],
+  "time": 150
+}

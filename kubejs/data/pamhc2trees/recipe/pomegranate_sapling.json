@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/pomegranate"
+    },
+    {
+      "tag": "kitchensink:unify/pomegranate"
+    },
+    {
+      "tag": "kitchensink:unify/pomegranate"
+    },
+    {
+      "tag": "kitchensink:unify/pomegranate"
+    },
+    {
+      "tag": "kitchensink:unify/pomegranate"
+    },
+    {
+      "tag": "kitchensink:unify/pomegranate"
+    },
+    {
+      "tag": "kitchensink:unify/pomegranate"
+    },
+    {
+      "tag": "kitchensink:unify/pomegranate"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:pomegranate_sapling"
+  }
+}

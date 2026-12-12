@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1K3ETE3K1",
+    "43L2F2L34",
+    "2E25T52E2",
+    "VTFTBTFTR",
+    "2E25T52E2",
+    "43L2F2L34",
+    "1K3ETE3K1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "evolvedmekanism:alloy_singular"
+    },
+    "2": {
+      "item": "mekanism:alloy_atomic"
+    },
+    "3": {
+      "item": "mekanism:pellet_polonium"
+    },
+    "4": {
+      "item": "sophisticatedstorage:stack_upgrade_tier_5"
+    },
+    "5": {
+      "item": "dimstorage:solid_dim_core"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "mekanism:sps_casing"
+    },
+    "N": {
+      "item": "mekanism:supercharged_coil"
+    },
+    "O": {
+      "item": "mekanismgenerators:fusion_reactor_controller"
+    },
+    "P": {
+      "item": "mekanism:antiprotonic_nucleosynthesizer"
+    },
+    "Q": {
+      "item": "ae2:singularity"
+    },
+    "R": {
+      "item": "sophisticatedstorage:stack_upgrade_omega_tier"
+    },
+    "S": {
+      "item": "travelersbackpack:netherite"
+    },
+    "T": {
+      "item": "evolvedmekanism:multiversal_personal_barrel"
+    },
+    "V": {
+      "item": "megacells:cell_component_256m"
+    }
+  },
+  "result": {
+    "id": "evolvedmekanism:creative_personal_barrel",
+    "count": 1
+  }
+}

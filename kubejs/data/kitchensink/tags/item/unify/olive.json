@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:olive",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:oliveitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:olive",
+      "required": false
+    }
+  ]
+}

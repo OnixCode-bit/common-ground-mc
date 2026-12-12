@@ -1,0 +1,11 @@
+[blueprint]
+
+	[blueprint.renderer]
+		render_placeholders_nice = false
+		share_previews = false
+		see_shared_previews = false
+		light_level = 15
+		transparency = -1.0
+
+[gameplay]
+	scan_tool_scrolling = false

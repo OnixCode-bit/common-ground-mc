@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_mixingbowl"
+    },
+    {
+      "tag": "c:grain"
+    },
+    {
+      "tag": "kitchensink:unify/raisins"
+    },
+    {
+      "tag": "c:crops/pecan"
+    },
+    {
+      "tag": "c:sugar"
+    },
+    {
+      "tag": "c:milk"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:museliitem",
+    "count": 1
+  }
+}

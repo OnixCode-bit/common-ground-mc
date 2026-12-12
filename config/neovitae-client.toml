@@ -1,0 +1,3 @@
+[effects]
+	use_simple_effects = false
+	blood_siphon_streams = "ORB_ONLY"

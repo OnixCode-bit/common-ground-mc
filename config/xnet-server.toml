@@ -1,0 +1,21 @@
+[general]
+	unsidedBlocks = ["minecraft:chest", "minecraft:trapped_chest", "rftools:modular_storage", "rftools:storage_scanner", "rftools:pearl_injector"]
+	controllerMaxRF = 100000
+	controllerRfPerTick = 1000
+	wirelessRouterMaxRF = 100000
+	wirelessRouterRfPerTick = 5000
+	wireless1RfPerChannel = 20
+	wireless2RfPerChannel = 50
+	wirelessInfRfPerChannel = 200
+	maxRfConnector = 50000
+	maxRfAdvancedConnector = 500000
+	maxRfRateNormal = 10000
+	maxRfRateAdvanced = 100000
+	maxFluidRateNormal = 1000
+	maxFluidRateAdvanced = 5000
+	maxPublishedChannels = 32
+	controllerRFPerTick = 0
+	controllerChannelRFT = 1
+	controllerOperationRFT = 2
+	antennaTier1Range = 100
+	antennaTier2Range = 500

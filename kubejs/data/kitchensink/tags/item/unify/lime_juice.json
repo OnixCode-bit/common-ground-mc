@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:lime_juice",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:limejuiceitem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+[dimensions]
+	randomizedDimletCostFactor = 0.1
+	dimletHutChance = 0.005
+	minPowerThresshold = 100
+	maxPowerThresshold = 5000
+	dimensionPowerMinimum = 20000000
+	dimensionPowerMaximum = 40000000
+	powerMultiples = 500000
+	dimensionPowerWarn0 = 12
+	dimensionPowerWarn1 = 9
+	dimensionPowerWarn2 = 2
+	dimensionPowerWarn3 = 1
+	enableDynamicPhaseCost = false
+	dynamicPhaseCostAmount = 0.05000000074505806
+	phasedFieldGeneratorDebuf = true
+	ownerDimletRequired = false
+	defaultBaseBlock = "minecraft:stone"
+	defaultBaseFluid = "minecraft:water"
+
+[dimensionbuilder]
+	generatorMaxRF = 20000
+	phasedFieldMaxRF = 1000000
+	phasedFieldRFPerTick = 1000
+	phasedFieldConsumePerTick = 100
+
+[dimensioneditor]
+	generatorMaxRF = 20000
+	tntCanDestroyDimension = true
+
+[dimlets]
+	dimletPackages = ["base.json", "vanilla_blocks.json", "vanilla_tags.json", "vanilla_fluids.json", "vanilla_biomes.json", "vanilla_structures.json", "rftools.json", "appliedenergistics2.json", "biggerreactors.json", "bigreactors.json", "botania.json", "immersiveengineering.json", "mekanism.json", "powah.json", "quark.json", "tconstruct.json", "thermal.json", "biomesoplenty.json", "emendatusenigmatica.json"]
+
+[dimletworkbench]
+	researcherMaxPower = 100000
+	researcherRFPerTick = 10000
+	researcherUsePerTick = 200
+	researcheTime = 400
+
+[blobs]
+	commonBlobRegen = 2
+	rareBlobRegen = 3
+	legendaryBlobRegen = 4
+	blobRegenerationLevel = 1000
+
+[essences]
+	maxBlockAbsorption = 256
+	maxFluidAbsorption = 256
+	maxBiomeAbsorption = 5000
+	maxStructureAbsorption = 5000

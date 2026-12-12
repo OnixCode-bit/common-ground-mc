@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "alltheores:iron_plate"
+    },
+    {
+      "item": "minecraft:green_dye"
+    }
+  ],
+  "result":{"id": "bellsandwhistles:metro_casing",
+    "count": 4
+  }
+}

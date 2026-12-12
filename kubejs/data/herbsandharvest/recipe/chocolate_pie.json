@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/grain"
+    },
+    {
+      "tag": "c:foods/butter"
+    },
+    {
+      "tag": "c:foods/cream"
+    },
+    {
+      "tag": "c:foods/cocoa"
+    },
+    {
+      "tag": "c:items/sugar"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:chocolate_pie"
+  }
+}

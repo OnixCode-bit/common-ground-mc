@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/ingots_advanced_alloy"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "synergy:advanced_alloy_nugget"
+  }
+}

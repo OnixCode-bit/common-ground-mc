@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:titanium_ingot",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:titanium_ingot",
+      "required": false
+    }
+  ]
+}

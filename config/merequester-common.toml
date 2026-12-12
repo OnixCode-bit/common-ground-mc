@@ -1,0 +1,4 @@
+[requester]
+	requests = 5
+	idle_energy = 5.0
+	require_channel = true

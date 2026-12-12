@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:supreme_pizza",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:supremepizzaitem",
+      "required": false
+    }
+  ]
+}

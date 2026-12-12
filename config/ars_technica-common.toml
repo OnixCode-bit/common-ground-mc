@@ -1,0 +1,25 @@
+[Technomancer]
+	armorMaxMana = 100
+	armorManaRegen = 4
+	schematicCannonSpeedBoostEnabled = true
+	schematicCannonSpeedBoostRange = 8.0
+
+[Blocks]
+	sourceMotorSpeedToSourceMultiplier = 4.0
+
+["Glyph - Fuse"]
+	fluidCanBePlaced = true
+	fluidSourcesCanBePlaced = true
+	fluidMaxPlacementsPerFuse = 16
+
+["Entity cooldown"]
+	runeMinCooldown = 5
+	runeMaxCooldown = 600
+	relayMinCooldown = 5
+	relayMaxCooldown = 600
+
+["Transmutation Turret"]
+	transmutationTurretSourceCostMultiplier = 2.0
+
+["Glyph - Obliterate"]
+	obliterateFortuneBaseChance = 0.15

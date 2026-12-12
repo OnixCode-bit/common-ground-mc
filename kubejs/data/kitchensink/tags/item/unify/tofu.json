@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "culturaldelights:tofu",
+      "required": false
+    },
+    {
+      "id": "doggytalents:tofu",
+      "required": false
+    }
+  ]
+}

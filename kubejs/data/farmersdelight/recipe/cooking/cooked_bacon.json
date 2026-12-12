@@ -1,0 +1,19 @@
+{
+  "type": "culturaldelights:baking",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/bacon"
+    },
+    {
+      "tag": "kitchensink:unify/bacon"
+    },
+    {
+      "tag": "kitchensink:unify/bacon"
+    }
+  ],
+  "result": {
+    "id": "farmersdelight:cooked_bacon",
+    "count": 3
+  },
+  "cookingtime": 200
+}

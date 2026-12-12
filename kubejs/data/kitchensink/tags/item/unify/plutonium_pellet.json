@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mekanism:pellet_plutonium",
+      "required": false
+    },
+    {
+      "id": "oritech:plutonium_pellet",
+      "required": false
+    }
+  ]
+}

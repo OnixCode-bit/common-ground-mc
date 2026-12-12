@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "i": {
+      "item": "alltheores:uranium_nugget"
+    },
+    "s": {
+      "tag": "c:nuggets/uranium"
+    }
+  },
+  "pattern": [
+    "sss",
+    "sis",
+    "sss"
+  ],
+  "result": {
+    "count": 1,
+    "id": "alltheores:uranium_ingot"
+  }
+}

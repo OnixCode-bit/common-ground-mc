@@ -1,0 +1,118 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "ABCEFHJK",
+    "6LLGGLLM",
+    "5LDIIDLO",
+    "4GINDIGP",
+    "3GIDNIGQ",
+    "2LDIIDLR",
+    "1LLGGLLS",
+    "0ZYXWVUT"
+  ],
+  "key": {
+    "0": {
+      "tag": "c:gems/fluorite"
+    },
+    "1": {
+      "tag": "c:gems/pulsating_crystal"
+    },
+    "2": {
+      "tag": "c:gems/redstone"
+    },
+    "3": {
+      "tag": "c:gems/emerald"
+    },
+    "4": {
+      "tag": "c:gems/prismarine"
+    },
+    "5": {
+      "tag": "c:gems/amethyst"
+    },
+    "6": {
+      "tag": "c:gems/cinnabar"
+    },
+    "A": {
+      "tag": "c:gems/ruby"
+    },
+    "B": {
+      "tag": "c:gems/certus_quartz"
+    },
+    "C": {
+      "tag": "c:gems/fluix"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "E": {
+      "tag": "c:gems/black_quartz"
+    },
+    "F": {
+      "tag": "c:gems/aquamarine"
+    },
+    "G": {
+      "tag": "c:gems/quartz"
+    },
+    "H": {
+      "tag": "c:gems/arcane_crystal"
+    },
+    "I": {
+      "tag": "c:gems/amethyst"
+    },
+    "J": {
+      "tag": "c:gems/source"
+    },
+    "K": {
+      "tag": "c:gems/sapphire"
+    },
+    "L": {
+      "tag": "c:gems/lapis"
+    },
+    "M": {
+      "tag": "c:gems/carminite"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "O": {
+      "tag": "c:gems/regalium"
+    },
+    "P": {
+      "tag": "c:gems/utherium"
+    },
+    "Q": {
+      "tag": "c:gems/quartz"
+    },
+    "R": {
+      "tag": "c:gems/ender_crystal"
+    },
+    "S": {
+      "tag": "c:gems/vibrant_crystal"
+    },
+    "T": {
+      "tag": "c:gems/peridot"
+    },
+    "U": {
+      "tag": "c:gems/dark"
+    },
+    "V": {
+      "tag": "c:gems/fluxite"
+    },
+    "W": {
+      "tag": "c:gems/entro"
+    },
+    "X": {
+      "tag": "c:gems/inferium"
+    },
+    "Y": {
+      "tag": "c:gems/prudentium"
+    },
+    "Z": {
+      "tag": "c:gems/charged_redstone"
+    }
+  },
+  "result": {
+    "id": "extendedcrafting:crystaltine_ingot",
+    "count": 4
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:rhubarb",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:rhubarbitem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagradditions:6",
+  "ingredient": {
+    "tag": "c:ingots/unobtainium"
+  },
+  "color": "#C04BE8"
+}

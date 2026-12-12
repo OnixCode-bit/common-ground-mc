@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pamhc2trees:roastedwalnutitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:roasted_walnut",
+      "required": false
+    }
+  ]
+}

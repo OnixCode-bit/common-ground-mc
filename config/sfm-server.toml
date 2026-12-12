@@ -1,0 +1,8 @@
+disableProgramExecution = false
+logResourceLossToConsole = true
+timerTriggerMinimumIntervalInTicks = 20
+timerTriggerMinimumIntervalInTicksWhenOnlyForgeEnergyIOStatementsPresent = 1
+maxIfStatementsInTriggerBeforeSimulationIsntAllowed = 10
+maxDiskProblems = 10
+disallowedResourceTypesForTransfer = []
+levelsToShards = "JustOne"

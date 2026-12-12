@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/nuts_almond"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_almond"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_almond"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_almond"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_almond"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_almond"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_almond"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_almond"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:almond_sapling"
+  }
+}

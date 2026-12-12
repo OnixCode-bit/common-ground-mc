@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/cooked_sausage"
+    },
+    {
+      "tag": "c:crops/onion"
+    },
+    {
+      "item": "culturaldelights:rustic_loaf_slice"
+    }
+  ],
+  "result": {
+    "id": "culturaldelights:snag",
+    "count": 1
+  }
+}

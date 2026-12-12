@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "U": {
+      "item": "mekanism:advanced_control_circuit"
+    },
+    "L": {
+      "item": "mekanism:laser"
+    },
+    "T": {
+      "item": "mekanism:teleportation_core"
+    },
+    "W": {
+      "tag": "kitchensink:unify/crafting_table"
+    },
+    "S": {
+      "item": "mekanism:steel_casing"
+    },
+    "D": {
+      "item": "minecraft:dispenser"
+    }
+  },
+  "pattern": [
+    "ULU",
+    "TWT",
+    "SDS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismengineering:precision_multiblock_constructor"
+  }
+}

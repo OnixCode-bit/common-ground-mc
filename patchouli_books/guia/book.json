@@ -1,0 +1,10 @@
+{
+  "name": "book.kitchensink.guia.name",
+  "landing_text": "book.kitchensink.guia.landing",
+  "version": 1,
+  "subtitle": "book.kitchensink.guia.subtitle",
+  "book_texture": "patchouli:textures/gui/book_brown.png",
+  "use_inventory_button": false,
+  "show_progress": false,
+  "use_resource_pack": true
+}

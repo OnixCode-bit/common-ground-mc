@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1K3ETE3K1",
+    "43L2F2L34",
+    "2E25T52E2",
+    "VTFTBTFTR",
+    "2E25T52E2",
+    "43L2F2L34",
+    "1K3ETE3K1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "neovitae:master_core"
+    },
+    "2": {
+      "item": "neovitae:ingot_hellforged"
+    },
+    "3": {
+      "item": "neovitae:prismatic_spiritus_gem"
+    },
+    "4": {
+      "item": "malum:soul_stained_steel_ingot"
+    },
+    "5": {
+      "item": "forbidden_arcanus:quantum_core"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "mysticalagradditions:insanium_block"
+    },
+    "N": {
+      "item": "cataclysm:cursium_block"
+    },
+    "O": {
+      "item": "occultism:dimensional_matrix"
+    },
+    "P": {
+      "item": "malum:block_of_soul_stained_steel"
+    },
+    "Q": {
+      "item": "astralsorcery:attuned_celestial_crystal"
+    },
+    "R": {
+      "item": "forbidden_arcanus:deorum_ingot"
+    },
+    "S": {
+      "item": "malum:block_of_malignant_pewter"
+    },
+    "T": {
+      "item": "neovitae:activation_crystal_awakened"
+    },
+    "V": {
+      "item": "irons_spellbooks:legendary_ink"
+    }
+  },
+  "result": {
+    "id": "neovitae:activation_crystal_creative",
+    "count": 1
+  }
+}

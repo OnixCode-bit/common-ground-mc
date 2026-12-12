@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "createdieselgenerators:wood_chip",
+      "required": false
+    },
+    {
+      "id": "energizedpower:sawdust",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:dust_wood",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:sawdust",
+      "required": false
+    },
+    {
+      "id": "mekanism:sawdust",
+      "required": false
+    },
+    {
+      "id": "productivetrees:sawdust",
+      "required": false
+    },
+    {
+      "id": "synergy:sawdust",
+      "required": false
+    }
+  ]
+}

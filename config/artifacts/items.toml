@@ -1,0 +1,246 @@
+[anglers_hat]
+	generateAsLoot = true
+	luckOfTheSeaLevelBonus = 1
+	lureLevelBonus = 1
+
+[antidote_vessel]
+	enabled = true
+	generateAsLoot = true
+	maxEffectDuration = 5
+
+[aqua_dashers]
+	enabled = true
+	generateAsLoot = true
+
+[bunny_hoppers]
+	fallDamageMultiplier = 0.0
+	generateAsLoot = true
+	jumpStrengthBonus = 0.4
+	modifyHurtSounds = true
+	safeFallDistanceBonus = 10.0
+
+[charm_of_shrinking]
+	generateAsLoot = true
+	scaleModifier = -0.5
+
+[charm_of_sinking]
+	enabled = true
+	generateAsLoot = true
+	oxygenBonus = 1.5
+	underwaterFallDamage = false
+
+[chorus_totem]
+	consumeOnUse = true
+	cooldown = 0
+	generateAsLoot = true
+	healthRestored = 9
+	teleportationChance = 1.0
+
+[cloud_in_a_bottle]
+	enabled = true
+	fallDamageMultiplier = 0.0
+	generateAsLoot = true
+	safeFallDistanceBonus = 3.0
+	sprintJumpHorizontalVelocity = 0.25
+	sprintJumpVerticalVelocity = 0.25
+
+[cowboy_hat]
+	generateAsLoot = true
+	mountSpeedBonus = 0.4
+
+[cross_necklace]
+	bonusInvincibilityTicks = 20.0
+	cooldown = 0
+	generateAsLoot = true
+
+[crystal_heart]
+	generateAsLoot = true
+	healthBonus = 10.0
+
+[digging_claws]
+	blockBreakSpeedBonus = 0.3
+	generateAsLoot = true
+	toolTier = "stone"
+
+[eternal_steak]
+	cooldown = 15
+	enabled = true
+	generateAsLoot = true
+
+[everlasting_beef]
+	cooldown = 15
+	dropRate = 0.002
+	enabled = true
+	generateAsLoot = true
+
+[feral_claws]
+	attackSpeedBonus = 0.3
+	generateAsLoot = true
+
+[fire_gauntlet]
+	fireDuration = 8.0
+	generateAsLoot = true
+
+[flame_pendant]
+	cooldown = 0
+	fireDuration = 10
+	generateAsLoot = true
+	grantFireResistance = true
+	strikeChance = 0.4
+
+[flippers]
+	generateAsLoot = true
+	swimSpeedBonus = 0.7
+
+[golden_hook]
+	entityExperienceBonus = 0.5
+	generateAsLoot = true
+
+[helium_flamingo]
+	cooldown = 3
+	flightDuration = 8
+	generateAsLoot = true
+	rechargeDuration = 15
+
+[kitty_slippers]
+	generateAsLoot = true
+	modifyHurtSounds = true
+	repelCreepers = true
+	repelPhantoms = true
+
+[lucky_scarf]
+	fortuneLevelBonus = 1
+	generateAsLoot = true
+
+[night_vision_goggles]
+	generateAsLoot = true
+	strength = 0.15
+
+[novelty_drinking_hat]
+	drinkingSpeedBonus = 1.5
+	eatingSpeedBonus = 0.5
+	generateAsLoot = true
+
+[obsidian_skull]
+	cooldown = 60
+	fireResistanceDuration = 30
+	generateAsLoot = true
+
+[onion_ring]
+	generateAsLoot = true
+	hasteDurationPerFoodPoint = 6
+	hasteLevel = 2
+
+[panic_necklace]
+	cooldown = 0
+	generateAsLoot = true
+	speedDuration = 8
+	speedLevel = 1
+
+[pickaxe_heater]
+	enabled = true
+	generateAsLoot = true
+
+[plastic_drinking_hat]
+	drinkingSpeedBonus = 1.5
+	eatingSpeedBonus = 0.5
+	generateAsLoot = true
+
+[pocket_piston]
+	attackKnockbackBonus = 0.75
+	generateAsLoot = true
+
+[power_glove]
+	attackDamageBonus = 4.0
+	generateAsLoot = true
+
+[rooted_boots]
+	enabled = true
+	generateAsLoot = true
+	growPlantsAfterEating = true
+	hungerReplenishingDuration = 10
+
+[running_shoes]
+	generateAsLoot = true
+	sprintingSpeedBonus = 0.4
+	sprintingStepHeightBonus = 0.5
+
+[scarf_of_invisibility]
+	enabled = true
+	generateAsLoot = true
+	hideWhenInvisible = false
+	hidesEffectParticles = false
+
+[shock_pendant]
+	cancelLightningDamage = true
+	cooldown = 0
+	generateAsLoot = true
+	strikeChance = 0.25
+
+[snorkel]
+	generateAsLoot = true
+	isInfinite = false
+	waterBreathingDuration = 30
+
+[snowshoes]
+	allowWalkingOnPowderedSnow = true
+	generateAsLoot = true
+	movementSpeedOnSnowBonus = 0.3
+
+[steadfast_spikes]
+	generateAsLoot = true
+	knockbackResistance = 1.0
+	slipperinessReduction = 1.0
+
+[strider_shoes]
+	cancelHotFloorDamage = true
+	enabled = true
+	generateAsLoot = true
+
+[superstitious_hat]
+	generateAsLoot = true
+	lootingLevelBonus = 1
+
+[thorn_pendant]
+	cooldown = 0
+	generateAsLoot = true
+	maxDamage = 6
+	minDamage = 2
+	strikeChance = 0.5
+
+[umbrella]
+	generateAsLoot = true
+	isGlider = true
+	isShield = true
+
+[universal_attractor]
+	generateAsLoot = true
+	magnetismLevel = 5
+
+[vampiric_glove]
+	absorptionChance = 1.0
+	absorptionRatio = 0.2
+	generateAsLoot = true
+	maxHealingPerHit = 6
+
+[villager_hat]
+	generateAsLoot = true
+	reputationBonus = 75.0
+
+[warp_drive]
+	cooldown = 0
+	enabled = true
+	generateAsLoot = true
+	hungerCost = 2
+	nullifyEnderPearlDamage = true
+
+[whoopee_cushion]
+	fartChance = 0.12
+	generateAsLoot = true
+
+[withered_bracelet]
+	cooldown = 0
+	generateAsLoot = true
+	witherChance = 0.3
+	witherDuration = 8
+	witherLevel = 2

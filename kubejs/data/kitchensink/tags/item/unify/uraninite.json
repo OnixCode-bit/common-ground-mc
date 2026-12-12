@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "powah:uraninite",
+      "required": false
+    },
+    {
+      "id": "synergy:uraninite",
+      "required": false
+    }
+  ]
+}

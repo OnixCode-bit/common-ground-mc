@@ -1,0 +1,31 @@
+[blocks]
+	lecternLinkRange = 30
+	decorBlossomRange = 30
+
+[mana]
+	baseRegen = 5
+	baseMax = 100
+	updateInterval = 5
+	glyphmax = 15
+	tierMax = 50
+	tierRegen = 1
+	manaBoost = 25
+	manaRegenEnchantment = 2
+	glyphRegen = 0.33
+
+[spell_casting]
+	enforceCapOnCast = true
+	enforceGlyphLimitOnCast = true
+
+[item]
+	codexCost = 10
+
+[warp_portals]
+	enableWarpPortals = true
+
+[spell_length]
+	infiniteSpells = false
+	infiniteSpellLimit = 30
+
+[planarium]
+	planariumUpdateRate = 5

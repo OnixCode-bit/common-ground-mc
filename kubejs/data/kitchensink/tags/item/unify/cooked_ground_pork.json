@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "butchercraft:cooked_ground_pork",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:cookedgroundporkitem",
+      "required": false
+    }
+  ]
+}

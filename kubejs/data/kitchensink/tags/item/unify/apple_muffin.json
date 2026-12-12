@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:muffin_apple",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:applemuffinitem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/steel"
+    }
+  },
+  "pattern": [
+    "III"
+  ],
+  "result": {
+    "count": 3,
+    "id": "alltheores:steel_plate"
+  }
+}

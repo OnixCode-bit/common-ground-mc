@@ -1,0 +1,23 @@
+[power]
+
+	[power.mining_gadget]
+		maxPower = 1000000
+		baseCost = 200
+
+	[power.upgrades]
+		upgradeSilkCost = 100
+		upgradeMagnet = 25
+		upgradeVoid = 10
+		upgradeFortune1 = 30
+		upgradeFortune2 = 60
+		upgradeFortune3 = 100
+		upgradeEfficiency1 = 10
+		upgradeEfficiency2 = 20
+		upgradeEfficiency3 = 30
+		upgradeEfficiency4 = 40
+		upgradeEfficiency5 = 50
+		upgradeLight = 100
+		upgradeFreeze = 100
+		battery1 = 2000000
+		battery2 = 5000000
+		battery3 = 10000000

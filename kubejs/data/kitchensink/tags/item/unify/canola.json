@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "actuallyadditions:canola",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:canolaitem",
+      "required": false
+    }
+  ]
+}

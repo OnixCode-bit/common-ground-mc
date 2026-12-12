@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:curry",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:curryitem",
+      "required": false
+    }
+  ]
+}

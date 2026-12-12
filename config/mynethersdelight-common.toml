@@ -1,0 +1,18 @@
+[settings]
+	enablePiglinFoodTrades = true
+	piglinFoodTradeChance = 0.25
+	enableFrogMagmaCakeBehavior = true
+
+[farming]
+	enableResurgentSoilPropagation = true
+	resurgentSoilTickMultiplier = 1.0
+	resurgentSoilGrowthRange = 10
+	resurgentFarmlandHeatSearchRadius = 7
+
+[crafting]
+	enableBlazier = true
+	blazierCookingTimeMultiplier = 1.0
+	enableStoneCabinets = true
+
+[world]
+	generatePowderyCane = true

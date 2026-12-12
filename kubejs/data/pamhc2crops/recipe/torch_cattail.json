@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "pamhc2foodcore"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/cookingoil_cookingoil"
+    },
+    {
+      "item": "pamhc2crops:cattailitem"
+    }
+  ],
+  "result": {
+    "id": "minecraft:torch",
+    "count": 1
+  }
+}

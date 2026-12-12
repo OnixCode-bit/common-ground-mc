@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "brewinandchewin:honey",
+      "required": false
+    },
+    {
+      "id": "immersivecooking:honey",
+      "required": false
+    },
+    {
+      "id": "productivebees:honey",
+      "required": false
+    }
+  ]
+}

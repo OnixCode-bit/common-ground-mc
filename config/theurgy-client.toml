@@ -1,0 +1,5 @@
+[rendering]
+	renderSulfurSourceItem = true
+	enableItemHUD = true
+	hudScale = 0.7
+	useSimpleWireRenderer = false

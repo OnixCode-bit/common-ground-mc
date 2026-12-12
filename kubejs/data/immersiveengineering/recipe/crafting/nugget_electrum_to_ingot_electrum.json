@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "i": {
+      "item": "alltheores:electrum_nugget"
+    },
+    "s": {
+      "tag": "c:nuggets/electrum"
+    }
+  },
+  "pattern": [
+    "sss",
+    "sis",
+    "sss"
+  ],
+  "result": {
+    "count": 1,
+    "id": "alltheores:electrum_ingot"
+  }
+}

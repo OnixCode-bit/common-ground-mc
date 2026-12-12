@@ -1,0 +1,11 @@
+{
+  "type": "immersiveengineering:metal_press",
+  "energy": 3200,
+  "input": {
+    "tag": "kitchensink:unify/dough"
+  },
+  "mold": "tmted:steel_knife",
+  "result": {
+    "id": "farmersdelight:raw_pasta"
+  }
+}

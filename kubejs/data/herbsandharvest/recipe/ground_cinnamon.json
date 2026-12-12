@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "grounds",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "herbsandharvest:ground_cinnamon"
+  }
+}

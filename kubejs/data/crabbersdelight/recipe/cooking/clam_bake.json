@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 2.0,
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/cooked_clam_meat"
+    },
+    {
+      "item": "crabbersdelight:cooked_clawster"
+    },
+    {
+      "tag": "kitchensink:unify/cooked_shrimp"
+    },
+    {
+      "item": "minecraft:seagrass"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "tag": "kitchensink:unify/onion"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "crabbersdelight:clam_bake"
+  }
+}

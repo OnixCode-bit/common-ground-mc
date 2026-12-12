@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:salad",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:chef_salad",
+      "required": false
+    }
+  ]
+}

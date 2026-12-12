@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "create:precision_mechanism"
+    },
+    "2": {
+      "item": "create:andesite_alloy"
+    },
+    "3": {
+      "item": "create:sturdy_sheet"
+    },
+    "4": {
+      "item": "enderstorage:ender_tank"
+    },
+    "5": {
+      "item": "dimstorage:dimensional_tank"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "create:mechanical_arm"
+    },
+    "N": {
+      "item": "create:schematicannon"
+    },
+    "O": {
+      "item": "create:track_station"
+    },
+    "P": {
+      "item": "create:elevator_pulley"
+    },
+    "Q": {
+      "item": "twilightforest:fiery_block"
+    },
+    "R": {
+      "item": "excessive_utilities:bedrockium_drum"
+    },
+    "S": {
+      "item": "mekanism:ultimate_chemical_tank"
+    },
+    "T": {
+      "item": "create:fluid_tank"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "mekanism:ultimate_fluid_tank"
+    }
+  },
+  "result": {
+    "id": "create:creative_fluid_tank",
+    "count": 1
+  }
+}

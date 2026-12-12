@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "bigreactors:ridiculite_block"
+    },
+    "2": {
+      "item": "bigreactors:ludicrite_block"
+    },
+    "3": {
+      "item": "bigreactors:insanite_block"
+    },
+    "4": {
+      "item": "fluxnetworks:flux_core"
+    },
+    "5": {
+      "item": "appflux:core_256m"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "bigreactors:reinforced_reactorfuelrod"
+    },
+    "N": {
+      "item": "bigreactors:reinforced_turbinerotorblade"
+    },
+    "O": {
+      "item": "bigreactors:reinforced_turbinerotorbearing"
+    },
+    "P": {
+      "item": "bigreactors:reprocessorcontroller"
+    },
+    "Q": {
+      "item": "draconicevolution:awakened_core"
+    },
+    "R": {
+      "item": "appflux:fe_256m_cell"
+    },
+    "S": {
+      "item": "cataclysm:cursium_block"
+    },
+    "T": {
+      "item": "bigreactors:reinforced_turbinecontroller"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "draconicevolution:chaotic_energy_core"
+    }
+  },
+  "result": {
+    "id": "bigreactors:reinforced_turbinecreativesteamgenerator",
+    "count": 1
+  }
+}

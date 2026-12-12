@@ -1,0 +1,4 @@
+[fusion_crafter]
+	energy_capacity = 5000
+	energy_usage = 5
+	draw_me_energy = true

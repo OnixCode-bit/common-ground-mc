@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:basil_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:basil_seeds",
+      "required": false
+    }
+  ]
+}

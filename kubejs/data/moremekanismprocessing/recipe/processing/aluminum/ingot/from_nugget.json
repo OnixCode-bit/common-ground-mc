@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "alltheores:aluminum_ingot",
+  "key": {
+    "#": {
+      "tag": "c:nuggets/aluminum"
+    },
+    "*": {
+      "item": "alltheores:aluminum_nugget"
+    }
+  },
+  "pattern": [
+    "###",
+    "#*#",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "alltheores:aluminum_ingot"
+  }
+}

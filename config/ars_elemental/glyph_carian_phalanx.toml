@@ -1,0 +1,8 @@
+[general]
+	enabled = true
+	cost = 175
+	starter = false
+	per_spell_limit = 2147483647
+	glyph_tier = 3
+	augment_limits = []
+	augment_cost_overrides = []

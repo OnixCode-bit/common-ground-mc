@@ -1,0 +1,9 @@
+foundryMaxVolume = 1024
+foundryMaxCircumference = 200
+foundryMaxHeight = 20
+foundryFluidCapacityPerBlockVolume = 1000
+foundryTankTickRate = 21
+foundryDamageEntities = true
+foundryCollectItems = true
+foundryRenderInventory = true
+foundryCoolingModifier = 4.0

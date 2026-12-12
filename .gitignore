@@ -1,0 +1,6 @@
+.probe/
+jsconfig.json
+*.bak
+*.log
+.idea/
+.vscode/

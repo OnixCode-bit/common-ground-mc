@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "synergy:blue_battery"
+    },
+    "E": {
+      "tag": "kitchensink:unify/electron_tube"
+    },
+    "F": {
+      "item": "synergy:magnetic_stone_circuit"
+    },
+    "M": {
+      "item": "synergy:basic_machine_frame"
+    },
+    "R": {
+      "item": "synergy:resistor"
+    }
+  },
+  "pattern": [
+    "RFR",
+    "EME",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "synergy:extractor"
+  }
+}

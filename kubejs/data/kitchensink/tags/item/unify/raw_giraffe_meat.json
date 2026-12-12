@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "livingthings:giraffe",
+      "required": false
+    },
+    {
+      "id": "reanimal:raw_giraffe_meat",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "N12321N",
+    "4EFFFE4",
+    "5F6Q6F5",
+    "7FQXQF7",
+    "5F6Q6F5",
+    "4EFFFE4",
+    "N12321N"
+  ],
+  "key": {
+    "1": {
+      "item": "iceandfire:dragonsteel_fire_block"
+    },
+    "2": {
+      "item": "iceandfire:dragonsteel_ice_block"
+    },
+    "3": {
+      "item": "iceandfire:dragonsteel_lightning_block"
+    },
+    "4": {
+      "item": "cataclysm:cursium_block"
+    },
+    "5": {
+      "item": "cataclysm:ignitium_block"
+    },
+    "6": {
+      "item": "twilightforest:fiery_block"
+    },
+    "7": {
+      "item": "cataclysm:witherite_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "N": {
+      "item": "allthecompressed:nether_star_block_2x"
+    },
+    "Q": {
+      "item": "minecraft:elytra"
+    },
+    "X": {
+      "item": "minecraft:dragon_egg"
+    }
+  },
+  "result": {
+    "id": "kitchensink:dragon_heart",
+    "count": 1
+  }
+}

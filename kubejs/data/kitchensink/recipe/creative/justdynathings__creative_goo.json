@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1K3ETE3K1",
+    "43L2F2L34",
+    "2E25T52E2",
+    "VTFTBTFTR",
+    "2E25T52E2",
+    "43L2F2L34",
+    "1K3ETE3K1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "justdirethings:celestigem"
+    },
+    "2": {
+      "item": "justdirethings:eclipsealloy_ingot"
+    },
+    "3": {
+      "item": "justdirethings:time_crystal_block"
+    },
+    "4": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "5": {
+      "item": "pipez:ultimate_upgrade"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "laserio:overclocker_node"
+    },
+    "N": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "O": {
+      "item": "allthecompressed:nether_star_block_2x"
+    },
+    "P": {
+      "item": "advanced_ae:quantum_core"
+    },
+    "Q": {
+      "item": "evolvedmekanism:multiversal_control_circuit"
+    },
+    "R": {
+      "item": "sfm:manager"
+    },
+    "S": {
+      "item": "oritech:machine_core_7"
+    },
+    "T": {
+      "item": "justdirethings:gooblock_tier4"
+    },
+    "V": {
+      "item": "projecte:red_matter_block"
+    }
+  },
+  "result": {
+    "id": "justdynathings:creative_goo",
+    "count": 1
+  }
+}

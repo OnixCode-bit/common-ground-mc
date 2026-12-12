@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "actuallyadditions:ender_star",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:ender_star",
+      "required": false
+    }
+  ]
+}

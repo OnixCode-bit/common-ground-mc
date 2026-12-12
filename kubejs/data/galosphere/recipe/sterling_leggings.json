@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:leather"
+    },
+    "S": {
+      "tag": "kitchensink:unify/palladium_ingot"
+    }
+  },
+  "pattern": [
+    "###",
+    "S S",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "galosphere:sterling_leggings"
+  }
+}

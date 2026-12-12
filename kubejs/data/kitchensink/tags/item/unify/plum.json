@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:plum",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:plum",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:plumitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:plum",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:nectarine",
+      "required": false
+    },
+    {
+      "id": "productivetrees:nectarine",
+      "required": false
+    }
+  ]
+}

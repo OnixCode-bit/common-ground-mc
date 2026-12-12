@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "twilightforest:wrought_iron_fence"
+    },
+    "B": {
+      "tag": "kitchensink:unify/ingots_wrought_iron"
+    }
+  },
+  "pattern": [
+    "A",
+    "A",
+    "B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "twilightdelight:wrought_iron_sword"
+  }
+}

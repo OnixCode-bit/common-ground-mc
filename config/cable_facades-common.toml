@@ -1,0 +1,11 @@
+configVersion = 1
+lastConfigVersion = 0
+auto_update_config = false
+blocks = ["pipez:*_pipe", "mekanism:*_cable", "mekanism:*_conductor", "mekanism:*_pipe", "mekanism:*_tube", "mekanism:*_transporter", "mekanism_extras:*_cable", "mekanism_extras:*_conductor", "mekanism_extras:*_pipe", "mekanism_extras:*_tube", "mekanism_extras:*_transporter", "thermal:*_duct", "thermal:*_duct_windowed", "computercraft:cable", "powah:energy_cable_*", "create:fluid_pipe", "pneumaticcraft:*_tube", "ppfluids:fluid_pipe", "prettypipes:pipe", "laserio:laser_*", "cyclic:*_pipe", "embers:*_pipe", "embers:item_extractor", "elementalcraft:elementpipe*", "gtceu:*wire", "gtceu:*pipe", "oritech:*_pipe", "oritech:superconductor", "enderio:conduit", "ae2:cable_bus"]
+added_blocks = ["refinedstorage:cable", "refinedstorage:importer", "refinedstorage:exporter", "toms_storage:inventory_cable", "industrialforegoingsouls:soul_network_pipe", "industrialforegoingsouls:soul_surge", "modern_industrialization:pipe"]
+last_version_blocks = []
+not_allowed_blocks = []
+z_fighting = ["ae2:cable_bus"]
+hidden_when_facaded = []
+scale_up_blocks = ["*create*"]
+consumeFacade = true

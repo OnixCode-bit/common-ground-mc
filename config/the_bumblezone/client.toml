@@ -1,0 +1,44 @@
+["The Bumblezone Client Dimension Options"]
+	fogBrightnessPercentage = 100.0
+	fogThickness = 4.0
+	enableDimensionFog = true
+
+["Essence Item HUD Rendering Configs"]
+	essenceItemHUDVisualEffectLayers = 3
+	essenceItemHUDVisualEffectSpeed = 1.0
+
+["Knowing Essence Highlighting Configs (see block and entity tags for even more options)"]
+	knowingEssenceHighlightBosses = true
+	knowingEssenceHighlightMonsters = true
+	knowingEssenceHighlightTamed = true
+	knowingEssenceHighlightLivingEntities = true
+	knowingEssenceHighlightCommonItems = true
+	knowingEssenceHighlightUncommonItems = true
+	knowingEssenceHighlightRareItems = true
+	knowingEssenceHighlightEpicItems = true
+	knowingEssenceStructureNameClient = true
+	knowingEssenceStructureNameXCoord = 4
+	knowingEssenceStructureNameYCoord = 16
+
+["Radiance Essence configs"]
+	radianceEssenceArmorDurability = true
+	radianceEssenceArmorDurabilityXCoord = 4
+	radianceEssenceArmorDurabilityYCoord = 16
+
+["Entity Model/Renderer configs"]
+	useBackupModelForVariantBee = false
+	renderBeeQueenBonusTradeItem = true
+
+["Music configs"]
+	playWrathOfHiveEffectMusic = true
+	showBeeQueenSpeechBubble = true
+	playSempiternalSanctumMusic = true
+
+["Essence Block configs"]
+	disableEssenceBlockShaders = false
+
+["Silly Stuff configs"]
+	showBeesOnGuiAllYearRound = false
+	showBeesOnGuiOnAprilFools = true
+	restrictBeesOnGuiToBzDimension = false
+	maximumBeesOnGui = false

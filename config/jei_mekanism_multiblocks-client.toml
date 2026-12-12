@@ -1,0 +1,41 @@
+		[multiblocks.mekanism.dynamic_tank]
+			visible = true
+
+		[multiblocks.mekanism.evaporation_plant]
+			visible = true
+
+		[multiblocks.mekanism.boiler]
+			visible = true
+
+		[multiblocks.mekanism.sps]
+			visible = true
+
+		[multiblocks.mekanism.matrix]
+			visible = true
+
+		[multiblocks.mekanism.lasers]
+			visible = true
+
+		[multiblocks.mekanismgenerators.turbine]
+			visible = true
+
+		[multiblocks.mekanismgenerators.fission_reactor]
+			visible = true
+
+		[multiblocks.mekanismgenerators.fusion_reactor]
+			visible = true
+
+		[multiblocks.better_fusion_reactor.better_fusion_reactor]
+			visible = true
+
+		[multiblocks.mekanism_extras.extra_matrix]
+			visible = true
+
+		[multiblocks.mekanism_extras.naquadah_reactor]
+			visible = true
+
+		[multiblocks.evolvedmekanism.apt]
+			visible = true
+
+		[multiblocks.evolvedmekanism.matrix]
+			visible = true

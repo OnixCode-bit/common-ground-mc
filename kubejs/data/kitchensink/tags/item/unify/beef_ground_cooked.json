@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "butchercraft:cooked_ground_beef",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:beef_patty",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:cookedgroundbeefitem",
+      "required": false
+    }
+  ]
+}

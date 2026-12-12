@@ -1,0 +1,10 @@
+{
+  "type": "extradelight:bottle_fluid",
+  "bottle": {
+    "tag": "kitchensink:unify/juices_orange_juice"
+  },
+  "fluid": {
+    "amount": 250,
+    "fluid": "extradelight:orange_juice_fluid"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aquaculture:fish_fillet_raw"
+    },
+    {
+      "item": "aquaculture:fish_fillet_raw"
+    },
+    {
+      "tag": "kitchensink:unify/cooked_rice"
+    }
+  ],
+  "result": {
+    "id": "aquaculturedelight:raw_fish_fillet_roll",
+    "count": 2
+  }
+}

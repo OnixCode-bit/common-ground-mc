@@ -1,0 +1,11 @@
+[Client]
+    renderBlockHighlight = true
+
+    rotateRenderedBlock = true
+
+[General]
+    allowDimensional = true
+
+    maxDistance = -1
+
+    useWhitelist = false

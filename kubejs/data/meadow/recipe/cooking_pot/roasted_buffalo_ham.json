@@ -1,0 +1,32 @@
+{
+  "type": "meadow:cooking",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/buffalo_meat"
+    },
+    {
+      "tag": "kitchensink:unify/buffalo_meat"
+    },
+    {
+      "tag": "kitchensink:unify/buffalo_meat"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "minecraft:carrot"
+    }
+  ],
+  "liquid": {
+    "id": "meadow:water",
+    "amount": 1
+  },
+  "crafting_duration": 40,
+  "result": {
+    "id": "meadow:roasted_buffalo_ham",
+    "count": 2
+  }
+}

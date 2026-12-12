@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:titanium_nugget",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:titanium_nugget",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+	"barrow": {
+		"barrow": true
+	},
+	"hut": {
+		"hut": true,
+		"ruined_hut": true
+	},
+	"standing_stones": {
+		"standing_stones": true
+	}
+}

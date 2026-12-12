@@ -1,0 +1,19 @@
+archaeologyChance = 0.0625
+artifactRarity = 1.0
+entityEquipmentChance = 0.0015
+
+[campsite]
+	allowLightSources = true
+	campsiteCount = 40
+	maxY = 40
+	mimicChance = 0.3
+	minY = -60
+	minimalistCampsites = false
+	useModdedChests = true
+
+[slots]
+	addFaceSlot = false
+	enableAccessoriesCompat = true
+	enableCuriosCompat = true
+	enableTrinketsCompat = true
+	removeSlotRestrictions = false

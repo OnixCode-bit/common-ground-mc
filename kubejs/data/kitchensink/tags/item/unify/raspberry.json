@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:raspberry",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:raspberry",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:raspberryitem",
+      "required": false
+    },
+    {
+      "id": "twilightforest:raspberry",
+      "required": false
+    }
+  ]
+}

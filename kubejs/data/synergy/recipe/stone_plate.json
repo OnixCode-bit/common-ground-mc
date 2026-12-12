@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "c:plates/coal"
+    },
+    "T": {
+      "tag": "kitchensink:unify/stone_pebble"
+    }
+  },
+  "pattern": [
+    " T ",
+    "TPT",
+    " T "
+  ],
+  "result": {
+    "count": 2,
+    "id": "synergy:stone_plate"
+  }
+}

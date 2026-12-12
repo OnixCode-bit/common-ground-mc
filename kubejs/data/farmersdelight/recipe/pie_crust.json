@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:crops/wheat"
+    },
+    {
+      "tag": "kitchensink:unify/butter"
+    }
+  ],
+  "result": {
+    "id": "farmersdelight:pie_crust",
+    "count": 1
+  }
+}

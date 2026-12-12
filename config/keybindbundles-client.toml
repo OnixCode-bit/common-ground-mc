@@ -1,0 +1,4 @@
+toggleMenu = false
+clipMouseToMenu = false
+triggerKeymappingOnRelease = false
+ignoreInvalidKeyChecks = false

@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/rice"
+    },
+    {
+      "item": "iceandfire:ice_dragon_flesh"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "minecraft:carrot"
+    }
+  ],
+  "result": {
+    "id": "iceandfire:cooked_rice_with_ice_dragon_meat"
+  },
+  "container": {
+    "id": "minecraft:bowl"
+  },
+  "cookingtime": 200
+}

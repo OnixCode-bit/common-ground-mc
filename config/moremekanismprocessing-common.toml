@@ -1,0 +1,147 @@
+[general]
+	showOreNotExistRecipes = false
+	recipeOutputPriority = ["alltheores", "create", "immersiveengineering"]
+
+[ores]
+
+	[ores.aluminum]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.amethyst]
+		processingLevel = 5
+
+	[ores.antimony]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.apatite]
+		processingLevel = 5
+
+	[ores.azure_silver]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.bismuth]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.boron]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.bort]
+		processingLevel = 5
+
+	[ores.cinnabar]
+		processingLevel = 5
+
+	[ores.cobalt]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.crimson_iron]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.desh]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.dilithium]
+		processingLevel = 5
+
+	[ores.draconium]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.electrotine]
+		processingLevel = 5
+
+	[ores.green_sapphire]
+		processingLevel = 5
+
+	[ores.iridium]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.lithium]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.magnesium]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.nickel]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.niter]
+		processingLevel = 5
+
+	[ores.peridot]
+		processingLevel = 5
+
+	[ores.platinum]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.ruby]
+		processingLevel = 5
+
+	[ores.sapphire]
+		processingLevel = 5
+
+	[ores.ostrum]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.calorite]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.silver]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.sulfur]
+		processingLevel = 5
+
+	[ores.titanium]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.tungsten]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.thorium]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.zinc]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.palladium]
+		processingLevel = 5
+		disableDustCooking = false
+
+	[ores.coal]
+		processingLevel = 0
+
+	[ores.lapis]
+		processingLevel = 0
+
+	[ores.diamond]
+		processingLevel = 0
+
+	[ores.redstone]
+		processingLevel = 0
+
+	[ores.emerald]
+		processingLevel = 0
+
+	[ores.quartz]
+		processingLevel = 0

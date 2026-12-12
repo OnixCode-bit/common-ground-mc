@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:brownies",
+      "required": false
+    },
+    {
+      "id": "extradelight:brownie",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:brownieitem",
+      "required": false
+    }
+  ]
+}

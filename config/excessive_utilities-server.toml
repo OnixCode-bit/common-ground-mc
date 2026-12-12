@@ -1,0 +1,155 @@
+[general]
+	chandelierRadius = 16
+	magnumTorchRadius = 64
+	soundMufflerRadius = 8.0
+	conveyorBeltSpeed = 0.1
+	funnyEnderLilyTeleporting = true
+	enderPorcupineMarchTime = 20
+	tlmChunkDistance = 100
+	oilyFireDamageFactor = 1.2
+	transferNodesResetPingAfterTransfer = true
+
+	[general.healing_axe]
+		healingAxeChancePerTick = 0.01
+		healingAxeFoodAmount = 1
+		healingAxeSaturationAmount = 0.2
+		healingAxeHealthTransferAmount = 4.0
+
+	[general.filing_cabinets]
+		basicFilingCabinetCapacity = 270
+		advancedFilingCabinetCapacity = 540
+
+	[general.flat_transfer_nodes]
+		flatItemTransferNodeSpeed = 1
+		flatFluidTransferNodeSpeed = 50
+
+	[general.peaceful_table]
+		peacefulTableOnlyInPeaceful = true
+		peacefulTableChancePerTick = 0.0016666666666666668
+
+	[general.cursed_earth]
+		cursedEarthBurnInDay = true
+		cursedEarthMaxSpawnedMobs = 10
+		cursedEarthCheckRadius = 8.0
+		cursedEarthBonusStrength = 1.5
+		cursedEarthBonusSpeed = 0.2
+		cursedMobSoundPitchReduction = 0.2
+
+	[general.inversion_ritual]
+		inversionRitualInterval = 20
+		inversionRitualSpawnsPer = 1
+		inversionRitualMaxSpawnedMonsters = 100
+		inversionRitualKillsPer = 100
+
+	[general.the_depths]
+		deepDarkDamageAmount = 1.0
+		deepDarkDamageInterval = 100
+		deepDarkSafeLightLevel = 4
+
+	[general.heating_coil]
+		heatingCoilBurnTime = 20
+		heatingCoilBurnCost = 50
+		heatingCoilMaxEnergy = 1500000
+
+	[general.drums]
+		stoneDrumCapacity = 16000
+		ironDrumCapacity = 256000
+		reinforcedLargeDrumCapacity = 4096000
+		demonicallyGargantuanDrumCapacity = 65536000
+		bedrockDrumCapacity = 1048576000
+
+	[general.boomerang]
+		boomerangFlightDurationSeconds = 3
+		boomerangItemPickupRadius = 4.0
+		boomereaperangRadius = 4.0
+
+	[general.soul_fragments]
+		healthPerSoulFragment = 2.0
+		soulFragmentResetOnDeath = "KEEP"
+
+[machines]
+	qedRadius = 4
+
+	[machines.fe_generators]
+		furnaceGeneratorBurnTimeMultiplier = 2.5
+		furnaceGeneratorFePerTick = 40
+		survivalistGeneratorBurnTimeMultiplier = 100.0
+		survivalistGeneratorFePerTick = 5
+		overclockedGeneratorFePerBurnTick = 40
+		netherStarGeneratorEffectRadius = 10.0
+		deathGeneratorEffectRadius = 3.0
+		rainbowGeneratorFePerTick = 25000000
+
+	[machines.furnace]
+		furnaceFePerTick = 20
+		furnaceTicksPerRecipe = 100
+
+	[machines.wireless_fe_transmitter]
+		wirelessFeTransmitterRange = 4
+		wirelessFeTransmitterRate = 80
+
+	[machines.ender_quarry]
+		enderQuarryFencePerimeterLimit = 100000
+		enderQuarryMarkerSearchDistance = 1000
+		enderQuarryFePerBlock = 10.0
+		enderQuarryBlocksPerTick = 0.5
+		enderQuarryReplacementBlock = "minecraft:dirt"
+
+		[machines.ender_quarry.eq_upgrades]
+			eqSpeedOneSpeedMultiplier = 1.5
+			eqSpeedTwoSpeedMultiplier = 2.0
+			eqSpeedThreeSpeedMultiplier = 3.0
+			eqWorldHoleIgnoresBlacklist = false
+
+			[machines.ender_quarry.eq_upgrades.eq_upgrade_costs]
+				eqSilkTouchCostMultiplier = 1.5
+				eqFortuneOneCostMultiplier = 5.0
+				eqFortuneTwoCostMultiplier = 20.0
+				eqFortuneThreeCostMultiplier = 80.0
+				eqSpeedOneCostMultiplier = 1.0
+				eqSpeedTwoCostMultiplier = 1.5
+				eqSpeedThreeCostMultiplier = 2.0
+				eqWorldHoleCostMultiplier = 1.0
+
+	[machines.quantum_quarry]
+		quantumQuarryFePerBlock = 20000.0
+		quantumQuarryBlocksPerTick = 2.0
+
+	[grid_power.gp_generation]
+		manualMillGenerationPerPlayer = 15.0
+		solarPanelGeneration = 1.0
+		lunarPanelGeneration = 1.0
+		lavaMillGeneration = 2.0
+		fireMillGeneration = 4.0
+		waterMillGenerationPerSide = 4.0
+		dragonEggMillGeneration = 500.0
+		creativeMillGeneration = 10000.0
+
+	[grid_power.gp_usage]
+		redCoalGpCost = 4.0
+		redCoalBurnTimeMultiplier = 8.0
+		speedUpgradeGpCostMultiplier = 1.0
+		chickenWingRingGpCost = 1.0
+		flyingSquidRingGpCost = 16.0
+		angelRingGpCost = 64.0
+		wirelessFeTransmitterGpCostPerConnection = 1.0
+
+[watering_can]
+	isWateringCanBreakable = true
+	wateringCanRadius = 3
+	wateringCanTickChance = 0.3
+	wateringCanWaterUsagePerTick = 10
+	reinforcedWateringCanRadius = 5
+	reinforcedWateringCanTickChance = 0.5
+	reinforcedWateringCanWaterUsagePerTick = 10
+
+	[rings.chicken_wing_ring]
+		chickenWingRingFallSpeed = 0.1
+		chickenWingRingDurationTicks = 200
+		chickenWingRingRechargeTicks = 100
+
+	[rings.flying_squid_ring]
+		flyingSquidRingThrustMultiplier = 1.1
+		flyingSquidRingMaxUpwardSpeed = 1.0
+		flyingSquidRingDurationTicks = 300
+		flyingSquidRingRechargeTicks = 200

@@ -1,0 +1,4 @@
+add_trellis = true
+crops_in_gardens = true
+give_book_on_join = false
+show_nutrition_tooltips = true

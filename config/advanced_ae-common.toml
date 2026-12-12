@@ -1,0 +1,27 @@
+["quantum computer"]
+	quantumComputerMaxSize = 7
+	quantumComputerAcceleratorThreads = 8
+	quantumComputerMaxMultiThreaders = 1
+	quantumComputermaxDataEntanglers = 1
+	quantumComputerMultiThreaderMultiplication = 4
+	quantumComputerDataEntanglerMultiplication = 4
+
+["quantum armor"]
+	quantumArmorMaxWalkSpeed = 60
+	quantumArmorMaxSprintSpeed = 80
+	quantumArmorMaxStepHeight = 3
+	quantumArmorMaxJumpHeight = 3
+	quantumArmorSwimSpeedBoost = 80
+	quantumArmorHpBuffer = 20
+	quantumArmorMaxFlightSpeed = 10
+	quantumArmorEvasionChance = 30
+	quantumArmorMagnetRange = 12
+	quantumArmorStrengthBoost = 10
+	quantumArmorAttackSpeedBoost = 5
+	quantumArmorLuckBoost = 2
+	quantumArmorMaxReachBoost = 5
+	quantumArmorRenegerationPerTick = 10
+	quantumArmorPercentageDamageAbsorption = 30
+
+[Miscellaneous]
+	throughputMonitorCacheSize = 80

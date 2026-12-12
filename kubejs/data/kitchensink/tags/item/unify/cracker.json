@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:crackers",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:crackeritem",
+      "required": false
+    }
+  ]
+}

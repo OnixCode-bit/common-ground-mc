@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:noodle",
+      "required": false
+    },
+    {
+      "id": "xycraft_machines:noodles",
+      "required": false
+    }
+  ]
+}

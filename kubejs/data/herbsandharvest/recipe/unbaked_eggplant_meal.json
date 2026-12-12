@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "herbsandharvest:pan"
+    },
+    {
+      "tag": "kitchensink:unify/eggplant"
+    },
+    {
+      "tag": "c:foods/tomato"
+    },
+    {
+      "tag": "c:foods/parmesan"
+    },
+    {
+      "tag": "c:foods/minced_garlic"
+    },
+    {
+      "item": "herbsandharvest:chopped_oregano"
+    },
+    {
+      "tag": "c:items/salt"
+    },
+    {
+      "tag": "c:items/pepper"
+    },
+    {
+      "item": "herbsandharvest:chopped_basil"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:unbaked_eggplant_meal"
+  }
+}

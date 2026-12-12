@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "draconicevolution:draconium_ingot",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:draconium_ingot",
+      "required": false
+    }
+  ]
+}

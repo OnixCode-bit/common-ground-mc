@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:liver_onions",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:liverandonionsitem",
+      "required": false
+    }
+  ]
+}

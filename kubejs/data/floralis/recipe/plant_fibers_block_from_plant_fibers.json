@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/plant_fiber"
+    },
+    {
+      "tag": "kitchensink:unify/plant_fiber"
+    },
+    {
+      "tag": "kitchensink:unify/plant_fiber"
+    },
+    {
+      "tag": "kitchensink:unify/plant_fiber"
+    },
+    {
+      "tag": "kitchensink:unify/plant_fiber"
+    },
+    {
+      "tag": "kitchensink:unify/plant_fiber"
+    },
+    {
+      "tag": "kitchensink:unify/plant_fiber"
+    },
+    {
+      "tag": "kitchensink:unify/plant_fiber"
+    },
+    {
+      "tag": "kitchensink:unify/plant_fiber"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "floralis:plant_fibers_block"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "moremekanismprocessing:dust_amethyst",
+      "required": false
+    },
+    {
+      "id": "occultism:amethyst_dust",
+      "required": false
+    },
+    {
+      "id": "synergy:amethyst_dust",
+      "required": false
+    }
+  ]
+}

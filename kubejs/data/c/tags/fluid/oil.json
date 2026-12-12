@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "createdieselgenerators:crude_oil",
+      "required": false
+    },
+    {
+      "id": "immersivepetroleum:crudeoil",
+      "required": false
+    },
+    {
+      "id": "pneumaticcraft:oil",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:apple_fritters",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:applefritteritem",
+      "required": false
+    }
+  ]
+}

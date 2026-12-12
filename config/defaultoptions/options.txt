@@ -1,0 +1,16 @@
+version:3955
+tutorialStep:none
+onboardAccessibility:false
+skipMultiplayerWarning:true
+joinedFirstServer:true
+realmsNotifications:false
+hideBundleTutorial:true
+narrator:0
+narratorHotkey:false
+telemetryOptInExtra:false
+autoJump:false
+fovEffectScale:0.1
+renderDistance:12
+simulationDistance:8
+darkMojangStudiosBackground:true
+resourcePacks:["mod/appliedpneumatics:resourcepacks/optional_textures","mod/the_bumblezone:resourcepacks/shader_emissive","modularbees:dynamic_assets","vanilla","mod/seamless:resourcepacks/default_seamless","generated/fragmentum_layer","mod_resources","add_xycraft_overrides_stone","add_xycraft_overrides_metal","add_xycraft_overrides_glass","neovitae_materials","moonlight:merged_pack","mod/towntalk:respack","enderzoology:dynamically_copied_textures","mod/eternal_starlight:resourcepacks/starlight_3d_mace","villagerpack:morevillagers","mod/dyenamicsandfriends:compat_packs/productivemetalworks/","mod/dyenamicsandfriends:compat_packs/connectedglass/","mod/dyenamicsandfriends:compat_packs/luminax/","mod/dyenamicsandfriends:compat_packs/cookingforblockheads/","mod/dyenamicsandfriends:compat_packs/botanypots/","mod/dyenamicsandfriends:compat_packs/chromacarvings/","mod/culturaldelights:resourcepacks/supplementaries","builtin/deep_aether_compatibility_client","mod/nep:guide_filters/no_compactcrafting","mod/gmrecipes:guide_filters/no_extended_industrialization","mod/gmrecipes:guide_filters/no_fossilslegacy","mod/gmrecipes:guide_filters/no_ftbunearthed","mod/gmrecipes:guide_filters/no_geneticsresequenced","mod/gmrecipes:guide_filters/no_hephaestus","mod/gmrecipes:guide_filters/no_hexerei","mod/gmrecipes:guide_filters/no_horsepowered","mod/gmrecipes:guide_filters/no_irregular_implements","mod/gmrecipes:guide_filters/no_modern_industrialization","mod/gmrecipes:guide_filters/no_nautec","mod/gmrecipes:guide_filters/no_nuclear_radiation","mod/gmrecipes:guide_filters/no_nuclearcraft","mod/gmrecipes:guide_filters/no_paganbless","mod/gmrecipes:guide_filters/no_replication","mod/gmrecipes:guide_filters/no_strainers","mod/gmrecipes:guide_filters/no_tfmg","twilightdelight:shader_compatible_fiery","builtin/aether_tooltips","file/GEO-v1.118.0.zip","file/GEO-v1.118.0-Fusion.zip","file/Neo Vitae - Bloodborn.zip","file/Pretty X Smart Pipez.zip","file/AE2Blackout-V1.3.2.zip","file/AE2-Darkened-1.21.1-V1.0.1.zip","mod/subtle_effects:resourcepacks/biome_color_water_particles","builtin/client/deep_aether_tooltips","mod/meadow:resourcepacks/connectedtexturesupport"]

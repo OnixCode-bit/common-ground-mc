@@ -1,0 +1,32 @@
+[generators]
+
+	[generators.solar]
+		advanced = 8
+		elite = 32
+		ultimate = 128
+		overclocked = 512
+		quantum = 2048
+		dense = 8192
+		multiversal = 32768
+		creative = 131072
+
+	[generators.lunar]
+		basic = 1
+		advanced = 8
+		elite = 32
+		ultimate = 128
+		overclocked = 512
+		quantum = 2048
+		dense = 8192
+		multiversal = 32768
+		creative = 131072
+
+	[generators.wind]
+		advanced = 8
+		elite = 32
+		ultimate = 128
+		overclocked = 512
+		quantum = 2048
+		dense = 8192
+		multiversal = 32768
+		creative = 131072

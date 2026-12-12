@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:desh_nugget",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:desh_nugget",
+      "required": false
+    }
+  ]
+}

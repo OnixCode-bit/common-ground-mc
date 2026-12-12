@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "butchercraft:cooked_sausage",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:cooked_sausage",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cooked_sausage",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cooked_sausages",
+      "required": false
+    }
+  ]
+}

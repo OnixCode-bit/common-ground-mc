@@ -1,0 +1,194 @@
+[keys]
+"keybind.ironjetpacks.engine" = "key.keyboard.v:ALT"
+"keybind.ironjetpacks.hover" = "key.keyboard.j:ALT"
+"supplementaries.keybind.quiver" = "key.keyboard.q:ALT"
+"key.occultism.ender_bag" = "key.keyboard.e:ALT"
+"key.ars_nouveau.selection_hud" = "key.keyboard.c:ALT"
+"key.aether.invisibility_toggle.desc" = "key.keyboard.i:ALT"
+"key.twilightforest.swap_hotbar" = "key.keyboard.0:ALT"  # Alt+X/Z são do Sophisticated Backpacks
+"key.deeperdarker.transmit" = "key.keyboard.t:ALT"
+"justdirethings.key.toggle_tool" = "key.keyboard.d:ALT"
+"key.toolbelt.slot" = "key.keyboard.9:ALT"
+"key.easy_villagers.pick_up" = "key.keyboard.p:ALT"
+
+"key.mekanism.head_mode" = "key.keyboard.1:ALT"
+"key.mekanism.chest_mode" = "key.keyboard.2:ALT"
+"key.mekanism.legs_mode" = "key.keyboard.3:ALT"
+"key.mekanism.feet_mode" = "key.keyboard.4:ALT"
+"key.cataclysm.ability" = "key.keyboard.f:ALT"
+"key.cataclysm.boots_ability" = "key.keyboard.5:ALT"
+"key.cataclysm.helmet_ability" = "key.keyboard.6:ALT"
+"key.cataclysm.chestplate_ability" = "key.keyboard.7:ALT"
+"key.deeperdarker.boost" = "key.keyboard.8:ALT"
+
+"key.saveToolbarActivator" = ""
+"key.twilightforest.item_display_map_cycle" = "key.keyboard.m:SHIFT"
+
+"key.ars_nouveau.head_curio_hotkey" = "key.keyboard.y:ALT"
+"key.oritech.augment_screen" = "key.keyboard.f6"
+"key.enderio.travel_staff" = "key.keyboard.l:ALT"
+
+"simplemagnets.keys.toggle" = "key.keyboard.m:ALT"
+"key.enderio.toggle_magnet" = "key.keyboard.m:ALT"
+"key.mekanism.key_hud" = "key.keyboard.f7"
+"key.buildinggadgets2.anchor" = "key.keyboard.h:ALT"
+
+"key.occultism.backpack" = "key.keyboard.b:ALT"
+
+"key.hostilenetworks.open_deep_learner" = ""
+"key.mekanismadditions.voice" = ""
+"key.toolbelt.open" = "key.keyboard.r:ALT"
+"key.buildinggadgets2.range" = "key.keyboard.s:ALT"
+
+"key.toastcontrol.clear" = "key.keyboard.f8"
+"key.draconicevolution.place_item" = "key.keyboard.o:ALT"
+"key.aether.open_accessories.desc" = ""
+"key.loadToolbarActivator" = ""
+"key.twilightforest.zoom" = ""
+"key.kubejs.kubedex" = ""
+"key.immersiveengineering.magnetEquip" = "key.keyboard.w:ALT"
+"key.unmountVehicle" = "key.keyboard.end"  # RFTools Builder; \ fica com o Mekanism (módulos)
+
+"key.bridgingmod.toggle_bridging" = "key.keyboard.comma:CONTROL"       # , e . = acelerador do jetpack
+"key.neovitae.lex_mode" = "key.keyboard.period:CONTROL"
+"pneumaticcraft.helmet.hack" = "key.keyboard.l:CONTROL"               # K = ligar shaders (Iris)
+"key.structurize.mirror" = "key.keyboard.m:CONTROL"                   # M = mapa (FTB Chunks)
+"key.immersivepetroleum.projector.flip" = "key.keyboard.f10"
+"iris.keybind.reload" = "key.keyboard.insert"                          # R = roda de magias (Iron s)
+"key.deep_aether.stratus_dash_ability.desc" = "key.keyboard.j:CONTROL"  # Ctrl+WASD = correr+andar
+"key.ad_astra.toggle_suit_flight" = "key.keyboard.v:CONTROL"          # V = lançar magia (Iron's)
+"key.deep_aether.toggle_skyjade_transparency" = "key.keyboard.1:CONTROL"
+
+"key.projecte.charge" = "key.keyboard.v:SHIFT"
+"key.projecte.mode" = "key.keyboard.g:SHIFT"
+"key.projecte.fire_projectile" = "key.keyboard.r:SHIFT"
+"key.projecte.extra_function" = "key.keyboard.e:SHIFT"
+"key.projecte.boots_toggle" = ""
+"key.projecte.curios.open_transmutation_tablet" = ""
+"key.genericAttack" = "key.keyboard.w:CONTROL"          # Wyrmroost: ataque da montaria
+"key.dragon_fireAttack" = "key.keyboard.w:CONTROL"      # Ice and Fire: fogo do dragão
+"key.specialAttack" = "key.keyboard.q:CONTROL"          # Wyrmroost: ataque especial
+"key.dragon_strike" = "key.keyboard.q:CONTROL"          # Ice and Fire: golpe do dragão
+"key.dragon_down" = "key.keyboard.s:CONTROL"            # Ice and Fire: descer
+"key.dragon_change_view" = "key.keyboard.f4"
+"key.ars_affinity.ability" = "key.keyboard.a:SHIFT"
+"key.utilityvest.radial" = "key.keyboard.u:SHIFT"
+"key.utilityvest.restock" = "key.keyboard.w:SHIFT"
+"key.utilityvest.gui" = ""
+"key.usetiab" = "key.keyboard.l:SHIFT"
+"key.selectiveDisplacement" = "key.keyboard.h:SHIFT"
+"key.drawMahoujin" = "key.keyboard.d:SHIFT"
+"key.changeMysticCode" = "key.keyboard.j:SHIFT"
+"key.settingsGUI" = ""
+"key.dankstorage.construction" = "key.keyboard.i:SHIFT"
+"key.dankstorage.pickup_mode" = "key.keyboard.o:SHIFT"
+"key.travelersbackpack.inventory" = "key.keyboard.b:SHIFT"
+"key.travelersbackpack.cycle_tool" = ""
+"key.ars_nouveau.previous_slot" = "key.keyboard.z:SHIFT"
+"justzoom.keybinds.keybind.zoom" = "key.keyboard.y:SHIFT"
+"justzoom.keybinds.keybind.open_options" = ""
+"key.createbigcannons.pitch_mode" = "key.keyboard.semicolon"
+"key.logisticsnetworks.wrench_colors" = ""
+"key.logisticsnetworks.toggle_wrench_hud" = ""
+"key.logisticsnetworks.toggle_slot_numbers" = ""
+"key.logisticsnetworks.toggle_worn_wrench" = ""
+"key.logisticsnetworks.wrench_modes" = "key.keyboard.q:SHIFT"
+"key.mekanismcurios.portableteleporter" = ""
+"pneumaticcraft.helmet.debugging.drone" = ""
+"key.crystalix.copy_properties" = ""
+"key.crystalix.wand_config" = ""
+"crafting_on_a_stick.key.open_curios" = ""
+"key.inventorypets.petnaming" = ""
+"key.dungeonconfig.open" = ""
+
+"quark.keybind.variant_selector" = "key.keyboard.f:CONTROL"     # R = roda de magias do Iron's
+"quark.keybind.change_hotbar" = "key.keyboard.z:CONTROL"        # Z = esquiva do Bosses'Rise
+"key.betterblockz.cycle_pillar_axis" = ""                       # pelo scroll
+"key.keybindatlas.cycle_sets" = ""
+"key.evilcraft.fart" = ""                                        # P = Stick It!
+"gnetum.config.keyMapping" = ""                                  # config pelo menu de mods
+"framedblocks.key.update_cull" = ""
+"key.ftbfiltersystem.get_or_filter_hotbar" = ""
+
+"quark.keybind.sort_player" = "key.mouse.middle"
+"quark.keybind.sort_container" = "key.mouse.middle"
+"key.apotheosis.compare_equipment" = ""
+
+"gui.xaero_open_map" = "key.keyboard.m"
+"gui.xaero_zoom_in" = "key.keyboard.equal"
+"gui.xaero_zoom_out" = "key.keyboard.minus"
+"key.ftbchunks.minimap.zoomIn" = ""
+"key.ftbchunks.minimap.zoomOut" = ""
+"gui.xaero_minimap_server_profiles" = ""
+
+[[bundle]]
+name = "Roots"
+key = "key.keyboard.apostrophe"
+entries = [
+  ["key.roots.open_spell_library", "Roots: Spell Library", "minecraft:bookshelf"],
+  ["key.roots.modify_spell", "Roots: Modify Spell", "minecraft:writable_book"],
+  ["key.roots.cycle_spell_mode", "Roots: Spell Mode", "minecraft:clock"],
+  ["key.roots.cancel_effect", "Roots: Cancel Effect", "minecraft:barrier"],
+  ["key.roots.open_fake_menu", "Roots: Menu", "minecraft:oak_sapling"],
+  ["key.roots.delete_spell", "Roots: Delete Spell", "minecraft:lava_bucket"],
+  ["key.roots.clear_container", "Roots: Clear Container", "minecraft:bucket"],
+]
+
+[[bundle]]
+name = "Magic"
+key = "key.keyboard.0"
+entries = [
+  ["key.ars_elemental.open_pouch", "Ars Elemental", "minecraft:bundle"],
+  ["key.ars_affinity.affinity_ui", "Ars Affinity", "minecraft:amethyst_shard"],
+  ["psimisc.keybind", "Psi", "minecraft:glowstone_dust"],
+  ["key.neovitae.edit_hud", "Neo Vitae", "minecraft:redstone"],
+  ["key.occultism.storage_remote", "Occultism", "minecraft:ender_eye"],
+  ["key.evilcraft.exaltedCrafting", "EvilCraft", "minecraft:crafting_table"],
+  ["key.mythsandlegends.open_research", "Myths and Legends", "minecraft:book"],
+  ["key.spellstoneAbility", "Enigmatic Legacy: Spellstone", "minecraft:amethyst_cluster"],
+  ["key.enderRing", "Enigmatic Legacy: Ender Ring", "minecraft:ender_chest"],
+  ["key.overenchanted.lumberjack", "Overenchanted: Lumberjack", "minecraft:iron_axe"],
+  ["key.overenchanted.echo_sight", "Overenchanted: Echo Sight", "minecraft:echo_shard"],
+]
+
+[[bundle]]
+name = "Tech"
+key = "key.keyboard.grave.accent:CONTROL"
+entries = [
+  ["key.draconicevolution.tool_config", "Draconic Evolution", "minecraft:dragon_egg"],
+  ["pneumaticcraft.armor.options", "PneumaticCraft", "minecraft:iron_chestplate"],
+  ["key.modularrouters.configure", "Modular Routers", "minecraft:hopper"],
+  ["key.energizedpower.teleporter.use", "Energized Power", "minecraft:ender_pearl"],
+  ["key.ad_astra.open_radio", "Ad Astra", "minecraft:jukebox"],
+  ["key.silentgear.openItem", "Silent Gear", "minecraft:iron_pickaxe"],
+  ["key.paraglider.paragliderSettings", "Paraglider", "minecraft:feather"],
+  ["keybind.luggage.call", "Luggage", "minecraft:chest"],
+]
+
+[[bundle]]
+name = "Building"
+key = "key.keyboard.grave.accent:SHIFT"
+entries = [
+  ["key.buildinggadgets2.settings_menu", "Building Gadgets", "minecraft:bricks"],
+  ["key.blockprints.open_menu", "Blockprints", "minecraft:paper"],
+  ["key.betterblockz.switch", "Better Blockz", "minecraft:stone_bricks"],
+  ["quark.keybind.lock_rotation", "Quark: Lock Rotation", "minecraft:piston"],
+  ["key.moreoverlays.lightoverlay.desc", "MoreOverlays: Light", "minecraft:torch"],
+  ["key.moreoverlays.chunkbounds.desc", "MoreOverlays: Chunks", "minecraft:grass_block"],
+]
+
+[[bundle]]
+name = "Map & Info"
+key = "key.keyboard.n:CONTROL"
+entries = [
+  ["gui.xaero_new_waypoint", "Xaero: New Waypoint", "minecraft:red_banner"],
+  ["gui.xaero_instant_waypoint", "Xaero: Instant Waypoint", "minecraft:lodestone"],
+  ["gui.xaero_waypoints_key", "Xaero: Waypoints", "minecraft:lectern"],
+  ["gui.xaero_enlarge_map", "Xaero: Enlarge Map", "minecraft:spyglass"],
+  ["gui.xaero_minimap_settings", "Xaero: Minimap Settings", "minecraft:compass"],
+  ["gui.xaero_open_settings", "Xaero: Settings", "minecraft:comparator"],
+  ["key.ftbchunks.map", "FTB Chunks", "minecraft:filled_map"],
+  ["key.oracle_index.open", "Oracle Index", "minecraft:knowledge_book"],
+  ["key.keybindatlas.open_keyboard", "Keybind Atlas", "minecraft:map"],
+  ["key.apotheosis.open_world_tier_select", "Apotheosis: World Tier", "minecraft:nether_star"],
+]

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_cuttingboard"
+    },
+    {
+      "tag": "c:toast"
+    },
+    {
+      "tag": "c:butter"
+    },
+    {
+      "tag": "kitchensink:unify/baked_beans"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:beansontoastitem",
+    "count": 1
+  }
+}

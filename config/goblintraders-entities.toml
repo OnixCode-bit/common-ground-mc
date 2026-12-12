@@ -1,0 +1,73 @@
+preventDespawnIfNamed = true
+
+[goblinTrader]
+	traderSpawnChance = 25
+	spawnInterval = 12000
+	traderSpawnDelay = 24000
+	traderDespawnDelay = 24000
+	traderMinSpawnLevel = -64
+	traderMaxSpawnLevel = 50
+	restockDelay = 48000
+	canAttackBack = true
+	gruntNoiseInterval = 80
+
+		[goblinTrader.trades.common]
+			minAmount = 5
+			manAmount = 8
+			includeChance = 1.0
+
+		[goblinTrader.trades.uncommon]
+			minAmount = 3
+			manAmount = 5
+			includeChance = 1.0
+
+		[goblinTrader.trades.rare]
+			minAmount = 2
+			manAmount = 3
+			includeChance = 1.0
+
+		[goblinTrader.trades.epic]
+			minAmount = 1
+			manAmount = 2
+			includeChance = 1.0
+
+		[goblinTrader.trades.legendary]
+			minAmount = 1
+			manAmount = 1
+			includeChance = 0.75
+
+[veinGoblinTrader]
+	traderSpawnChance = 25
+	spawnInterval = 12000
+	traderSpawnDelay = 24000
+	traderDespawnDelay = 24000
+	traderMinSpawnLevel = 0
+	traderMaxSpawnLevel = 128
+	restockDelay = 48000
+	canAttackBack = true
+	gruntNoiseInterval = 80
+
+		[veinGoblinTrader.trades.common]
+			minAmount = 5
+			manAmount = 8
+			includeChance = 1.0
+
+		[veinGoblinTrader.trades.uncommon]
+			minAmount = 3
+			manAmount = 5
+			includeChance = 1.0
+
+		[veinGoblinTrader.trades.rare]
+			minAmount = 2
+			manAmount = 3
+			includeChance = 1.0
+
+		[veinGoblinTrader.trades.epic]
+			minAmount = 1
+			manAmount = 2
+			includeChance = 1.0
+
+		[veinGoblinTrader.trades.legendary]
+			minAmount = 1
+			manAmount = 1
+			includeChance = 0.75

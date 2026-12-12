@@ -1,0 +1,89 @@
+[spawning]
+	spawnChance = 0.1
+	beaconProtectionRange = 64
+	championSpawners = false
+	championTrialSpawners = false
+
+[hud]
+	showHud = false
+	showParticles = true
+	bossBarBlacklist = ["minecraft:ender_dragon", "minecraft:wither"]
+
+[growth]
+	experienceGrowth = 1
+	explosionGrowth = 2
+
+[loot]
+	lootDrops = ["1;minecraft:iron_ingot;1;false;10", "2;minecraft:gold_ingot;1;false;8", "3;minecraft:diamond;1;false;5", "3;minecraft:emerald;1;false;4", "4;minecraft:diamond;2;true;4", "5;minecraft:netherite_scrap;1;false;2", "5;minecraft:diamond;3;true;3"]
+	lootScaling = true
+	lootSource = "CONFIG_AND_LOOT_TABLE"
+
+[mobSplit]
+	mobInherit = false
+	rankReduce = 1
+	canHaveInfestedAffix = false
+
+	[affixes.adaptable]
+		reductionIncrement = 0.15
+		maxReduction = 0.9
+
+	[affixes.arctic]
+		attackInterval = 3
+
+	[affixes.dampening]
+		reduction = 0.3
+
+	[affixes.desecrating]
+		interval = 3
+		activationTime = 1
+		radius = 4.0
+		duration = 10
+
+	[affixes.enkindling]
+		attackInterval = 3
+
+	[affixes.hasty]
+		speedBonus = 0.25
+
+	[affixes.infested]
+		amount = 2
+		interval = 10
+		parasite = "minecraft:silverfish"
+		infestedEnderParasite = "minecraft:endermite"
+
+	[affixes.knocking]
+		knockback = 5.0
+
+	[affixes.lively]
+		healAmount = 1.0
+		passiveMultiplier = 5.0
+		cooldown = 3
+
+	[affixes.magnetic]
+		strength = 0.8
+		pullRange = 16.0
+
+	[affixes.molten]
+		fireTicks = 80
+		auraDamage = 2.0
+		auraRange = 3.0
+
+	[affixes.paralyzing]
+		chance = 0.2
+		duration = 60
+
+	[affixes.plagued]
+		range = 5.0
+
+	[affixes.reflective]
+		minPercent = 0.1
+		maxPercent = 0.35
+		max = 8.0
+		lethal = false
+
+	[affixes.shielding]
+		chance = 0.5
+
+	[affixes.wounding]
+		chance = 0.4
+		duration = 200

@@ -1,0 +1,13 @@
+[features]
+	spiritOrbGens = true
+	heartContainers = true
+	staminaVessels = true
+	villageStructures = true
+
+[debug]
+	debugPlayerMovement = false
+	traceMovementPacket = false
+	traceVesselPacket = false
+	traceBargainPacket = false
+	traceWindPacket = false
+	verboseWindSourceLoading = false

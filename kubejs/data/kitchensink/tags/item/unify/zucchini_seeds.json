@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:zucchini_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:zucchini_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:zucchiniseeditem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:whipped_cream",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:whipped_cream",
+      "required": false
+    }
+  ]
+}

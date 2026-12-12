@@ -1,0 +1,3 @@
+	[core.general]
+		craftingGridAutoFillOnCraftingJobCompletion = true
+		craftingGridAutoFillTimeoutSeconds = 600

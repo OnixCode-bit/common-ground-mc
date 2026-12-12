@@ -1,0 +1,11 @@
+{
+  "type": "refurbished_furniture:toaster_heating",
+  "category": "food",
+  "ingredient": {
+    "tag": "kitchensink:unify/bread_slice"
+  },
+  "result": {
+    "id": "refurbished_furniture:toast"
+  },
+  "time": 300
+}

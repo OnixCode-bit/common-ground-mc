@@ -1,0 +1,368 @@
+[
+  {
+    "id": "851fdd96-5a19-5707-8304-2a4b76cb1ab8",
+    "name": "Roots",
+    "entries": [
+      {
+        "key": "key.roots.open_spell_library",
+        "title": "Roots: Spell Library",
+        "icon": {
+          "id": "minecraft:bookshelf",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.roots.modify_spell",
+        "title": "Roots: Modify Spell",
+        "icon": {
+          "id": "minecraft:writable_book",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.roots.cycle_spell_mode",
+        "title": "Roots: Spell Mode",
+        "icon": {
+          "id": "minecraft:clock",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.roots.cancel_effect",
+        "title": "Roots: Cancel Effect",
+        "icon": {
+          "id": "minecraft:barrier",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.roots.open_fake_menu",
+        "title": "Roots: Menu",
+        "icon": {
+          "id": "minecraft:oak_sapling",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.roots.delete_spell",
+        "title": "Roots: Delete Spell",
+        "icon": {
+          "id": "minecraft:lava_bucket",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.roots.clear_container",
+        "title": "Roots: Clear Container",
+        "icon": {
+          "id": "minecraft:bucket",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "9cccafe6-4dce-53b1-bf9d-72402a74da8f",
+    "name": "Magic",
+    "entries": [
+      {
+        "key": "key.ars_elemental.open_pouch",
+        "title": "Ars Elemental",
+        "icon": {
+          "id": "minecraft:bundle",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.ars_affinity.affinity_ui",
+        "title": "Ars Affinity",
+        "icon": {
+          "id": "minecraft:amethyst_shard",
+          "count": 1
+        }
+      },
+      {
+        "key": "psimisc.keybind",
+        "title": "Psi",
+        "icon": {
+          "id": "minecraft:glowstone_dust",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.neovitae.edit_hud",
+        "title": "Neo Vitae",
+        "icon": {
+          "id": "minecraft:redstone",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.occultism.storage_remote",
+        "title": "Occultism",
+        "icon": {
+          "id": "minecraft:ender_eye",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.evilcraft.exaltedCrafting",
+        "title": "EvilCraft",
+        "icon": {
+          "id": "minecraft:crafting_table",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.mythsandlegends.open_research",
+        "title": "Myths and Legends",
+        "icon": {
+          "id": "minecraft:book",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.spellstoneAbility",
+        "title": "Enigmatic Legacy: Spellstone",
+        "icon": {
+          "id": "minecraft:amethyst_cluster",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.enderRing",
+        "title": "Enigmatic Legacy: Ender Ring",
+        "icon": {
+          "id": "minecraft:ender_chest",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.overenchanted.lumberjack",
+        "title": "Overenchanted: Lumberjack",
+        "icon": {
+          "id": "minecraft:iron_axe",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.overenchanted.echo_sight",
+        "title": "Overenchanted: Echo Sight",
+        "icon": {
+          "id": "minecraft:echo_shard",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "af46ced2-b854-5deb-ae83-1a087e7033f7",
+    "name": "Tech",
+    "entries": [
+      {
+        "key": "key.draconicevolution.tool_config",
+        "title": "Draconic Evolution",
+        "icon": {
+          "id": "minecraft:dragon_egg",
+          "count": 1
+        }
+      },
+      {
+        "key": "pneumaticcraft.armor.options",
+        "title": "PneumaticCraft",
+        "icon": {
+          "id": "minecraft:iron_chestplate",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.modularrouters.configure",
+        "title": "Modular Routers",
+        "icon": {
+          "id": "minecraft:hopper",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.energizedpower.teleporter.use",
+        "title": "Energized Power",
+        "icon": {
+          "id": "minecraft:ender_pearl",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.ad_astra.open_radio",
+        "title": "Ad Astra",
+        "icon": {
+          "id": "minecraft:jukebox",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.silentgear.openItem",
+        "title": "Silent Gear",
+        "icon": {
+          "id": "minecraft:iron_pickaxe",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.paraglider.paragliderSettings",
+        "title": "Paraglider",
+        "icon": {
+          "id": "minecraft:feather",
+          "count": 1
+        }
+      },
+      {
+        "key": "keybind.luggage.call",
+        "title": "Luggage",
+        "icon": {
+          "id": "minecraft:chest",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "9ec2d79b-4a1f-5ca6-b379-03fb96ff76b5",
+    "name": "Building",
+    "entries": [
+      {
+        "key": "key.buildinggadgets2.settings_menu",
+        "title": "Building Gadgets",
+        "icon": {
+          "id": "minecraft:bricks",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.blockprints.open_menu",
+        "title": "Blockprints",
+        "icon": {
+          "id": "minecraft:paper",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.betterblockz.switch",
+        "title": "Better Blockz",
+        "icon": {
+          "id": "minecraft:stone_bricks",
+          "count": 1
+        }
+      },
+      {
+        "key": "quark.keybind.lock_rotation",
+        "title": "Quark: Lock Rotation",
+        "icon": {
+          "id": "minecraft:piston",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.moreoverlays.lightoverlay.desc",
+        "title": "MoreOverlays: Light",
+        "icon": {
+          "id": "minecraft:torch",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.moreoverlays.chunkbounds.desc",
+        "title": "MoreOverlays: Chunks",
+        "icon": {
+          "id": "minecraft:grass_block",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "19a8a1c7-3fe1-5694-95c1-7acf6821de7b",
+    "name": "Map & Info",
+    "entries": [
+      {
+        "key": "gui.xaero_new_waypoint",
+        "title": "Xaero: New Waypoint",
+        "icon": {
+          "id": "minecraft:red_banner",
+          "count": 1
+        }
+      },
+      {
+        "key": "gui.xaero_instant_waypoint",
+        "title": "Xaero: Instant Waypoint",
+        "icon": {
+          "id": "minecraft:lodestone",
+          "count": 1
+        }
+      },
+      {
+        "key": "gui.xaero_waypoints_key",
+        "title": "Xaero: Waypoints",
+        "icon": {
+          "id": "minecraft:lectern",
+          "count": 1
+        }
+      },
+      {
+        "key": "gui.xaero_enlarge_map",
+        "title": "Xaero: Enlarge Map",
+        "icon": {
+          "id": "minecraft:spyglass",
+          "count": 1
+        }
+      },
+      {
+        "key": "gui.xaero_minimap_settings",
+        "title": "Xaero: Minimap Settings",
+        "icon": {
+          "id": "minecraft:compass",
+          "count": 1
+        }
+      },
+      {
+        "key": "gui.xaero_open_settings",
+        "title": "Xaero: Settings",
+        "icon": {
+          "id": "minecraft:comparator",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.ftbchunks.map",
+        "title": "FTB Chunks",
+        "icon": {
+          "id": "minecraft:filled_map",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.oracle_index.open",
+        "title": "Oracle Index",
+        "icon": {
+          "id": "minecraft:knowledge_book",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.keybindatlas.open_keyboard",
+        "title": "Keybind Atlas",
+        "icon": {
+          "id": "minecraft:map",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.apotheosis.open_world_tier_select",
+        "title": "Apotheosis: World Tier",
+        "icon": {
+          "id": "minecraft:nether_star",
+          "count": 1
+        }
+      }
+    ]
+  }
+]

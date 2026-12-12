@@ -1,0 +1,15 @@
+	["Wrath of the Hive Options"."Bees Aggression Options"]
+		allowWrath = true
+		aggressionTriggerRadius = 64
+		howLongWrathOfTheHiveLasts = 1680
+		allowWrathOfTheHiveOutsideBumblezone = false
+		beehemothTriggersWrath = false
+		showWrathOfTheHiveParticles = true
+
+	["Wrath of the Hive Options"."Bee Buffs From Wrath"]
+		speedBoostLevel = 2
+		absorptionBoostLevel = 1
+		strengthBoostLevel = 1
+
+["Protection of the Hive Options"]
+	howLongProtectionOfTheHiveLasts = 6000

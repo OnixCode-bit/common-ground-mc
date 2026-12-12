@@ -1,0 +1,22 @@
+recycler = 20000
+plantingStation = 80000
+cnc_stamper = 20000
+cnc_lathe = 20000
+cnc_rollingMill = 20000
+presser = 20000
+ambientGasCollector = 40000
+wirelessChargingStation = 40000000
+wirelessTransmitterStation = 400000000
+largeRotaryCondensentrator = 4096000
+largeChemicalInfuser = 4096000
+largeElectrolyticSeparator = 4096000
+largeAntiprotonicNucleosynthesizer = 51200000000
+largePigmentMixer = 4096000
+largeHeatGenerator = 256600000
+largeWindGenerator = 256600000
+solarHeatGenerator = 256600000
+
+[replicator]
+	itemReplicator = 102400000
+	fluidReplicator = 102400000
+	chemicalReplicator = 102400000

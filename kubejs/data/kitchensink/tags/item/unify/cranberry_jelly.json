@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "expandeddelight:cranberry_jelly",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:cranberryjellyitem",
+      "required": false
+    }
+  ]
+}

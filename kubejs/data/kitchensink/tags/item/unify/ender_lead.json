@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "apotheosis:ender_lead",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:ender_lead",
+      "required": false
+    }
+  ]
+}

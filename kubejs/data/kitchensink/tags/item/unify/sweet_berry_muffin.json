@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:muffin_sweet_berry",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:sweet_berry_muffin",
+      "required": false
+    }
+  ]
+}

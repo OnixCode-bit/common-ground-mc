@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "crittersandcompanions:acorn",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:acornitem",
+      "required": false
+    }
+  ]
+}

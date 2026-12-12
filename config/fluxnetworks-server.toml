@@ -1,0 +1,21 @@
+[networks]
+	maximumPerPlayer = 5
+	enableSuperAdmin = true
+	superAdminRequiredPermission = 1
+
+[general]
+	enableFluxRecipe = true
+	enableChunkLoading = true
+
+[blacklist]
+	blockBlacklistStrings = ["actuallyadditions:block_phantom_energyface"]
+	itemBlackListStrings = [""]
+
+[energy]
+	defaultLimit = 800000
+	basicCapacity = 2000000
+	basicTransfer = 20000
+	herculeanCapacity = 16000000
+	herculeanTransfer = 120000
+	gargantuanCapacity = 128000000
+	gargantuanTransfer = 720000

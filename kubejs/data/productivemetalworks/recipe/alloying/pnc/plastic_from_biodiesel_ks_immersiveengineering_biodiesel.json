@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "pneumaticcraft"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ],
+  "type": "productivemetalworks:fluid_alloying",
+  "fluids": [
+    {
+      "amount": 100,
+      "fluid": "immersiveengineering:biodiesel"
+    },
+    {
+      "amount": 100,
+      "tag": "c:molten_carbon"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "pneumaticcraft:plastic"
+  },
+  "speed": 1
+}

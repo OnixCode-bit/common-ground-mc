@@ -1,0 +1,25 @@
+{
+  "type": "roots:transmutation",
+  "data": {
+    "ingredients": [
+      {
+        "tag": "c:nuggets/gold"
+      },
+      {
+        "tag": "c:nuggets/gold"
+      }
+    ],
+    "power_requirements": [
+      {
+        "type": "power",
+        "grove": "roots:fungal",
+        "value": 166
+      }
+    ],
+    "priority": 0,
+    "result": {
+      "count": 1,
+      "id": "alltheores:silver_nugget"
+    }
+  }
+}

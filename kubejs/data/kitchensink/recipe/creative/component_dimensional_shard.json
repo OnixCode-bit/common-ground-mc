@@ -1,0 +1,54 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "N12321N",
+    "4EFFFE4",
+    "5F6Q6F5",
+    "7FQXQF7",
+    "5F6Q6F5",
+    "4EFFFE4",
+    "N12321N"
+  ],
+  "key": {
+    "1": {
+      "item": "ad_astra:calorite_engine"
+    },
+    "2": {
+      "item": "ad_astra:calorite_block"
+    },
+    "3": {
+      "item": "rftoolsbase:dimensionalshard"
+    },
+    "4": {
+      "item": "dimstorage:solid_dim_core"
+    },
+    "5": {
+      "item": "deeperdarker:soul_elytra"
+    },
+    "6": {
+      "item": "eternal_starlight:golem_steel_block"
+    },
+    "7": {
+      "item": "occultism:mining_dim_core"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "N": {
+      "item": "allthecompressed:nether_star_block_2x"
+    },
+    "Q": {
+      "item": "aether:enchanted_gravitite"
+    },
+    "X": {
+      "item": "allthecompressed:unobtainium_block_2x"
+    }
+  },
+  "result": {
+    "id": "kitchensink:dimensional_shard",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "alltheores:nickel_ingot",
+  "key": {
+    "#": {
+      "tag": "c:nuggets/nickel"
+    },
+    "*": {
+      "item": "alltheores:nickel_nugget"
+    }
+  },
+  "pattern": [
+    "###",
+    "#*#",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "alltheores:nickel_ingot"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "grounds",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/onion"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "herbsandharvest:minced_onion"
+  }
+}

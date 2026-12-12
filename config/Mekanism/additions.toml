@@ -1,0 +1,58 @@
+[obsidian_tnt]
+	delay = 100
+	blastRadius = 12.0
+
+[voice_server]
+	enabled = false
+	voicePort = 36123
+
+[baby_mobs]
+	arrowDamageMultiplier = 0.25
+
+	[baby_mobs.baby_bogged]
+		shouldSpawn = true
+		minSizePercentage = 0.5
+		maxSizePercentage = 0.5
+		weightPercentage = 0.05
+		spawnCostPerEntityPercentage = 1.0
+		maxSpawnCostPercentage = 1.0
+
+	[baby_mobs.baby_creeper]
+		shouldSpawn = true
+		minSizePercentage = 0.5
+		maxSizePercentage = 0.5
+		weightPercentage = 0.05
+		spawnCostPerEntityPercentage = 1.0
+		maxSpawnCostPercentage = 1.0
+
+	[baby_mobs.baby_enderman]
+		shouldSpawn = true
+		minSizePercentage = 0.5
+		maxSizePercentage = 0.5
+		weightPercentage = 0.05
+		spawnCostPerEntityPercentage = 1.0
+		maxSpawnCostPercentage = 1.0
+
+	[baby_mobs.baby_skeleton]
+		shouldSpawn = true
+		minSizePercentage = 0.5
+		maxSizePercentage = 0.5
+		weightPercentage = 0.05
+		spawnCostPerEntityPercentage = 1.0
+		maxSpawnCostPercentage = 1.0
+
+	[baby_mobs.baby_stray]
+		shouldSpawn = true
+		minSizePercentage = 0.5
+		maxSizePercentage = 0.5
+		weightPercentage = 0.05
+		spawnCostPerEntityPercentage = 1.0
+		maxSpawnCostPercentage = 1.0
+
+	[baby_mobs.baby_wither_skeleton]
+		shouldSpawn = true
+		minSizePercentage = 0.5
+		maxSizePercentage = 0.5
+		weightPercentage = 0.05
+		spawnCostPerEntityPercentage = 1.0
+		maxSpawnCostPercentage = 1.0

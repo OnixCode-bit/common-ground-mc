@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:carrot_cake",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:carrotcakeitem",
+      "required": false
+    }
+  ]
+}

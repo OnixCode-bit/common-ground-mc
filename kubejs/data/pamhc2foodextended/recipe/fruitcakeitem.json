@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_bakeware"
+    },
+    {
+      "tag": "c:dough"
+    },
+    {
+      "tag": "c:crops/apricot"
+    },
+    {
+      "tag": "c:crops/pineapple"
+    },
+    {
+      "tag": "kitchensink:unify/raisins"
+    },
+    {
+      "tag": "c:juices"
+    },
+    {
+      "tag": "c:crops/date"
+    },
+    {
+      "tag": "c:crops/cherry"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:fruitcakeitem",
+    "count": 1
+  }
+}

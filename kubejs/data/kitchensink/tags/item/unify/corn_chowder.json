@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:corn_chowder",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:corn_chowder",
+      "required": false
+    }
+  ]
+}

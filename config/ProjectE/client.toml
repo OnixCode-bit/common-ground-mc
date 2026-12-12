@@ -1,0 +1,9 @@
+pulsatingOverlay = false
+
+[tooltips]
+	emc = true
+	shift_emc = false
+	shift_learned = true
+	pedestal = true
+	statToolTips = true
+	tag = false

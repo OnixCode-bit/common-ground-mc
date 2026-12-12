@@ -1,0 +1,5 @@
+moduleEnergyUsage = 25.0
+transmutationPowerMultiplier = 1.0
+emcPerByte = 1000000
+terminalExtractFromOwnEmcOnly = false
+syncThrottleInterval = 20

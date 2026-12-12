@@ -1,0 +1,26 @@
+{
+
+    "rconfig:version": 0,
+    "showOxygenDistributorArea": false,
+    "showGravityNormalizerArea": false,
+    "jetSuitEnabled": true,
+
+    "oxygenBarX": 5,
+
+    "oxygenBarY": 25,
+
+    "oxygenBarScale": 1.0,
+
+    "energyBarX": 11,
+
+    "energyBarY": 95,
+
+    "energyBarScale": 1.0,
+
+    "spaceMuffler": true,
+    "Radio": {
+
+        "volume": 50,
+        "favorites": []
+    }
+}

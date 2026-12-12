@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "myotus:mod_condition",
+      "active_mod": "avaritia-neo"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "myotus:mod_condition",
+        "active_mod": "re-avaritia"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "myotus:mod_condition",
+        "active_mod": "extendedcrafting"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/compat_processor"
+    },
+    {
+      "item": "extendedterminal:neo_extreme_terminal"
+    }
+  ],
+  "result": {
+    "id": "extendedterminal:united_terminal"
+  }
+}

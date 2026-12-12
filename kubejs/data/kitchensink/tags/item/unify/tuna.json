@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aquaculture:tuna",
+      "required": false
+    },
+    {
+      "id": "croptopia:tuna",
+      "required": false
+    }
+  ]
+}

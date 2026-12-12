@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "butchercraft:sinew",
+      "required": false
+    },
+    {
+      "id": "silentgear:sinew",
+      "required": false
+    }
+  ]
+}

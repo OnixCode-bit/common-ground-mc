@@ -1,0 +1,12 @@
+{
+  "loot_table": "minecraft:chests/jungle_temple",
+  "max_result_itemcount": 12,
+  "integrated_loot_tables": {
+    "mos:rafts/jungle": 2,
+    "repurposed_structures:chests/dungeons/jungle": 2,
+    "repurposed_structures:chests/mansions/jungle": 2,
+    "repurposed_structures:chests/mansions/jungle_storage": 2,
+    "repurposed_structures:chests/monuments/jungle": 2,
+    "repurposed_structures:chests/outposts/jungle": 2
+  }
+}

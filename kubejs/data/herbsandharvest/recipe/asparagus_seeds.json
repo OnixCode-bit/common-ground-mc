@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "seeds",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/asparagus"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:asparagus_seeds"
+  }
+}

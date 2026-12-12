@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": {
+    "tag": "kitchensink:unify/raw_giraffe_meat"
+  },
+  "result": {
+    "id": "livingthings:cooked_giraffe"
+  },
+  "experience": 0.3,
+  "cookingtime": 550
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:chimichanga",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:chimichangaitem",
+      "required": false
+    }
+  ]
+}

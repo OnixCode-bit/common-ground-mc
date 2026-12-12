@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "alltheores:platinum_ingot",
+  "key": {
+    "#": {
+      "tag": "c:nuggets/platinum"
+    },
+    "*": {
+      "item": "alltheores:platinum_nugget"
+    }
+  },
+  "pattern": [
+    "###",
+    "#*#",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "alltheores:platinum_ingot"
+  }
+}

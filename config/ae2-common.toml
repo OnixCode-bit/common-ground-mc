@@ -1,0 +1,92 @@
+[general]
+	unsupportedDeveloperTools = false
+	matterCannonBlockDamage = true
+	tinyTntBlockDamage = true
+	channels = "DEFAULT"
+	spatialAnchorEnableRandomTicks = true
+
+[automation]
+	formationPlaneEntityLimit = 128
+
+[craftingCPU]
+	craftingCalculationTimePerTick = 5
+
+[crafting]
+	growthAccelerator = 10
+	annihilationPlaneSkyDustGeneration = true
+
+[spatialio]
+	spatialPowerMultiplier = 1250.0
+	spatialPowerExponent = 1.35
+
+[logging]
+	blockUpdateLog = false
+	craftingLog = false
+	debugLog = false
+	gridLog = false
+	chunkLoggerTrace = false
+
+[battery]
+	chargerChargeRate = 1.0
+	wirelessTerminal = 1600000
+	chargedStaff = 8000
+	entropyManipulator = 200000
+	portableCell = 20000
+	colorApplicator = 20000
+	matterCannon = 200000
+
+[worldGen]
+	spawnPressesInMeteorites = true
+	spawnFlawlessOnly = false
+
+[wireless]
+	wirelessBaseCost = 8.0
+	wirelessCostMultiplier = 1.0
+	wirelessBaseRange = 16.0
+	wirelessBoosterRangeMultiplier = 1.0
+	wirelessBoosterExp = 1.5
+	wirelessHighWirelessCount = 64.0
+	wirelessTerminalDrainMultiplier = 1.0
+
+[powerRatios]
+	forgeEnergy = 0.5
+	usageMultiplier = 1.0
+	gridEnergyStoragePerNode = 25.0
+	crystalResonanceGeneratorRate = 20.0
+	p2pTunnelEnergyTax = 0.025
+	p2pTunnelTransportTax = 0.025
+
+[condenser]
+	matterBalls = 256
+	singularity = 256000
+
+[tickRates]
+	InterfaceMin = 5
+	InterfaceMax = 120
+	ImportBusMin = 5
+	ImportBusMax = 40
+	ExportBusMin = 5
+	ExportBusMax = 60
+	AnnihilationPlaneMin = 2
+	AnnihilationPlaneMax = 120
+	METunnelMin = 5
+	METunnelMax = 20
+	InscriberMin = 1
+	InscriberMax = 20
+	ChargerMin = 10
+	ChargerMax = 10
+	IOPortMin = 1
+	IOPortMax = 5
+	VibrationChamberMin = 10
+	VibrationChamberMax = 40
+	StorageBusMin = 5
+	StorageBusMax = 60
+	ItemTunnelMin = 5
+	ItemTunnelMax = 60
+	LightTunnelMin = 5
+	LightTunnelMax = 60
+
+[vibrationChamber]
+	baseEnergyPerFuelTick = 5.0
+	minEnergyPerGameTick = 4
+	baseMaxEnergyPerGameTick = 40

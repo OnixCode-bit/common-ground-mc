@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_bakeware"
+    },
+    {
+      "tag": "c:dough"
+    },
+    {
+      "tag": "c:butter"
+    },
+    {
+      "tag": "kitchensink:unify/raisins"
+    },
+    {
+      "tag": "c:crops/coconut"
+    },
+    {
+      "tag": "c:egg"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:buttertartitem",
+    "count": 1
+  }
+}

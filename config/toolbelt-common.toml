@@ -1,0 +1,5 @@
+[general]
+	enableSewingKitSupport = true
+	anvilUpgrading = "AUTO"
+	enableGridCraftingRecipes = "AUTO"
+	customBeltSlotMode = "ON"

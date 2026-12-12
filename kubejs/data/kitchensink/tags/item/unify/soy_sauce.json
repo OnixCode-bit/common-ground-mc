@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:soy_sauce",
+      "required": false
+    },
+    {
+      "id": "extradelight:soy_sauce_item",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:soysauceitem",
+      "required": false
+    },
+    {
+      "id": "sushigocrafting:soy_sauce",
+      "required": false
+    }
+  ]
+}

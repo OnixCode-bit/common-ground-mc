@@ -1,0 +1,23 @@
+{
+  "type": "immersiveengineering:cloche",
+  "fluid": {
+    "tag": "c:water"
+  },
+  "input": {
+    "tag": "kitchensink:unify/tomato_seeds"
+  },
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "farmersdelight:tomatoes"
+  },
+  "results": [
+    {
+      "count": 2,
+      "id": "farmersdelight:tomato"
+    }
+  ],
+  "soil": {
+    "item": "farmersdelight:rich_soil"
+  },
+  "time": 800
+}

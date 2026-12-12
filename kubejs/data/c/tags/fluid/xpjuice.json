@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "enderio:fluid_xp_juice_still",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:essence",
+      "required": false
+    },
+    {
+      "id": "justdirethings:xp_fluid_source",
+      "required": false
+    },
+    {
+      "id": "neovitae:liquified_experience_source",
+      "required": false
+    },
+    {
+      "id": "pneumaticcraft:memory_essence",
+      "required": false
+    },
+    {
+      "id": "reliquary:xp_still",
+      "required": false
+    },
+    {
+      "id": "sophisticatedcore:xp_still",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:french_toast",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:frenchtoastitem",
+      "required": false
+    }
+  ]
+}

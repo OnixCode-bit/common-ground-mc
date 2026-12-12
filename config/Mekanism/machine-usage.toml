@@ -1,0 +1,37 @@
+enrichmentChamber = 50
+osmiumCompressor = 100
+combiner = 50
+crusher = 50
+metallurgicInfuser = 50
+purificationChamber = 200
+energizedSmelter = 50
+digitalMiner = 1000
+electricPump = 100
+chargepad = 1024000
+rotaryCondensentrator = 50
+chemicalOxidizer = 200
+chemicalInfuser = 200
+chemicalInjectionChamber = 400
+precisionSawmill = 50
+chemicalDissolutionChamber = 400
+chemicalWasher = 200
+chemicalCrystallizer = 400
+seismicVibrator = 50
+pressurizedReactionBase = 5
+fluidicPlenisher = 100
+laser = 10000
+formulaicAssemblicator = 100
+modificationStation = 400
+isotopicCentrifuge = 200
+nutritionalLiquifier = 200
+antiprotonicNucleosynthesizer = 100000
+pigmentExtractor = 200
+pigmentMixer = 200
+paintingMachine = 100
+dimensionalStabilizer = 5000
+randomizedConsumption = true
+
+[teleporter]
+	base = 1000
+	distance = 10
+	dimensionPenalty = 10000

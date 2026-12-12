@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:potato_soup",
+      "required": false
+    },
+    {
+      "id": "extradelight:potato_soup",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:potato_soup",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:potatosoupitem",
+      "required": false
+    }
+  ]
+}

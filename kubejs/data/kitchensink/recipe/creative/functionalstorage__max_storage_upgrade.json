@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1K3ETE3K1",
+    "43L2F2L34",
+    "2E25T52E2",
+    "VTFTBTFTR",
+    "2E25T52E2",
+    "43L2F2L34",
+    "1K3ETE3K1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "functionalstorage:framed_storage_controller"
+    },
+    "2": {
+      "item": "functionalstorage:diamond_upgrade"
+    },
+    "3": {
+      "item": "functionalstorage:ender_drawer"
+    },
+    "4": {
+      "item": "sophisticatedstorage:stack_upgrade_tier_5"
+    },
+    "5": {
+      "item": "dimstorage:solid_dim_core"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "cataclysm:cursium_block"
+    },
+    "N": {
+      "item": "sophisticatedstorage:stack_upgrade_omega_tier"
+    },
+    "O": {
+      "item": "travelersbackpack:netherite"
+    },
+    "P": {
+      "item": "ae2:singularity"
+    },
+    "Q": {
+      "item": "allthecompressed:unobtainium_block_2x"
+    },
+    "R": {
+      "item": "sophisticatedbackpacks:stack_upgrade_omega_tier"
+    },
+    "S": {
+      "item": "megacells:cell_component_256m"
+    },
+    "T": {
+      "item": "functionalstorage:netherite_upgrade"
+    },
+    "V": {
+      "item": "megacells:bulk_cell_component"
+    }
+  },
+  "result": {
+    "id": "functionalstorage:max_storage_upgrade",
+    "count": 1
+  }
+}

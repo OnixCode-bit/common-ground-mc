@@ -1,0 +1,9 @@
+[cosmetic]
+	enable_pride = true
+	enable_pride_always = false
+
+[compatibility]
+
+	[compatibility.compatibility]
+		show_wood_types = true
+		show_color_types = true

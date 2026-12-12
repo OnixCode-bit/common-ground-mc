@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:roasted_garlic",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:roastedgarlicitem",
+      "required": false
+    }
+  ]
+}

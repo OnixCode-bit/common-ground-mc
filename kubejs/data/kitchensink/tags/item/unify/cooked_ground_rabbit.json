@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "butchercraft:cooked_ground_rabbit",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:cookedgroundrabbititem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:baked_potato"
+    },
+    {
+      "item": "naturalist:cooked_bushmeat"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "c:crops/onion"
+    },
+    {
+      "tag": "kitchensink:unify/cooked_rice"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "farmerd_naturalist_compat:bushsteak_and_potatoes"
+  }
+}

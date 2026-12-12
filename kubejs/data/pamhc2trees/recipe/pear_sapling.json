@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/pear"
+    },
+    {
+      "tag": "kitchensink:unify/pear"
+    },
+    {
+      "tag": "kitchensink:unify/pear"
+    },
+    {
+      "tag": "kitchensink:unify/pear"
+    },
+    {
+      "tag": "kitchensink:unify/pear"
+    },
+    {
+      "tag": "kitchensink:unify/pear"
+    },
+    {
+      "tag": "kitchensink:unify/pear"
+    },
+    {
+      "tag": "kitchensink:unify/pear"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:pear_sapling"
+  }
+}

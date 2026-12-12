@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "alltheores:iridium_ingot",
+  "key": {
+    "#": {
+      "tag": "c:nuggets/iridium"
+    },
+    "*": {
+      "item": "alltheores:iridium_nugget"
+    }
+  },
+  "pattern": [
+    "###",
+    "#*#",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "alltheores:iridium_ingot"
+  }
+}

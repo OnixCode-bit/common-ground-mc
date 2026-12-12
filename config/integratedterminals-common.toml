@@ -1,0 +1,45 @@
+	[core.general]
+		packetDeserializationEnableMultithreading = true
+		packetSerializationEnableMultithreading = true
+		terminalStorageMaxTreePlanSize = 64
+		analytics = false
+		terminalStorageEnderParticles = false
+		terminalStorageTabEnderChestEnabled = true
+		craftingPlannerEnableMultithreading = false
+		terminalStoragePacketMaxRecipes = 128
+		terminalStorageDefaultToCraftingPlanGraph = true
+		craftingPlannerThreads = 2
+		terminalStoragePacketMaxInstances = 512
+		terminalStorageCraftingPlanTreeListEnabled = false
+		versionChecker = false
+
+	[general.general]
+		guiStorageSimulatedLatency = 0
+		guiStorageForceCraftingGridCenter = false
+		guiStorageScaleSmallRows = 5
+		guiStorageScaleHeightColumns = 9
+		guiStorageScaleLargeRows = 9
+		guiStoragePredictInteractions = true
+		guiStorageScaleMediumRows = 7
+		guiStorageScaleMaxColumns = 32
+		terminalCraftingBaseConsumption = 1
+		guiStorageScaleWidthRows = 5
+		guiStorageScaleLargeColumns = 11
+		guiStorageScaleSmallColumns = 9
+		guiStorageScaleMaxRows = 20
+		guiStorageTooltipChannels = true
+		terminalStorageBaseConsumption = 2
+		shiftClickCraftingResultLimit = false
+		guiStoragePauseSortingWhileShifting = true
+		syncItemStorageAndCraftingTabStates = true
+		guiStorageScaleMediumColumns = 10
+
+	[machine.general]
+		guiStorageItemInitialQuantity = 64
+		guiStorageEnergyIncrementalQuantity = 1000
+		guiTerminalCraftingJobsUpdateFrequency = 1000
+		guiStorageItemIncrementalQuantity = 1
+		guiStorageEnergyInitialQuantity = 100000
+		guiStorageFluidIncrementalQuantity = 1000
+		craftingJobFinishedToast = true
+		guiStorageFluidInitialQuantity = 100000

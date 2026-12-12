@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cocktailsdelight:red_grapes",
+      "required": false
+    },
+    {
+      "id": "vinery:red_grape",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "loot_table": "minecraft:chests/end_city_treasure",
+  "max_result_itemcount": 12,
+  "integrated_loot_tables": {
+    "repurposed_structures:chests/ancient_cities/end": 2,
+    "repurposed_structures:chests/ancient_cities/end_spawner_box": 2,
+    "repurposed_structures:chests/mineshafts/end": 2,
+    "repurposed_structures:chests/pyramids/end": 2,
+    "repurposed_structures:chests/ruined_portals/end/large_portal": 2,
+    "repurposed_structures:chests/ruined_portals/end/small_portal": 2,
+    "repurposed_structures:chests/shipwrecks/end/map": 2,
+    "repurposed_structures:chests/shipwrecks/end/supply": 2,
+    "repurposed_structures:chests/shipwrecks/end/treasure": 2,
+    "repurposed_structures:shulker_boxes/dungeons/end": 2,
+    "repurposed_structures:shulker_boxes/strongholds/end_hallway": 2,
+    "repurposed_structures:shulker_boxes/strongholds/end_library": 2,
+    "repurposed_structures:shulker_boxes/strongholds/end_storage_room": 2,
+    "repurposed_structures:trapped_chests/pyramids/end": 2,
+    "wabi_sabi_structures:chests/warped_ender_claw/warped_ender_claw": 2
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersivecooking"
+    }
+  ],
+  "type": "productivebees:bottler",
+  "fluid": {
+    "fluid": "immersivecooking:honey",
+    "amount": 250
+  },
+  "ingredient": {
+    "item": "minecraft:honeycomb"
+  },
+  "result": {
+    "id": "productivebees:honey_treat"
+  }
+}

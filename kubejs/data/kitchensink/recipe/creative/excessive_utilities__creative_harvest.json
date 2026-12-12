@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "excessive_utilities:opinium_core"
+    },
+    "2": {
+      "item": "excessive_utilities:bedrockium_ingot"
+    },
+    "3": {
+      "item": "excessive_utilities:demon_ingot"
+    },
+    "4": {
+      "item": "sophisticatedstorage:stack_upgrade_tier_5"
+    },
+    "5": {
+      "item": "dimstorage:solid_dim_core"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "excessive_utilities:rainbow_generator"
+    },
+    "N": {
+      "item": "excessive_utilities:resonator"
+    },
+    "O": {
+      "item": "excessive_utilities:ender_quarry"
+    },
+    "P": {
+      "item": "excessive_utilities:wireless_fe_transmitter"
+    },
+    "Q": {
+      "item": "travelersbackpack:netherite"
+    },
+    "R": {
+      "item": "minecraft:elytra"
+    },
+    "S": {
+      "item": "megacells:cell_component_256m"
+    },
+    "T": {
+      "item": "excessive_utilities:quantum_quarry"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "sophisticatedstorage:stack_upgrade_omega_tier"
+    }
+  },
+  "result": {
+    "id": "excessive_utilities:creative_harvest",
+    "count": 1
+  }
+}

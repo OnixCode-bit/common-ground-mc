@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:brass_rod",
+      "required": false
+    },
+    {
+      "id": "alltheores:copper_rod",
+      "required": false
+    },
+    {
+      "id": "alltheores:electrum_rod",
+      "required": false
+    },
+    {
+      "id": "alltheores:gold_rod",
+      "required": false
+    }
+  ]
+}

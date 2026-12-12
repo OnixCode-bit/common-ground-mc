@@ -1,0 +1,14 @@
+[ui]
+	shieldX = 0
+	shieldY = 47
+
+[codex]
+	bookTheme = "DEFAULT"
+	scrollDirection = false
+
+[scarf]
+	scarfLength = 30
+	scarfOpacity = 0.4
+
+[renderpass]
+	renderParallelWorld = true

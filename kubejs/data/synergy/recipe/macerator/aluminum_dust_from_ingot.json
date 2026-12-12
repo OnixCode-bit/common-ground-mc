@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/aluminum"
+      }
+    }
+  ],
+  "type": "synergy:machine/macerator",
+  "energy": 500,
+  "input": {
+    "count": 1,
+    "tag": "c:ingots/aluminum"
+  },
+  "output": {
+    "count": 1,
+    "id": "alltheores:aluminum_dust"
+  },
+  "ticks": 100
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "alltheores:bronze_ingot",
+  "ingredients": [
+    {
+      "item": "alltheores:bronze_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "alltheores:bronze_ingot"
+  }
+}

@@ -1,0 +1,14 @@
+	[items.boom_arrow]
+		block_damage = false
+		explosion_radius = 3
+
+	[items.mundabitur_dust]
+		charge_creeper = true
+
+	[blocks.stella_arcanum]
+		explode = true
+		block_damage = true
+		explosion_radius = 3
+
+	[blocks.edelwood_ladder]
+		speed = 2.0

@@ -1,0 +1,34 @@
+	[MachineMiscConfig.EnchantmentExtractorConfig]
+		maxProgress = 50
+		powerPerTick = 40
+		maxStoredPower = 10000
+		tankSize = 32000
+
+	[MachineMiscConfig.StasisChamberConfig]
+		maxProgress = 50
+		powerPerOperation = 1000
+		maxStoredPower = 10000
+		disableBossBars = true
+
+	[MachineMiscConfig.MobDetectorConfig]
+		maxProgress = 10
+		powerPerOperation = 400
+		maxStoredPower = 10000
+
+	[MachineMiscConfig.EnchantmentSorterConfig]
+		maxProgress = 50
+		powerPerTick = 40
+		maxStoredPower = 10000
+
+	[MachineMiscConfig.EnchantmentApplicatorConfig]
+		maxProgress = 50
+		powerPerTick = 40
+		maxStoredPower = 10000
+		tankSize = 64000
+		ignoreEnchantMaxLevels = true
+
+	[MachineMiscConfig.EnchantmentFactoryConfig]
+		maxProgress = 50
+		powerPerTick = 40
+		maxStoredPower = 10000
+		tankSize = 64000

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "createaddition:bioethanol",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:bioethanol",
+      "required": false
+    }
+  ]
+}

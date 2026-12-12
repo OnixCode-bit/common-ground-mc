@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1K3ETE3K1",
+    "43L2F2L34",
+    "2E25T52E2",
+    "VTFTBTFTR",
+    "2E25T52E2",
+    "43L2F2L34",
+    "1K3ETE3K1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "psi:cad_core_hyperclocked"
+    },
+    "2": {
+      "item": "psi:psigem"
+    },
+    "3": {
+      "item": "psi:lit_black_psimetal_plate"
+    },
+    "4": {
+      "item": "malum:soul_stained_steel_ingot"
+    },
+    "5": {
+      "item": "forbidden_arcanus:quantum_core"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "malum:block_of_malignant_pewter"
+    },
+    "N": {
+      "item": "neovitae:prismatic_spiritus_gem"
+    },
+    "O": {
+      "item": "irons_spellbooks:legendary_ink"
+    },
+    "P": {
+      "item": "malum:block_of_soul_stained_steel"
+    },
+    "Q": {
+      "item": "astralsorcery:attuned_celestial_crystal"
+    },
+    "R": {
+      "item": "forbidden_arcanus:deorum_ingot"
+    },
+    "S": {
+      "item": "mysticalagradditions:insanium_block"
+    },
+    "T": {
+      "item": "psi:cad_assembly_ebony_psimetal"
+    },
+    "V": {
+      "item": "occultism:dimensional_matrix"
+    }
+  },
+  "result": {
+    "id": "psi:cad_assembly_creative",
+    "count": 1
+  }
+}

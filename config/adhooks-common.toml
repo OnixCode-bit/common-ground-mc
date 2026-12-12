@@ -1,0 +1,74 @@
+	[Pudge.Hook]
+		strength = 10.0
+		damage = 0.0
+		resistance = 10.0
+		affectsItems = true
+		affectsNPCs = true
+		affectsPlayers = true
+		breakableBlocks = ["#c:glass_blocks", "#c:glass_panes"]
+		hookableBlocks = []
+		reboundableBlocks = ["#c:gravels", "minecraft:suspicious_gravel", "#c:sands", "minecraft:soul_sand", "minecraft:dirt", "minecraft:mud"]
+
+	[Pudge.Launcher]
+		durability = 300
+		launchVelocity = 1.5
+		reelingSpeed = 0.7
+		jumpBoostStrength = 0.6
+		tarzanJumpStrength = 0.6
+		shooterWeightFactor = 20.0
+
+	[Pudge.Rope]
+		maxLength = 32
+		width = 3.0
+		elasticity = 0.0
+		color = "DARK_RED"
+
+	[Spear.Hook]
+		strength = 5.0
+		damage = 2.0
+		resistance = 5.0
+		affectsItems = false
+		affectsNPCs = true
+		affectsPlayers = true
+		breakableBlocks = ["#c:glass_blocks", "#c:glass_panes"]
+		hookableBlocks = []
+		reboundableBlocks = ["#c:obsidians", "#c:storage_blocks", "minecraft:bedrock"]
+
+	[Spear.Launcher]
+		durability = 180
+		launchVelocity = 2.5
+		reelingSpeed = 0.5
+		jumpBoostStrength = 0.8
+		tarzanJumpStrength = 0.8
+		shooterWeightFactor = 4.0
+
+	[Spear.Rope]
+		maxLength = 64
+		width = 4.0
+		elasticity = 0.6
+		color = "BLACK"
+
+	[Web.Hook]
+		strength = 2.0
+		damage = 0.0
+		resistance = 1.0
+		affectsItems = true
+		affectsNPCs = true
+		affectsPlayers = true
+		breakableBlocks = ["#c:gravels", "minecraft:suspicious_gravel", "#c:sands", "minecraft:soul_sand"]
+		hookableBlocks = []
+		reboundableBlocks = ["minecraft:dirt", "minecraft:mud"]
+
+	[Web.Launcher]
+		durability = 240
+		launchVelocity = 2.0
+		reelingSpeed = 0.8
+		jumpBoostStrength = 1.0
+		tarzanJumpStrength = 1.0
+		shooterWeightFactor = 0.5
+
+	[Web.Rope]
+		maxLength = 76
+		width = 6.0
+		elasticity = 0.95
+		color = "WHITE"

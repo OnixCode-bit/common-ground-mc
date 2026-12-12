@@ -1,0 +1,9 @@
+formatEMC = true
+fullNumberNames = true
+emcDisplay = true
+emcDisplayPosition = "BOTTOM_RIGHT"
+emcDisplayOffsetX = 2
+emcDisplayOffsetY = 2
+enableLearnedTooltip = true
+alchemicalCollectionSound = true
+searchType = "NORMAL"

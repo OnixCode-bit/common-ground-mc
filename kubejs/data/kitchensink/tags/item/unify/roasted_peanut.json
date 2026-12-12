@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:roasted_peanuts",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:roastedpeanutitem",
+      "required": false
+    }
+  ]
+}

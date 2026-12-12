@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:pineapple_seed",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:pineapple_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:pineapple_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:pineappleseeditem",
+      "required": false
+    }
+  ]
+}

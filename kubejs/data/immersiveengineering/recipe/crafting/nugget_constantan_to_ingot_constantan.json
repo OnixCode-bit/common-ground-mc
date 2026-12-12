@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "i": {
+      "item": "alltheores:constantan_nugget"
+    },
+    "s": {
+      "tag": "c:nuggets/constantan"
+    }
+  },
+  "pattern": [
+    "sss",
+    "sis",
+    "sss"
+  ],
+  "result": {
+    "count": 1,
+    "id": "alltheores:constantan_ingot"
+  }
+}

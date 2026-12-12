@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "refurbished_furniture:glow_berry_jam"
+    },
+    {
+      "tag": "kitchensink:unify/toast"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "refurbished_furniture:glow_berry_jam_toast"
+  }
+}

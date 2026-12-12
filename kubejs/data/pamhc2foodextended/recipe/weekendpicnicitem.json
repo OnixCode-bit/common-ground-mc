@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_cuttingboard"
+    },
+    {
+      "tag": "kitchensink:unify/fried_chicken"
+    },
+    {
+      "item": "pamhc2foodextended:potatosaladitem"
+    },
+    {
+      "tag": "kitchensink:unify/potato_chips"
+    },
+    {
+      "tag": "c:sodas"
+    },
+    {
+      "item": "pamhc2foodextended:springsaladitem"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:weekendpicnicitem",
+    "count": 1
+  }
+}

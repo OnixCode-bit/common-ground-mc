@@ -1,0 +1,23 @@
+[Machines]
+
+	[Machines.Infuser]
+		enabled = true
+
+	[Machines.Crafter]
+		enabled = true
+
+	[Machines.Farmer]
+		enabled = true
+		dynamicMysticalAgricultureRecipes = true
+
+	[Machines.Fertilizer]
+		enabled = true
+
+	[Machines."Infusion Altarnator"]
+		enabled = true
+
+	[Machines."Awakening Altarnator"]
+		enabled = true
+
+	[Machines.Enchanternator]
+		enabled = true

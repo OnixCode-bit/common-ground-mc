@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ad_astra"
+    }
+  ],
+  "type": "pneumaticcraft:amadron",
+  "input": {
+    "resource": {
+      "amount": 5000,
+      "id": "ad_astra:oil"
+    }
+  },
+  "level": 0,
+  "offer_id": "pneumaticcraft:amadron/oil_to_emerald",
+  "output": {
+    "resource": {
+      "count": 1,
+      "id": "minecraft:emerald"
+    }
+  }
+}

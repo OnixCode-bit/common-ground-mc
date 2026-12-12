@@ -1,0 +1,11 @@
+{
+  "name": "singularity.kitchensink.osmium",
+  "colors": [
+    "d6e2ea",
+    "8ea3b5"
+  ],
+  "materialCount": 10000,
+  "ingredient": {
+    "tag": "c:ingots/osmium"
+  }
+}

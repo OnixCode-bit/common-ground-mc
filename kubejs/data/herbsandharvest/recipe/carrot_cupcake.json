@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/grain"
+    },
+    {
+      "tag": "c:foods/egg"
+    },
+    {
+      "tag": "c:foods/milk"
+    },
+    {
+      "tag": "c:items/sugar"
+    },
+    {
+      "item": "herbsandharvest:oil"
+    },
+    {
+      "tag": "c:foods/carrot"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "item": "herbsandharvest:cream_cheese"
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "result": {
+    "count": 8,
+    "id": "herbsandharvest:carrot_cupcake"
+  }
+}

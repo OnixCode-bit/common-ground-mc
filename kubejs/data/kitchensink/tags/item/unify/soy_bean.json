@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:soybean",
+      "required": false
+    },
+    {
+      "id": "doggytalents:soy_beans",
+      "required": false
+    },
+    {
+      "id": "extradelight:soybeans",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:soybeanitem",
+      "required": false
+    },
+    {
+      "id": "sushigocrafting:soy_bean",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:palladium_dust",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:dust_palladium",
+      "required": false
+    }
+  ]
+}

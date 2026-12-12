@@ -1,0 +1,11 @@
+{
+  "name": "singularity.kitchensink.iridium",
+  "colors": [
+    "eaeaf2",
+    "a6a6c0"
+  ],
+  "materialCount": 5000,
+  "ingredient": {
+    "tag": "c:ingots/iridium"
+  }
+}

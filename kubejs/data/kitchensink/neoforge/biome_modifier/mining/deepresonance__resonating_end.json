@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "allthemodium"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "deepresonance"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "allthemodium:mining",
+  "features": "kitchensink:mining/deepresonance__resonating_end",
+  "step": "underground_ores"
+}

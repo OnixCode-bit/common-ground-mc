@@ -1,0 +1,21 @@
+	[machine.general]
+		craftingInterfaceRecipeDurationMaxAge = 144000
+		minCraftingInterfaceEnumeratedRecipeReloadFreq = 20
+		maxCraftingInterfaceEnumeratedRecipes = 4096
+		craftingInterfaceRecipeDurationEntries = 32
+		validateRecipesCraftingInterface = true
+		minCraftingInterfaceEnumeratedUpdateFreq = 5
+		maxPendingCraftingJobs = 256
+		logRecipeValidationFailures = true
+		minCraftingInterfaceUpdateFreq = 5
+		minCraftingInterfaceAttunedUpdateFreq = 5
+
+	[general.general]
+		interfaceCraftingAttunedBaseConsumption = 10
+		interfaceCraftingBaseConsumption = 5
+		interfaceCraftingEnumeratedBaseConsumption = 10
+		craftingWriterBaseConsumption = 1
+
+	[core.general]
+		analytics = false
+		versionChecker = false

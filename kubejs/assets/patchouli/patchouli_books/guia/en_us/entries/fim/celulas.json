@@ -1,0 +1,12 @@
+{
+  "name": "Infinity cells",
+  "icon": "ae2:item_storage_cell_256k",
+  "category": "patchouli:fim",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "AE2 has $(thing)infinity cells$() (ExtendedAE) for natural materials: stone, dirt, sand, logs and the like. There are no cells for metals, gems or drops.$(br2)The recipe uses compressed blocks from AllTheCompressed; Nether and End cells need a higher compression level."
+    }
+  ]
+}

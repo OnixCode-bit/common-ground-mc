@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:jaffa_cake",
+      "required": false
+    },
+    {
+      "id": "sgjourney:jaffa_cake",
+      "required": false
+    }
+  ]
+}

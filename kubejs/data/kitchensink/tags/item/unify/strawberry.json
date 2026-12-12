@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:strawberry",
+      "required": false
+    },
+    {
+      "id": "extradelight:strawberry",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:strawberry",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:strawberryitem",
+      "required": false
+    }
+  ]
+}

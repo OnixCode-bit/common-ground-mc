@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "tag": "kitchensink:unify/acorn"
+  },
+  "result": {
+    "id": "pamhc2trees:roastedacornitem"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

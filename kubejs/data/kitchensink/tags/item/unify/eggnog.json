@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:eggnog",
+      "required": false
+    },
+    {
+      "id": "snowyspirit:eggnog",
+      "required": false
+    }
+  ]
+}

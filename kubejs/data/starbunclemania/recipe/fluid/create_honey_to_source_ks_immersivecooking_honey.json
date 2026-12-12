@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersivecooking"
+    }
+  ],
+  "type": "starbunclemania:fluid_sourcelink",
+  "fluid": "immersivecooking:honey",
+  "mb_to_source_ratio": 0.3
+}

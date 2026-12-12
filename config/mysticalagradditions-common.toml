@@ -1,0 +1,11 @@
+[General]
+	witheringSoulChance = 0.35
+	dragonScalesAmount = 8
+	fertilizableTier6Crops = false
+	essenceAppleDuration = 180
+
+[World]
+	generateNetherProsperityOre = true
+	generateNetherInferiumOre = true
+	generateEndProsperityOre = true
+	generateEndInferiumOre = true

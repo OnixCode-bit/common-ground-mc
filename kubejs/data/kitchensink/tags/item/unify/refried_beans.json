@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:refried_beans",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:refried_beans",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:refriedbeansitem",
+      "required": false
+    }
+  ]
+}

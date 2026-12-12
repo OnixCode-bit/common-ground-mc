@@ -1,0 +1,48 @@
+{
+  "comment": "Trocas de espírito do Occultism (07/12). O OccultismSpiritTradeMapper do ProjectE foi desligado: ele trata as trocas do Gambler (qualquer gema -> gema aleatória) como receita garantida, e o ametista (32 EMC) virava diamante/esmeralda. Aqui ficam só as trocas fixas. Editado à mão.",
+  "groups": {
+    "trocas_fixas": {
+      "comment": "trocas determinísticas do Occultism",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:stone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "occultism:otherstone"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:stone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "occultism:otherrock"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "occultism:otherworld_sapling_natural"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "occultism:otherworld_sapling"
+          }
+        }
+      ]
+    }
+  }
+}

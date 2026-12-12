@@ -1,0 +1,9 @@
+[storage]
+	groupBackground = 0
+	groupForeground = 0
+	autofocusSearch = false
+	clearSearchOnOpen = true
+
+[storagescanner]
+	hilightTime = 5
+	hilightStarredOnGuiOpen = true

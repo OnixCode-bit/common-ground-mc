@@ -1,0 +1,3 @@
+allowEnergyExport = true
+blockedItems = []
+blockedFluids = []

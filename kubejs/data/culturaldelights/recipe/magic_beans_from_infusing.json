@@ -1,0 +1,31 @@
+{
+  "type": "modestmagic:infusing",
+  "base": {
+    "tag": "kitchensink:unify/bean"
+  },
+  "ingredients": [
+    {
+      "item": "modestmagic:stardust"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    }
+  ],
+  "results": [
+    {
+      "id": "culturaldelights:magic_beans"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modestmagic"
+    }
+  ]
+}

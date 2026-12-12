@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": {
+    "tag": "kitchensink:unify/walnut"
+  },
+  "result": {
+    "id": "pamhc2trees:roastedwalnutitem"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

@@ -1,0 +1,36 @@
+[general]
+	aphorism_drama = true
+	programmer_difficulty = "EASY"
+	logistics_gui_tint = true
+	gui_bevel = true
+	always_show_pressure_durability_bar = true
+	tube_module_redstone_particles = true
+	gui_remote_grid_snap = true
+	programmer_gui_pauses = false
+	notify_amadron_offer_updates = true
+	pressure_chamber_particles = true
+	jackhammer_hud = true
+
+[armor]
+	leggings_fov_factor = 0.0
+	block_tracker_max_time_per_tick = 10
+	path_enabled = false
+	wire_path = false
+	xray_enabled = false
+	path_update_setting = "NORMAL"
+	show_pressure_numerically = true
+	show_enchant_glint = true
+	max_jet_boots_roll = 35
+	component_init_messages = "ALL"
+
+[sound]
+	elevator_volume_running = 1.0
+	elevator_volume_start_stop = 1.0
+	air_leak_volume = 1.0
+	minigun_volume_held = 0.75
+	minigun_volume_drone = 1.0
+	minigun_volume_sentry_turret = 1.0
+	jetboots_volume = 1.0
+	jetboots_volume_builder_mode = 0.3
+	jackhammer_volume = 0.7
+	armor_init_volume = 0.2

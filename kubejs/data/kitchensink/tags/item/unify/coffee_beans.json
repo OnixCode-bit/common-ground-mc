@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "actuallyadditions:coffee_beans",
+      "required": false
+    },
+    {
+      "id": "croptopia:coffee_beans",
+      "required": false
+    },
+    {
+      "id": "extradelight:coffee_beans",
+      "required": false
+    },
+    {
+      "id": "productivetrees:coffee_bean",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:coffee_beans",
+      "required": false
+    }
+  ]
+}

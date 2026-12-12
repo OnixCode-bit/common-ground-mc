@@ -1,0 +1,61 @@
+[general]
+	enable_ender_disk_1k = true
+	enable_ender_disk_4k = true
+	enable_ender_disk_16k = true
+	enable_ender_disk_64k = true
+	enable_ender_disk_256k = true
+	enable_ender_disk_creative = true
+	enable_tape_disk = true
+	enable_ender_fluid_disk_1k = true
+	enable_ender_fluid_disk_4k = true
+	enable_ender_fluid_disk_16k = true
+	enable_ender_fluid_disk_64k = true
+	enable_ender_fluid_disk_256k = true
+	enable_ender_fluid_disk_creative = true
+
+[ender_scope]
+	default_scope = "global"
+	enable_scope_global = true
+	enable_scope_private = true
+	enable_scope_team = true
+	frequency_min = 0
+	frequency_max = 4095
+
+[ender_disk]
+	type_limit_1k = 1
+	type_limit_4k = 31
+	type_limit_16k = 63
+	type_limit_64k = 127
+	type_limit_256k = 255
+	type_limit_creative = 2147483647
+
+[ender_fluid_disk]
+	fluid_type_limit_1k = 1
+	fluid_type_limit_4k = 4
+	fluid_type_limit_16k = 8
+	fluid_type_limit_64k = 16
+	fluid_type_limit_256k = 64
+	fluid_type_limit_creative = 2147483647
+
+[tape_disk]
+	tape_disk_type_limit = 255
+	tape_disk_max_bytes = 292144
+	flush_threshold = 500
+	flush_interval = 5000
+	ram_eviction_timeout = 300000
+	debug_log = false
+
+[ender_db]
+	merge_buffer_threshold = 100
+	min_commit_interval_ms = 2500
+	max_commit_interval_ms = 5000
+	min_db_commit_interval_ms = 5000
+	max_db_commit_interval_ms = 60000
+	debug_log = false
+
+[ender_commands]
+	autobenchmark_initial_size = 10000
+	autobenchmark_max_types = 2000000
+	autobenchmark_step = 5000
+	autobenchmark_ms_sleep = 10000
+	autobenchmark_min_tps = 18.0

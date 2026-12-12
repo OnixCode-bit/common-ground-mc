@@ -1,0 +1,29 @@
+["YUNG's Better Mineshafts"]
+	"Disable Vanilla Mineshafts" = true
+	"Minimum y-coordinate" = -55
+	"Maximum y-coordinate" = 30
+
+	["YUNG's Better Mineshafts"."Ore Deposits"]
+		"Enable Ore Deposits" = true
+		"Cobble Spawn Chance (Empty Deposit)" = 50
+		"Coal Spawn Chance" = 20
+		"Iron Spawn Chance" = 9
+		"Redstone Spawn Chance" = 7
+		"Gold Spawn Chance" = 7
+		"Lapis Spawn Chance" = 3
+		"Emerald Spawn Chance" = 3
+		"Diamond Spawn Chance" = 1
+
+	["YUNG's Better Mineshafts"."Spawn Rates & More"]
+		"Lantern Spawn Rate" = 0.0067
+		"Torch Spawn Rate" = 0.02
+		"Workstation Spawn Rate" = 0.025
+		"Workstation Cellar Spawn Rate" = 0.25
+		"Small Shaft Spawn Rate" = 0.07
+		"Cobweb Spawn Rate" = 0.15
+		"Small Shaft Chest Minecart Spawn Rate" = 0.00125
+		"Small Shaft TNT Minecart Spawn Rate" = 0.0025
+		"Main Shaft Chest Minecart Spawn Rate" = 0.01
+		"Main Shaft TNT Minecart Spawn Rate" = 0.0025
+		"Abandoned Miners' Outpost Spawn Chance" = 2
+		"Small Shaft Piece Chain Length" = 9

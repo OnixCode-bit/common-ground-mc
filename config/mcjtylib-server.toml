@@ -1,0 +1,4 @@
+[general]
+	logging = false
+	manageOwnership = true
+	maxInfuse = 256

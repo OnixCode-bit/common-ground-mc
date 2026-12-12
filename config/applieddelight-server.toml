@@ -1,0 +1,6 @@
+[meCookingPot]
+	batteryCapacity = 200000.0
+	drainPerIngredient = 20.0
+	idleDrainPerTick = 1.0
+	showAllRecipes = true
+	returnRemaindersToNetwork = true

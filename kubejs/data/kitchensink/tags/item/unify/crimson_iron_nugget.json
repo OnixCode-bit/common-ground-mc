@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "moremekanismprocessing:crimson_iron_nugget",
+      "required": false
+    },
+    {
+      "id": "silentgear:crimson_iron_nugget",
+      "required": false
+    }
+  ]
+}

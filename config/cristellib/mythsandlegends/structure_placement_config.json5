@@ -1,0 +1,22 @@
+{
+	"ancient_vestiges": {
+		"salt": 1694767080,
+		"separation": 50,
+		"spacing": 64
+	},
+	"mausoleum": {
+		"salt": 1694767081,
+		"separation": 50,
+		"spacing": 64
+	},
+	"old_camp": {
+		"salt": 1694767082,
+		"separation": 50,
+		"spacing": 64
+	},
+	"scorched_nest": {
+		"salt": 1694767083,
+		"separation": 4,
+		"spacing": 27
+	}
+}

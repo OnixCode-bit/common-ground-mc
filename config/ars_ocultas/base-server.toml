@@ -1,0 +1,3 @@
+	[containment_jar.soul_gem]
+		pickup = true
+		place = true

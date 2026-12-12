@@ -1,0 +1,5 @@
+[Common]
+	disableVillagerDamage = true
+	disableDamageWhenArmored = true
+	disableBerryDamage = false
+	disableCactusDamage = false

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "oritech:polymer_resin",
+      "required": false
+    },
+    {
+      "id": "xycraft_machines:polymer_resin",
+      "required": false
+    }
+  ]
+}

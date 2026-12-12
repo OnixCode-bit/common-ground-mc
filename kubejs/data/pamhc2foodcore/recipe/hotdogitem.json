@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_cuttingboard"
+    },
+    {
+      "tag": "kitchensink:unify/ground_pork"
+    },
+    {
+      "tag": "c:bread"
+    },
+    {
+      "tag": "c:condiments"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodcore:hotdogitem",
+    "count": 1
+  }
+}

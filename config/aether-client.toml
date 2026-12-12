@@ -1,0 +1,34 @@
+[Rendering]
+	"Switches to legacy mob models" = false
+	"Disables Aether custom skybox" = false
+	"Disables Aether's clouds" = false
+	"Makes lightmap colder" = false
+	"Enables green sunrise/sunset" = false
+
+[Gui]
+	"Enables silver life shard hearts" = true
+	"Disables the accessories button" = true
+	"Disables the Moa Skins button" = false
+	"Portal text y-coordinate in loading screens" = 50
+	"Button x-coordinate in inventory menus" = 27
+	"Button y-coordinate in inventory menus" = 68
+	"Button x-coordinate in creative menu" = 74
+	"Button y-coordinate in creative menu" = 40
+	"Button x-coordinate in accessories menu" = 9
+	"Button y-coordinate in accessories menu" = 68
+	"Perks layout x-coordinate in pause menu" = -116
+	"Perks layout y-coordinate in pause menu" = 0
+	"Enables Hammer of Kingbdogz' cooldown overlay" = true
+
+[Audio]
+	"Blue Aercloud bouncing sounds" = true
+	"Set backup minimum music delay" = 12000
+	"Set backup maximum music delay" = 24000
+	"Disables Aether music manager" = false
+	"Disables Aether boss music" = false
+	"Disables Aether menu music" = false
+	"Disables vanilla world preview menu music" = false
+	"Disables Aether world preview menu music" = false
+
+[Miscellaneous]
+	"Enables server button" = false

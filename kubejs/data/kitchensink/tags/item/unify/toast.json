@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:toast",
+      "required": false
+    },
+    {
+      "id": "extradelight:toast",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:toasts",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:toastitem",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:toast",
+      "required": false
+    }
+  ]
+}

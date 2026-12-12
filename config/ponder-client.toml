@@ -1,0 +1,6 @@
+comfyReading = false
+editingMode = false
+
+[placementAssist]
+	indicatorType = "TEXTURE"
+	indicatorScale = 1.0

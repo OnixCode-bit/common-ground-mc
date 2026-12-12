@@ -1,0 +1,15 @@
+{
+  "loot_table": "minecraft:chests/pillager_outpost",
+  "max_result_itemcount": 12,
+  "integrated_loot_tables": {
+    "repurposed_structures:chests/outposts/birch": 2,
+    "repurposed_structures:chests/outposts/giant_tree_taiga": 2,
+    "repurposed_structures:chests/outposts/icy": 2,
+    "repurposed_structures:chests/outposts/mangrove": 2,
+    "repurposed_structures:chests/outposts/oak": 2,
+    "repurposed_structures:chests/outposts/ocean": 2,
+    "repurposed_structures:chests/outposts/savanna": 2,
+    "repurposed_structures:chests/outposts/snowy": 2,
+    "repurposed_structures:chests/outposts/taiga": 2
+  }
+}

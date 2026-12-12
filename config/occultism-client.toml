@@ -1,0 +1,31 @@
+[visual]
+	showItemTagsInTooltip = false
+	disableDemonsDreamShaders = false
+	disableHolidayTheming = false
+	useAlternativeDivinationRodRenderer = false
+	whiteChalkGlyphColor = 16777215
+	lightGrayChalkGlyphColor = 10329495
+	grayChalkGlyphColor = 4673362
+	blackChalkGlyphColor = 1908001
+	brownChalkGlyphColor = 8606770
+	redChalkGlyphColor = 13369601
+	orangeChalkGlyphColor = 16351261
+	yellowChalkGlyphColor = 15783680
+	limeChalkGlyphColor = 8439583
+	greenChalkGlyphColor = 6192150
+	cyanChalkGlyphColor = 1481884
+	lightBlueChalkGlyphColor = 8432615
+	blueChalkGlyphColor = 3949738
+	purpleChalkGlyphColor = 10224531
+	magentaChalkGlyphColor = 13061821
+	pinkChalkGlyphColor = 15961002
+
+[misc]
+	syncJeiSearch = false
+	enableEMISync = true
+	storageRows = 4
+	divinationRodHighlightAllResults = false
+	divinationRodScanRange = 129
+	disableSpiritFireSuccessSound = false
+	pentagramInBowlInfoCount = 3
+	pentagramInBowlInfoTicks = 40

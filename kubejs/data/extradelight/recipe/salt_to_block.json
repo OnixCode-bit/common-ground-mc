@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alltheores:salt"
+    },
+    {
+      "item": "alltheores:salt"
+    },
+    {
+      "item": "alltheores:salt"
+    },
+    {
+      "item": "alltheores:salt"
+    },
+    {
+      "item": "alltheores:salt"
+    },
+    {
+      "item": "alltheores:salt"
+    },
+    {
+      "item": "alltheores:salt"
+    },
+    {
+      "item": "alltheores:salt"
+    },
+    {
+      "item": "alltheores:salt"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "alltheores:salt_block"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/inscriber_compat_press"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "myotus:compat_press"
+  }
+}

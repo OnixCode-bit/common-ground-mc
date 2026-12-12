@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:ostrum_ingot",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:ostrum_ingot",
+      "required": false
+    }
+  ]
+}

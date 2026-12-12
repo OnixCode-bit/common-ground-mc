@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "farmerd_naturalist_compat:bushmeat_strips"
+  },
+  "result": {
+    "id": "farmerd_naturalist_compat:bushmeat_strips_cooked",
+    "count": 1
+  }
+}

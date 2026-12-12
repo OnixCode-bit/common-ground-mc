@@ -1,0 +1,219 @@
+enableRegeneration = false
+userWorldGenVersion = 0
+
+[tin]
+	shouldGenerate = false
+
+	[tin.small]
+		shouldGenerate = true
+		perChunk = 14
+		maxVeinSize = 4
+		discardChanceOnAirExposure = 0.0
+		shape = "TRAPEZOID"
+		plateau = 0
+
+		[tin.small.minInclusive]
+			type = "ABSOLUTE"
+			value = -20
+
+		[tin.small.maxInclusive]
+			type = "ABSOLUTE"
+			value = 94
+
+	[tin.large]
+		shouldGenerate = true
+		perChunk = 12
+		maxVeinSize = 9
+		discardChanceOnAirExposure = 0.0
+		shape = "TRAPEZOID"
+		plateau = 0
+
+		[tin.large.minInclusive]
+			type = "ABSOLUTE"
+			value = -32
+
+		[tin.large.maxInclusive]
+			type = "ABSOLUTE"
+			value = 72
+
+[osmium]
+	shouldGenerate = false
+
+	[osmium.upper]
+		shouldGenerate = true
+		perChunk = 65
+		maxVeinSize = 7
+		discardChanceOnAirExposure = 0.0
+		shape = "TRAPEZOID"
+		plateau = 8
+
+		[osmium.upper.minInclusive]
+			type = "ABSOLUTE"
+			value = 72
+
+		[osmium.upper.maxInclusive]
+			type = "BELOW_TOP"
+			value = -24
+
+	[osmium.middle]
+		shouldGenerate = true
+		perChunk = 6
+		maxVeinSize = 9
+		discardChanceOnAirExposure = 0.0
+		shape = "TRAPEZOID"
+		plateau = 0
+
+		[osmium.middle.minInclusive]
+			type = "ABSOLUTE"
+			value = -32
+
+		[osmium.middle.maxInclusive]
+			type = "ABSOLUTE"
+			value = 56
+
+	[osmium.small]
+		shouldGenerate = true
+		perChunk = 8
+		maxVeinSize = 4
+		discardChanceOnAirExposure = 0.0
+		shape = "UNIFORM"
+		plateau = 0
+
+		[osmium.small.minInclusive]
+			type = "ABOVE_BOTTOM"
+			value = 0
+
+		[osmium.small.maxInclusive]
+			type = "ABSOLUTE"
+			value = 64
+
+[uranium]
+	shouldGenerate = false
+
+	[uranium.small]
+		shouldGenerate = true
+		perChunk = 4
+		maxVeinSize = 4
+		discardChanceOnAirExposure = 0.0
+		shape = "TRAPEZOID"
+		plateau = 0
+
+		[uranium.small.minInclusive]
+			type = "ABOVE_BOTTOM"
+			value = 0
+
+		[uranium.small.maxInclusive]
+			type = "ABSOLUTE"
+			value = 8
+
+	[uranium.buried]
+		shouldGenerate = true
+		perChunk = 7
+		maxVeinSize = 9
+		discardChanceOnAirExposure = 0.75
+		shape = "TRAPEZOID"
+		plateau = 16
+
+		[uranium.buried.minInclusive]
+			type = "ABOVE_BOTTOM"
+			value = -24
+
+		[uranium.buried.maxInclusive]
+			type = "ABOVE_BOTTOM"
+			value = 56
+
+[fluorite]
+	shouldGenerate = false
+
+	[fluorite.normal]
+		shouldGenerate = true
+		perChunk = 5
+		maxVeinSize = 5
+		discardChanceOnAirExposure = 0.0
+		shape = "UNIFORM"
+		plateau = 0
+
+		[fluorite.normal.minInclusive]
+			type = "ABOVE_BOTTOM"
+			value = 0
+
+		[fluorite.normal.maxInclusive]
+			type = "ABSOLUTE"
+			value = 23
+
+	[fluorite.buried]
+		shouldGenerate = true
+		perChunk = 3
+		maxVeinSize = 13
+		discardChanceOnAirExposure = 1.0
+		shape = "TRAPEZOID"
+		plateau = 0
+
+		[fluorite.buried.minInclusive]
+			type = "ABOVE_BOTTOM"
+			value = 0
+
+		[fluorite.buried.maxInclusive]
+			type = "ABSOLUTE"
+			value = 4
+
+[lead]
+	shouldGenerate = false
+
+	[lead.normal]
+		shouldGenerate = true
+		perChunk = 8
+		maxVeinSize = 9
+		discardChanceOnAirExposure = 0.25
+		shape = "TRAPEZOID"
+		plateau = 0
+
+		[lead.normal.minInclusive]
+			type = "ABOVE_BOTTOM"
+			value = -24
+
+		[lead.normal.maxInclusive]
+			type = "ABSOLUTE"
+			value = 64
+
+[salt]
+	shouldGenerate = true
+	perChunk = 2
+	minRadius = 2
+	maxRadius = 3
+	halfHeight = 1
+
+[silver]
+	shouldGenerate = true
+
+	[silver.small]
+		shouldGenerate = true
+		perChunk = 16
+		maxVeinSize = 4
+		discardChanceOnAirExposure = 0.0
+		shape = "TRAPEZOID"
+		plateau = 0
+
+		[silver.small.minInclusive]
+			type = "ABSOLUTE"
+			value = -24
+
+		[silver.small.maxInclusive]
+			type = "ABSOLUTE"
+			value = 88
+
+	[silver.large]
+		shouldGenerate = true
+		perChunk = 10
+		maxVeinSize = 8
+		discardChanceOnAirExposure = 0.0
+		shape = "TRAPEZOID"
+		plateau = 0
+
+		[silver.large.minInclusive]
+			type = "ABSOLUTE"
+			value = -32
+
+		[silver.large.maxInclusive]
+			type = "ABSOLUTE"
+			value = 64

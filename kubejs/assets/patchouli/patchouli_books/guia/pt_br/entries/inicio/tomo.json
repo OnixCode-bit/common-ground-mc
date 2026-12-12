@@ -1,0 +1,17 @@
+{
+  "name": "Akashic Tome",
+  "icon": "akashictome:tome",
+  "category": "patchouli:inicio",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "akashictome:tome",
+      "text": "Você começa com um $(item)Akashic Tome$(): um livro que guarda os guias de vários mods. Clique com o direito para abrir e escolha o guia. Este guia também está lá dentro."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Livro-guia que você conseguir depois pode ser guardado no tomo: junte o tomo e o livro na bancada."
+    }
+  ]
+}

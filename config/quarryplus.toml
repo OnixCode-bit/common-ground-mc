@@ -1,0 +1,68 @@
+flexibleMarkerRange = 256
+removeCommonMaterialsByChunkDestroyer = true
+debug = false
+removeBedrockOnNetherTop = false
+digFromMaxY = false
+markerPlusRange = 256
+customPlayer = false
+removeMinecartWithChest = true
+noEnergy = false
+convertDeepslateOres = false
+enableChunkLoader = true
+rebornEnergyConversionCoefficient = 0.0625
+
+[enableMap]
+	pump_module = true
+	exp_module = true
+	chunk_marker = true
+	remove_bedrock_module = true
+	filter_module = true
+	repeat_tick_module = false
+	remote_placer = false
+	quarry = true
+	solid_fuel_quarry = true
+	adv_quarry = true
+	mover = true
+	placer_plus = true
+	adv_pump = true
+	flexible_marker = true
+
+	[powerMap.quarry]
+		maxEnergy = 10000.0
+		makeFrame = 15.0
+		breakBlockBase = 25.0
+		breakBlockFluid = 125.0
+		moveHeadBase = 1.0
+		expCollect = 2.5
+		efficiencyCoefficient = 1.5848931924611136
+		breakEfficiencyCoefficient = 1.379729661461215
+		breakFortuneCoefficient = 1.5874010519681996
+		breakSilktouchCoefficient = 4.0
+
+	[powerMap.solidFuelQuarry]
+		maxEnergy = 1000.0
+		generationSpeed = 2.0
+		makeFrame = 15.0
+		breakBlockBase = 25.0
+		breakBlockFluid = 125.0
+		moveHeadBase = 1.0
+
+	[powerMap.advQuarry]
+		maxEnergy = 50000.0
+		makeFrame = 15.0
+		breakBlockBase = 30.0
+		breakBlockFluid = 125.0
+		searchBase = 1.25
+		expCollect = 2.5
+		breakEfficiencyCoefficient = 1.379729661461215
+		breakFortuneCoefficient = 1.5874010519681996
+		breakSilktouchCoefficient = 4.0
+
+	[powerMap.advPump]
+		maxEnergy = 1024.0
+		fluidCapacity = 512.0
+		range = 32.0
+		baseEnergyLevel0 = 100.0
+		baseEnergyLevel1 = 80.0
+		baseEnergyLevel2 = 50.0
+		baseEnergyLevel3 = 20.0

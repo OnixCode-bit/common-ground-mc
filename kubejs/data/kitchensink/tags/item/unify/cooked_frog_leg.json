@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "crabbersdelight:cooked_frog_leg",
+      "required": false
+    },
+    {
+      "id": "tropicraft:cooked_frog_leg",
+      "required": false
+    }
+  ]
+}

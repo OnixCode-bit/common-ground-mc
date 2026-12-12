@@ -1,0 +1,4 @@
+[gui]
+	enableButtonSound = true
+	enableGuiDebug = false
+	enableModernDesign = true

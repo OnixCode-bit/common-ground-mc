@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "h": {
+      "tag": "kitchensink:unify/white_grape"
+    }
+  },
+  "pattern": [
+    "hhh",
+    "hhh",
+    "hhh"
+  ],
+  "result": {
+    "id": "cocktailsdelight:white_grapes_crate"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:asparagus",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:asparagus",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:asparagus",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:asparagusitem",
+      "required": false
+    }
+  ]
+}

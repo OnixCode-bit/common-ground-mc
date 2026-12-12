@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "doggytalents:miso_soup",
+      "required": false
+    },
+    {
+      "id": "extradelight:miso_soup",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "herbsandharvest:pan"
+    },
+    {
+      "tag": "c:foods/raw_beef"
+    },
+    {
+      "tag": "c:foods/mushroom"
+    },
+    {
+      "tag": "c:foods/grain"
+    },
+    {
+      "tag": "c:foods/egg"
+    },
+    {
+      "tag": "kitchensink:unify/mustard"
+    },
+    {
+      "tag": "c:foods/minced_garlic"
+    },
+    {
+      "item": "herbsandharvest:chopped_thyme"
+    },
+    {
+      "item": "herbsandharvest:chopped_rosemary"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:unbaked_wellington_meal"
+  }
+}

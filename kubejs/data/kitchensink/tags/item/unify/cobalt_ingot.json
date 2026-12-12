@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:cobalt_ingot",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:cobalt_ingot",
+      "required": false
+    }
+  ]
+}

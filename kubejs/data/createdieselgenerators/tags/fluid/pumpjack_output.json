@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:oil",
+      "required": false
+    },
+    {
+      "id": "immersivepetroleum:crudeoil",
+      "required": false
+    },
+    {
+      "id": "oritech:still_oil",
+      "required": false
+    },
+    {
+      "id": "pneumaticcraft:oil",
+      "required": false
+    }
+  ]
+}

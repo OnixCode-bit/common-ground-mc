@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/leather_scrap"
+    },
+    {
+      "tag": "kitchensink:unify/leather_scrap"
+    },
+    {
+      "tag": "kitchensink:unify/leather_scrap"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "butchercraft:leather_cord"
+  }
+}

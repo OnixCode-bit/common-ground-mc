@@ -1,0 +1,89 @@
+[player_death]
+	pvp_unlock_grave = true
+	restore_effects_on_death = false
+	loss_on_death_only_for_abandoned_grave = true
+	loss_on_death_only_for_stackable_items = true
+	prevent_death_outside_world_border = true
+	prevent_death_outside_build_height = false
+	allow_to_fill_existing_grave = true
+	nerf_ghostly_shape_teleport_with_key = true
+	sniffer_range = 5
+	chance_mob_on_grave_recovery = 0
+	pvp_stolen_xp = 30
+	chance_loss_on_death = 0
+	percent_loss_on_death = 0
+	no_grave_dimension = []
+
+[alignment]
+	points_free_soul_receptacle = 50
+	points_plunder_player_grave = -10
+	points_exorcism_zombie_villager = 20
+	points_zombify_villager = -20
+	points_kill_decreasing_alignment = -10
+	points_kill_increasing_alignment = 10
+	points_tablet_of_cupidity = -10
+	points_pray_of_protection = 20
+	points_earthly_garden = 10
+	points_kill_tamed_creature = -10
+
+[general]
+	teleport_dim = true
+	knowledge_reduce_phantom_spawn = true
+	time_for_phantom_spawn = 72000
+	cooldown_request_teleport = -1
+	cooldown_teleport_death = -1
+	unhandled_beneficial_effects = ["minecraft:hero_of_the_village"]
+	unhandled_harmful_effects = ["minecraft:nausea"]
+	decrepitude_max_damage = 2147483647
+
+[village_siege]
+	handle_village_siege = true
+	log_siege_state = false
+	glowing_creature_test = false
+	allow_creative_players_for_siege = true
+	undead_wear_helm_in_siege = false
+	persistent_mob_in_siege = false
+	shuffle_players_for_siege = true
+	siege_chance = 10
+	siege_max_creature = 20
+	delay_siege_test = 200
+
+[magic_item]
+	can_recycle_damaged_item = true
+	denied_item_to_recycle = []
+	can_disenchant_enchanted_book = false
+	lost_tablet_search_outside_world = true
+	lost_tablet_modded_structure = true
+	lost_tablet_denied_structures = []
+	lost_tablet_denied_worlds = []
+
+[decorative_grave]
+	can_replace_grave_plate = true
+	allow_grave_gardian = true
+	distance_between_grave_guardian = 100
+	restock_time_grave_guardian = 60
+	soul_time = 10
+	soul_chance = 25
+
+[recovery]
+	recovery_player_enable = true
+	backup_on_death = true
+	recovery_player_timer = 19
+	recovery_player_max_saves = 15
+	log_auto_backup = false
+
+[loot]
+	max_xp_lost_page = 2000
+	denied_modid_for_equipment = ["tombstone"]
+	only_vanilla_for_equipment = false
+
+[compatibility]
+	curio_auto_equip = true
+	keep_cosmetic_armor = true
+	preserve_effects_on_return_end_conquered = true
+
+[special_events]
+	allow_halloween = true
+	allow_christmas = true
+	allow_spring_bloom = true
+	force_special_event = "NONE"

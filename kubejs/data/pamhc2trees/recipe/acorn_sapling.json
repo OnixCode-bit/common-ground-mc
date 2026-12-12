@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/acorn"
+    },
+    {
+      "tag": "kitchensink:unify/acorn"
+    },
+    {
+      "tag": "kitchensink:unify/acorn"
+    },
+    {
+      "tag": "kitchensink:unify/acorn"
+    },
+    {
+      "tag": "kitchensink:unify/acorn"
+    },
+    {
+      "tag": "kitchensink:unify/acorn"
+    },
+    {
+      "tag": "kitchensink:unify/acorn"
+    },
+    {
+      "tag": "kitchensink:unify/acorn"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:acorn_sapling"
+  }
+}

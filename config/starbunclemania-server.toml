@@ -1,0 +1,9 @@
+["General Configs"]
+	fluid_to_source = []
+	source_condense_cost = 1000
+	starbucket_ratio = 1000
+	starbattery_ratio = 100000
+	starballoon_ratio = 1000
+	starbucket_threshold = 250
+	starbattery_threshold = 1000
+	starballoon_threshold = 250

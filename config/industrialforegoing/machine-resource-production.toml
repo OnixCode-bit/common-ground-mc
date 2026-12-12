@@ -1,0 +1,108 @@
+	[MachineResourceProductionConfig.WashingFactoryConfig]
+		maxProgress = 100
+		powerPerTick = 60
+		maxStoredPower = 10000
+		maxTankSize = 8000
+		maxOutputSize = 8000
+
+	[MachineResourceProductionConfig.FermentationStationConfig]
+		powerPerTick = 40
+		maxStoredPower = 10000
+		ticksFor2XProduction = 100
+		ticksFor3XProduction = 900
+		ticksFor4XProduction = 2400
+		ticksFor5XProduction = 6000
+
+	[MachineResourceProductionConfig.SporeRecreatorConfig]
+		powerPerTick = 40
+		maxStoredPower = 10000
+		maxWaterTankSize = 1000
+
+	[MachineResourceProductionConfig.BlockPlacerConfig]
+		maxProgress = 100
+		powerPerOperation = 1000
+		maxStoredPower = 10000
+
+	[MachineResourceProductionConfig.FluidSievingMachineConfig]
+		maxProgress = 100
+		powerPerTick = 40
+		maxStoredPower = 10000
+		maxTankSize = 8000
+
+	[MachineResourceProductionConfig.FluidPlacerConfig]
+		maxProgress = 100
+		powerPerOperation = 1000
+		maxStoredPower = 10000
+		maxInputTankSize = 16000
+
+	[MachineResourceProductionConfig.MechanicalDirtConfig]
+		powerPerOperation = 1000
+		maxStoredPower = 10000
+		maxMeatTankSize = 4000
+		maxProgress = 100
+
+	[MachineResourceProductionConfig.LaserDrillConfig]
+		maxProgress = 50
+		powerPerOperation = 1000
+		maxStoredPower = 10000
+
+	[MachineResourceProductionConfig.HydroponicBedConfig]
+		maxProgress = 100
+		powerPerOperation = 1000
+		maxStoredPower = 10000
+
+	[MachineResourceProductionConfig.WaterCondensatorConfig]
+		maxProgress = 100
+		powerPerOperation = 1000
+		maxStoredPower = 10000
+		maxWaterTankSize = 16000
+
+	[MachineResourceProductionConfig.SludgeRefinerConfig]
+		powerPerTick = 40
+		maxStoredPower = 10000
+		maxSludgeTankSize = 8000
+
+	[MachineResourceProductionConfig.OreLaserBaseConfig]
+		maxProgress = 100
+		catalystModifier = 8
+
+	[MachineResourceProductionConfig.SimulatedHydroponicBedConfig]
+		maxProgress = 600
+		powerPerOperation = 3000
+		maxStoredPower = 20000
+		chanceToIncreaseExecutions = 0.1
+
+	[MachineResourceProductionConfig.DyeMixerConfig]
+		powerPerTick = 30
+		maxStoredPower = 10000
+
+	[MachineResourceProductionConfig.FluidLaserBaseConfig]
+		maxProgress = 20
+
+	[MachineResourceProductionConfig.MaterialStoneWorkFactoryConfig]
+		maxProgress = 60
+		powerPerTick = 60
+		maxStoredPower = 10000
+		maxWaterTankSize = 2000
+		maxLavaTankSize = 2000
+
+	[MachineResourceProductionConfig.BlockBreakerConfig]
+		maxProgress = 100
+		powerPerOperation = 1000
+		maxStoredPower = 10000
+
+	[MachineResourceProductionConfig.ResourcefulFurnaceConfig]
+		powerPerTick = 40
+		maxStoredPower = 10000
+		maxEssenceTankSize = 16000
+
+	[MachineResourceProductionConfig.MarineFisherConfig]
+		maxProgress = 100
+		powerPerOperation = 5000
+		maxStoredPower = 20000
+
+	[MachineResourceProductionConfig.FluidCollectorConfig]
+		maxProgress = 100
+		powerPerOperation = 1000
+		maxStoredPower = 10000
+		maxOutputTankSize = 16000

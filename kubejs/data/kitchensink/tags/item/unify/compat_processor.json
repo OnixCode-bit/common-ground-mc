@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extendedterminal:compat_processor",
+      "required": false
+    },
+    {
+      "id": "myotus:compat_processor",
+      "required": false
+    }
+  ]
+}

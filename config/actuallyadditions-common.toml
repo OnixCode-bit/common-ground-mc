@@ -1,0 +1,43 @@
+[other]
+	solidXPOrbs = false
+	doUpdateCheck = false
+	versionSpecificUpdateChecker = true
+	doCatDrops = true
+	doBatDrops = true
+	tillingWorms = true
+	wormDeathTime = 0
+	advancedInfo = true
+	advancedInfoTooltips = true
+	giveBookletOnFirstCraft = true
+	villageAndDungeonLoot = true
+	waterBowl = true
+	waterBowlSpilling = true
+	tinyCoal = true
+	superDuperHardRecipes = false
+	noColoredItemNames = false
+	redstoneConfigurator = "minecraft:redstone_torch"
+	relayConfigurator = "minecraft:compass"
+	farmerConfigurator = "minecraft:compass"
+
+[machineSettings]
+	farmerArea = 9
+	reconstructorPower = 300000
+	oilGeneratorTransfer = 500
+	minerLensEnergy = 60000
+	laserRelayLoss = true
+	leafGeneratorCooldown = 5
+	leafGeneratorCPPerLeaf = 300
+	leafGeneratorArea = 7
+	fluidLaserTransferRate = 10000
+	verticalDiggerExtraWhitelist = []
+	verticalDiggerBlacklist = []
+
+[worldgenSettings]
+	generateQuartz = true
+	generateCanola = true
+	generateFlax = true
+	generateCoffee = true
+	generateRice = true
+
+[itemsSettings]
+	drillExtraWhitelist = ["TConstruct:GravelOre"]

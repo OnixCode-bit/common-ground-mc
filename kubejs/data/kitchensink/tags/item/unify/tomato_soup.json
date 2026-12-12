@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:tomato_soup",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:tomato_soup",
+      "required": false
+    }
+  ]
+}

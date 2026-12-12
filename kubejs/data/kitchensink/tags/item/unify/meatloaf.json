@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pamhc2foodcore:meatloafitem",
+      "required": false
+    },
+    {
+      "id": "pastel:meatloaf",
+      "required": false
+    }
+  ]
+}

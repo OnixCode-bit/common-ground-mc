@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "immersiveengineering:biodiesel",
+      "required": false
+    },
+    {
+      "id": "immersivepetroleum:diesel",
+      "required": false
+    },
+    {
+      "id": "oritech:still_diesel",
+      "required": false
+    },
+    {
+      "id": "pneumaticcraft:biodiesel",
+      "required": false
+    },
+    {
+      "id": "pneumaticcraft:diesel",
+      "required": false
+    }
+  ]
+}

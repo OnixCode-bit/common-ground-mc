@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "modularbees:dragon_breath",
+      "required": false
+    }
+  ]
+}

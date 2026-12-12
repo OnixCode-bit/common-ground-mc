@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/nuts_chestnut"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_chestnut"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_chestnut"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_chestnut"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_chestnut"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_chestnut"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_chestnut"
+    },
+    {
+      "tag": "kitchensink:unify/nuts_chestnut"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:chestnut_sapling"
+  }
+}

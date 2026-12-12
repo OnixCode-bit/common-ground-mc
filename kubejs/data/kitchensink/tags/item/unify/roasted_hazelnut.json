@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:roasted_hazelnuts",
+      "required": false
+    },
+    {
+      "id": "productivetrees:roasted_hazelnut",
+      "required": false
+    }
+  ]
+}

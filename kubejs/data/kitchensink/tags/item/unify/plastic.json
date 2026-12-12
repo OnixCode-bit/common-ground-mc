@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "immersiveengineering:plate_duroplast",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:plastic",
+      "required": false
+    },
+    {
+      "id": "oritech:plastic_sheet",
+      "required": false
+    },
+    {
+      "id": "pneumaticcraft:plastic",
+      "required": false
+    }
+  ]
+}

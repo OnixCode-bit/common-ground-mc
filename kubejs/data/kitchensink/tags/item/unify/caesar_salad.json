@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:caesar_salad",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:caesar_salad",
+      "required": false
+    }
+  ]
+}

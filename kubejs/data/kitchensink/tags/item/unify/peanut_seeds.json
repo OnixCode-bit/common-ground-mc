@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:peanut_seed",
+      "required": false
+    },
+    {
+      "id": "extradelight:peanuts",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:peanuts",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:peanutseeditem",
+      "required": false
+    }
+  ]
+}

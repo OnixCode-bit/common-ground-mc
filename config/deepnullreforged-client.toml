@@ -1,0 +1,18 @@
+[hud]
+	showHud = true
+	hudOffsetX = 0
+	hudOffsetY = 0
+	hudBackgroundOpacity = 0.82
+	hudDisplayMs = 5000
+
+[controls]
+	enableShiftScrollSelection = true
+	invertDampNullInteraction = false
+
+[integration]
+	enableUpdateChecker = false
+	showGuideMeHint = true
+
+[visuals]
+	animateDockedNulls = true
+	showFullDeepNullCounts = false

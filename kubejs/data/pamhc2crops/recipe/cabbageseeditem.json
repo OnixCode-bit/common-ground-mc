@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/cabbage"
+    }
+  ],
+  "result": {
+    "id": "pamhc2crops:cabbageseeditem"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "loot_table": "minecraft:chests/ancient_city",
+  "max_result_itemcount": 12,
+  "integrated_loot_tables": {
+    "repurposed_structures:chests/ancient_cities/ocean": 2,
+    "repurposed_structures:chests/ancient_cities/ocean_ice_box": 2
+  }
+}

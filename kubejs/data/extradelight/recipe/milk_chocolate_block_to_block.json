@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/chocolate_bar"
+    },
+    {
+      "tag": "kitchensink:unify/chocolate_bar"
+    },
+    {
+      "tag": "kitchensink:unify/chocolate_bar"
+    },
+    {
+      "tag": "kitchensink:unify/chocolate_bar"
+    },
+    {
+      "tag": "kitchensink:unify/chocolate_bar"
+    },
+    {
+      "tag": "kitchensink:unify/chocolate_bar"
+    },
+    {
+      "tag": "kitchensink:unify/chocolate_bar"
+    },
+    {
+      "tag": "kitchensink:unify/chocolate_bar"
+    },
+    {
+      "tag": "kitchensink:unify/chocolate_bar"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:milk_chocolate_block"
+  }
+}

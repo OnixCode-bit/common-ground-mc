@@ -1,0 +1,25 @@
+[general]
+	teamSupportEnabled = true
+
+[expulsion_pylon]
+	expulsionAllowedDimensions = ["minecraft:overworld"]
+	expulsionWorldSpawnRadius = 1
+	expulsionPylonCanExplode = false
+	expulsionPylonMaxRadius = 2
+
+[infusion_pylon]
+	infusionMinimumDuration = 60
+	infusionRequiredDuration = 3600
+	infusionAppliedDuration = 20
+	infusionChunkloads = true
+	infusionAllowedEffects = []
+	infusionDeniedEffects = ["minecraft:absorption", "tombstone:ghostly_shape"]
+	infusionMaximumPotency = 3
+
+[harvester_pylon]
+	harvesterWorkDelay = 60
+	harvesterRequiresTool = true
+	harvesterCanBeAutomated = false
+	harvesterRequiresPower = false
+	harvesterPowerCost = 5
+	harvesterPowerBuffer = 1000

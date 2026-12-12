@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:pear",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:pear",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:pearitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:pear",
+      "required": false
+    }
+  ]
+}

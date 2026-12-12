@@ -1,0 +1,8 @@
+[rendering]
+	gate_3d_wires = true
+	static_wire_renderer = true
+	static_gate_renderer = true
+
+[lighting]
+	max_lights = -1
+	fabulous_lights = true

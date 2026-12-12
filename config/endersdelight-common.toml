@@ -1,0 +1,13 @@
+[ender_phasing]
+	doesPhasingTeleportPlayer = true
+	doesPhasingTeleportPlayerWhenDamageTakenByWater = false
+	doesWaterHurtPlayerWithPhasingEffect = true
+	horizontalPhasingTeleportRange = 5
+	verticalPhasingTeleportRange = 3
+	cooldownBetweenPhasingTeleports = 10
+
+[void_pepper]
+	spreadRadius = 7
+	spreadAttempts = 15
+	spreadChance = 0.6666666666666666
+	pepperGrowChance = 0.3333333333333333

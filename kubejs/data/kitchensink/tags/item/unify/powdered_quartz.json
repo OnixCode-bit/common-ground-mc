@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "enderio:powdered_quartz",
+      "required": false
+    },
+    {
+      "id": "envirocore:quartz_powder",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:powdered_quartz",
+      "required": false
+    },
+    {
+      "id": "mekanism:dust_quartz",
+      "required": false
+    },
+    {
+      "id": "neovitae:quartz_dust",
+      "required": false
+    },
+    {
+      "id": "oritech:quartz_dust",
+      "required": false
+    },
+    {
+      "id": "synergy:quartz_dust",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:tortilla",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:tortilla",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:tortillaitem",
+      "required": false
+    }
+  ]
+}

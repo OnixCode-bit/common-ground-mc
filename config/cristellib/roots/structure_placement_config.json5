@@ -1,0 +1,17 @@
+{
+	"barrow": {
+		"salt": 314159223,
+		"separation": 45,
+		"spacing": 90
+	},
+	"hut": {
+		"salt": 8266497,
+		"separation": 35,
+		"spacing": 50
+	},
+	"standing_stones": {
+		"salt": 14987612,
+		"separation": 35,
+		"spacing": 60
+	}
+}

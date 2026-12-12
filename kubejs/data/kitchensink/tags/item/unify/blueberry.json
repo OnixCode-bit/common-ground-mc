@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:blueberry",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:blueberry",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:blueberryitem",
+      "required": false
+    },
+    {
+      "id": "twilightforest:blueberry",
+      "required": false
+    }
+  ]
+}

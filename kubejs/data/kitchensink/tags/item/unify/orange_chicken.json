@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:orange_chicken",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:orangechickenitem",
+      "required": false
+    }
+  ]
+}

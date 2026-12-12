@@ -1,0 +1,8 @@
+[Client]
+	renderCombsInCentrifuge = true
+	renderBeesInJars = true
+	mutedBeeNestHelmet = false
+	alwaysChristmas = false
+	neverChristmas = false
+	enableJokes = true
+	renderEntitiesInAmber = true

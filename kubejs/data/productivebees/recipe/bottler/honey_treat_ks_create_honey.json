@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "productivebees:bottler",
+  "fluid": {
+    "fluid": "create:honey",
+    "amount": 250
+  },
+  "ingredient": {
+    "item": "minecraft:honeycomb"
+  },
+  "result": {
+    "id": "productivebees:honey_treat"
+  }
+}

@@ -1,0 +1,34 @@
+	[item_pipe.speed]
+		no_upgrade = 20
+		basic = 15
+		improved = 10
+		advanced = 5
+		ultimate = 1
+
+	[item_pipe.amount]
+		no_upgrade = 4
+		basic = 8
+		improved = 16
+		advanced = 32
+		ultimate = 64
+
+	[fluid_pipe.amount]
+		no_upgrade = 50
+		basic = 100
+		improved = 500
+		advanced = 2000
+		ultimate = 10000
+
+	[energy_pipe.amount]
+		no_upgrade = 256
+		basic = 1024
+		improved = 8192
+		advanced = 32768
+		ultimate = 131072
+
+	[gas_pipe.amount]
+		no_upgrade = 200
+		basic = 400
+		improved = 2000
+		advanced = 8000
+		ultimate = 40000

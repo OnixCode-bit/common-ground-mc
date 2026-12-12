@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivemetalworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "industrialforegoing"
+    }
+  ],
+  "type": "productivemetalworks:item_casting",
+  "cast": {
+    "item": "minecraft:bucket"
+  },
+  "consume_cast": true,
+  "fluid": {
+    "amount": 1000,
+    "fluid": "industrialforegoing:biofuel"
+  },
+  "result": {
+    "count": 1,
+    "id": "oritech:still_biofuel_bucket"
+  }
+}

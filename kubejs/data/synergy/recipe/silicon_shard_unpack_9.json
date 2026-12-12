@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/raw_silicon"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "synergy:silicon_shard"
+  }
+}

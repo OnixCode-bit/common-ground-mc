@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:raspberry_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:raspberry_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:raspberryseeditem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[recipes]
+	sulfurSourceToBlockMapping = []
+
+[tooltipHandler]
+	additionalTooltipHandlerNamespaces = []

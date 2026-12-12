@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "croptopia:cooking_pot"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "kitchensink:unify/beef_ground_raw"
+    },
+    {
+      "tag": "c:pasta"
+    },
+    {
+      "item": "farmersdelight:tomato_sauce"
+    }
+  ],
+  "category": "misc",
+  "result": {
+    "id": "farmersdelight:pasta_with_meatballs"
+  }
+}

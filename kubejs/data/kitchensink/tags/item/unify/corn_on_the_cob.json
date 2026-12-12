@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:corn_on_cob",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:cornonthecobitem",
+      "required": false
+    }
+  ]
+}

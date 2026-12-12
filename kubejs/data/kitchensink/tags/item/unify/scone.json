@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:scones",
+      "required": false
+    },
+    {
+      "id": "pastel:scone",
+      "required": false
+    }
+  ]
+}

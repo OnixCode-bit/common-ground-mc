@@ -1,0 +1,10 @@
+{
+  "type": "extradelight:bottle_fluid",
+  "bottle": {
+    "tag": "kitchensink:unify/tomato_juice"
+  },
+  "fluid": {
+    "amount": 250,
+    "fluid": "extradelight:tomato_juice_fluid"
+  }
+}

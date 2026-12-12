@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:fudge",
+      "required": false
+    },
+    {
+      "id": "merrymaking:fudge",
+      "required": false
+    }
+  ]
+}

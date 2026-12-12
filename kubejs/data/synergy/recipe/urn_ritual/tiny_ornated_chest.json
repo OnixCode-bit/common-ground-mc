@@ -1,0 +1,25 @@
+{
+  "type": "synergy:urn",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "synergy:tiny_wooden_chest"
+    },
+    {
+      "count": 1,
+      "tag": "c:dusts/gold"
+    },
+    {
+      "count": 1,
+      "tag": "kitchensink:unify/plates_advanced_alloy"
+    },
+    {
+      "count": 1,
+      "item": "minecraft:netherite_scrap"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "synergy:tiny_ornated_chest"
+  }
+}

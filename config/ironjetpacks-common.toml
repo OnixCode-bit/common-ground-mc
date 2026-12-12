@@ -1,0 +1,9 @@
+[General]
+	enchantableJetpacks = false
+	curiosIntegration = true
+
+[Recipe]
+	cells = true
+	thrusters = true
+	capacitors = true
+	jetpacks = true

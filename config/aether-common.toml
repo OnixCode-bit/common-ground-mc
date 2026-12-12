@@ -1,0 +1,14 @@
+[Gameplay]
+	"Use default Accessories' menu" = false
+	"Gives player Aether Portal Frame item" = false
+	"Gives starting loot on entry" = true
+	"Reposition attack message above hotbar" = false
+	"Repeat Sun Spirit's battle dialogue" = true
+	"Show Patreon message" = false
+
+["Data Pack"]
+	"Add Temporary Freezing automatically" = false
+	"Add Ruined Portals automatically" = false
+
+[Modpack]
+	"Enables Immersive Portals compatibility" = true

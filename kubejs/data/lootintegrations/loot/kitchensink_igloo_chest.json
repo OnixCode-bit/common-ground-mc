@@ -1,0 +1,30 @@
+{
+  "loot_table": "minecraft:chests/igloo_chest",
+  "max_result_itemcount": 12,
+  "integrated_loot_tables": {
+    "aquamirae:chests/frozen_chest": 2,
+    "aquamirae:chests/maze_camp_chest": 2,
+    "beautify:chests/botanist/botanist_chest_snowy": 2,
+    "formationsoverworld:igloo": 2,
+    "incendium:reactor/office": 2,
+    "incendium:reactor/office_treasure": 2,
+    "irons_spellbooks:chests/ice_spider_den/basement": 2,
+    "irons_spellbooks:chests/ice_spider_den/cask": 2,
+    "irons_spellbooks:chests/ice_spider_den/dungeon": 2,
+    "irons_spellbooks:chests/ice_spider_den/spawner_reward": 2,
+    "irons_spellbooks:chests/ice_spider_den/tower": 2,
+    "irons_spellbooks:chests/impaled_icebreaker/captain_quarters": 2,
+    "irons_spellbooks:chests/impaled_icebreaker/food_barrel": 2,
+    "irons_spellbooks:chests/mountain_tower/ice_barrel": 2,
+    "mos:rafts/snow": 2,
+    "repurposed_structures:chests/dungeons/snow": 2,
+    "repurposed_structures:chests/igloos/grassy": 2,
+    "repurposed_structures:chests/igloos/mangrove": 2,
+    "repurposed_structures:chests/igloos/mushroom": 2,
+    "repurposed_structures:chests/igloos/stone": 2,
+    "snowyspirit:chests/igloo_sled": 2,
+    "wabi_sabi_structures:chests/frost_reactor_plant/frost_reactor_plant_experiment": 2,
+    "wabi_sabi_structures:chests/frost_reactor_plant/frost_reactor_plant_military": 2,
+    "wabi_sabi_structures:chests/ice_shanty/ice_shanty": 2
+  }
+}

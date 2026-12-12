@@ -1,0 +1,6 @@
+[ae2]
+	normalPowerUsagePerTick = 0.0
+	densePowerUsagePerTick = 0.0
+
+[mekanism]
+	canMixChemicalConduitTiers = true

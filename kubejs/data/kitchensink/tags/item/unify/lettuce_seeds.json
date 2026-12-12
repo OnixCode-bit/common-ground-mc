@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:lettuce_seed",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:lettuce_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:lettuceseeditem",
+      "required": false
+    }
+  ]
+}

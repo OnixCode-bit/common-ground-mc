@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:french_fries",
+      "required": false
+    },
+    {
+      "id": "extradelight:french_fries",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "enderio:powdered_coal",
+      "required": false
+    },
+    {
+      "id": "mekanism:dust_coal",
+      "required": false
+    },
+    {
+      "id": "neovitae:coal_dust",
+      "required": false
+    },
+    {
+      "id": "oritech:coal_dust",
+      "required": false
+    },
+    {
+      "id": "synergy:carbon_dust",
+      "required": false
+    }
+  ]
+}

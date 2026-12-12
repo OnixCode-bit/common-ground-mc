@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:garlic_bread",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:garlic_bread",
+      "required": false
+    }
+  ]
+}

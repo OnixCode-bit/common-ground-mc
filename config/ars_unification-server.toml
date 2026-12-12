@@ -1,0 +1,58 @@
+exceptions = []
+
+		[compat.ars_technica.transmutation_focus]
+			cut_double_processing_amount = true
+			cut_double_chance_outputs = true
+			press_double_processing_amount = true
+			press_double_chance_outputs = true
+
+		[crush.mekanism.crusher]
+			priority = 100
+
+		[crush.enderio.sag_mill]
+			priority = 110
+
+		[crush.integrateddynamics.squeezer]
+			priority = 120
+			mechanical = true
+
+		[crush.actuallyadditions.crusher]
+			priority = 80
+
+		[crush.modern_industrialization.macerator]
+			priority = 90
+
+		[crush.immersiveengineering.crusher]
+			priority = 85
+
+		[crush.occultism.crusher]
+			priority = 115
+			tier = 1
+
+		[crush.ae2.inscriber]
+			priority = 20
+
+		[crush.oritech.pulverizer]
+			priority = 105
+
+		[crush.oritech.fragment_forge]
+			priority = -1
+
+		[cut.mekanism.sawmill]
+			priority = 100
+
+		[cut.modern_industrialization.cutting_machine]
+			priority = -1
+
+		[cut.farmersdelight.cutting_board]
+			priority = 60
+
+		[cut.immersiveengineering.sawmill]
+			priority = 80
+
+		[press.modern_industrialization.compressor]
+			priority = 100
+
+			[press.ae2.inscriber.circuit_printing]
+				priority = 200
+				presses = ["ae2:calculation_processor_press", "ae2:engineering_processor_press", "ae2:logic_processor_press", "ae2:silicon_press", "megacells:accumulation_processor_press", "extendedae:concurrent_processor_press", "advanced_ae:quantum_processor_press", "appflux:energy_processor_press"]

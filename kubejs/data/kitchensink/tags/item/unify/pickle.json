@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "culturaldelights:pickle",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:picklesitem",
+      "required": false
+    }
+  ]
+}

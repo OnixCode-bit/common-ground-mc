@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:peanut_butter",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:peanut_butter",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:peanut_butter",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:peanutbutteritem",
+      "required": false
+    }
+  ]
+}

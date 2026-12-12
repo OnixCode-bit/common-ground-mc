@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "brewinandchewin:sweet_berry_jam",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:sweet_berry_jam",
+      "required": false
+    }
+  ]
+}

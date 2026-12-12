@@ -1,0 +1,16 @@
+recycler = 50
+plantingStation = 50
+cnc_stamper = 50
+cnc_lathe = 50
+cnc_rollingMill = 50
+presser = 50
+ambientGasCollector = 100
+largeRotaryCondensentrator = 50
+largeChemicalInfuser = 100
+largeAntiprotonicNucleosynthesizer = 100000
+largePigmentMixer = 100
+
+[replicator]
+	itemReplicator = 102400
+	fluidReplicator = 102400
+	chemicalReplicator = 102400

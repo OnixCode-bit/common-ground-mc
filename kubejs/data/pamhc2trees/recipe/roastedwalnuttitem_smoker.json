@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "tag": "kitchensink:unify/walnut"
+  },
+  "result": {
+    "id": "pamhc2trees:roastedwalnutitem"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:cinnamon_sapling"
+  }
+}

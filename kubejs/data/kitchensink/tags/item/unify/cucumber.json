@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:cucumber",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:cucumber",
+      "required": false
+    },
+    {
+      "id": "extradelight:cucumber",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cucumber",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:cucumberitem",
+      "required": false
+    },
+    {
+      "id": "sushigocrafting:cucumber",
+      "required": false
+    }
+  ]
+}

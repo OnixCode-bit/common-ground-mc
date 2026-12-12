@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "pamhc2foodextended:meatloafsandwichitem",
+      "required": false
+    },
+    {
+      "id": "pastel:meatloaf_sandwich",
+      "required": false
+    }
+  ]
+}

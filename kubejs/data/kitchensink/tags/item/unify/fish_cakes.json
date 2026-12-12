@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:fish_cakes",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:fishcakesitem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+[builder]
+	showProgressHud = true
+
+[scanner]
+	locatorBeaconHeight = 30
+	clientRenderDataTimeout = 10000
+	projectorFlashTimeout = 400
+	baseProjectorVolume = 0.4

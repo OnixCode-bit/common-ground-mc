@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:ostrum_nugget",
+      "required": false
+    },
+    {
+      "id": "moremekanismprocessing:ostrum_nugget",
+      "required": false
+    }
+  ]
+}

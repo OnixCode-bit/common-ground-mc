@@ -1,0 +1,11 @@
+{
+  "loot_table": "minecraft:chests/stronghold_corridor",
+  "max_result_itemcount": 12,
+  "integrated_loot_tables": {
+    "betterstrongholds:chests/cmd_yung": 2,
+    "irons_spellbooks:chests/catacombs/coffin_loot": 2,
+    "irons_spellbooks:chests/catacombs/hidden_trough_treasure": 2,
+    "irons_spellbooks:chests/catacombs/wall_loot": 2,
+    "pastel:chests/city_below/memorial_crypts": 2
+  }
+}

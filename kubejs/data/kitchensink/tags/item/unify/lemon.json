@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:lemon",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:lemon",
+      "required": false
+    },
+    {
+      "id": "extradelight:lemon",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:lemon",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:lemonitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:lemon",
+      "required": false
+    },
+    {
+      "id": "tropicraft:lemon",
+      "required": false
+    }
+  ]
+}

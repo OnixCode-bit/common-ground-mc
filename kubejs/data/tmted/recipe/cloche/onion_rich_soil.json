@@ -1,0 +1,23 @@
+{
+  "type": "immersiveengineering:cloche",
+  "fluid": {
+    "tag": "c:water"
+  },
+  "input": {
+    "tag": "kitchensink:unify/onion"
+  },
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "farmersdelight:onions"
+  },
+  "results": [
+    {
+      "count": 2,
+      "id": "farmersdelight:onion"
+    }
+  ],
+  "soil": {
+    "item": "farmersdelight:rich_soil"
+  },
+  "time": 800
+}

@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "moremekanismprocessing:processing_level",
+      "materialType": "silver",
+      "requireLevel": 2
+    },
+    {
+      "type": "moremekanismprocessing:cooking_dust_into_ingot",
+      "materialType": "silver"
+    }
+  ],
+  "type": "moremekanismprocessing:tag_blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "group": "alltheores:silver_ingot",
+  "ingredient": {
+    "tag": "c:dusts/silver"
+  },
+  "result": {
+    "count": 1,
+    "tag": "c:ingots/silver"
+  }
+}

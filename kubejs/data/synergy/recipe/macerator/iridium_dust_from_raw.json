@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:raw_materials/iridium"
+      }
+    }
+  ],
+  "type": "synergy:machine/macerator",
+  "energy": 500,
+  "input": {
+    "count": 1,
+    "tag": "c:raw_materials/iridium"
+  },
+  "output": {
+    "count": 3,
+    "id": "alltheores:iridium_dust"
+  },
+  "secondary_item": {
+    "chance": 0.25,
+    "item": {
+      "count": 1,
+      "id": "alltheores:iron_dust"
+    }
+  },
+  "ticks": 100
+}

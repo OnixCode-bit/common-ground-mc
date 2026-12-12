@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:tomato_seed",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:tomato_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:tomato_seeds",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:tomatoseeditem",
+      "required": false
+    }
+  ]
+}

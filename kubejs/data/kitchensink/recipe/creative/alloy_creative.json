@@ -1,0 +1,59 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "ANA1N2ANA",
+    "NAAANAAAN",
+    "A3AANAA4A",
+    "NAANSNAAN",
+    "5NNSXSNN6",
+    "NAANSNAAN",
+    "A7AADAA8A",
+    "NAAANAAAN",
+    "ANANNNANA"
+  ],
+  "key": {
+    "1": {
+      "item": "kitchensink:tech_core"
+    },
+    "2": {
+      "item": "kitchensink:arcane_essence"
+    },
+    "3": {
+      "item": "kitchensink:dragon_heart"
+    },
+    "4": {
+      "item": "kitchensink:primordial_matter"
+    },
+    "5": {
+      "item": "kitchensink:dimensional_shard"
+    },
+    "6": {
+      "item": "kitchensink:creation_seed"
+    },
+    "7": {
+      "item": "kitchensink:infinite_gear"
+    },
+    "8": {
+      "item": "kitchensink:network_crystal"
+    },
+    "A": {
+      "item": "allthemodium:unobtainium_allthemodium_alloy_block"
+    },
+    "D": {
+      "item": "minecraft:dragon_egg"
+    },
+    "N": {
+      "item": "allthecompressed:nether_star_block_2x"
+    },
+    "S": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "X": {
+      "item": "extendedcrafting:ultimate_singularity"
+    }
+  },
+  "result": {
+    "id": "evolvedmekanism:alloy_creative",
+    "count": 1
+  }
+}

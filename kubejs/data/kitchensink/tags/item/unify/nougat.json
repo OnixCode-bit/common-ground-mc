@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:nougat",
+      "required": false
+    },
+    {
+      "id": "extradelight:nougat",
+      "required": false
+    }
+  ]
+}

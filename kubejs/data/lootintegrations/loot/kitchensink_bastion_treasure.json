@@ -1,0 +1,12 @@
+{
+  "loot_table": "minecraft:chests/bastion_treasure",
+  "max_result_itemcount": 12,
+  "integrated_loot_tables": {
+    "incendium:lab/piglin_loot": 2,
+    "irons_spellbooks:chests/battleground/piglin_camp": 2,
+    "repurposed_structures:chests/bastions/underground/bridge": 2,
+    "repurposed_structures:chests/bastions/underground/other": 2,
+    "repurposed_structures:chests/bastions/underground/skeleton_horse_stable": 2,
+    "repurposed_structures:chests/bastions/underground/treasure": 2
+  }
+}

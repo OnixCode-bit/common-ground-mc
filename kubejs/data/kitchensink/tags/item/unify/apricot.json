@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:apricot",
+      "required": false
+    },
+    {
+      "id": "pamhc2trees:apricotitem",
+      "required": false
+    },
+    {
+      "id": "productivetrees:apricot",
+      "required": false
+    }
+  ]
+}

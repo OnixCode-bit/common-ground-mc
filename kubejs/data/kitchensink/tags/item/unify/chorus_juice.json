@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "endersdelight:chorus_juice",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:chorusjuiceitem",
+      "required": false
+    }
+  ]
+}

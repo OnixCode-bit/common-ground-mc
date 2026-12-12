@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1K3ETE3K1",
+    "43L2F2L34",
+    "2E25T52E2",
+    "VTFTBTFTR",
+    "2E25T52E2",
+    "43L2F2L34",
+    "1K3ETE3K1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "ars_nouveau:arcane_core"
+    },
+    "2": {
+      "item": "ars_nouveau:source_gem"
+    },
+    "3": {
+      "item": "ars_nouveau:greater_experience_gem"
+    },
+    "4": {
+      "item": "malum:soul_stained_steel_ingot"
+    },
+    "5": {
+      "item": "forbidden_arcanus:quantum_core"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "malum:block_of_malignant_pewter"
+    },
+    "N": {
+      "item": "irons_spellbooks:legendary_ink"
+    },
+    "O": {
+      "item": "malum:block_of_soul_stained_steel"
+    },
+    "P": {
+      "item": "astralsorcery:attuned_celestial_crystal"
+    },
+    "Q": {
+      "item": "forbidden_arcanus:deorum_ingot"
+    },
+    "R": {
+      "item": "mysticalagradditions:insanium_block"
+    },
+    "S": {
+      "item": "occultism:dimensional_matrix"
+    },
+    "T": {
+      "item": "ars_nouveau:archmage_spell_book"
+    },
+    "V": {
+      "item": "neovitae:prismatic_spiritus_gem"
+    }
+  },
+  "result": {
+    "id": "ars_nouveau:creative_spell_book",
+    "count": 1
+  }
+}

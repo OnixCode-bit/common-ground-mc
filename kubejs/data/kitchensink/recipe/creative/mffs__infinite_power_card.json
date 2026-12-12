@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "mffs:projector"
+    },
+    "2": {
+      "item": "mffs:battery"
+    },
+    "3": {
+      "item": "mffs:remote_controller"
+    },
+    "4": {
+      "item": "fluxnetworks:flux_core"
+    },
+    "5": {
+      "item": "appflux:core_256m"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "mffs:coercion_deriver"
+    },
+    "N": {
+      "item": "mffs:biometric_identifier"
+    },
+    "O": {
+      "item": "mffs:interdiction_matrix"
+    },
+    "P": {
+      "item": "fluxnetworks:gargantuan_flux_storage"
+    },
+    "Q": {
+      "item": "bigreactors:insanite_block"
+    },
+    "R": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "S": {
+      "item": "draconicevolution:awakened_core"
+    },
+    "T": {
+      "item": "mffs:fortron_capacitor"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "draconicevolution:chaotic_energy_core"
+    }
+  },
+  "result": {
+    "id": "mffs:infinite_power_card",
+    "count": 1
+  }
+}

@@ -1,0 +1,32 @@
+[staff_charge]
+	staffChargeRate = 100
+
+[soul_ward]
+	soulWardPhysical = 0.699999988079071
+	soulWardMagic = 0.10000000149011612
+	soulWardRate = 100
+
+[malignant_aegis]
+	malignantAegisRate = 200
+
+[spirit]
+	noFancySpirits = false
+
+	[spirit.spawner]
+		lameSpawners = false
+
+	[spirit.defaults]
+		defaultSpiritValues = true
+
+	[compat.irons_spellbooks]
+		ironsSpellbooksPlayerSpiritDrops = true
+		ironsSpellbooksNonPlayerSpiritDrops = true
+
+[progression]
+	hide_recipes = true
+
+[codex]
+	enableCodexDrop = true
+
+[magic_damage]
+	magicDamageReducedArmorPiercing = true

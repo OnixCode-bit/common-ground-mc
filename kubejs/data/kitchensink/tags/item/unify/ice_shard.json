@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:ice_shard",
+      "required": false
+    },
+    {
+      "id": "spider_overhaul:ice_shard",
+      "required": false
+    }
+  ]
+}

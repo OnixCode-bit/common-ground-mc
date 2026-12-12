@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/milk_bottle"
+    }
+  ],
+  "results": [
+    {
+      "id": "minersdelight:copper_cup"
+    },
+    {
+      "id": "minecraft:milk",
+      "amount": 1000
+    }
+  ]
+}

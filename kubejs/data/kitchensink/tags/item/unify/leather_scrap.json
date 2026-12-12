@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "butchercraft:leather_scrap",
+      "required": false
+    },
+    {
+      "id": "silentgear:leather_scrap",
+      "required": false
+    }
+  ]
+}

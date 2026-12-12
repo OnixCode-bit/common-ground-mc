@@ -1,0 +1,62 @@
+[Cheese]
+	cheesePressDuration = 2400
+	fondueWheelMeltDuration = 100
+	fonduePieceMeltDuration = 40
+	cookingPotSkimBonus = 15
+	milkCanFillChance = 2
+	milkCanCowRange = 3
+
+[Animals]
+	woolyCowMaxWool = 3
+	enableWarpedCowPortalSpawn = true
+	warpedCowPortalSpawnRarity = 200
+	woolyCowSpawnWeight = 14
+	woolyCowMinGroupSize = 3
+	woolyCowMaxGroupSize = 6
+	warpedCowSpawnWeight = 60
+	warpedCowMinGroupSize = 2
+	warpedCowMaxGroupSize = 4
+	waterBuffaloSpawnWeight = 8
+	waterBuffaloMinGroupSize = 2
+	waterBuffaloMaxGroupSize = 3
+
+[Weather]
+	woodenCauldronRainFillChance = 5
+	woodenCauldronSnowFillChance = 10
+
+[Camera]
+	enableCameraFlash = true
+	cameraFlashRange = 8
+	cameraFlashDuration = 100
+	cameraTimerDuration = 60
+	cameraMaxPaper = 16
+	cameraCooldown = 20
+
+[Tools]
+	feltingNeedleUseDuration = 120
+	climbingRopeMaxLength = 12
+
+[Armor]
+	enableFurSetBonus = true
+	furSetKnockbackResistance = 20
+
+[World]
+	enableLimestoneCliffs = true
+
+["Info Tooltips"]
+	showFonduePotInfo = true
+	showCheeseRackInfo = true
+	showCookingPotInfo = true
+	showMilkCanInfo = true
+	showCheesePressInfo = true
+	showCameraInfo = true
+
+[Effects]
+
+	[Effects."Completionist Banner Effect"]
+		bannerGiveEffect = true
+		bannerEffectRadius = 8
+		bannerEffectAmplifier = 1
+
+[Misc]
+	animations = true

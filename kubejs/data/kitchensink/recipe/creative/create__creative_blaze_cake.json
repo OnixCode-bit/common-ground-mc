@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "create:precision_mechanism"
+    },
+    "2": {
+      "item": "create:andesite_alloy"
+    },
+    "3": {
+      "item": "create:sturdy_sheet"
+    },
+    "4": {
+      "item": "farmersdelight:honey_glazed_ham_block"
+    },
+    "5": {
+      "item": "vinery:jellie_wine"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "create:mechanical_arm"
+    },
+    "N": {
+      "item": "create:schematicannon"
+    },
+    "O": {
+      "item": "create:track_station"
+    },
+    "P": {
+      "item": "create:elevator_pulley"
+    },
+    "Q": {
+      "item": "minecraft:enchanted_golden_apple"
+    },
+    "R": {
+      "item": "farmersdelight:roast_chicken_block"
+    },
+    "S": {
+      "item": "minecraft:elytra"
+    },
+    "T": {
+      "item": "create:blaze_cake"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "projecte:red_matter_block"
+    }
+  },
+  "result": {
+    "id": "create:creative_blaze_cake",
+    "count": 1
+  }
+}

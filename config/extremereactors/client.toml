@@ -1,0 +1,5 @@
+[client]
+	disableReactorParticles = false
+	disableTurbineParticles = false
+	disableApiTooltips = false
+	disablePatchouliTweaks = false

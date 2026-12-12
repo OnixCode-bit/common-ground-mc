@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extendedterminal:charged_ender_pearl",
+      "required": false
+    },
+    {
+      "id": "myotus:charged_ender_pearl",
+      "required": false
+    }
+  ]
+}

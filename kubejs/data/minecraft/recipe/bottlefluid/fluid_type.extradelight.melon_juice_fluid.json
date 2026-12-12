@@ -1,0 +1,10 @@
+{
+  "type": "extradelight:bottle_fluid",
+  "bottle": {
+    "tag": "kitchensink:unify/melon_juice"
+  },
+  "fluid": {
+    "amount": 250,
+    "fluid": "extradelight:melon_juice_fluid"
+  }
+}

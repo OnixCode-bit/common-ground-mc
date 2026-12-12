@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:chicken_pie",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:chickenpotpieitem",
+      "required": false
+    }
+  ]
+}

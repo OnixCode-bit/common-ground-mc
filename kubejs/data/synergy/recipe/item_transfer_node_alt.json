@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "item_node",
+  "key": {
+    "B": {
+      "item": "minecraft:ender_pearl"
+    },
+    "C": {
+      "tag": "kitchensink:unify/wooden_chest"
+    },
+    "P": {
+      "item": "synergy:pipe"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "S": {
+      "tag": "c:stones"
+    }
+  },
+  "pattern": [
+    " P ",
+    "RBR",
+    "SCS"
+  ],
+  "result": {
+    "count": 4,
+    "id": "synergy:item_transfer_node"
+  }
+}

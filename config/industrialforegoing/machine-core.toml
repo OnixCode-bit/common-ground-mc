@@ -1,0 +1,19 @@
+	[MachineCoreConfig.LatexProcessingUnitConfig]
+		maxProgress = 100
+		powerPerTick = 20
+		maxStoredPower = 10000
+		maxLatexTankSize = 16000
+		maxWaterTankSize = 16000
+
+	[MachineCoreConfig.FluidExtractorConfig]
+		maxProgress = 100
+		powerPerOperation = 500
+		maxStoredPower = 10000
+		maxLatexTankSize = 1000
+
+	[MachineCoreConfig.DissolutionChamberConfig]
+		maxProgress = 100
+		powerPerTick = 90
+		maxStoredPower = 10000
+		maxInputTankSize = 8000
+		maxOutputTankSize = 16000

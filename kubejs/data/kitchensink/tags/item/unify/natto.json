@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "doggytalents:natto",
+      "required": false
+    },
+    {
+      "id": "extradelight:natto_item",
+      "required": false
+    }
+  ]
+}

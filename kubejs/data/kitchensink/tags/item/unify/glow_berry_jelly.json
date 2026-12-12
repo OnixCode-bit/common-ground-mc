@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "expandeddelight:glow_berry_jelly",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:glowberryjellyitem",
+      "required": false
+    }
+  ]
+}

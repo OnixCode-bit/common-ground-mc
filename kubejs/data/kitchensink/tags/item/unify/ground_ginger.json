@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:ground_ginger",
+      "required": false
+    },
+    {
+      "id": "merrymaking:ground_ginger",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:candied_ginger",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:candiedgingeritem",
+      "required": false
+    }
+  ]
+}

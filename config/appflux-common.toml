@@ -1,0 +1,12 @@
+[flux_cell]
+	amount = 1048576
+
+[flux_accessor]
+	io_limit = 0
+	enable = false
+
+[misc]
+	enable = false
+
+[third_party_support]
+	enable_mi = true

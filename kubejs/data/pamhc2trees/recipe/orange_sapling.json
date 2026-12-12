@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/orange"
+    },
+    {
+      "tag": "kitchensink:unify/orange"
+    },
+    {
+      "tag": "kitchensink:unify/orange"
+    },
+    {
+      "tag": "kitchensink:unify/orange"
+    },
+    {
+      "tag": "kitchensink:unify/orange"
+    },
+    {
+      "tag": "kitchensink:unify/orange"
+    },
+    {
+      "tag": "kitchensink:unify/orange"
+    },
+    {
+      "tag": "kitchensink:unify/orange"
+    },
+    {
+      "tag": "minecraft:saplings"
+    }
+  ],
+  "result": {
+    "id": "pamhc2trees:orange_sapling"
+  }
+}

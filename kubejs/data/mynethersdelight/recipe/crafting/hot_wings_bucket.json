@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/hot_wings"
+    },
+    {
+      "tag": "kitchensink:unify/hot_wings"
+    },
+    {
+      "tag": "kitchensink:unify/hot_wings"
+    },
+    {
+      "item": "minecraft:bucket"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mynethersdelight:hot_wings_bucket"
+  }
+}

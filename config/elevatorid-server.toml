@@ -1,0 +1,10 @@
+[General]
+	sameColor = false
+	range = 384
+	activationRange = 6
+	precisionTarget = true
+	mobSpawn = false
+	resetPitchNormal = false
+	resetPitchDirectional = true
+	useXP = false
+	XPPointsAmount = 1

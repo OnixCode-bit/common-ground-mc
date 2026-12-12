@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","key":{"#":{"tag":"c:ingots/steel"},"P":{"item":"alltheores:steel_ingot"}},"pattern":["###","#P#","###"],"result":{"count":1,"id":"alltheores:steel_block"}}

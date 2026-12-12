@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:graham_cracker",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:graham_crackers",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_cuttingboard"
+    },
+    {
+      "tag": "kitchensink:unify/meatloaf"
+    },
+    {
+      "tag": "c:bread"
+    },
+    {
+      "tag": "c:condiments/ketchup"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:meatloafsandwichitem",
+    "count": 1
+  }
+}

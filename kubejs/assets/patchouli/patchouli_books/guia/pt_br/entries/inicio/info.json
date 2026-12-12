@@ -1,0 +1,16 @@
+{
+  "name": "Informação no jogo",
+  "icon": "minecraft:spyglass",
+  "category": "patchouli:inicio",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(item)Jade$(): mostra o bloco ou mob que você está olhando.$(li)$(item)Simple Loot Viewer$(): o que um baú ou mob pode dropar.$(li)$(item)Bússola do Explorador$(): aponta a estrutura mais próxima do tipo escolhido.$(li)$(item)Bússola da Natureza$(): o mesmo para biomas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dicas na tela de carregamento também explicam as regras do pack."
+    }
+  ]
+}

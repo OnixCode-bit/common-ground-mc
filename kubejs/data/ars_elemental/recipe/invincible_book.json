@@ -1,0 +1,36 @@
+{
+  "type": "ars_elemental:netherite_upgrade",
+  "keepNbtOfReagent": true,
+  "pedestalItems": [
+    {
+      "item": "minecraft:netherite_ingot"
+    },
+    {
+      "item": "ars_nouveau:earth_essence"
+    },
+    {
+      "item": "ars_nouveau:water_essence"
+    },
+    {
+      "item": "ars_nouveau:fire_essence"
+    },
+    {
+      "item": "ars_nouveau:air_essence"
+    }
+  ],
+  "reagent": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "ars_nouveau:spellbook"
+    },
+    "subtracted": [
+      {
+        "item": "ars_nouveau:creative_spell_book"
+      },
+      {
+        "item": "allthearcanistgear:creative_spell_book"
+      }
+    ]
+  },
+  "sourceCost": 2000
+}

@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "evolvedmekanism:alloy_singular"
+    },
+    "2": {
+      "item": "mekanism:alloy_atomic"
+    },
+    "3": {
+      "item": "mekanism:pellet_polonium"
+    },
+    "4": {
+      "item": "enderstorage:ender_tank"
+    },
+    "5": {
+      "item": "dimstorage:dimensional_tank"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "mekanism:sps_casing"
+    },
+    "N": {
+      "item": "mekanism:supercharged_coil"
+    },
+    "O": {
+      "item": "mekanismgenerators:fusion_reactor_controller"
+    },
+    "P": {
+      "item": "mekanism:antiprotonic_nucleosynthesizer"
+    },
+    "Q": {
+      "item": "mekanism:ultimate_fluid_tank"
+    },
+    "R": {
+      "item": "allthecompressed:unobtainium_block_2x"
+    },
+    "S": {
+      "item": "allthecompressed:nether_star_block_2x"
+    },
+    "T": {
+      "item": "evolvedmekanism:multiversal_chemical_tank"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "megacells:fluid_storage_cell_256m"
+    }
+  },
+  "result": {
+    "id": "mekanism:creative_chemical_tank",
+    "count": 1
+  }
+}

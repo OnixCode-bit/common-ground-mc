@@ -1,0 +1,3 @@
+use_compact_tree = false
+screenshot_show_count = false
+show_missing_only_by_default = false

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:chili",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:chiliitem",
+      "required": false
+    }
+  ]
+}

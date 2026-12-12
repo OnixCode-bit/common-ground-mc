@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "immersiveengineering:nugget_netherite",
+      "required": false
+    },
+    {
+      "id": "inventorypets:nugget_netherite",
+      "required": false
+    }
+  ]
+}

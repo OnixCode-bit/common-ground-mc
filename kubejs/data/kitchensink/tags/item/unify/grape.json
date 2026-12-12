@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:grape",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:grapes",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:grapeitem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/grain"
+    },
+    {
+      "tag": "c:foods/egg"
+    },
+    {
+      "tag": "c:items/sugar"
+    },
+    {
+      "tag": "c:foods/butter"
+    },
+    {
+      "tag": "c:items/salt"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    }
+  ],
+  "result": {
+    "count": 8,
+    "id": "herbsandharvest:snickerdoodle_cookie"
+  }
+}

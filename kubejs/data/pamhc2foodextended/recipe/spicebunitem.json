@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_bakeware"
+    },
+    {
+      "tag": "c:flour"
+    },
+    {
+      "tag": "c:milk"
+    },
+    {
+      "tag": "c:spices/groundnutmeg"
+    },
+    {
+      "tag": "c:spices/groundcinnamon"
+    },
+    {
+      "tag": "kitchensink:unify/raisins"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodextended:spicebunitem",
+    "count": 1
+  }
+}

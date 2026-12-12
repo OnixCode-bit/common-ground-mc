@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/cooked_crab"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 4,
+        "id": "crabbersdelight:crab_legs"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "herbsandharvest:pan"
+    },
+    {
+      "item": "herbsandharvest:salmon_steak"
+    },
+    {
+      "tag": "kitchensink:unify/asparagus"
+    },
+    {
+      "tag": "c:foods/lemon"
+    },
+    {
+      "tag": "c:foods/minced_garlic"
+    },
+    {
+      "tag": "c:foods/butter"
+    },
+    {
+      "item": "herbsandharvest:chopped_dill"
+    },
+    {
+      "tag": "c:items/salt"
+    },
+    {
+      "tag": "c:items/pepper"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:unbaked_salmon_meal"
+  }
+}

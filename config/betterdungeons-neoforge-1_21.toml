@@ -1,0 +1,18 @@
+	["YUNG's Better Dungeons".General]
+		"Enable Skulls & Heads" = true
+		"Enable Nether Blocks in Dungeons" = true
+
+	["YUNG's Better Dungeons"."Zombie Dungeons"]
+		"Zombie Dungeon Surface Entrance Staircase Max Length" = 20
+
+	["YUNG's Better Dungeons"."Small Dungeons"]
+		"Small Dungeon Max Banner Count" = 2
+		"Small Dungeon Min Chest Count" = 1
+		"Small Dungeon Max Chest Count" = 2
+		"Allow Ore Blocks in Corners" = true
+
+	["YUNG's Better Dungeons"."Small Nether Dungeons"]
+		"Enable Small Nether Dungeons" = false
+		"Wither Skeletons From Spawners Drop Wither Skeleton Skulls" = true
+		"Blazes From Spawners Drop Blaze Rods" = true
+		"Small Nether Dungeon Max Banner Count" = 2

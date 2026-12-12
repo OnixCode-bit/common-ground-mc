@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:sweetpotato",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:sweet_potato",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:sweet_potato",
+      "required": false
+    },
+    {
+      "id": "pamhc2crops:sweetpotatoitem",
+      "required": false
+    }
+  ]
+}

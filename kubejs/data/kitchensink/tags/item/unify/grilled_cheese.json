@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "croptopia:grilled_cheese",
+      "required": false
+    },
+    {
+      "id": "expandeddelight:grilled_cheese",
+      "required": false
+    },
+    {
+      "id": "extradelight:grilled_cheese",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:grilledcheeseitem",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:cheese_toastie",
+      "required": false
+    }
+  ]
+}

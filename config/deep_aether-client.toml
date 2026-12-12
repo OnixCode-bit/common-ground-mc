@@ -1,0 +1,8 @@
+[Rendering]
+	"Switches to legacy mob models" = false
+	"Always Enable Halloween Slider" = false
+	"Never Enable Halloween Slider" = false
+
+[Gui]
+	"Stratus Cooldown Indicator Horizontal Position" = 354
+	"Stratus Cooldown Indicator Vertical Position" = 17

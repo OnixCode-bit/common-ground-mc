@@ -1,0 +1,36 @@
+[atomizer]
+	energyCapacity = 100000
+	energyPerTick = 50
+	ticksPerOperation = 50
+	fluidCapacity = 16000
+
+[compactor]
+	energyCapacity = 100000
+	energyPerTick = 50
+	ticksPerOperation = 50
+
+[combiner]
+	energyCapacity = 100000
+	energyPerTick = 200
+	ticksPerOperation = 50
+
+[dissolver]
+	energyCapacity = 100000
+	energyPerTick = 100
+	ticksPerOperation = 50
+
+[liquifier]
+	energyCapacity = 100000
+	energyPerTick = 50
+	ticksPerOperation = 100
+	fluidCapacity = 16000
+
+[fission]
+	energyCapacity = 100000
+	energyPerTick = 300
+	ticksPerOperation = 50
+
+[fusion]
+	energyCapacity = 100000
+	energyPerTick = 300
+	ticksPerOperation = 50

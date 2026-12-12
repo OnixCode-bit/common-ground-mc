@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "herbsandharvest:bread_slice",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:bread_slice",
+      "required": false
+    }
+  ]
+}

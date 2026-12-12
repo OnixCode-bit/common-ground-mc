@@ -1,0 +1,9 @@
+[general]
+	enabled = true
+	cost = 50
+	starter = false
+	per_spell_limit = 2147483647
+	glyph_tier = 2
+	augment_limits = ["ars_nouveau:glyph_amplify=2"]
+	augment_cost_overrides = []
+	invalid_combos = []

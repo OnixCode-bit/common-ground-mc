@@ -1,0 +1,11 @@
+{
+  "name": "singularity.kitchensink.zinc",
+  "colors": [
+    "c9d1c8",
+    "8a948a"
+  ],
+  "materialCount": 10000,
+  "ingredient": {
+    "tag": "c:ingots/zinc"
+  }
+}

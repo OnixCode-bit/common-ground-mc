@@ -1,0 +1,15 @@
+[recipes]
+	enableBulkColoring = true
+	enableBulkFreezing = true
+	enableBulkSanding = true
+	enableBulkEnding = true
+
+[dyeFluid]
+	dyeFluidBlockContactColorsItems = true
+	dyeFluidBlockContactColorsLivingEntities = true
+	dyeFluidBlockContactConsumesSource = false
+	dyeFluidOpenPipeColorsItems = true
+	dyeFluidOpenPipeColorsLivingEntities = true
+
+[dragonBreath]
+	mobJarGenerationAmount = 50

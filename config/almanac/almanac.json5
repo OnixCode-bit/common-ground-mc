@@ -1,0 +1,24 @@
+{
+
+  "enableNbtFix": false,
+
+  "blacklistItems": [
+    "alexscaves:sack_of_sating",
+    "hexerei:*",
+    "spelunkery:*",
+    "minecraft:spyglass",
+    "technicalcores:*"
+  ],
+
+  "menuBackground": "",
+
+  "menuBackgroundBlurPercent": 0,
+
+  "menuBackgroundDimPercent": 55,
+
+  "menuBackgroundFps": 30,
+
+  "menuMusic": "",
+
+  "menuMusicVolumePercent": 30
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "dungeonsdelight:haggis",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:haggisitem",
+      "required": false
+    }
+  ]
+}

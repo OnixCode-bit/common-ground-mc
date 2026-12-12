@@ -1,0 +1,10 @@
+retrogen = true
+verboseSpawn = false
+generateOreNether = true
+generateOreEnd = false
+generateOreOther = true
+otherBiomeBlacklist = ["minecraft:the_void"]
+generateCrystalsNether = true
+generateCrystalsOther = true
+crystalSpawnChance = 0.3
+crystalSpawnTries = 20

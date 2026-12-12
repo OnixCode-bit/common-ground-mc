@@ -1,0 +1,40 @@
+{
+  "type": "culturaldelights:aging",
+  "cooktime": 200,
+  "ingredients": [
+    {
+      "tag": "c:buckets/water"
+    },
+    {
+      "item": "minecraft:ice"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "type": "neoforge:compound",
+      "children": [
+        {
+          "tag": "kitchensink:unify/cinnamon"
+        },
+        {
+          "tag": "c:crops/ginger"
+        }
+      ]
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:fruits/lemon"
+    }
+  ],
+  "temperature": "cold",
+  "container": {
+    "item": "minecraft:glass_bottle"
+  },
+  "result": {
+    "id": "culturaldelights:cola",
+    "count": 1
+  }
+}

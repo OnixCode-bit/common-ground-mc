@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/plum"
+    },
+    {
+      "tag": "c:foods/butter"
+    },
+    {
+      "tag": "c:foods/egg"
+    },
+    {
+      "tag": "c:foods/grain"
+    },
+    {
+      "tag": "c:items/sugar"
+    },
+    {
+      "tag": "kitchensink:unify/cinnamon"
+    },
+    {
+      "tag": "c:foods/milk"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "herbsandharvest:plum_pudding"
+  }
+}

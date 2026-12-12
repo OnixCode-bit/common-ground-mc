@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "doggytalents:gyudon",
+      "required": false
+    },
+    {
+      "id": "dungeonsdelight:gyudon",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:gyudonitem",
+      "required": false
+    }
+  ]
+}

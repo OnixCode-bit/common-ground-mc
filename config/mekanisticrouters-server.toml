@@ -1,0 +1,8 @@
+baseChemicalRate = 1000
+chemicalModuleEnergyCost = 0
+chemicalModule2EnergyCost = 0
+chemicalRefillModuleEnergyCost = 0
+chemicalModule2BaseRange = 12
+chemicalModule2MaxRange = 24
+mBperChemicalUpgrade = 200
+radiationTransfer = false

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "extradelight:bbq_jar_item",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:bbqsauceitem",
+      "required": false
+    }
+  ]
+}

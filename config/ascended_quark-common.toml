@@ -1,0 +1,59 @@
+[general]
+	"Enable 'aq' Button" = false
+	"'aq' Button on the Right" = false
+	"Disable A Q Menu Effects" = false
+	"Enable Onboarding" = true
+
+[categories]
+	aether = true
+	deep_aether = true
+
+[aether]
+	"A Q Buttons" = true
+	"A Q Hedges" = true
+	"A Q Pickarang" = true
+	"A Q Rod" = true
+	"Aether Brick Types" = true
+	"Aether Variant Animal Textures" = true
+	"Ambrosium Lamp" = true
+	"Ambrosium Torch Arrow" = true
+	"Ascended Quark Vertical Slabs" = true
+	"Compressed Block" = true
+	"Extra Slime And Swet In A Bucket" = true
+	"Holystone Furnace" = true
+	"Quicksoil Framed Glass" = true
+	"Skyroot Quark Blocks" = true
+	"Skyroot Stool" = true
+
+	[aether.a_q_buttons]
+		"Enable Zanite" = true
+
+	[aether.a_q_pickarang]
+		"Enable Flamerang" = true
+
+	[aether.aether_brick_types]
+		"Enable Quicksoil Bricks" = true
+		"Enable Aether Dirt Bricks" = true
+		"Enable  Polished Icestone and Icestone Bricks" = true
+
+	[aether.aether_variant_animal_textures]
+		"Enable Phyg" = true
+		"Enable Aerbunny" = true
+		"Enable Zephyr" = true
+		"Enable Cockatrice" = true
+
+	[aether.extra_slime_and_swet_in_a_bucket]
+		"Are Swets Exited In The Aether" = true
+		"Are Swet Buckets Enabled" = true
+
+	[aether.skyroot_quark_blocks]
+		"Ignore Anti Overlap" = false
+
+[deep_aether]
+	"Deep Aether Vertical Slab" = true
+	"Deep Aether Wood" = true
+	"Golden Berries Crate" = true
+	"More Aether Mud Blocks" = true
+
+	[deep_aether.deep_aether_wood]
+		"Ignore Anti Overlap" = false

@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "butchercraft"
+    }
+  ],
+  "type": "evilcraft:blood_infuser",
+  "input_item": {
+    "item": "evilcraft:dull_dust"
+  },
+  "input_fluid": {
+    "id": "butchercraft:blood_fluid",
+    "amount": 500
+  },
+  "output_item": {
+    "id": "minecraft:redstone"
+  },
+  "duration": 100,
+  "xp": 0.2,
+  "tier": 2
+}

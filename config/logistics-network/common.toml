@@ -1,0 +1,18 @@
+dropNodeItem = true
+debugMode = false
+nodeAccessMode = "Teams"
+alignChannelDelays = false
+
+[backoff]
+	backoffMaxTicks = 40
+	backoffItem = true
+	backoffFluid = true
+	backoffEnergy = true
+	backoffChemical = true
+	backoffSource = true
+
+[async]
+	asyncPlanning = false
+	asyncWorkerThreads = 0
+	asyncCommitBudgetUs = 2000
+	asyncMaxOccupiedSlots = 200000

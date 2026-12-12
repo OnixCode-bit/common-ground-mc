@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1K3ETE3K1",
+    "43L2F2L34",
+    "2E25T52E2",
+    "VTFTBTFTR",
+    "2E25T52E2",
+    "43L2F2L34",
+    "1K3ETE3K1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "pipez:advanced_upgrade"
+    },
+    "2": {
+      "item": "pipez:universal_pipe"
+    },
+    "3": {
+      "item": "pipez:improved_upgrade"
+    },
+    "4": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "5": {
+      "item": "pipez:ultimate_upgrade"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/ender_star"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "laserio:overclocker_node"
+    },
+    "N": {
+      "item": "projecte:red_matter_block"
+    },
+    "O": {
+      "item": "evolvedmekanism:multiversal_control_circuit"
+    },
+    "P": {
+      "item": "draconicevolution:chaotic_core"
+    },
+    "Q": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "R": {
+      "item": "sfm:manager"
+    },
+    "S": {
+      "item": "advanced_ae:quantum_core"
+    },
+    "T": {
+      "item": "pipez:ultimate_upgrade"
+    },
+    "V": {
+      "item": "oritech:machine_core_7"
+    }
+  },
+  "result": {
+    "id": "pipez:infinity_upgrade",
+    "count": 1
+  }
+}

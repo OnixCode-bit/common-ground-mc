@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "create:electron_tube",
+      "required": false
+    },
+    {
+      "id": "synergy:electron_tube",
+      "required": false
+    }
+  ]
+}

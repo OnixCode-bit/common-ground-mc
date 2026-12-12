@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "butchercraft"
+    }
+  ],
+  "type": "evilcraft:blood_infuser",
+  "input_item": {
+    "item": "minecraft:dirt"
+  },
+  "input_fluid": {
+    "id": "butchercraft:blood_fluid",
+    "amount": 350
+  },
+  "output_item": {
+    "id": "minecraft:grass_block"
+  },
+  "duration": 300,
+  "xp": 0.1,
+  "tier": 1
+}

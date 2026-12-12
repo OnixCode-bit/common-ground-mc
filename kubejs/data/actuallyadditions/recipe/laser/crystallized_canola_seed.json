@@ -1,0 +1,10 @@
+{
+  "type": "actuallyadditions:laser",
+  "energy": 2000,
+  "ingredient": {
+    "tag": "kitchensink:unify/canola_seed"
+  },
+  "result": {
+    "id": "actuallyadditions:crystallized_canola_seed"
+  }
+}

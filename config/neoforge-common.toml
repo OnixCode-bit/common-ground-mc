@@ -1,0 +1,5 @@
+logUntranslatedItemTagWarnings = "SILENCED"
+logLegacyTagWarnings = "DEV_SHORT"
+attributeAdvancedTooltipDebugInfo = true
+splitPacketMaxSizeLimitMb = 128
+maxAdhocChannelLimit = 2048

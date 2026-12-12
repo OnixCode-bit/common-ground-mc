@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1LL3T3LL1",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1LL3T3LL1",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "excessive_utilities:opinium_core"
+    },
+    "2": {
+      "item": "excessive_utilities:block_of_bedrockium"
+    },
+    "3": {
+      "item": "excessive_utilities:demon_ingot"
+    },
+    "4": {
+      "item": "fluxnetworks:flux_core"
+    },
+    "5": {
+      "item": "appflux:core_256m"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "excessive_utilities:rainbow_generator"
+    },
+    "N": {
+      "item": "excessive_utilities:resonator"
+    },
+    "O": {
+      "item": "excessive_utilities:ender_quarry"
+    },
+    "P": {
+      "item": "excessive_utilities:wireless_fe_transmitter"
+    },
+    "Q": {
+      "item": "appflux:fe_256m_cell"
+    },
+    "R": {
+      "item": "rftoolspower:power_core3"
+    },
+    "S": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "T": {
+      "item": "excessive_utilities:nether_star_generator"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "draconicevolution:awakened_core"
+    }
+  },
+  "result": {
+    "id": "excessive_utilities:creative_energy_source",
+    "count": 1
+  }
+}

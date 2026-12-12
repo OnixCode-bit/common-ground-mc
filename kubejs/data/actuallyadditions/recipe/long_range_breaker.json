@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "actuallyadditions:breaker"
+    },
+    "V": {
+      "tag": "kitchensink:unify/void_crystal"
+    }
+  },
+  "pattern": [
+    "AAA",
+    " V "
+  ],
+  "result": {
+    "count": 1,
+    "id": "actuallyadditions:long_range_breaker"
+  }
+}

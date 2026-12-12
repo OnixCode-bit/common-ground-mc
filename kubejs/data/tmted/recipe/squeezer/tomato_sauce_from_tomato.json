@@ -1,0 +1,11 @@
+{
+  "type": "immersiveengineering:squeezer",
+  "energy": 3200,
+  "fluid": {
+    "amount": 80,
+    "id": "tmted:tomato_sauce"
+  },
+  "input": {
+    "tag": "kitchensink:unify/tomato"
+  }
+}

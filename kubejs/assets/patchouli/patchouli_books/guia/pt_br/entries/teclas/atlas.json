@@ -1,0 +1,12 @@
+{
+  "name": "Atlas de teclas",
+  "icon": "minecraft:map",
+  "category": "patchouli:teclas",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Esqueceu uma tecla? O $(item)Keybind Atlas$() (no menu de Utilidades, Shift+`) mostra um teclado com o que cada tecla faz. Na tela de Controles, a busca do $(item)Controlling$() encontra uma ação pelo nome.$(br2)As teclas foram escolhidas para não ter conflito entre os mods: ação de armadura e alternâncias ficam em Alt + tecla."
+    }
+  ]
+}
