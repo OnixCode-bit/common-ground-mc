@@ -57,8 +57,7 @@ function ksSpawnToGround(player, why) {
 PlayerEvents.loggedIn(event => {
   let player = event.player
   try {
-    let Stats = Java.loadClass('net.minecraft.stats.Stats')
-    let played = player.getStats().getValue(Stats.CUSTOM.get(Stats.PLAY_TIME))
+    let played = player.getStats().getPlayTime()
     if (played > KS_SPAWN_MAX_PLAYTIME) return
   } catch (e) {
     console.error(`[spawn_ground] tempo de jogo: ${e}`)

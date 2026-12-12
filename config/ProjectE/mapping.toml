@@ -1,6 +1,6 @@
 dumpToFile = false
 usePregenerated = false
-logFoundExploits = true
+logFoundExploits = false
 
 [mappers]
 
