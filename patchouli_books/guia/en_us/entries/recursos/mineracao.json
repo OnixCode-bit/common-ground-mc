@@ -1,0 +1,16 @@
+{
+  "name": "Mining Dimension",
+  "icon": "allthemodium:allthemodium_ore",
+  "category": "patchouli:recursos",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(item)Mining Dimension$() (Allthemodium) is made for mining in bulk without ruining your area. It is reached with the Allthemodium $(item)teleport pad$() (recipe in JEI).$(br2)Ores there are $(bold)twice$() as plentiful as in the normal world, including ores from other mods that don't generate in the Overworld."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Netherite is not doubled there, to keep progression.$(br2)Allthemodium, vibranium and unobtainium are the end-game metals: they come from deeper and harder dimensions, and their alloys need a piglich heart (see $(l:fim/ligas)Allthemodium Alloys$(/l))."
+    }
+  ]
+}

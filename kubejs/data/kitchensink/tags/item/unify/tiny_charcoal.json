@@ -6,6 +6,10 @@
       "required": false
     },
     {
+      "id": "pickletweaks:charcoal_piece",
+      "required": false
+    },
+    {
       "id": "utilitarian:tiny_charcoal",
       "required": false
     }

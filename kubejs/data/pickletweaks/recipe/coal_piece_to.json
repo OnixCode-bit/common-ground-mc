@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "neoforge:conditions": [
+    {
+      "type": "cucumber:feature_flag",
+      "flag": "pickletweaks:coal_pieces"
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/tiny_coal"
+    },
+    {
+      "tag": "kitchensink:unify/tiny_coal"
+    },
+    {
+      "tag": "kitchensink:unify/tiny_coal"
+    },
+    {
+      "tag": "kitchensink:unify/tiny_coal"
+    },
+    {
+      "tag": "kitchensink:unify/tiny_coal"
+    },
+    {
+      "tag": "kitchensink:unify/tiny_coal"
+    },
+    {
+      "tag": "kitchensink:unify/tiny_coal"
+    },
+    {
+      "tag": "kitchensink:unify/tiny_coal"
+    }
+  ],
+  "result": {
+    "id": "minecraft:coal"
+  }
+}

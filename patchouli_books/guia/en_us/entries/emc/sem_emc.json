@@ -1,0 +1,16 @@
+{
+  "name": "Why Is There No EMC?",
+  "icon": "minecraft:barrier",
+  "category": "patchouli:emc",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)Ores$() (the blocks) have no EMC: smelt them first.$(li)$(bold)Alchemistry$() elements and compounds have no EMC: its machines form loops that would make items free. The machines still work.$(li)$(bold)Creative items$() have no EMC."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ProjectE does not store fractions: an item whose recipe costs less than 1 EMC would be 0, so the pack sets it to 1.$(br2)Anything else with no EMC simply has no recipe ProjectE can read. That is a pack gap, not a bug in your world."
+    }
+  ]
+}

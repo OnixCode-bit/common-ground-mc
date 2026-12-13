@@ -1,0 +1,16 @@
+{
+  "name": "Item Values",
+  "icon": "projecte:philosophers_stone",
+  "category": "patchouli:emc",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "In ProjectE, an item's EMC is always the $(thing)cost of its cheapest recipe$(). There are no generous fixed values: if a recipe makes something cheaper, the EMC follows.$(br2)Machine recipes also count energy: 1 coal (128 EMC) equals 32,000 RF, so 250 RF = 1 EMC."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Items with no recipe have a fixed value: base metals and their dusts, ore gems, Allthemodium, crops and drops.$(br2)A drop only one mob gives is worth how hard that mob is to kill: health and armor times a rate, and bosses are worth much more. A piglich heart, for example, is worth over 16 million."
+    }
+  ]
+}

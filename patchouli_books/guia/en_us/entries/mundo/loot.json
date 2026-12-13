@@ -1,0 +1,16 @@
+{
+  "name": "Chest Loot",
+  "icon": "minecraft:chest",
+  "category": "patchouli:mundo",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Structure chests are $(thing)per player$() (Lootr): everyone gets their own loot from the same chest.$(br2)Chests also hold items from other mods ($(item)Loot Integrations$()), so a village chest can have tech or magic loot. $(item)Simple Loot Viewer$() shows what a chest can give."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "So that chests don't skip progression:$(li)$(bold)elytra$() only in End chests;$(li)$(bold)netherite$() outside the Nether and the End turns into scrap, and the upgrade template and block are removed;$(li)$(bold)enchanted golden apple$() and $(bold)totem$() show up half as often in mod chests."
+    }
+  ]
+}

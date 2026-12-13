@@ -1,0 +1,12 @@
+{
+  "name": "Infinite AE2 Cells",
+  "icon": "ae2:item_storage_cell_256k",
+  "category": "patchouli:fim",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "AE2 has $(thing)infinite cells$() (ExtendedAE) for natural materials only: stone, dirt, sand, logs and the like. There are no cells for metals, gems, drops or processed items (log yes, planks no).$(br2)The recipe uses compressed blocks from AllTheCompressed: 5x for Overworld materials, 6x for the Nether and the End."
+    }
+  ]
+}

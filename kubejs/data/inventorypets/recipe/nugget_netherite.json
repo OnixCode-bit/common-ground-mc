@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "immersiveengineering:nugget_netherite",
+    "count": 9
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:netherite_ingot"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

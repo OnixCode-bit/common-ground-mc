@@ -12,7 +12,7 @@
 	villageAndDungeonLoot = true
 	waterBowl = true
 	waterBowlSpilling = true
-	tinyCoal = true
+	tinyCoal = false
 	superDuperHardRecipes = false
 	noColoredItemNames = false
 	redstoneConfigurator = "minecraft:redstone_torch"

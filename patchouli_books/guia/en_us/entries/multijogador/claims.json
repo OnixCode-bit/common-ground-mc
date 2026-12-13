@@ -1,0 +1,16 @@
+{
+  "name": "Teams and Claims",
+  "icon": "minecraft:shield",
+  "category": "patchouli:multijogador",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Make a team ($(item)FTB Teams$()) to share quest progress and claimed land.$(br2)Claim chunks on the map ($(bold)Ctrl+N$() menu, FTB Chunks): up to $(bold)500$() claimed and $(bold)50$() force-loaded chunks. Claims protect against other players and explosions."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "PvP inside claims is decided by each team.$(br2)On a server, chests stay per player (Lootr) and quests are per team. Map, minimap, shaders and keys are client side: each player sets their own."
+    }
+  ]
+}

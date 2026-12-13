@@ -1,0 +1,12 @@
+{
+  "name": "Can't Find Something",
+  "icon": "minecraft:spyglass",
+  "category": "patchouli:problemas",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)A mod's metal is missing in JEI$(): use the All The Ores one ($(l:recursos/ato)Metals$(/l)).$(li)$(bold)A key does nothing$(): it may be in a radial menu ($(l:teclas/menus)Radial Menus$(/l)) or in conflict; check the Controls screen.$(li)$(bold)The map doesn't open$(): it is $(bold)M$() (Xaero); the FTB Chunks map is in the Ctrl+N menu."
+    }
+  ]
+}

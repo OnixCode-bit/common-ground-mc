@@ -1,0 +1,12 @@
+{
+  "name": "Allthemodium Alloys",
+  "icon": "allthemodium:vibranium_allthemodium_alloy_ingot",
+  "category": "patchouli:fim",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The three Allthemodium alloys (vibranium-allthemodium, unobtainium-allthemodium and unobtainium-vibranium) take $(bold)1 ingot of each metal + 1 piglich heart$().$(br2)They are made in the Ender IO $(item)Alloy Smelter$() (1, 2 or 4 million FE) or in the Powah $(item)Energizing Orb$() (10, 20 or 40 million FE)."
+    }
+  ]
+}

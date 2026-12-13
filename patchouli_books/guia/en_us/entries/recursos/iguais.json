@@ -1,0 +1,16 @@
+{
+  "name": "Identical Items Between Mods",
+  "icon": "minecraft:apple",
+  "category": "patchouli:recursos",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Items that do the same job in different mods (foods, juices, flours, dusts, salt...) $(thing)work in each other's recipes$(). Each mod still makes its own item; nothing is swapped or hidden.$(br2)The same goes for vanilla blocks: a crafting table, chest, bookshelf or beehive from any mod works where a recipe asks for the vanilla one."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In JEI they appear together in a $(thing)group$() with a number; foods are grouped by base food (Cheese, Bread, Stew...).$(br2)Fluids follow the same rule: one mod's honey, milk or blood works in the others' machines. Molten metals are the exception: they belong to All The Ores."
+    }
+  ]
+}

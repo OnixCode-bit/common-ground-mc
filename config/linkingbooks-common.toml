@@ -1,6 +1,6 @@
 alwaysAllowIntraAgeLinking = false
 linkingCostLevels = 0
 giveGuidebookOnFirstJoin = false
-giveReltoBookOnFirstJoin = true
+giveReltoBookOnFirstJoin = false
 linkingPanelChunkRenderDistance = 4
 useImmersivePortalsForLinkingPortals = true

@@ -1,0 +1,20 @@
+{
+  "name": "Main Keys",
+  "icon": "minecraft:tripwire_hook",
+  "category": "patchouli:teclas",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)M$(): world map$(li)$(bold)B$(): backpack$(li)$(bold)`$() (backquote, hold): Ultimine$(li)$(bold)R / U$(): recipes / uses in JEI$(li)$(bold)Alt + key$(): armor actions and toggles (jetpack, Mekanism modes, Cataclysm abilities)$(li)$(bold)G / H$(): Curios / Accessories slots$(li)$(bold)= / -$(): minimap zoom"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In inventories and screens:$(li)$(bold)Middle click$(): sort$(li)$(bold)Delete$(): trash slot$(li)$(bold)Shift$(): compare equipment; in the world, Jade details$(li)$(bold)W$(): Ponder (Create)$(li)$(bold)Alt$(): Oracle Index docs (Oritech)$(li)$(bold)Backspace$(): back in JEI"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The keys were chosen so that mods don't fight over the same key. If you change one, the search in the Controls screen ($(item)Controlling$()) finds an action by name and shows conflicts."
+    }
+  ]
+}

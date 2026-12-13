@@ -1,0 +1,16 @@
+{
+  "name": "Radial Menus",
+  "icon": "minecraft:clock",
+  "category": "patchouli:teclas",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Rare mod actions live in $(thing)radial menus$() (Key Bundles) instead of one key each. $(bold)Hold$() the menu key, point at the action with the mouse and click it.$(br2)The menus can be edited in game, in the Key Bundles controls screen."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)'$(): Roots (spells)$(li)$(bold)0$(): Magic (Ars, Psi, Neo Vitae, Occultism, EvilCraft, Enigmatic, Overenchanted...)$(li)$(bold)Ctrl+`$(): Tech (Draconic, PneumaticCraft, Modular Routers, Ad Astra, Silent Gear, Paraglider, Luggage...)$(li)$(bold)Shift+`$(): Building (Building Gadgets, Blockprints, Better Blockz, Quark lock rotation, overlays)$(li)$(bold)Ctrl+N$(): Map & Info (Xaero, FTB Chunks, Oracle Index, Keybind Atlas)"
+    }
+  ]
+}

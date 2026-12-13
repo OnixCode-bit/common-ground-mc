@@ -1,0 +1,17 @@
+{
+  "name": "Map, Waypoints and Waystones",
+  "icon": "minecraft:map",
+  "category": "patchouli:inicio",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)M$() opens the world map (Xaero's World Map); the minimap sits in the top right corner. Waypoints, claims and map options are in the $(bold)Ctrl+N$() radial menu.$(br2)On death, a waypoint marks where you died."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "waystones:waystone",
+      "text": "$(item)Waystones$() teleport you between places you have activated. They cost XP by distance (up to 13 levels), and the same to change dimension. Warp plates and scrolls are free."
+    }
+  ]
+}

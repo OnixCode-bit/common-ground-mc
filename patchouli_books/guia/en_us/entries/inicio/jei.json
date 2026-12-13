@@ -1,0 +1,16 @@
+{
+  "name": "JEI and Groups",
+  "icon": "minecraft:knowledge_book",
+  "category": "patchouli:inicio",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)JEI$() is the item list on the right. $(k:key.jei.showRecipe) over an item shows its recipes and $(k:key.jei.showUses) its uses.$(br2)Entries with a number are $(thing)groups$(): the same item made by several mods, or foods of the same kind (all cheeses, all breads). Click to expand."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Metal items from other mods that the pack replaced with the All The Ores ones are hidden: if you can't find some mod's ingot, use the All The Ores one. See $(l:recursos/ato)Metals$(/l).$(br2)Thousands of decorative chisel variants are also hidden; they show up in the chisel and the Chipped workbenches."
+    }
+  ]
+}

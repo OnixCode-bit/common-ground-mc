@@ -1,0 +1,16 @@
+{
+  "name": "Information in Game",
+  "icon": "minecraft:spyglass",
+  "category": "patchouli:inicio",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(item)Jade$(): the block or mob you are looking at, and its mod.$(li)$(item)Simple Loot Viewer$(): what a chest or mob can drop.$(li)$(item)Explorer's Compass$(): points to the nearest structure of a chosen type.$(li)$(item)Nature's Compass$(): the same for biomes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Loading screen tips also explain the pack rules. The $(item)Oracle Index$() (Ctrl+N menu) reads mod wikis in game."
+    }
+  ]
+}

@@ -160,6 +160,7 @@ kitchensink/tags/item/unify/chalk_persimmon.json
 kitchensink/tags/item/unify/chalk_rose.json
 kitchensink/tags/item/unify/chalk_ultramarine.json
 kitchensink/tags/item/unify/chalk_wine.json
+kitchensink/tags/item/unify/charcoal_block.json
 kitchensink/tags/item/unify/charcoal_dust.json
 kitchensink/tags/item/unify/charged_ender_pearl.json
 kitchensink/tags/item/unify/cheese.json
@@ -333,6 +334,7 @@ kitchensink/tags/item/unify/ham.json
 kitchensink/tags/item/unify/ham_and_cheese_sandwich.json
 kitchensink/tags/item/unify/hamburger.json
 kitchensink/tags/item/unify/hazelnut.json
+kitchensink/tags/item/unify/honey_bucket.json
 kitchensink/tags/item/unify/hops.json
 kitchensink/tags/item/unify/hops_seeds.json
 kitchensink/tags/item/unify/horchata.json
@@ -494,6 +496,7 @@ kitchensink/tags/item/unify/raw_sausage.json
 kitchensink/tags/item/unify/raw_silicon.json
 kitchensink/tags/item/unify/red_grape.json
 kitchensink/tags/item/unify/red_grape_seeds.json
+kitchensink/tags/item/unify/red_snad.json
 kitchensink/tags/item/unify/redstone_alloy_ingot.json
 kitchensink/tags/item/unify/refried_beans.json
 kitchensink/tags/item/unify/rennet.json
@@ -521,6 +524,7 @@ kitchensink/tags/item/unify/rutabaga_seed.json
 kitchensink/tags/item/unify/rye.json
 kitchensink/tags/item/unify/rye_seed.json
 kitchensink/tags/item/unify/salsa.json
+kitchensink/tags/item/unify/salt_block.json
 kitchensink/tags/item/unify/saltpeter.json
 kitchensink/tags/item/unify/sausage.json
 kitchensink/tags/item/unify/sausage_roll.json
@@ -530,8 +534,10 @@ kitchensink/tags/item/unify/scrambled_eggs.json
 kitchensink/tags/item/unify/sesame_seed.json
 kitchensink/tags/item/unify/shrimp.json
 kitchensink/tags/item/unify/silicon.json
+kitchensink/tags/item/unify/silicon_block.json
 kitchensink/tags/item/unify/sinew.json
 kitchensink/tags/item/unify/slag.json
+kitchensink/tags/item/unify/snad.json
 kitchensink/tags/item/unify/soursop.json
 kitchensink/tags/item/unify/soy_bean.json
 kitchensink/tags/item/unify/soy_milk.json

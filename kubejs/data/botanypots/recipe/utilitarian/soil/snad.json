@@ -1,0 +1,1 @@
+{"bookshelf:load_conditions":[{"type":"bookshelf:block_exists","values":["snad:snad"]}],"type":"botanypots:block_derived_soil","block":"snad:snad","growth_modifier":0.15}

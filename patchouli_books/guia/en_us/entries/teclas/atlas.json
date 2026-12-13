@@ -1,0 +1,12 @@
+{
+  "name": "Keybind Atlas",
+  "icon": "minecraft:map",
+  "category": "patchouli:teclas",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Forgot a key? The $(item)Keybind Atlas$() (in the $(bold)Ctrl+N$() menu) shows a keyboard with what each key does."
+    }
+  ]
+}

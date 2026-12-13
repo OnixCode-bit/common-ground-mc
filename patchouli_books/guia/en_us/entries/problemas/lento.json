@@ -1,0 +1,12 @@
+{
+  "name": "Slow After Joining",
+  "icon": "minecraft:clock",
+  "category": "patchouli:problemas",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "For about a minute after joining a world, JEI builds its recipe list (over 100 thousand recipes). The game may freeze or show an empty world meanwhile. Wait; it happens each time you join a world.$(br2)The first time a world is created also takes longer: ProjectE calculates the EMC of every item."
+    }
+  ]
+}

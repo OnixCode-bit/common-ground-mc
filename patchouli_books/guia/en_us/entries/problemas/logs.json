@@ -1,0 +1,12 @@
+{
+  "name": "Crashes and Logs",
+  "icon": "minecraft:paper",
+  "category": "patchouli:problemas",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "If the game crashes, $(item)Crash Assistant$() opens a window that explains the error and can upload the log to share.$(br2)The files are in the instance folder:$(li)$(bold)logs/latest.log$(): the last session;$(li)$(bold)crash-reports/$(): one report per crash."
+    }
+  ]
+}

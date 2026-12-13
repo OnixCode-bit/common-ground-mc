@@ -56,6 +56,6 @@
   "tip.kitchensink.loot_viewer": "Simple Loot Viewer shows what a chest or mob can drop, in game.",
   "tip.kitchensink.explorers_compass": "Looking for a structure? The Explorer's Compass points to the nearest one of the type you choose.",
   "book.kitchensink.guia.name": "Common Ground Guide",
-  "book.kitchensink.guia.subtitle": "Pack rules",
-  "book.kitchensink.guia.landing": "This modpack's own rules: what changes compared to the mods on their own and where to find each thing.$(br2)Made by the pack; updated with each version."
+  "book.kitchensink.guia.subtitle": "How this pack works",
+  "book.kitchensink.guia.landing": "How this modpack works: what changes compared to the mods on their own, the keys, the rules for ores, items and EMC, and where to find each thing.$(br2)Type /guia in chat to open this book at any time. Quests link straight to the right page."
 }

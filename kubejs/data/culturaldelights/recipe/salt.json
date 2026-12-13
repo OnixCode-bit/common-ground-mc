@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     {
-      "item": "alltheores:salt_block"
+      "tag": "kitchensink:unify/salt_block"
     }
   ],
   "result": {

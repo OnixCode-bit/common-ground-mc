@@ -1,0 +1,16 @@
+{
+  "name": "Other Changes",
+  "icon": "minecraft:comparator",
+  "category": "patchouli:regras",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)Waystones$(): XP cost by distance, up to 13 levels; warp plates and scrolls are free.$(li)$(bold)JEI$(): search does not look inside tooltips (faster); search by name or by mod with @.$(li)$(bold)Spawn$(): you always spawn on solid ground, never on treetops or floating islands."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)Creative Crate$() (Create) and $(bold)Creative Chest$() (Excessive Utilities): creative mode only, since they copy any item forever.$(li)$(bold)Sophisticated infinity upgrades$(): no recipe.$(li)$(bold)Tamed dragons$() (Ice and Fire) don't break blocks; wild ones still do.$(li)$(bold)Champions$(): the extra health bar is off; Jade already shows the champion's affixes."
+    }
+  ]
+}

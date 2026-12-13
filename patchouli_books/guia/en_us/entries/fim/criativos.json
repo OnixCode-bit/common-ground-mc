@@ -1,0 +1,17 @@
+{
+  "name": "Creative Items",
+  "icon": "extendedcrafting:ultimate_table",
+  "category": "patchouli:fim",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "extendedcrafting:ultimate_table",
+      "text": "The pack's final goal: $(thing)creative items$() (infinite energy, storage, fluids...) are crafted in the Extended Crafting $(item)Ultimate Table$(), a 9x9 grid. Look the item up in JEI for its recipe."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The chain: $(item)singularities$() of many materials, then the $(item)Supreme Singularity$(), then the $(item)Ultimate Ingot$(), then the $(item)Creative Alloy$(). Each creative item asks for Creative Alloys plus end-game items from its own mod.$(br2)The 8 $(l:fim/componentes)components$(/l) join the mods together along the way."
+    }
+  ]
+}

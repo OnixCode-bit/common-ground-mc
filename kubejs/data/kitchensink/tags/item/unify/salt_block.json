@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "culturaldelights:salt_block",
+      "required": false
+    },
+    {
+      "id": "mekanism:block_salt",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "the_bumblezone:honey_bottle",
+  "ingredients": [
+    {
+      "tag": "kitchensink:unify/honey_bucket"
+    }
+  ],
+  "result": {
+    "id": "minecraft:honey_block"
+  }
+}

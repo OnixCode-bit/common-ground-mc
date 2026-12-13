@@ -1,0 +1,16 @@
+{
+  "name": "Recommended Settings",
+  "icon": "minecraft:redstone_torch",
+  "category": "patchouli:desempenho",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)RAM$(): 12 GB allocated (10 GB minimum), on a computer with 16 GB or more. Set it in the launcher slider.$(li)$(bold)Render distance$(): the setting that weighs the most; lower it first if FPS drops.$(li)$(bold)Shaders$(): optional. Iris is included, but none is on by default."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sodium already does the heavy lifting on rendering. $(item)Dynamic FPS$() lowers the frame rate when the game is in the background.$(br2)New world or server: pre-generate it with $(item)Chunky$() ($(bold)/chunky radius 3000$(), then $(bold)/chunky start$()) and exploring gets much lighter."
+    }
+  ]
+}

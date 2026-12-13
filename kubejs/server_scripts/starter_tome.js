@@ -11,6 +11,11 @@ const KS_TOME_BOOKS = [
   { id: 'linkingbooks:guidebook', mod: 'linkingbooks' },
   { id: 'woot_revived:guide', mod: 'woot_revived' },
   { id: 'mekanismengineering:guide_book', mod: 'mekanismengineering' },
+  { id: 'patchouli:guide_book', book: 'industrialforegoing:industrial_foregoing', mod: 'industrialforegoing' },
+  { id: 'patchouli:guide_book', book: 'pneumaticcraft:book', mod: 'pneumaticcraft' },
+  { id: 'ae2:guide', mod: 'ae2' },
+  { id: 'powah:book', mod: 'powah' },
+  { id: 'patchouli:guide_book', book: 'bigreactors:erguide', mod: 'bigreactors' },
 
   { id: 'patchouli:guide_book', book: 'patchouli:guia', mod: 'patchouli' },
 ]

@@ -1,10 +1,10 @@
 [player_death]
 	decay_time = -1
-	xp_loss_on_death = 95
+	xp_loss_on_death = 50
 	ghostly_shape_duration = 120
 
 [enchantments]
-	soulbound_enchanting_table = true
+	soulbound_enchanting_table = false
 	spectral_bite_enchanting_table = true
 	magic_siphon_enchanting_table = true
 	plague_bringer_enchanting_table = true

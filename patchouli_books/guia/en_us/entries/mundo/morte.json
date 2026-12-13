@@ -1,0 +1,12 @@
+{
+  "name": "Death and Graves",
+  "icon": "minecraft:skeleton_skull",
+  "category": "patchouli:mundo",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "When you die, your items go into a $(item)grave$() (Corail Tombstone) where you fell, and the map marks the spot.$(br2)You lose $(bold)half$() of your XP on death (the mod default is 95%)."
+    }
+  ]
+}

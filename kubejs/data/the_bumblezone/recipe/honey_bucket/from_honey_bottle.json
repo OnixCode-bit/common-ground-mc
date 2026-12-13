@@ -1,0 +1,25 @@
+{
+  "type": "the_bumblezone:container_shapeless_recipe_bz",
+  "category": "misc",
+  "group": "productivebees:honey_bucket",
+  "ingredients": [
+    {
+      "item": "minecraft:bucket"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "result": {
+    "id": "productivebees:honey_bucket"
+  }
+}

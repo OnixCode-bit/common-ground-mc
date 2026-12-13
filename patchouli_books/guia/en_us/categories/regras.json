@@ -1,0 +1,6 @@
+{
+  "name": "Pack Settings",
+  "description": "Settings that change how the game plays compared to the mods alone.",
+  "icon": "minecraft:comparator",
+  "sortnum": 6
+}

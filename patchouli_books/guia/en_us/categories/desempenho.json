@@ -1,0 +1,6 @@
+{
+  "name": "Performance",
+  "description": "Settings that help the game run smoothly.",
+  "icon": "minecraft:redstone_torch",
+  "sortnum": 8
+}

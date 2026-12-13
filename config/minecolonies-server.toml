@@ -45,7 +45,7 @@
 [combat]
 	enablecolonyraids = true
 	raidDifficulty = 5
-	maxRaiders = 80
+	maxRaiders = 40
 	raidersbreakblocks = true
 	averagenumberofnightsbetweenraids = 14
 	minimumnumberofnightsbetweenraids = 10

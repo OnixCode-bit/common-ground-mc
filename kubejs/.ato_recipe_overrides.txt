@@ -5,6 +5,8 @@ actuallyadditions/recipe/booklet.json
 actuallyadditions/recipe/breaker.json
 actuallyadditions/recipe/canola_press.json
 actuallyadditions/recipe/canola_seeds.json
+actuallyadditions/recipe/charcoal_to_tiny.json
+actuallyadditions/recipe/coal_to_tiny.json
 actuallyadditions/recipe/coffee_machine.json
 actuallyadditions/recipe/compat/cloche_canola.json
 actuallyadditions/recipe/compat/cloche_coffee.json
@@ -297,6 +299,8 @@ botanypots/recipe/pamhc2crops/crop/zucchiniseeditem.json
 botanypots/recipe/silentgear/crop/flax_seeds.json
 botanypots/recipe/supplementaries/crop/flax_seeds.json
 botanypots/recipe/sushigocrafting/crop/rice_seeds.json
+botanypots/recipe/utilitarian/soil/red_snad.json
+botanypots/recipe/utilitarian/soil/snad.json
 brewinandchewin/recipe/cooking/fiery_fondue_pot.json
 brewinandchewin/recipe/fermenting/strongroot_ale_from_beer.json
 brewinandchewin/recipe/pizza_from_dough.json
@@ -1055,6 +1059,7 @@ endersdelight/recipe/cooking/ender_paella.json
 endersdelight/recipe/cooking/pearl_pasta.json
 endersdelight/recipe/cooking/stuffed_shulker.json
 energizedpower/recipe/alloy_furnace/steel_ingot.json
+energizedpower/recipe/blasting/silicon_from_blasting_nether_quartz.json
 energizedpower/recipe/blasting/tin_ingot_from_blasting_raw_tin.json
 energizedpower/recipe/blasting/tin_ingot_from_blasting_tin_dust.json
 energizedpower/recipe/blasting/tin_ingot_from_blasting_tin_ores.json
@@ -1075,6 +1080,8 @@ energizedpower/recipe/crafting/gold_plate.json
 energizedpower/recipe/crafting/iron_plate.json
 energizedpower/recipe/crafting/raw_tin.json
 energizedpower/recipe/crafting/raw_tin_block.json
+energizedpower/recipe/crafting/silicon_block.json
+energizedpower/recipe/crafting/silicon_from_silicon_block.json
 energizedpower/recipe/crafting/steel_block.json
 energizedpower/recipe/crafting/steel_ingot_from_nuggets.json
 energizedpower/recipe/crafting/steel_ingot_from_steel_block.json
@@ -1109,6 +1116,7 @@ energizedpower/recipe/pulverizer/tin_dust_from_pulverizer_tin_ores.json
 energizedpower/recipe/sawmill/oak_planks_from_sawing_bookshelf.json
 energizedpower/recipe/sawmill/oak_planks_from_sawing_chest.json
 energizedpower/recipe/sawmill/oak_planks_from_sawing_crafting_table.json
+energizedpower/recipe/smelting/silicon_from_smelting_nether_quartz.json
 energizedpower/recipe/smelting/tin_ingot_from_smelting_raw_tin.json
 energizedpower/recipe/smelting/tin_ingot_from_smelting_tin_dust.json
 energizedpower/recipe/smelting/tin_ingot_from_smelting_tin_ores.json
@@ -1888,6 +1896,8 @@ integrateddynamics/recipe/mechanical_drying_basin/convenience/evilcraft_red_sand
 integratedterminals/recipe/crafting/part_terminal_crafting_job.json
 inventorypets/recipe/feed_bag.json
 inventorypets/recipe/netherite.json
+inventorypets/recipe/nugget_netherite.json
+inventorypets/recipe/nugget_netherite_alt.json
 justdynathings/recipe/echoing_budding_aluminum.json
 justdynathings/recipe/echoing_budding_lead.json
 justdynathings/recipe/echoing_budding_nickel.json
@@ -1939,6 +1949,7 @@ megaenderdrives/recipe/cell_component_16m_mega.json
 megaenderdrives/recipe/cell_component_16m_vanilla.json
 megaenderdrives/recipe/cell_component_4m_mega.json
 megaenderdrives/recipe/cell_component_4m_vanilla.json
+mekanism/recipe/charcoal.json
 mekanism/recipe/compat/farmersdelight/sawing/ham_processing.json
 mekanism/recipe/crushing/biofuel/plant_fibers.json
 mekanism/recipe/crystallizing/salt.json
@@ -2263,6 +2274,7 @@ minersdelight/recipe/smoked_bat_wing_smoking.json
 minersdelight/recipe/vegan_steak_and_potatoes.json
 minersdelight/recipes/create/emptying/empty_milk_cup.json
 modularbees/recipe/scented_plank.json
+modularbees/recipe/treater/honey_bucket.json
 moremekanismprocessing/recipe/processing/aluminum/ingot/from_dust_blasting.json
 moremekanismprocessing/recipe/processing/aluminum/ingot/from_dust_smelting.json
 moremekanismprocessing/recipe/processing/aluminum/ingot/from_nugget.json
@@ -2774,10 +2786,12 @@ pamhc2foodextended/recipe/beansontoastitem.json
 pamhc2foodextended/recipe/bentoboxitem.json
 pamhc2foodextended/recipe/biscuitsandgravyitem.json
 pamhc2foodextended/recipe/buttertartitem.json
+pamhc2foodextended/recipe/carrotjuiceitem.json
 pamhc2foodextended/recipe/chickenandwafflesitem.json
 pamhc2foodextended/recipe/chickenbiscuititem.json
 pamhc2foodextended/recipe/chilidogitem.json
 pamhc2foodextended/recipe/chipsanddipitem.json
+pamhc2foodextended/recipe/chocolatemilkitem.json
 pamhc2foodextended/recipe/crackersandcheeseitem.json
 pamhc2foodextended/recipe/deluxechickencurryitem.json
 pamhc2foodextended/recipe/friedfeastitem.json
@@ -2791,6 +2805,7 @@ pamhc2foodextended/recipe/museliitem.json
 pamhc2foodextended/recipe/oatmealraisincookiesitem.json
 pamhc2foodextended/recipe/pizzasliceitem_supremepizzaitem.json
 pamhc2foodextended/recipe/poutineitem.json
+pamhc2foodextended/recipe/powdereddonutitem.json
 pamhc2foodextended/recipe/spicebunitem.json
 pamhc2foodextended/recipe/springfieldcashewchickenitem.json
 pamhc2foodextended/recipe/theatreboxitem.json
@@ -2858,6 +2873,10 @@ pastel/recipe/mod_integration/create/cinderhearth/pure_zinc.json
 pastel/recipe/mod_integration/create/crystallarieum/zinc.json
 pastel/recipe/mod_integration/create/enchanter/book_potato_recovery.json
 pastel/recipe/mod_integration/create/fusion_shrine/pure_brass_ingot.json
+pickletweaks/recipe/charcoal_piece_from.json
+pickletweaks/recipe/charcoal_piece_to.json
+pickletweaks/recipe/coal_piece_from.json
+pickletweaks/recipe/coal_piece_to.json
 pneumaticcraft/recipe/amadron/diesel_to_emerald_ks_createdieselgenerators_diesel.json
 pneumaticcraft/recipe/amadron/diesel_to_emerald_ks_immersivepetroleum_diesel.json
 pneumaticcraft/recipe/amadron/diesel_to_emerald_ks_oritech_still_diesel.json
@@ -3336,6 +3355,8 @@ productivetrees/recipe/roasting/roasted_walnut_smoking.json
 quark/recipe/automation/crafting/iron_rod.json
 quark/recipe/automation/crafting/iron_rod_pre_end.json
 quark/recipe/building/crafting/chests/vanilla_trapped_chest.json
+quark/recipe/building/crafting/compressed/charcoal_block.json
+quark/recipe/building/crafting/compressed/charcoal_blockuncompress.json
 quark/recipe/building/crafting/iron_plate.json
 quark/recipe/building/crafting/rusty_iron_plate_from_iron_plate.json
 quark/recipe/building/crafting/slabs/iron_plate_slab.json
@@ -3813,6 +3834,10 @@ synergy/recipe/urn_ritual/tiny_ornated_chest.json
 synergy/recipe/urn_ritual/tiny_stone_chest.json
 synergy/recipe/wrought_iron_block_from_wrought_iron_ingot.json
 synergy/recipe/wrought_iron_nugget_unpack_9.json
+the_bumblezone/recipe/honey_bucket/from_honey_block.json
+the_bumblezone/recipe/honey_bucket/from_honey_bottle.json
+the_bumblezone/recipe/honey_bucket/to_honey_block.json
+the_bumblezone/recipe/honey_bucket/to_honey_bottle.json
 thermal/recipe/catalyst/plant_fibers.json
 thermal/recipe/press/plant_fibers_block_packing.json
 tmted/recipe/bottling/bottling_wheat_dough.json
@@ -3881,6 +3906,8 @@ upgrade_aquatic/recipe/mulberry_pie.json
 upgrade_aquatic/recipe/mulberry_punnet.json
 upgrade_aquatic/recipe/trapped_driftwood_chest.json
 upgrade_aquatic/recipe/trapped_river_chest.json
+utilitarian/recipe/snad/red_snad.json
+utilitarian/recipe/snad/snad.json
 utilitarian/recipe/tiny_fuel/charcoal.json
 utilitarian/recipe/tiny_fuel/coal.json
 veggiesdelight/recipe/compat/culturaldelight/vegetable_wrap.json

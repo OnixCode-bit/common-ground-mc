@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "productivebees:honey_bucket",
+      "required": false
+    },
+    {
+      "id": "the_bumblezone:honey_bucket",
+      "required": false
+    }
+  ]
+}

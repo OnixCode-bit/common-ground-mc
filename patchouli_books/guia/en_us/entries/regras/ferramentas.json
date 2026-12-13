@@ -1,0 +1,12 @@
+{
+  "name": "Tools Break",
+  "icon": "minecraft:iron_pickaxe",
+  "category": "patchouli:regras",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tools $(thing)break for real$() at zero durability, as in vanilla. Repair them before that: at an anvil (fairer costs in this pack, Easy Anvils), with Mending, or with each mod's own repair options."
+    }
+  ]
+}

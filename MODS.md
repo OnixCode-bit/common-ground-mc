@@ -1,10 +1,9 @@
 # Mod list
 
-978 projects, all from CurseForge. Versions are pinned in `manifest.json`.
+970 projects, all from CurseForge. Versions are pinned in `manifest.json`.
 
 | Name | File |
 |---|---|
-| [\[CTL\] Calm The Leaks](https://www.curseforge.com/minecraft/mc-mods/ctl-calm-the-leaks) | `calmtheleaks-1.2.5+1.21.1-neoforge.jar` |
 | [\[ESC\] Extra Special Core](https://www.curseforge.com/minecraft/mc-mods/esc-extra-special-core) | `extraspecialcore-2.1.1-1.21.1-neoforge.jar` |
 | [\[ESH\] Extra Special Hub](https://www.curseforge.com/minecraft/mc-mods/esh-extra-special-hub) | `extraspecialhub-1.0.1+1.21.1-neoforge.jar` |
 | [\[ESL\] Extra Special LIB](https://www.curseforge.com/minecraft/mc-mods/esl-extra-special-lib) | `extraspeciallib-1.2.0+1.21.1-neoforge.jar` |
@@ -87,7 +86,7 @@
 | [Arcane Lanterns](https://www.curseforge.com/minecraft/mc-mods/arcane-lanterns) | `ArcaneLanterns-v21.1.0-1.21.1-NeoForge.jar` |
 | [Architectury API](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | `architectury-13.0.12-neoforge.jar` |
 | [Armor Statues](https://www.curseforge.com/minecraft/mc-mods/armor-statues) | `ArmorStatues-v21.1.0-1.21.1-NeoForge.jar` |
-| [Ars Additions](https://www.curseforge.com/minecraft/mc-mods/ars-additions) | `ars_additions-1.21.1-21.3.0.jar` |
+| [Ars Additions](https://www.curseforge.com/minecraft/mc-mods/ars-additions) | `ars_additions-1.21.1-21.4.0.jar` |
 | [Ars Affinity](https://www.curseforge.com/minecraft/mc-mods/ars-affinity) | `ars_affinity-1.21.1-1.1.1.jar` |
 | [Ars Controle](https://www.curseforge.com/minecraft/mc-mods/ars-controle) | `ars_controle-1.21.1-1.6.16.jar` |
 | [Ars Creo](https://www.curseforge.com/minecraft/mc-mods/ars-creo) | `ars_creo-1.21.1-5.4.0.jar` |
@@ -136,9 +135,7 @@
 | [Better Third Person](https://www.curseforge.com/minecraft/mc-mods/better-third-person) | `BetterThirdPerson-neoforge-1.9.0.jar` |
 | [Better Treasure Map](https://www.curseforge.com/minecraft/mc-mods/treasuredistance) | `treasuredistance-1.0.jar` |
 | [BetterBlockZ](https://www.curseforge.com/minecraft/mc-mods/betterblockz) | `betterblockz-0.2.10-1.21.1-neoforge.jar` |
-| [Bibliobiomes Legacy](https://www.curseforge.com/minecraft/mc-mods/bibliobiomes-legacy) | `bibliobiomes-1.21.1-1.6.4.jar` |
 | [Bibliocraft Legacy](https://www.curseforge.com/minecraft/mc-mods/bibliocraft-legacy) | `bibliocraft-1.21.1-1.6.6.jar` |
-| [Bibliowoods Legacy](https://www.curseforge.com/minecraft/mc-mods/bibliowoods-legacy) | `bibliowoods-1.21.1-1.6.5.jar` |
 | [Block Prints](https://www.curseforge.com/minecraft/mc-mods/block-prints) | `blockprints-merged-1.21.1-2.4.1.jar` |
 | [BlockUI](https://www.curseforge.com/minecraft/mc-mods/blockui) | `blockui-1.0.209-1.21.1.jar` |
 | [Blue Flame Burning](https://www.curseforge.com/minecraft/mc-mods/blueflame) | `blueflame-1.21.1-1.1.1.jar` |
@@ -158,7 +155,7 @@
 | [BSL Shaders](https://www.curseforge.com/minecraft/mc-mods/bsl-shaders) | `BSL_v10.1.1.zip` |
 | [Building Gadgets](https://www.curseforge.com/minecraft/mc-mods/building-gadgets) | `buildinggadgets2-21.1.1.jar` |
 | [Butchercraft](https://www.curseforge.com/minecraft/mc-mods/butchercraft) | `butchercraft-2.6.5.jar` |
-| [Button Fix](https://www.curseforge.com/minecraft/mc-mods/buttonfix) | `buttonfix-1.1.0-neoforge+1.20.5-26.3.jar` |
+| [Button Fix](https://www.curseforge.com/minecraft/mc-mods/buttonfix) | `buttonfix-neoforge-1.2.0-1.20.6-26.3.jar` |
 | [Buzzier Bees](https://www.curseforge.com/minecraft/mc-mods/buzzier-bees) | `buzzier_bees-1.21.1-7.0.1.jar` |
 | [Byzantine Styles Pack for Minecolonies](https://www.curseforge.com/minecraft/mc-mods/byzantine-styles-pack-for-minecolonies) | `Byzantine-1.21.1-51.1.jar` |
 | [Cable Facades](https://www.curseforge.com/minecraft/mc-mods/cable-facades) | `cable_facades-1.21.1-NeoForge-2.1.4.jar` |
@@ -196,7 +193,7 @@
 | [CodeChicken Lib 1.8.+](https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8) | `CodeChickenLib-1.21.1-4.6.1.529.jar` |
 | [Cognition (Experience Obelisk)](https://www.curseforge.com/minecraft/mc-mods/cognition-mod) | `Cognition-v2.4.13-1.21.1.jar` |
 | [Collapsible Groups (JEI/EMI)](https://www.curseforge.com/minecraft/mc-mods/collapsible-groups) | `collapsible_groups-neoforge-1.21.1-2.0.0-beta6.jar` |
-| [Collective](https://www.curseforge.com/minecraft/mc-mods/collective) | `collective-1.21.1-8.95.jar` |
+| [Collective](https://www.curseforge.com/minecraft/mc-mods/collective) | `collective-1.21.1-8.96.jar` |
 | [Colorful Hearts](https://www.curseforge.com/minecraft/mc-mods/colorful-hearts) | `colorfulhearts-neoforge-1.21.1-10.5.9.jar` |
 | [Colorwheel](https://www.curseforge.com/minecraft/mc-mods/colorwheel) | `colorwheel-neoforge-1.3.3-mc1.21.1.jar` |
 | [Colorwheel Patcher](https://www.curseforge.com/minecraft/mc-mods/colorwheel-patcher) | `colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar` |
@@ -214,7 +211,6 @@
 | [Config Search](https://www.curseforge.com/minecraft/mc-mods/config-search) | `ConfigSearch-neoforge-1.21.1-1.1.1.jar` |
 | [Configurable](https://www.curseforge.com/minecraft/mc-mods/configurable) | `configurable-3.5.3+1.21.1-neoforge.jar` |
 | [Configured](https://www.curseforge.com/minecraft/mc-mods/configured) | `configured-neoforge-1.21.1-2.6.3.jar` |
-| [Configured Defaults](https://www.curseforge.com/minecraft/mc-mods/configured-defaults) | `ConfiguredDefaults-v21.1.3-1.21.1-NeoForge.jar` |
 | [Connected Glass](https://www.curseforge.com/minecraft/mc-mods/connected-glass) | `connectedglass-1.1.14-neoforge-mc1.21.jar` |
 | [Connectivity](https://www.curseforge.com/minecraft/mc-mods/connectivity) | `connectivity-1.21.1-7.7.jar` |
 | [Construction Sticks](https://www.curseforge.com/minecraft/mc-mods/construction-sticks) | `ConstructionSticks-1.21.1-1.5.1.jar` |
@@ -448,7 +444,6 @@
 | [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers) | `guardvillagers-2.4.13-1.21.1.jar` |
 | [GuideME](https://www.curseforge.com/minecraft/mc-mods/guideme) | `guideme-21.1.22.jar` |
 | [GuideMe Recipe Compat](https://www.curseforge.com/minecraft/mc-mods/guideme-recipe-compat) | `gmrecipes-1.21.1-1.1.1.jar` |
-| [HammerLib](https://www.curseforge.com/minecraft/mc-mods/hammer-lib) | `HammerLib-1.21.1-21.1.40.jar` |
 | [Handcrafted](https://www.curseforge.com/minecraft/mc-mods/handcrafted) | `handcrafted-neoforge-1.21.1-4.0.3.jar` |
 | [Hang Glider](https://www.curseforge.com/minecraft/mc-mods/hang-glider) | `HangGlider-v21.1.0-1.21.1-NeoForge.jar` |
 | [Hardened Armadillos](https://www.curseforge.com/minecraft/mc-mods/hardened-armadillos) | `hardenedarmadillos-1.21.1-0.2.0.jar` |
@@ -483,14 +478,13 @@
 | [Integrated Mekanism](https://www.curseforge.com/minecraft/mc-mods/integrated-mekanism) | `integratedmekanism-1.21.1-neoforge-1.2.0.jar` |
 | [Integrated NBT](https://www.curseforge.com/minecraft/mc-mods/integrated-nbt) | `integratednbt-1.21.1-neoforge-1.6.3.jar` |
 | [Integrated Patches](https://www.curseforge.com/minecraft/mc-mods/integrated-patches) | `integrated_patches-v1.3.0-1.21.1.jar` |
-| [Integrated REST](https://www.curseforge.com/minecraft/mc-mods/integrated-rest) | `integratedrest-1.21.1-neoforge-1.1.15.jar` |
 | [Integrated Scripting](https://www.curseforge.com/minecraft/mc-mods/integrated-scripting) | `integratedscripting-1.21.1-neoforge-1.1.1.jar` |
 | [Integrated Stronghold](https://www.curseforge.com/minecraft/mc-mods/integrated-stronghold) | `integrated_stronghold-1.2.0-1.21.1-neoforge.jar` |
 | [Integrated Terminals](https://www.curseforge.com/minecraft/mc-mods/integrated-terminals) | `integratedterminals-1.21.1-neoforge-1.11.3.jar` |
 | [Integrated Tunnels](https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels) | `integratedtunnels-1.21.1-neoforge-1.13.1.jar` |
 | [Invasive Optimizations](https://www.curseforge.com/minecraft/mc-mods/invasive-optimizations) | `invasiveopts-1.0.27.jar` |
 | [Inventory Pets](https://www.curseforge.com/minecraft/mc-mods/inventory-pets) | `inventorypets-2.2.9.jar` |
-| [Iris & Oculus Additions](https://www.curseforge.com/minecraft/mc-mods/iris-additions) | `IrisAdditions-1.5.0-mc1.21.1-neoforge.jar` |
+| [Iris & Oculus Additions](https://www.curseforge.com/minecraft/mc-mods/iris-additions) | `IrisAdditions-1.5.1-mc1.21.1-neoforge.jar` |
 | [Iris & Oculus Search](https://www.curseforge.com/minecraft/mc-mods/iris-search) | `IrisSearch-1.9.0-neoforge.jar` |
 | [Iris Shaders](https://www.curseforge.com/minecraft/mc-mods/irisshaders) | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` |
 | [Iron Ender Chests](https://www.curseforge.com/minecraft/mc-mods/iron-ender-chests) | `iron_ender_chests-1.21.1-1.0.3.jar` |
@@ -523,7 +517,6 @@
 | [Just Enough Mekanism Multiblocks](https://www.curseforge.com/minecraft/mc-mods/just-enough-mekanism-multiblocks) | `JustEnoughMekanismMultiblocks-1.21.1-7.23.jar` |
 | [Just Enough Resources (JER)](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer) | `JustEnoughResources-NeoForge-1.21.1-1.6.0.57.jar` |
 | [Just Zoom](https://www.curseforge.com/minecraft/mc-mods/just-zoom) | `justzoom_neoforge_3.1.0_MC_1.21.1.jar` |
-| [Kerria](https://www.curseforge.com/minecraft/mc-mods/kerria) | `Kerria-1.4.0-1.21.1-neoforge.jar` |
 | [Keybind Atlas](https://www.curseforge.com/minecraft/mc-mods/keybind-atlas) | `KeybindAtlas-v3.0.0-mc1.21.1-neoforge.jar` |
 | [KeyBind Bundles](https://www.curseforge.com/minecraft/mc-mods/keybind-bundles) | `keybindbundles-1.5.0.jar` |
 | [KeybindsPurger](https://www.curseforge.com/minecraft/mc-mods/keybindspurger) | `KeybindsPurger-1.4.0-neoforge-1.21.1.jar` |
@@ -935,7 +928,6 @@
 | [Valhelsia Structures](https://www.curseforge.com/minecraft/mc-mods/valhelsia-structures) | `valhelsia_structures-neoforge-1.21.1-1.1.2.jar` |
 | [ValkyrieLib](https://www.curseforge.com/minecraft/mc-mods/valkyrielib) | `valkyrielib-neoforge-1.21.1-3.2.2.jar` |
 | [Variants&Ventures](https://www.curseforge.com/minecraft/mc-mods/variants-and-ventures) | `variantsandventures-neoforge-1.0.30-mc1.21.1.jar` |
-| [Vertical Slabs Compat](https://www.curseforge.com/minecraft/mc-mods/vertical-slabs-compat) | `v_slab_compat-1.21.1-4.0-neoforge.jar` |
 | [Village Artifacts](https://www.curseforge.com/minecraft/mc-mods/villager-tools) | `villagertools-1.21.1-1.0.4.jar` |
 | [Villager API](https://www.curseforge.com/minecraft/mc-mods/villagerapi) | `Villager-API-1.21.1-neoforge-1.26.11.3.jar` |
 | [Villages&Pillages](https://www.curseforge.com/minecraft/mc-mods/villages-and-pillages) | `villagesandpillages-neoforge-2.0.0+mc1.21.1.jar` |

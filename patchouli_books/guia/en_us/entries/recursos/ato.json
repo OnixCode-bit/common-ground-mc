@@ -1,0 +1,16 @@
+{
+  "name": "Metals: All The Ores",
+  "icon": "alltheores:raw_tin",
+  "category": "patchouli:recursos",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every metal and ore comes from $(item)All The Ores$(). When another mod has the same metal (tin, lead, silver, nickel...), the pack uses only the All The Ores one: in world generation, recipes, loot and JEI.$(br2)This goes for every form: ore, raw, ingot, nugget, dust, plate, gear and processing steps."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)Recipes$(): machines of every mod output the All The Ores item and accept it as input.$(li)$(bold)JEI$(): the other mods' copies are hidden.$(li)$(bold)World$(): duplicate ores no longer generate; ones already placed turn into the All The Ores ore when the chunk loads.$(br2)Metals with no All The Ores version stay with their own mod."
+    }
+  ]
+}

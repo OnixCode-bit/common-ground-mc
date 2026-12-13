@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:tool_mixingbowl"
+    },
+    {
+      "tag": "c:milk"
+    },
+    {
+      "tag": "c:cocoapowder"
+    }
+  ],
+  "result": {
+    "id": "pamhc2foodcore:chocolatemilkitem",
+    "count": 1
+  }
+}

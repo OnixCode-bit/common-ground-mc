@@ -1,0 +1,6 @@
+{
+  "name": "Common Problems",
+  "description": "Slow loading, missing things and where the logs are.",
+  "icon": "minecraft:writable_book",
+  "sortnum": 10
+}

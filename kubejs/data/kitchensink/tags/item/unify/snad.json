@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "snad:snad",
+      "required": false
+    },
+    {
+      "id": "utilitarian:snad",
+      "required": false
+    }
+  ]
+}

@@ -11,7 +11,7 @@
     "generate.oreRatio": 0.022222222222222223,
     "griefing": true,
     "softBlockGriefing": false,
-    "tamedGriefing": true,
+    "tamedGriefing": false,
     "flapNoiseDistance": 4,
     "fluteDistance": 8,
     "attackDamage": 17,

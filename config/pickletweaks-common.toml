@@ -1,0 +1,35 @@
+[General]
+	magnetRange = 7.0
+	fakePlayerWatering = true
+
+[Features]
+	coloredCobblestone = true
+	smoothGlowstone = true
+	coalPiece = false
+	apples = true
+	wateringCan = true
+	meshes = true
+	magnet = true
+	nightVisionGoggles = true
+	paxels = true
+	flintGear = true
+	emeraldGear = true
+	rightClickHarvest = true
+	sickles = true
+	scythes = true
+
+["Grid Repair"]
+	enabled = true
+	cost = 3
+	enchantmentCost = 1
+	stripEnchantments = false
+	disableDefaults = false
+	overrideMode = false
+	cheapShovel = true
+	cheapShears = true
+	blacklist = []
+	overrides = ["minecraft:shears=minecraft:iron_ingot", "pickletweaks:flint_shears=minecraft:flint"]
+
+[Tweaks]
+	toolBreaking = false
+	uselessTools = []

@@ -1,0 +1,16 @@
+{
+  "name": "The 8 Components",
+  "icon": "kitchensink:tech_core",
+  "category": "patchouli:fim",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Each component brings one side of the pack into the endgame:$(li)$(item)Technological Singularity Core$()$(li)$(item)Supreme Arcane Essence$()$(li)$(item)Ancestral Dragon Heart$()$(li)$(item)Primordial Matter$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(item)Dimensional Shard$()$(li)$(item)Seed of Creation$()$(li)$(item)Infinite Gear$()$(li)$(item)Infinite Network Crystal$()$(br2)Look each one up in JEI: the recipes mix technology, magic and exploration items."
+    }
+  ]
+}

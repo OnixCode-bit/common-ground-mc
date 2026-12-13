@@ -1,0 +1,21 @@
+{
+  "name": "This Guide and the Quests",
+  "icon": "patchouli:guide_book",
+  "category": "patchouli:inicio",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "This book explains how $(thing)Common Ground$() works: the rules the pack adds on top of the mods.$(br2)Type $(bold)/guia$() in chat to open it at any time, or $(bold)/guia category/entry$() to jump to a page (Tab completes)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(item)quest book$() (button in the inventory) guides the progression. Quest shapes:$(li)$(bold)hexagon$(): milestone;$(li)$(bold)circle$(): normal step;$(li)$(bold)rounded square$(): optional;$(li)$(bold)gear$(): boss.$(br2)Many quests have a line that opens this guide at the right page."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quest rewards are XP and crates: $(item)Tech$(), $(item)Magic$(), $(item)Exploration$() and $(item)Food$(). Right click a crate to open it.$(br2)Each crate gives one $(thing)random$() item from the mods of its theme (Food: any food), worth up to 5,500 EMC counting the whole stack. Creative and end-game items never drop."
+    }
+  ],
+  "priority": true
+}

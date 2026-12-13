@@ -1,0 +1,17 @@
+{
+  "name": "Akashic Tome",
+  "icon": "akashictome:tome",
+  "category": "patchouli:inicio",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "akashictome:tome",
+      "text": "You start with an $(item)Akashic Tome$(): one book that holds the guide books of many mods, this guide included. Right click to open it and pick a book."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Guide books you get later can be stored in the tome: put the tome and the book together in a crafting grid.$(br2)Some mods have no book and explain themselves another way: $(thing)Ponder$() (Create, hold W over an item), the $(thing)AE2 guide$() (G over an item) and the Immersive Engineering manual."
+    }
+  ]
+}

@@ -4,7 +4,6 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 
 | Mod | Issues |
 |---|---|
-| [\[CTL\] Calm The Leaks](https://www.curseforge.com/minecraft/mc-mods/ctl-calm-the-leaks) | CurseForge page |
 | [\[ESC\] Extra Special Core](https://www.curseforge.com/minecraft/mc-mods/esc-extra-special-core) | CurseForge page |
 | [\[ESH\] Extra Special Hub](https://www.curseforge.com/minecraft/mc-mods/esh-extra-special-hub) | CurseForge page |
 | [\[ESL\] Extra Special LIB](https://www.curseforge.com/minecraft/mc-mods/esl-extra-special-lib) | CurseForge page |
@@ -134,9 +133,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Better Third Person](https://www.curseforge.com/minecraft/mc-mods/better-third-person) | CurseForge page |
 | [Better Treasure Map](https://www.curseforge.com/minecraft/mc-mods/treasuredistance) | [issues](https://github.com/ldtteam/treasuredistance/issues) |
 | [BetterBlockZ](https://www.curseforge.com/minecraft/mc-mods/betterblockz) | [issues](https://github.com/ninjasci00/betterblockz-feedback/issues) |
-| [Bibliobiomes Legacy](https://www.curseforge.com/minecraft/mc-mods/bibliobiomes-legacy) | CurseForge page |
 | [Bibliocraft Legacy](https://www.curseforge.com/minecraft/mc-mods/bibliocraft-legacy) | [issues](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy) |
-| [Bibliowoods Legacy](https://www.curseforge.com/minecraft/mc-mods/bibliowoods-legacy) | [issues](https://github.com/MinecraftschurliMods/Bibliowoods-Legacy/issues) |
 | [Block Prints](https://www.curseforge.com/minecraft/mc-mods/block-prints) | CurseForge page |
 | [BlockUI](https://www.curseforge.com/minecraft/mc-mods/blockui) | CurseForge page |
 | [Blue Flame Burning](https://www.curseforge.com/minecraft/mc-mods/blueflame) | [issues](https://github.com/JDKDigital/blueflame/issues) |
@@ -155,7 +152,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Bridging Mod](https://www.curseforge.com/minecraft/mc-mods/bridging-mod) | [issues](https://github.com/squeeglii/BridgingMod) |
 | [Building Gadgets](https://www.curseforge.com/minecraft/mc-mods/building-gadgets) | [issues](https://github.com/Direwolf20-MC/BuildingGadgets2/issues) |
 | [Butchercraft](https://www.curseforge.com/minecraft/mc-mods/butchercraft) | [issues](https://github.com/Lance5057/Butchercraft/issues) |
-| [Button Fix](https://www.curseforge.com/minecraft/mc-mods/buttonfix) | CurseForge page |
+| [Button Fix](https://www.curseforge.com/minecraft/mc-mods/buttonfix) | [issues](https://github.com/loonz8/buttonfix/issues) |
 | [Buzzier Bees](https://www.curseforge.com/minecraft/mc-mods/buzzier-bees) | [issues](https://github.com/team-abnormals/buzzier-bees/issues) |
 | [Byzantine Styles Pack for Minecolonies](https://www.curseforge.com/minecraft/mc-mods/byzantine-styles-pack-for-minecolonies) | CurseForge page |
 | [Cable Facades](https://www.curseforge.com/minecraft/mc-mods/cable-facades) | CurseForge page |
@@ -209,7 +206,6 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Config Search](https://www.curseforge.com/minecraft/mc-mods/config-search) | CurseForge page |
 | [Configurable](https://www.curseforge.com/minecraft/mc-mods/configurable) | [issues](https://github.com/Bawnorton/Configurable) |
 | [Configured](https://www.curseforge.com/minecraft/mc-mods/configured) | [issues](https://github.com/MrCrayfish/Configured/issues) |
-| [Configured Defaults](https://www.curseforge.com/minecraft/mc-mods/configured-defaults) | [issues](https://github.com/Fuzss/configuredefaults/issues) |
 | [Connected Glass](https://www.curseforge.com/minecraft/mc-mods/connected-glass) | [issues](https://github.com/SuperMartijn642/ConnectedGlass/issues) |
 | [Connectivity](https://www.curseforge.com/minecraft/mc-mods/connectivity) | [issues](https://github.com/someaddons/connectivity/issues) |
 | [Construction Sticks](https://www.curseforge.com/minecraft/mc-mods/construction-sticks) | [issues](https://github.com/Mrbysco/ConstructionSticks/issues) |
@@ -441,7 +437,6 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers) | [issues](https://github.com/seymourimadeit/guardvillagers/issues) |
 | [GuideME](https://www.curseforge.com/minecraft/mc-mods/guideme) | [issues](https://github.com/AppliedEnergistics/GuideME/issues) |
 | [GuideMe Recipe Compat](https://www.curseforge.com/minecraft/mc-mods/guideme-recipe-compat) | [issues](https://github.com/LegendaryRylex/gmrecipes/issues) |
-| [HammerLib](https://www.curseforge.com/minecraft/mc-mods/hammer-lib) | [issues](https://github.com/dragon-forge/HammerLib/issues) |
 | [Handcrafted](https://www.curseforge.com/minecraft/mc-mods/handcrafted) | [issues](https://github.com/terrarium-earth/Handcrafted/issues) |
 | [Hang Glider](https://www.curseforge.com/minecraft/mc-mods/hang-glider) | [issues](https://github.com/Fuzss/hangglider/issues) |
 | [Hardened Armadillos](https://www.curseforge.com/minecraft/mc-mods/hardened-armadillos) | CurseForge page |
@@ -476,7 +471,6 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Integrated Mekanism](https://www.curseforge.com/minecraft/mc-mods/integrated-mekanism) | [issues](https://github.com/CyclopsMC/IntegratedMekanism/issues) |
 | [Integrated NBT](https://www.curseforge.com/minecraft/mc-mods/integrated-nbt) | [issues](https://github.com/CyclopsMC/IntegratedNBT/issues) |
 | [Integrated Patches](https://www.curseforge.com/minecraft/mc-mods/integrated-patches) | CurseForge page |
-| [Integrated REST](https://www.curseforge.com/minecraft/mc-mods/integrated-rest) | [issues](https://github.com/CyclopsMC/IntegratedREST/issues) |
 | [Integrated Scripting](https://www.curseforge.com/minecraft/mc-mods/integrated-scripting) | [issues](https://github.com/CyclopsMC/IntegratedScripting/issues) |
 | [Integrated Stronghold](https://www.curseforge.com/minecraft/mc-mods/integrated-stronghold) | CurseForge page |
 | [Integrated Terminals](https://www.curseforge.com/minecraft/mc-mods/integrated-terminals) | [issues](https://github.com/CyclopsMC/IntegratedTerminals/issues) |
@@ -516,7 +510,6 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Just Enough Mekanism Multiblocks](https://www.curseforge.com/minecraft/mc-mods/just-enough-mekanism-multiblocks) | [issues](https://github.com/gisellevonbingen-Minecraft/JustEnoughMekanismMultiblocks/issues) |
 | [Just Enough Resources (JER)](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer) | [issues](https://github.com/way2muchnoise/JustEnoughResources/issues) |
 | [Just Zoom](https://www.curseforge.com/minecraft/mc-mods/just-zoom) | [issues](https://github.com/Keksuccino/JustZoom/issues) |
-| [Kerria](https://www.curseforge.com/minecraft/mc-mods/kerria) | [issues](https://github.com/decce6/Kerria/issues) |
 | [Keybind Atlas](https://www.curseforge.com/minecraft/mc-mods/keybind-atlas) | CurseForge page |
 | [KeyBind Bundles](https://www.curseforge.com/minecraft/mc-mods/keybind-bundles) | [issues](https://github.com/MatyrobbrtMods/KeyBindBundles/issues) |
 | [KeybindsPurger](https://www.curseforge.com/minecraft/mc-mods/keybindspurger) | CurseForge page |
@@ -926,7 +919,6 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Valhelsia Structures](https://www.curseforge.com/minecraft/mc-mods/valhelsia-structures) | [issues](https://github.com/ValhelsiaTeam/Valhelsia-Structures/issues) |
 | [ValkyrieLib](https://www.curseforge.com/minecraft/mc-mods/valkyrielib) | [issues](http://vd.valkilla.com/) |
 | [Variants&Ventures](https://www.curseforge.com/minecraft/mc-mods/variants-and-ventures) | [issues](https://github.com/Faboslav/variants-and-ventures/issues) |
-| [Vertical Slabs Compat](https://www.curseforge.com/minecraft/mc-mods/vertical-slabs-compat) | [issues](https://github.com/MehVahdJukaar/vertical_slab_compat/issues) |
 | [Village Artifacts](https://www.curseforge.com/minecraft/mc-mods/villager-tools) | [issues](https://github.com/Lothrazar/VillagerTools/issues) |
 | [Villager API](https://www.curseforge.com/minecraft/mc-mods/villagerapi) | CurseForge page |
 | [Villages&Pillages](https://www.curseforge.com/minecraft/mc-mods/villages-and-pillages) | [issues](https://github.com/Faboslav/villages-and-pillages/issues) |

@@ -23,7 +23,7 @@
 
 	protect_unknown_explosions: true
 
-	pvp_mode: "always"
+	pvp_mode: "per_team"
 
 	require_game_stage: false
 	claiming: {

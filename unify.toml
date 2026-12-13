@@ -23,7 +23,7 @@ members = ["extendedcrafting:ender_star", "actuallyadditions:ender_star"]
 members = ["excessive_utilities:ender_shard", "endersdelight:ender_shard"]
 
 [items.silicon]
-members = ["ae2:silicon", "enderio:silicon", "oritech:silicon"]
+members = ["ae2:silicon", "enderio:silicon", "oritech:silicon", "energizedpower:silicon"]
 
 [items.obsidian_dust]
 members = ["mekanism:dust_obsidian", "create:powdered_obsidian", "enderio:powdered_obsidian", "occultism:obsidian_dust"]
@@ -52,11 +52,29 @@ members = ["oritech:biomass", "createaddition:biomass"]
 [items.wax]
 members = ["productivebees:wax", "forbidden_arcanus:wax"]
 
-[items.tiny_coal]
-members = ["actuallyadditions:tiny_coal", "utilitarian:tiny_coal"]
+[items.salt_block]   # mesma receita (4 sal); só o do Mekanism fica ([replace]; 12/12)
+members = ["mekanism:block_salt", "culturaldelights:salt_block"]
+
+[items.charcoal_block]   # mesma receita (9 carvões vegetais); só o do Mekanism fica ([replace]; 12/12)
+members = ["mekanism:block_charcoal", "quark:charcoal_block"]
+
+[items.silicon_block]    # mesma receita (9 silícios); só o do Oritech fica ([replace]; 12/12)
+members = ["oritech:silicon_block", "energizedpower:silicon_block"]
+
+[items.snad]
+members = ["snad:snad", "utilitarian:snad"]
+
+[items.red_snad]
+members = ["snad:red_snad", "utilitarian:red_snad"]
+
+[items.honey_bucket]
+members = ["productivebees:honey_bucket", "the_bumblezone:honey_bucket"]
+
+[items.tiny_coal]   # só o do Utilitarian aparece e é produzido ([replace] no fim; 12/12)
+members = ["utilitarian:tiny_coal", "actuallyadditions:tiny_coal", "pickletweaks:coal_piece"]
 
 [items.tiny_charcoal]
-members = ["actuallyadditions:tiny_charcoal", "utilitarian:tiny_charcoal"]
+members = ["utilitarian:tiny_charcoal", "actuallyadditions:tiny_charcoal", "pickletweaks:charcoal_piece"]
 
 [items.bat_wing]
 members = ["forbidden_arcanus:bat_wing", "reliquary:bat_wing", "minersdelight:bat_wing", "doggytalents:bat_wings"]
@@ -1395,3 +1413,20 @@ loot = [
 "croptopia:salt" = "alltheores:salt"          # 11/12: sal de cozinha = sal do ATO
 "pamhc2foodcore:saltitem" = "alltheores:salt"
 "synergy:salt" = "alltheores:salt"
+
+[replace]
+"actuallyadditions:tiny_coal" = "utilitarian:tiny_coal"
+"pickletweaks:coal_piece" = "utilitarian:tiny_coal"
+"actuallyadditions:tiny_charcoal" = "utilitarian:tiny_charcoal"
+"pickletweaks:charcoal_piece" = "utilitarian:tiny_charcoal"
+"inventorypets:nugget_netherite" = "immersiveengineering:nugget_netherite"
+"culturaldelights:salt_block" = "mekanism:block_salt"
+"utilitarian:snad" = "snad:snad"
+"utilitarian:red_snad" = "snad:red_snad"
+"pamhc2foodextended:carrotjuiceitem" = "pamhc2foodcore:carrotjuiceitem"
+"pamhc2foodextended:chocolatemilkitem" = "pamhc2foodcore:chocolatemilkitem"
+"pamhc2foodextended:powdereddonutitem" = "pamhc2foodcore:powdereddonutitem"
+"the_bumblezone:honey_bucket" = "productivebees:honey_bucket"
+"quark:charcoal_block" = "mekanism:block_charcoal"
+"energizedpower:silicon" = "oritech:silicon"
+"energizedpower:silicon_block" = "oritech:silicon_block"

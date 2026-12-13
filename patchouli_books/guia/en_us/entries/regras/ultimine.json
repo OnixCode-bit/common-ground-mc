@@ -1,0 +1,12 @@
+{
+  "name": "FTB Ultimine",
+  "icon": "minecraft:diamond_pickaxe",
+  "category": "patchouli:regras",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hold $(bold)`$() (backquote) while breaking a block to break the whole connected group: an ore vein, a tree, a patch of crops.$(br2)Up to $(bold)128 blocks$() at once, and it costs hunger per block. The up and down arrows change the shape (tunnel, staircase...)."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Crystaltine",
+  "icon": "extendedcrafting:crystaltine_ingot",
+  "category": "patchouli:fim",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(item)crystaltine ingot$() (Extended Crafting) has its own recipe in this pack: gems only, in an 8x8 shape. There is no 8x8 table, so it is crafted in the 9x9 $(item)Ultimate Table$()."
+    }
+  ]
+}

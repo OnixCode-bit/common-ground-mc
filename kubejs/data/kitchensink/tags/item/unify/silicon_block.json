@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "energizedpower:silicon_block",
+      "required": false
+    },
+    {
+      "id": "oritech:silicon_block",
+      "required": false
+    }
+  ]
+}
