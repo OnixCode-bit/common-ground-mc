@@ -2,13 +2,27 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/strawberry"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:strawberry_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/strawberry"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:strawberry"
+        },
+        {
+          "item": "extradelight:strawberry"
+        },
+        {
+          "item": "pamhc2crops:strawberryitem"
+        }
+      ]
+    }
+  ]
 }

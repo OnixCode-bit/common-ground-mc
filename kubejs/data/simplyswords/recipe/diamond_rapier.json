@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "simplyswords:diamond_rapier",
+    "count": 1
+  },
+  "pattern": [
+    " A ",
+    "B B"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:wood_sticks"
+    },
+    "B": {
+      "item": "minecraft:diamond"
+    }
+  }
+}

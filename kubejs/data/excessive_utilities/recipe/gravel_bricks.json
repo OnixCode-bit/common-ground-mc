@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "excessive_utilities:gravel_bricks"
+  },
+  "pattern": [
+    "AA",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:gravels"
+      },
+      "subtracted": {
+        "item": "minecraft:gravel"
+      }
+    }
+  }
+}

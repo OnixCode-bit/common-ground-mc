@@ -7,18 +7,24 @@
   ],
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "key": {
-    "#": {
-      "tag": "kitchensink:unify/roasted_coffee_beans"
-    }
-  },
-  "pattern": [
-    "###",
-    "###",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "rusticdelight:roasted_coffee_beans_bag"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/roasted_coffee_beans"
+      },
+      "subtracted": {
+        "item": "productivetrees:roasted_coffee_bean"
+      }
+    }
   }
 }

@@ -1,21 +1,27 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "key": {
-    "#": {
-      "tag": "c:nutmeg"
-    },
-    "R": {
-      "tag": "kitchensink:unify/nutmeg"
-    }
-  },
-  "pattern": [
-    "###",
-    "#R#",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "productivetrees:nutmeg_crate"
+  },
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:nutmeg"
+    },
+    "B": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/nutmeg"
+      },
+      "subtracted": {
+        "item": "pamhc2trees:nutmegitem"
+      }
+    }
   }
 }

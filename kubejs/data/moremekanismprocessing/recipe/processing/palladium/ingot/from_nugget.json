@@ -2,21 +2,29 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "group": "moremekanismprocessing:palladium_ingot",
-  "key": {
-    "#": {
-      "tag": "c:nuggets/palladium"
-    },
-    "*": {
-      "tag": "kitchensink:unify/palladium_nugget"
-    }
-  },
-  "pattern": [
-    "###",
-    "#*#",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "moremekanismprocessing:palladium_ingot"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:nuggets/palladium"
+      },
+      "subtracted": [
+        {
+          "item": "chemlib:palladium_nugget"
+        },
+        {
+          "item": "galosphere:palladium_nugget"
+        }
+      ]
+    }
   }
 }

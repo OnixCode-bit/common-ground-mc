@@ -1,0 +1,102 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 4,
+    "id": "roots:assorted_seeds"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:seeds"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:corn_seed"
+        },
+        {
+          "item": "culturaldelights:corn_kernels"
+        },
+        {
+          "item": "extradelight:corn_seeds"
+        },
+        {
+          "item": "farmersdelight:rice"
+        },
+        {
+          "item": "pamhc2crops:cornseeditem"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:seeds"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:corn_seed"
+        },
+        {
+          "item": "culturaldelights:corn_kernels"
+        },
+        {
+          "item": "extradelight:corn_seeds"
+        },
+        {
+          "item": "farmersdelight:rice"
+        },
+        {
+          "item": "pamhc2crops:cornseeditem"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:seeds"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:corn_seed"
+        },
+        {
+          "item": "culturaldelights:corn_kernels"
+        },
+        {
+          "item": "extradelight:corn_seeds"
+        },
+        {
+          "item": "farmersdelight:rice"
+        },
+        {
+          "item": "pamhc2crops:cornseeditem"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:seeds"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:corn_seed"
+        },
+        {
+          "item": "culturaldelights:corn_kernels"
+        },
+        {
+          "item": "extradelight:corn_seeds"
+        },
+        {
+          "item": "farmersdelight:rice"
+        },
+        {
+          "item": "pamhc2crops:cornseeditem"
+        }
+      ]
+    }
+  ]
+}

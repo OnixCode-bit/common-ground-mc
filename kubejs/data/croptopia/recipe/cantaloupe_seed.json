@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:cantaloupe_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:cantaloupes"
+      },
+      "subtracted": {
+        "item": "pamhc2crops:cantaloupeitem"
+      }
+    }
+  ]
+}

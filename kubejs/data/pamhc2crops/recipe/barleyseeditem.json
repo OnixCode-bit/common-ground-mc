@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/grain_barley"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:barleyseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/grain_barley"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:barley"
+        },
+        {
+          "item": "herbsandharvest:barley"
+        }
+      ]
+    }
+  ]
 }

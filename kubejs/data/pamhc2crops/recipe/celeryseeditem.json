@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/celery"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:celeryseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/celery"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:celery"
+        },
+        {
+          "item": "herbsandharvest:celery"
+        }
+      ]
+    }
+  ]
 }

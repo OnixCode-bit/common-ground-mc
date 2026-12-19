@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "grapevine_stem",
+  "result": {
+    "count": 4,
+    "id": "vinery:grapevine_stem"
+  },
+  "pattern": [
+    "A",
+    "A"
+  ],
+  "key": {
+    "A": [
+      {
+        "item": "vinery:apple_log"
+      },
+      {
+        "item": "vinery:apple_wood"
+      },
+      {
+        "item": "vinery:dark_cherry_log"
+      },
+      {
+        "item": "vinery:dark_cherry_wood"
+      },
+      {
+        "item": "vinery:stripped_dark_cherry_log"
+      },
+      {
+        "item": "vinery:stripped_dark_cherry_wood"
+      }
+    ]
+  }
+}

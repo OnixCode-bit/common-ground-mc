@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "extradelight:lemon_crate_item"
+  },
+  "ingredients": [
+    {
+      "item": "extradelight:lemon"
+    },
+    {
+      "item": "extradelight:lemon"
+    },
+    {
+      "item": "extradelight:lemon"
+    },
+    {
+      "item": "extradelight:lemon"
+    },
+    {
+      "item": "extradelight:lemon"
+    },
+    {
+      "item": "extradelight:lemon"
+    },
+    {
+      "item": "extradelight:lemon"
+    },
+    {
+      "item": "extradelight:lemon"
+    },
+    {
+      "item": "extradelight:lemon"
+    }
+  ]
+}

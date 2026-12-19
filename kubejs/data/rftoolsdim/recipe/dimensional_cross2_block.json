@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "rftoolsdim:dimensional_cross2_block"
+  },
+  "pattern": [
+    "AA",
+    "BB"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:stones"
+    },
+    "B": {
+      "item": "rftoolsbase:dimensionalshard"
+    }
+  }
+}

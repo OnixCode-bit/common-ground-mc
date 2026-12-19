@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(bold)'$(): Roots (spells)$(li)$(bold)0$(): Magic (Ars, Psi, Neo Vitae, Occultism, EvilCraft, Enigmatic, Overenchanted...)$(li)$(bold)Ctrl+`$(): Tech (Draconic, PneumaticCraft, Modular Routers, Ad Astra, Silent Gear, Paraglider, Luggage...)$(li)$(bold)Shift+`$(): Building (Building Gadgets, Blockprints, Better Blockz, Quark lock rotation, overlays)$(li)$(bold)Ctrl+N$(): Map & Info (Xaero, FTB Chunks, Oracle Index, Keybind Atlas)"
+      "text": "$(li)$(bold)'$(): Roots (spells)$(li)$(bold)0$(): Magic (Ars, Psi, Neo Vitae, Occultism, EvilCraft, Enigmatic, Overenchanted...)$(li)$(bold)Ctrl+`$(): Tech (Draconic, PneumaticCraft, Modular Routers, Ad Astra, Silent Gear, Paraglider, Luggage...)$(li)$(bold)Ctrl+H$(): Building (Building Gadgets, Blockprints, Better Blockz, Quark lock rotation, overlays)$(li)$(bold)Ctrl+N$(): Map & Info (Xaero, FTB Chunks, Oracle Index, Keybind Atlas)"
     }
   ]
 }

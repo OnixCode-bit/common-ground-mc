@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "croptopia:flour",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "croptopia:flourable"
+      },
+      "subtracted": {
+        "item": "minecraft:wheat"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "croptopia:flourable"
+      },
+      "subtracted": {
+        "item": "minecraft:wheat"
+      }
+    }
+  ]
+}

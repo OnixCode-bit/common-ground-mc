@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/tomatillo"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:tomatilloseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/tomatillo"
+      },
+      "subtracted": {
+        "item": "croptopia:tomatillo"
+      }
+    }
+  ]
 }

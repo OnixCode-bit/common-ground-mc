@@ -7,16 +7,22 @@
   ],
   "type": "minecraft:crafting_shapeless",
   "category": "redstone",
+  "result": {
+    "count": 1,
+    "id": "minecraft:trapped_chest"
+  },
   "ingredients": [
     {
-      "tag": "kitchensink:unify/wooden_chest"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/wooden_chest"
+      },
+      "subtracted": {
+        "item": "ascended_quark:skyroot_chest"
+      }
     },
     {
       "item": "minecraft:tripwire_hook"
     }
-  ],
-  "result": {
-    "count": 1,
-    "id": "minecraft:trapped_chest"
-  }
+  ]
 }

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:broccoli_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:broccoli"
+      },
+      "subtracted": [
+        {
+          "item": "herbsandharvest:broccoli"
+        },
+        {
+          "item": "pamhc2crops:broccoliitem"
+        }
+      ]
+    }
+  ]
+}

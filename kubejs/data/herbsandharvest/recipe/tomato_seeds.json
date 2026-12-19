@@ -2,13 +2,27 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/tomato"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:tomato_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/tomato"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:tomato"
+        },
+        {
+          "item": "farmersdelight:tomato"
+        },
+        {
+          "item": "pamhc2crops:tomatoitem"
+        }
+      ]
+    }
+  ]
 }

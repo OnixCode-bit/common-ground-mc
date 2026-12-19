@@ -157,15 +157,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "668AB5AE7AF5CE85"
-			item: {
-				count: 1
-				id: "actuallyadditions:crafter_on_a_stick"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
 			id: "56998B662470FC14"
 			item: {
 				count: 1
@@ -1793,6 +1784,15 @@
 				id: "ad_astra_giselle_addon:spbackbacks_oxygen_can_upgrade"
 			}
 			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "146B2FC4CEDE5F59"
+			item: {
+				count: 1
+				id: "ad_astra_giselle_addon:trbackpack_oxygen_can_upgrade"
+			}
+			random_bonus: 10
 			weight: 10.0f
 		}
 		{
@@ -7438,30 +7438,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "09CC999D38DA011A"
-			item: {
-				count: 1
-				id: "chemlib:palladium_ingot"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "2B570689E5332DB4"
-			item: {
-				count: 1
-				id: "chemlib:palladium_nugget"
-			}
-			random_bonus: 23
-			weight: 10.0f
-		}
-		{
 			id: "489B644CEE777B7B"
 			item: {
 				count: 1
 				id: "chemlib:potassium_nitrate_dust"
 			}
-			random_bonus: 38
+			random_bonus: 36
 			weight: 10.0f
 		}
 		{
@@ -10083,7 +10065,7 @@
 				count: 1
 				id: "create:pulse_timer"
 			}
-			random_bonus: 32
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -12503,7 +12485,7 @@
 				count: 1
 				id: "createbigcannons:smoke_shell"
 			}
-			random_bonus: 6
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -12869,15 +12851,6 @@
 				count: 1
 				id: "dankstorage:1_to_2"
 			}
-			weight: 10.0f
-		}
-		{
-			id: "4BA42A75B4515B81"
-			item: {
-				count: 1
-				id: "dankstorage:5_to_6"
-			}
-			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -13895,7 +13868,7 @@
 				count: 1
 				id: "deepnullreforged:auto_feeding_upgrade"
 			}
-			random_bonus: 6
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -14000,7 +13973,7 @@
 				count: 1
 				id: "delighto_flight:cloud_berry_pancake_tower"
 			}
-			random_bonus: 45
+			random_bonus: 44
 			weight: 10.0f
 		}
 		{
@@ -14045,6 +14018,15 @@
 				id: "delighto_flight:mushroom_hotpot_block"
 			}
 			random_bonus: 6
+			weight: 10.0f
+		}
+		{
+			id: "5F03983869F1DD24"
+			item: {
+				count: 1
+				id: "delighto_flight:raw_moon_cake_skin"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -15545,20 +15527,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "4B3616CBD37ACA0F"
-			item: {
-				count: 1
-				id: "enderio_endergy:melodic_alloy_block"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "0F09C957926CE3B7"
 			item: {
 				count: 1
 				id: "enderio_endergy:melodic_alloy_grinding_ball"
 			}
-			random_bonus: 61
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -15567,7 +15541,7 @@
 				count: 1
 				id: "enderio_endergy:melodic_alloy_ingot"
 			}
-			random_bonus: 12
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -15576,7 +15550,7 @@
 				count: 1
 				id: "enderio_endergy:melodic_alloy_nugget"
 			}
-			random_bonus: 63
+			random_bonus: 19
 			weight: 10.0f
 		}
 		{
@@ -18159,7 +18133,7 @@
 				count: 1
 				id: "excessive_utilities:sound_muffler"
 			}
-			random_bonus: 46
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -18426,7 +18400,7 @@
 				count: 1
 				id: "expandeddelight:cranberry_cobbler"
 			}
-			random_bonus: 48
+			random_bonus: 32
 			weight: 10.0f
 		}
 		{
@@ -19363,15 +19337,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "5A3CD50F3C7703CE"
-			item: {
-				count: 1
-				id: "generatorgalore:ender_to_halitosis_upgrade"
-			}
-			random_bonus: 11
-			weight: 10.0f
-		}
-		{
 			id: "20325B5B99D62F4D"
 			item: {
 				count: 1
@@ -19465,7 +19430,7 @@
 				count: 1
 				id: "ifwootaddon:stygian_laser_lens"
 			}
-			random_bonus: 27
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -20472,7 +20437,7 @@
 				count: 1
 				id: "immersiveengineering:dust_saltpeter"
 			}
-			random_bonus: 38
+			random_bonus: 36
 			weight: 10.0f
 		}
 		{
@@ -21526,7 +21491,7 @@
 				count: 1
 				id: "immersiveengineering:toolupgrade_railgun_scope"
 			}
-			random_bonus: 12
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -21661,14 +21626,6 @@
 				id: "immersiveengineering:turntable"
 			}
 			random_bonus: 5
-			weight: 10.0f
-		}
-		{
-			id: "4DEF239EDC9F7DDD"
-			item: {
-				count: 1
-				id: "immersiveengineering:turret_chem"
-			}
 			weight: 10.0f
 		}
 		{
@@ -23127,14 +23084,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "35F8E3E071BF7A7C"
-			item: {
-				count: 1
-				id: "justdirethings:upgrade_dropteleport"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "6A12AA84A87D0360"
 			item: {
 				count: 1
@@ -23210,15 +23159,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "67EBC2D62FB4B935"
-			item: {
-				count: 1
-				id: "justdirethings:upgrade_mobscanner"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
 			id: "5A42338B630D89E7"
 			item: {
 				count: 1
@@ -23240,14 +23180,6 @@
 			item: {
 				count: 1
 				id: "justdirethings:upgrade_oreminer"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "1B537FAABAC75C7E"
-			item: {
-				count: 1
-				id: "justdirethings:upgrade_orescanner"
 			}
 			weight: 10.0f
 		}
@@ -23345,15 +23277,6 @@
 				id: "justdynathings:echoing_budding_aluminum"
 			}
 			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "640756F3B0CBDFB2"
-			item: {
-				count: 1
-				id: "justdynathings:echoing_budding_amethyst"
-			}
-			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -26097,7 +26020,7 @@
 				count: 1
 				id: "minecolonies:blockhutfield"
 			}
-			random_bonus: 63
+			random_bonus: 28
 			weight: 10.0f
 		}
 		{
@@ -27455,7 +27378,7 @@
 				count: 1
 				id: "moremekanismprocessing:dust_amethyst"
 			}
-			random_bonus: 63
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -27482,7 +27405,7 @@
 				count: 1
 				id: "moremekanismprocessing:dust_niter"
 			}
-			random_bonus: 38
+			random_bonus: 36
 			weight: 10.0f
 		}
 		{
@@ -27553,24 +27476,6 @@
 			item: {
 				count: 1
 				id: "moremekanismprocessing:ostrum_nugget"
-			}
-			random_bonus: 23
-			weight: 10.0f
-		}
-		{
-			id: "1E5593E6231D0F39"
-			item: {
-				count: 1
-				id: "moremekanismprocessing:palladium_ingot"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "18FCE33E1BDA992C"
-			item: {
-				count: 1
-				id: "moremekanismprocessing:palladium_nugget"
 			}
 			random_bonus: 23
 			weight: 10.0f
@@ -27951,20 +27856,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "6A4DF59B5A80C508"
-			item: {
-				count: 1
-				id: "oritech:advanced_battery"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "2B8D024ADA693041"
 			item: {
 				count: 1
 				id: "oritech:basic_battery"
 			}
-			random_bonus: 39
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -27983,15 +27880,6 @@
 				id: "oritech:biosteel_dust"
 			}
 			random_bonus: 42
-			weight: 10.0f
-		}
-		{
-			id: "0A9671977B9B5358"
-			item: {
-				count: 1
-				id: "oritech:camo_paint"
-			}
-			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -28103,7 +27991,6 @@
 				count: 1
 				id: "oritech:energite_dust"
 			}
-			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -28112,7 +27999,6 @@
 				count: 1
 				id: "oritech:energite_ingot"
 			}
-			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -28138,14 +28024,6 @@
 			item: {
 				count: 1
 				id: "oritech:exo_boots"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "646235634A97F9AA"
-			item: {
-				count: 1
-				id: "oritech:exo_chestplate"
 			}
 			weight: 10.0f
 		}
@@ -28197,16 +28075,7 @@
 				count: 1
 				id: "oritech:fluxite"
 			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "1D5985669A03E25E"
-			item: {
-				count: 1
-				id: "oritech:fluxite_block"
-			}
-			random_bonus: 18
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -28215,7 +28084,7 @@
 				count: 1
 				id: "oritech:fluxite_paint"
 			}
-			random_bonus: 63
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -28259,7 +28128,6 @@
 				count: 1
 				id: "oritech:framed_superconductor"
 			}
-			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -28337,7 +28205,6 @@
 				count: 1
 				id: "oritech:machine_acceptor_addon"
 			}
-			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -28347,15 +28214,6 @@
 				id: "oritech:machine_burst_addon"
 			}
 			random_bonus: 2
-			weight: 10.0f
-		}
-		{
-			id: "08D3440FF1BAA2BA"
-			item: {
-				count: 1
-				id: "oritech:machine_capacitor_addon"
-			}
-			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -28525,7 +28383,7 @@
 				count: 1
 				id: "oritech:packed_wheat"
 			}
-			random_bonus: 63
+			random_bonus: 56
 			weight: 10.0f
 		}
 		{
@@ -28688,15 +28546,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "3C6FAB91A56BC43D"
-			item: {
-				count: 1
-				id: "oritech:reactor_rod"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
 			id: "5877D171E920522A"
 			item: {
 				count: 1
@@ -28777,14 +28626,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "4385227C2AB30B61"
-			item: {
-				count: 1
-				id: "oritech:small_storage_block"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "25CB48EF26E2C665"
 			item: {
 				count: 1
@@ -28834,7 +28675,6 @@
 				count: 1
 				id: "oritech:still_fuel_bucket"
 			}
-			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -28843,7 +28683,6 @@
 				count: 1
 				id: "oritech:superconductor"
 			}
-			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -28852,7 +28691,6 @@
 				count: 1
 				id: "oritech:superconductor_duct_block"
 			}
-			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -29197,7 +29035,7 @@
 				count: 1
 				id: "pamhc2trees:nutmeg_sapling"
 			}
-			random_bonus: 63
+			random_bonus: 35
 			weight: 10.0f
 		}
 		{
@@ -30298,15 +30136,7 @@
 				count: 1
 				id: "pneumaticcraft:solar_cell"
 			}
-			random_bonus: 21
-			weight: 10.0f
-		}
-		{
-			id: "54006430320EE867"
-			item: {
-				count: 1
-				id: "pneumaticcraft:solar_compressor"
-			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -30315,7 +30145,7 @@
 				count: 1
 				id: "pneumaticcraft:solar_wafer"
 			}
-			random_bonus: 21
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -30492,6 +30322,15 @@
 				id: "pneumaticcraft:vortex_tube"
 			}
 			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "24CD410D3A35602C"
+			item: {
+				count: 1
+				id: "pneumaticcraft:wheat_flour"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32032,7 +31871,6 @@
 				count: 1
 				id: "productivebees:incubator"
 			}
-			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -32392,15 +32230,6 @@
 				id: "productivemetalworks:pink_foundry_tank"
 			}
 			random_bonus: 35
-			weight: 10.0f
-		}
-		{
-			id: "2BE4207941BF7E99"
-			item: {
-				count: 1
-				id: "productivemetalworks:powered_heating_coil"
-			}
-			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -34487,7 +34316,6 @@
 				count: 1
 				id: "routers:source_upgrade_1"
 			}
-			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -35969,7 +35797,6 @@
 				count: 1
 				id: "supplementaries:crystal_display"
 			}
-			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -36284,7 +36111,7 @@
 				count: 1
 				id: "supplementaries:fodder"
 			}
-			random_bonus: 63
+			random_bonus: 30
 			weight: 10.0f
 		}
 		{
@@ -36410,15 +36237,6 @@
 				id: "supplementaries:notice_board"
 			}
 			random_bonus: 56
-			weight: 10.0f
-		}
-		{
-			id: "773BE4BF6F0296C0"
-			item: {
-				count: 1
-				id: "supplementaries:pancake"
-			}
-			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -36955,7 +36773,6 @@
 				count: 1
 				id: "tempad:chronon_cell"
 			}
-			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -37178,7 +36995,7 @@
 				count: 1
 				id: "travelersbackpack:cake"
 			}
-			random_bonus: 15
+			random_bonus: 12
 			weight: 10.0f
 		}
 		{
@@ -37304,7 +37121,7 @@
 				count: 1
 				id: "travelersbackpack:hay"
 			}
-			random_bonus: 38
+			random_bonus: 15
 			weight: 10.0f
 		}
 		{
@@ -37313,7 +37130,7 @@
 				count: 1
 				id: "travelersbackpack:horse"
 			}
-			random_bonus: 13
+			random_bonus: 10
 			weight: 10.0f
 		}
 		{
@@ -38963,16 +38780,6 @@
 				count: 1
 				id: "woot_revived:burn_upgrade"
 			}
-			random_bonus: 6
-			weight: 10.0f
-		}
-		{
-			id: "0E05951DC65D6564"
-			item: {
-				count: 1
-				id: "woot_revived:copper_decapitate_upgrade"
-			}
-			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -38980,41 +38787,6 @@
 			item: {
 				count: 1
 				id: "woot_revived:copper_looting_upgrade"
-			}
-			random_bonus: 3
-			weight: 10.0f
-		}
-		{
-			id: "76D3D64CEC9C18E8"
-			item: {
-				count: 1
-				id: "woot_revived:copper_magmator"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "1EE68ADCEE8D73A0"
-			item: {
-				count: 1
-				id: "woot_revived:copper_mass_upgrade"
-			}
-			random_bonus: 2
-			weight: 10.0f
-		}
-		{
-			id: "61686FD8E6AF9ADA"
-			item: {
-				count: 1
-				id: "woot_revived:copper_plinth"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "3DC3ECF5E8E94F6A"
-			item: {
-				count: 1
-				id: "woot_revived:copper_pylon"
 			}
 			weight: 10.0f
 		}
@@ -39024,7 +38796,6 @@
 				count: 1
 				id: "woot_revived:copper_rate_upgrade"
 			}
-			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -39042,7 +38813,6 @@
 				count: 1
 				id: "woot_revived:copper_xp_upgrade"
 			}
-			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -39060,59 +38830,7 @@
 				count: 1
 				id: "woot_revived:dye_casing_mold"
 			}
-			random_bonus: 12
-			weight: 10.0f
-		}
-		{
-			id: "1FB345DE37F3888F"
-			item: {
-				count: 1
-				id: "woot_revived:dye_liquifier"
-			}
-			random_bonus: 3
-			weight: 10.0f
-		}
-		{
-			id: "2CE52FD6F1DFF3ED"
-			item: {
-				count: 1
-				id: "woot_revived:enchanted_liquifier"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "56BBD451FDAA63E4"
-			item: {
-				count: 1
-				id: "woot_revived:export"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "394C60F745B2BCBE"
-			item: {
-				count: 1
-				id: "woot_revived:factory_base"
-			}
-			random_bonus: 3
-			weight: 10.0f
-		}
-		{
-			id: "3F59CA1F2280B372"
-			item: {
-				count: 1
-				id: "woot_revived:factory_upgrade"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "4A40CEF03BB0437A"
-			item: {
-				count: 1
-				id: "woot_revived:fluid_infuser"
-			}
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -39138,91 +38856,6 @@
 			item: {
 				count: 1
 				id: "woot_revived:guide"
-			}
-			random_bonus: 27
-			weight: 10.0f
-		}
-		{
-			id: "64E3336BA708BE3C"
-			item: {
-				count: 1
-				id: "woot_revived:heart"
-			}
-			random_bonus: 3
-			weight: 10.0f
-		}
-		{
-			id: "2CEC602C2DB5A8E6"
-			item: {
-				count: 1
-				id: "woot_revived:import"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "3234BACA2ED6F6A9"
-			item: {
-				count: 1
-				id: "woot_revived:iron_decapitate_upgrade"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "35DA1AF2A3A0A909"
-			item: {
-				count: 1
-				id: "woot_revived:iron_looting_upgrade"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "612CE45E636AEC4E"
-			item: {
-				count: 1
-				id: "woot_revived:iron_mass_upgrade"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "47737969AB34B216"
-			item: {
-				count: 1
-				id: "woot_revived:iron_rate_upgrade"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "7F6D5E202EF75791"
-			item: {
-				count: 1
-				id: "woot_revived:iron_shard_drop_upgrade"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "0BB8947CE66E336B"
-			item: {
-				count: 1
-				id: "woot_revived:iron_xp_upgrade"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "4A94B686C63181D7"
-			item: {
-				count: 1
-				id: "woot_revived:item_infuser"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "125A6B2EDC34D47C"
-			item: {
-				count: 1
-				id: "woot_revived:layout"
 			}
 			random_bonus: 3
 			weight: 10.0f
@@ -39250,15 +38883,6 @@
 			item: {
 				count: 1
 				id: "woot_revived:mob_shard"
-			}
-			random_bonus: 17
-			weight: 10.0f
-		}
-		{
-			id: "2AD11DD57AB2FB6D"
-			item: {
-				count: 1
-				id: "woot_revived:nether_dimension_upgrade"
 			}
 			random_bonus: 1
 			weight: 10.0f
@@ -39305,24 +38929,7 @@
 				count: 1
 				id: "woot_revived:shard_mold"
 			}
-			random_bonus: 7
-			weight: 10.0f
-		}
-		{
-			id: "04FAEBDD97F11A82"
-			item: {
-				count: 1
-				id: "woot_revived:stygian_anvil"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "0CE0F6CCDB56F2CB"
-			item: {
-				count: 1
-				id: "woot_revived:stygian_block"
-			}
-			random_bonus: 3
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -39331,16 +38938,7 @@
 				count: 1
 				id: "woot_revived:stygian_dust"
 			}
-			random_bonus: 35
-			weight: 10.0f
-		}
-		{
-			id: "649367C948EC173D"
-			item: {
-				count: 1
-				id: "woot_revived:stygian_hammer"
-			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -39349,7 +38947,7 @@
 				count: 1
 				id: "woot_revived:stygian_ingot"
 			}
-			random_bonus: 35
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -39358,7 +38956,6 @@
 				count: 1
 				id: "woot_revived:upgrade_base"
 			}
-			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -39865,6 +39462,14 @@
 				id: "xycraft_machines:water_block"
 			}
 			random_bonus: 6
+			weight: 10.0f
+		}
+		{
+			id: "44979F8EB45FDD6D"
+			item: {
+				count: 1
+				id: "crafting_on_a_stick:crafting_table"
+			}
 			weight: 10.0f
 		}
 	]

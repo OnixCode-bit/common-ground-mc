@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/blueberry"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:blueberryseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/blueberry"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:blueberry"
+        },
+        {
+          "item": "herbsandharvest:blueberry"
+        }
+      ]
+    }
+  ]
 }

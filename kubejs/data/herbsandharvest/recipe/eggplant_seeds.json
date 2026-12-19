@@ -2,13 +2,27 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/eggplant"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:eggplant_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/eggplant"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:eggplant"
+        },
+        {
+          "item": "culturaldelights:eggplant"
+        },
+        {
+          "item": "pamhc2crops:eggplantitem"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 16,
+    "id": "minecraft:stick"
+  },
+  "pattern": [
+    "A",
+    "A"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:logs"
+      },
+      "subtracted": [
+        {
+          "item": "meadow:pine_log"
+        },
+        {
+          "item": "vinery:apple_log"
+        },
+        {
+          "item": "vinery:apple_wood"
+        },
+        {
+          "item": "vinery:dark_cherry_log"
+        },
+        {
+          "item": "vinery:dark_cherry_wood"
+        },
+        {
+          "item": "vinery:stripped_dark_cherry_log"
+        },
+        {
+          "item": "vinery:stripped_dark_cherry_wood"
+        }
+      ]
+    }
+  }
+}

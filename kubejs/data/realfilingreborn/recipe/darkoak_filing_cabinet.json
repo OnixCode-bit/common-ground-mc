@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 4,
+    "id": "realfilingreborn:darkoak_filing_cabinet"
+  },
+  "pattern": [
+    "AAA",
+    "BAB",
+    "BBB"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:chests"
+    },
+    "B": {
+      "item": "minecraft:dark_oak_planks"
+    }
+  }
+}

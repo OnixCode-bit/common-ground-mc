@@ -2,13 +2,19 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/green_bean"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:green_bean_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/green_bean"
+      },
+      "subtracted": {
+        "item": "croptopia:greenbean"
+      }
+    }
+  ]
 }

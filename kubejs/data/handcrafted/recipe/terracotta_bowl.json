@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 3,
+    "id": "handcrafted:terracotta_bowl"
+  },
+  "pattern": [
+    " A ",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:terracotta"
+    }
+  }
+}

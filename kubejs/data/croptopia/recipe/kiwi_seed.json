@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:kiwi_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:kiwis"
+      },
+      "subtracted": {
+        "item": "pamhc2crops:kiwiitem"
+      }
+    }
+  ]
+}

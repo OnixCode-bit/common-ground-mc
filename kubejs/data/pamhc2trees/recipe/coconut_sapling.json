@@ -1,35 +1,123 @@
 {
   "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "pamhc2trees:coconut_sapling"
+  },
   "ingredients": [
     {
-      "tag": "kitchensink:unify/coconut"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/coconut"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:coconut"
+        },
+        {
+          "item": "productivetrees:coconut"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/coconut"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/coconut"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:coconut"
+        },
+        {
+          "item": "productivetrees:coconut"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/coconut"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/coconut"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:coconut"
+        },
+        {
+          "item": "productivetrees:coconut"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/coconut"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/coconut"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:coconut"
+        },
+        {
+          "item": "productivetrees:coconut"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/coconut"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/coconut"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:coconut"
+        },
+        {
+          "item": "productivetrees:coconut"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/coconut"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/coconut"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:coconut"
+        },
+        {
+          "item": "productivetrees:coconut"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/coconut"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/coconut"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:coconut"
+        },
+        {
+          "item": "productivetrees:coconut"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/coconut"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/coconut"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:coconut"
+        },
+        {
+          "item": "productivetrees:coconut"
+        }
+      ]
     },
     {
       "tag": "minecraft:saplings"
     }
-  ],
-  "result": {
-    "id": "pamhc2trees:coconut_sapling"
-  }
+  ]
 }

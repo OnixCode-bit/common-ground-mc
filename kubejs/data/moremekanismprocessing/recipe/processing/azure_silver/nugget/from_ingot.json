@@ -2,13 +2,19 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "moremekanismprocessing:azure_silver_nugget",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/azure_silver_ingot"
-    }
-  ],
   "result": {
     "count": 9,
     "id": "moremekanismprocessing:azure_silver_nugget"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/azure_silver_ingot"
+      },
+      "subtracted": {
+        "item": "silentgear:azure_silver_ingot"
+      }
+    }
+  ]
 }

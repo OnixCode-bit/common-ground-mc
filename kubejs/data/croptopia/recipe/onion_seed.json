@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:onion_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:onions"
+      },
+      "subtracted": [
+        {
+          "item": "herbsandharvest:onion"
+        },
+        {
+          "item": "pamhc2crops:onionitem"
+        },
+        {
+          "item": "pamhc2crops:scallionitem"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "result": {
+    "count": 4,
+    "id": "xycraft_world:glass_viewer_rgb_white"
+  },
+  "pattern": [
+    " A ",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "tag": "c:glass_blocks/cheap"
+    },
+    "B": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:dyes"
+      },
+      "subtracted": [
+        {
+          "item": "minecraft:blue_dye"
+        },
+        {
+          "item": "minecraft:cyan_dye"
+        },
+        {
+          "item": "minecraft:gray_dye"
+        },
+        {
+          "item": "minecraft:green_dye"
+        },
+        {
+          "item": "minecraft:light_blue_dye"
+        },
+        {
+          "item": "minecraft:magenta_dye"
+        }
+      ]
+    }
+  }
+}

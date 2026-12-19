@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "result": {
+    "count": 1,
+    "id": "spelunkers_charm:blaster"
+  },
+  "pattern": [
+    " A ",
+    "BCB",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "tag": "minecraft:planks"
+    },
+    "C": {
+      "item": "minecraft:candle"
+    }
+  }
+}

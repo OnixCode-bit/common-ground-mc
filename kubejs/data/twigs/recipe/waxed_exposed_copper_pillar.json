@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "twigs:waxed_exposed_copper_pillar"
+  },
+  "pattern": [
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:waxed_exposed_cut_copper_slab"
+    }
+  }
+}

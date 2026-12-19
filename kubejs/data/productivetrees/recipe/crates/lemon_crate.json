@@ -1,21 +1,35 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "key": {
-    "#": {
-      "tag": "c:fruits/lemon"
-    },
-    "R": {
-      "tag": "kitchensink:unify/lemon"
-    }
-  },
-  "pattern": [
-    "###",
-    "#R#",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "productivetrees:lemon_crate"
+  },
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:fruits/lemon"
+    },
+    "B": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/lemon"
+      },
+      "subtracted": [
+        {
+          "item": "culturaldelights:lemon"
+        },
+        {
+          "item": "extradelight:lemon"
+        },
+        {
+          "item": "tropicraft:lemon"
+        }
+      ]
+    }
   }
 }

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 6,
+    "id": "malum:runic_tainted_rock_tiles_wall"
+  },
+  "pattern": [
+    " A ",
+    "A A",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "malum:tainted_rock_tiles"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+	changelog: {
+		always_show: false
+
+		font_scale: 0.75d
+
+		max_lines: 10
+
+		show_time: 3.5d
+	}
+	notifications: {
+		completion_sounds: true
+
+		completion_style: "none"
+
+		reward_style: "toast"
+	}
+	pinned: {
+		auto_pin_follows: "chapter"
+
+		pinned_exclude_flexible: true
+
+		pinned_quests_inset_x: 2
+
+		pinned_quests_inset_y: 2
+
+		pinned_quests_pos: "right"
+
+		pinned_quests_scale: 0.75d
+
+		pinned_quests_scale_widget: 0.75d
+
+		pinned_screen_x: -1
+
+		pinned_screen_y: -1
+
+		pinned_visibility: "all"
+	}
+	ui: {
+		backspace_history: true
+
+		chapter_panel_pinned: false
+
+		old_scroll_wheel: true
+
+		show_lock_icon: true
+	}
+	xlate: {
+		editing_locale: ""
+
+		fallback_locale: ""
+
+		hilite_missing: true
+	}
+}

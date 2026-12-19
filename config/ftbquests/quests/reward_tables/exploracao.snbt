@@ -370,7 +370,7 @@
 				count: 1
 				id: "aquaculturedelight:fish_roll_medley"
 			}
-			random_bonus: 46
+			random_bonus: 38
 			weight: 10.0f
 		}
 		{
@@ -598,7 +598,7 @@
 				count: 1
 				id: "bosses_of_mass_destruction:void_lily"
 			}
-			random_bonus: 63
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -1971,87 +1971,6 @@
 				id: "dimdungeons:item_portal_key"
 			}
 			random_bonus: 9
-			weight: 10.0f
-		}
-		{
-			id: "69C240E38138D15F"
-			item: {
-				count: 1
-				id: "enderzoology:concussion_charge"
-			}
-			random_bonus: 5
-			weight: 10.0f
-		}
-		{
-			id: "1513E37468EF995F"
-			item: {
-				count: 1
-				id: "enderzoology:concussion_charge_minecart"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "372B73B6A0A3E5DA"
-			item: {
-				count: 1
-				id: "enderzoology:confusing_charge"
-			}
-			random_bonus: 6
-			weight: 10.0f
-		}
-		{
-			id: "184298C60B6B223A"
-			item: {
-				count: 1
-				id: "enderzoology:confusing_charge_minecart"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "357A40AABF4C5D72"
-			item: {
-				count: 1
-				id: "enderzoology:confusing_powder"
-			}
-			random_bonus: 28
-			weight: 10.0f
-		}
-		{
-			id: "4B62A22C37F65682"
-			item: {
-				count: 1
-				id: "enderzoology:ender_charge"
-			}
-			random_bonus: 13
-			weight: 10.0f
-		}
-		{
-			id: "31B01EA3B682FBF1"
-			item: {
-				count: 1
-				id: "enderzoology:ender_charge_minecart"
-			}
-			random_bonus: 2
-			weight: 10.0f
-		}
-		{
-			id: "67BD63774638AAFA"
-			item: {
-				count: 1
-				id: "enderzoology:ender_fragment"
-			}
-			random_bonus: 58
-			weight: 10.0f
-		}
-		{
-			id: "4BCABD097AD706D4"
-			item: {
-				count: 1
-				id: "enderzoology:withering_dust"
-			}
-			random_bonus: 58
 			weight: 10.0f
 		}
 		{
@@ -3548,7 +3467,7 @@
 				count: 1
 				id: "livingthings:lexicon"
 			}
-			random_bonus: 5
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -5587,7 +5506,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_black"
 			}
-			random_bonus: 12
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5596,7 +5515,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_blue"
 			}
-			random_bonus: 11
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5605,7 +5524,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_brown"
 			}
-			random_bonus: 10
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5614,7 +5533,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_cyan"
 			}
-			random_bonus: 12
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5623,7 +5542,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_gray"
 			}
-			random_bonus: 12
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5632,7 +5551,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_green"
 			}
-			random_bonus: 11
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5641,7 +5560,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_lime"
 			}
-			random_bonus: 11
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5650,7 +5569,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_magenta"
 			}
-			random_bonus: 12
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5659,7 +5578,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_orange"
 			}
-			random_bonus: 12
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5668,7 +5587,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_pink"
 			}
-			random_bonus: 12
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5677,7 +5596,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_purple"
 			}
-			random_bonus: 12
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5686,7 +5605,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_red"
 			}
-			random_bonus: 12
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5695,7 +5614,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_white"
 			}
-			random_bonus: 12
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5704,7 +5623,7 @@
 				count: 1
 				id: "snowyspirit:glow_lights_yellow"
 			}
-			random_bonus: 11
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -7648,7 +7567,7 @@
 				count: 1
 				id: "telepastries:nether_cake"
 			}
-			random_bonus: 23
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -7657,7 +7576,7 @@
 				count: 1
 				id: "telepastries:overworld_cake"
 			}
-			random_bonus: 16
+			random_bonus: 15
 			weight: 10.0f
 		}
 		{
@@ -7666,7 +7585,7 @@
 				count: 1
 				id: "telepastries:twilight_cake"
 			}
-			random_bonus: 27
+			random_bonus: 25
 			weight: 10.0f
 		}
 		{
@@ -9789,7 +9708,7 @@
 				count: 1
 				id: "undergardendelight:droopfruit_pie"
 			}
-			random_bonus: 63
+			random_bonus: 61
 			weight: 10.0f
 		}
 		{
@@ -9917,7 +9836,7 @@
 				count: 1
 				id: "villagertools:contract"
 			}
-			random_bonus: 56
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -9934,7 +9853,7 @@
 				count: 1
 				id: "villagertools:forget"
 			}
-			random_bonus: 40
+			random_bonus: 32
 			weight: 10.0f
 		}
 		{
@@ -9943,7 +9862,7 @@
 				count: 1
 				id: "villagertools:key"
 			}
-			random_bonus: 14
+			random_bonus: 13
 			weight: 10.0f
 		}
 		{
@@ -10095,7 +10014,7 @@
 				count: 1
 				id: "vinery:straw_hat"
 			}
-			random_bonus: 63
+			random_bonus: 37
 			weight: 10.0f
 		}
 		{

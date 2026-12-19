@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 8,
+    "id": "minecraft:light_blue_stained_glass"
+  },
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:glass_blocks/cheap"
+      },
+      "subtracted": [
+        {
+          "item": "connectedglass:borderless_glass"
+        },
+        {
+          "item": "connectedglass:clear_glass"
+        },
+        {
+          "item": "connectedglass:scratched_glass"
+        },
+        {
+          "item": "minecraft:light_blue_stained_glass"
+        }
+      ]
+    },
+    "B": {
+      "tag": "c:dyes/light_blue"
+    }
+  }
+}

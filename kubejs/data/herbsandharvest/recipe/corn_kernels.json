@@ -2,13 +2,19 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/corn_kernels"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:corn_kernels"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/corn_kernels"
+      },
+      "subtracted": {
+        "item": "culturaldelights:corn_kernels"
+      }
+    }
+  ]
 }

@@ -11,16 +11,16 @@
   ],
   "type": "minecraft:crafting_shapeless",
   "category": "building",
+  "result": {
+    "count": 1,
+    "id": "ascended_quark:trapped_skyroot_chest"
+  },
   "ingredients": [
     {
       "item": "minecraft:tripwire_hook"
     },
     {
-      "tag": "kitchensink:unify/wooden_chest"
+      "item": "ascended_quark:skyroot_chest"
     }
-  ],
-  "result": {
-    "count": 1,
-    "id": "ascended_quark:trapped_skyroot_chest"
-  }
+  ]
 }

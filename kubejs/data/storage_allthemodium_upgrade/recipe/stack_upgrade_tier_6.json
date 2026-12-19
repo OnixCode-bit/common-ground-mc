@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "storage_allthemodium_upgrade:stack_upgrade_tier_6"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "BCC"
+  ],
+  "key": {
+    "A": {
+      "item": "allthemodium:allthemodium_ingot"
+    },
+    "B": {
+      "item": "sophisticatedstorage:stack_upgrade_tier_5"
+    },
+    "C": {
+      "item": "allthemodium:allthemodium_block"
+    }
+  }
+}

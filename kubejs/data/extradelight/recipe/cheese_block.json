@@ -1,0 +1,91 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "extradelight:cheese_block_item"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:cheese"
+      },
+      "subtracted": {
+        "item": "pamhc2foodextended:silkentofuitem"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:cheese"
+      },
+      "subtracted": {
+        "item": "pamhc2foodextended:silkentofuitem"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:cheese"
+      },
+      "subtracted": {
+        "item": "pamhc2foodextended:silkentofuitem"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:cheese"
+      },
+      "subtracted": {
+        "item": "pamhc2foodextended:silkentofuitem"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:cheese"
+      },
+      "subtracted": {
+        "item": "pamhc2foodextended:silkentofuitem"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:cheese"
+      },
+      "subtracted": {
+        "item": "pamhc2foodextended:silkentofuitem"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:cheese"
+      },
+      "subtracted": {
+        "item": "pamhc2foodextended:silkentofuitem"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:cheese"
+      },
+      "subtracted": {
+        "item": "pamhc2foodextended:silkentofuitem"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:cheese"
+      },
+      "subtracted": {
+        "item": "pamhc2foodextended:silkentofuitem"
+      }
+    }
+  ]
+}

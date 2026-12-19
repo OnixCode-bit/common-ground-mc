@@ -7,13 +7,27 @@
   ],
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/coffee_beans"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "minecraft:yellow_dye"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/coffee_beans"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:coffee_beans"
+        },
+        {
+          "item": "extradelight:coffee_beans"
+        },
+        {
+          "item": "productivetrees:coffee_bean"
+        }
+      ]
+    }
+  ]
 }

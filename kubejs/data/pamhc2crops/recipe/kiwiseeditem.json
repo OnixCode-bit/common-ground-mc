@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/kiwi"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:kiwiseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/kiwi"
+      },
+      "subtracted": {
+        "item": "croptopia:kiwi"
+      }
+    }
+  ]
 }

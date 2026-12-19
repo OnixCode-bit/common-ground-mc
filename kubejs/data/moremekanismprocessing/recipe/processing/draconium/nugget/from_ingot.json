@@ -2,13 +2,19 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "moremekanismprocessing:draconium_nugget",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/draconium_ingot"
-    }
-  ],
   "result": {
     "count": 9,
     "id": "moremekanismprocessing:draconium_nugget"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/draconium_ingot"
+      },
+      "subtracted": {
+        "item": "draconicevolution:draconium_ingot"
+      }
+    }
+  ]
 }

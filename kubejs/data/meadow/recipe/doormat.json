@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "meadow:doormat",
+    "count": 3
+  },
+  "pattern": [
+    " A ",
+    "A A",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:wheat"
+    }
+  }
+}

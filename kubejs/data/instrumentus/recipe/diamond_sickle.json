@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "instrumentus:config_feature_enabled",
+      "feature": "SICKLES"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "instrumentus",
+  "result": {
+    "count": 1,
+    "id": "instrumentus:diamond_sickle"
+  },
+  "pattern": [
+    " A ",
+    " B ",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:diamond"
+    },
+    "B": {
+      "item": "minecraft:stick"
+    }
+  }
+}

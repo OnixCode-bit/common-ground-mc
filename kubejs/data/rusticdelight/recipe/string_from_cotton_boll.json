@@ -7,13 +7,19 @@
   ],
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/cotton"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "minecraft:string"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cotton"
+      },
+      "subtracted": {
+        "item": "pamhc2crops:cottonitem"
+      }
+    }
+  ]
 }

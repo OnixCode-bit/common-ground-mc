@@ -1,13 +1,19 @@
 {
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/canola"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "actuallyadditions:canola_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/canola"
+      },
+      "subtracted": {
+        "item": "pamhc2crops:canolaitem"
+      }
+    }
+  ]
 }

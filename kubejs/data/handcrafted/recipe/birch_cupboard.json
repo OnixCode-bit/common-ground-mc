@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 3,
+    "id": "handcrafted:birch_cupboard"
+  },
+  "pattern": [
+    "ABA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:birch_planks"
+    },
+    "B": {
+      "tag": "handcrafted:chests"
+    }
+  }
+}

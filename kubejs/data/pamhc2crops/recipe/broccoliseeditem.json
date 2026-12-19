@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/broccoli"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:broccoliseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/broccoli"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:broccoli"
+        },
+        {
+          "item": "herbsandharvest:broccoli"
+        }
+      ]
+    }
+  ]
 }

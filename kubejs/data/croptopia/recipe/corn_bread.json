@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:corn_bread"
+  },
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:corn"
+      },
+      "subtracted": [
+        {
+          "item": "pamhc2crops:cornitem"
+        },
+        {
+          "item": "pamhc2crops:cornseeditem"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "energizedpower:advanced_alloy_block"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:ingots/advanced_alloy"
+      },
+      "subtracted": {
+        "item": "synergy:advanced_alloy_ingot"
+      }
+    }
+  }
+}

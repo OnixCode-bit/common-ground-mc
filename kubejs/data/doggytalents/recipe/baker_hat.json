@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "doggytalents:baker_hat"
+  },
+  "pattern": [
+    "AAA",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:wool"
+      },
+      "subtracted": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "B": {
+      "item": "minecraft:leather_helmet"
+    }
+  }
+}

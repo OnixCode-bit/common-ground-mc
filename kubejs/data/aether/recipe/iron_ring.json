@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "result": {
+    "count": 1,
+    "id": "aether:iron_ring"
+  },
+  "pattern": [
+    "AB ",
+    "B B",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:iron_nugget"
+    },
+    "B": {
+      "item": "minecraft:iron_ingot"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "extradelight:hazelnut_in_shell_sack"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/hazelnut"
+      },
+      "subtracted": [
+        {
+          "item": "pamhc2trees:hazelnutitem"
+        },
+        {
+          "item": "productivetrees:hazelnut"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/hazelnut"
+      },
+      "subtracted": [
+        {
+          "item": "pamhc2trees:hazelnutitem"
+        },
+        {
+          "item": "productivetrees:hazelnut"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/hazelnut"
+      },
+      "subtracted": [
+        {
+          "item": "pamhc2trees:hazelnutitem"
+        },
+        {
+          "item": "productivetrees:hazelnut"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/hazelnut"
+      },
+      "subtracted": [
+        {
+          "item": "pamhc2trees:hazelnutitem"
+        },
+        {
+          "item": "productivetrees:hazelnut"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/hazelnut"
+      },
+      "subtracted": [
+        {
+          "item": "pamhc2trees:hazelnutitem"
+        },
+        {
+          "item": "productivetrees:hazelnut"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/hazelnut"
+      },
+      "subtracted": [
+        {
+          "item": "pamhc2trees:hazelnutitem"
+        },
+        {
+          "item": "productivetrees:hazelnut"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/hazelnut"
+      },
+      "subtracted": [
+        {
+          "item": "pamhc2trees:hazelnutitem"
+        },
+        {
+          "item": "productivetrees:hazelnut"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/hazelnut"
+      },
+      "subtracted": [
+        {
+          "item": "pamhc2trees:hazelnutitem"
+        },
+        {
+          "item": "productivetrees:hazelnut"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/hazelnut"
+      },
+      "subtracted": [
+        {
+          "item": "pamhc2trees:hazelnutitem"
+        },
+        {
+          "item": "productivetrees:hazelnut"
+        }
+      ]
+    }
+  ]
+}

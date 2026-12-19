@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "pamhc2foodcore:skilletitem"
+  },
+  "pattern": [
+    " A ",
+    "B B"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:ingots/copper"
+    },
+    "B": {
+      "tag": "c:rods/wooden"
+    }
+  }
+}

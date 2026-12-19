@@ -1,0 +1,20 @@
+{
+  "wing.flap": {
+    "sounds": [
+      {
+        "name": "wyrmroost:entity/other/wings/flap1",
+        "volume": 1.0
+      },
+      {
+        "name": "wyrmroost:entity/other/wings/flap2",
+        "volume": 1.0
+      },
+      {
+        "name": "wyrmroost:entity/other/wings/flap3",
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "sound.wyrmroost.entity.other.flap",
+    "replace": true
+  }
+}

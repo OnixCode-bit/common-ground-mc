@@ -1,0 +1,28 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "supplementaries:flag",
+      "flag": "item_shelf"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "supplementaries:flag",
+      "flag": "item_shelf"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "supplementaries:item_shelf",
+    "count": 2
+  },
+  "pattern": [
+    "AA",
+    " A"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:oak_slab"
+    }
+  }
+}

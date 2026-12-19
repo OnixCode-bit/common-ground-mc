@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/leek"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:leekseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/leek"
+      },
+      "subtracted": {
+        "item": "croptopia:leek"
+      }
+    }
+  ]
 }

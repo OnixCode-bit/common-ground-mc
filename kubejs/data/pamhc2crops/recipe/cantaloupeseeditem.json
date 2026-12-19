@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/cantaloupe"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:cantaloupeseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cantaloupe"
+      },
+      "subtracted": {
+        "item": "croptopia:cantaloupe"
+      }
+    }
+  ]
 }

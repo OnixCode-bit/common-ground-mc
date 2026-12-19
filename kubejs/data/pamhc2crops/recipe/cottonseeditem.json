@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/cotton"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:cottonseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cotton"
+      },
+      "subtracted": [
+        {
+          "item": "rusticdelight:cotton_boll"
+        },
+        {
+          "item": "synergy:cotton"
+        }
+      ]
+    }
+  ]
 }

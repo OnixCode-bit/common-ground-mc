@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 4,
+    "id": "tempad:location_card"
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "tag": "c:dyes"
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ]
+}

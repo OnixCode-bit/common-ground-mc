@@ -1,0 +1,149 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "minecraft:bread"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:grain"
+      },
+      "subtracted": [
+        {
+          "item": "actuallyadditions:rice"
+        },
+        {
+          "item": "croptopia:corn"
+        },
+        {
+          "item": "croptopia:corn_seed"
+        },
+        {
+          "item": "croptopia:rice"
+        },
+        {
+          "item": "culturaldelights:corn_cob"
+        },
+        {
+          "item": "culturaldelights:corn_kernels"
+        },
+        {
+          "item": "extradelight:corn_on_cob"
+        },
+        {
+          "item": "extradelight:corn_seeds"
+        },
+        {
+          "item": "farmersdelight:rice"
+        },
+        {
+          "item": "herbsandharvest:barley"
+        },
+        {
+          "item": "herbsandharvest:corn"
+        },
+        {
+          "item": "herbsandharvest:rice_item"
+        },
+        {
+          "item": "sushigocrafting:rice"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:grain"
+      },
+      "subtracted": [
+        {
+          "item": "actuallyadditions:rice"
+        },
+        {
+          "item": "croptopia:corn"
+        },
+        {
+          "item": "croptopia:corn_seed"
+        },
+        {
+          "item": "croptopia:rice"
+        },
+        {
+          "item": "culturaldelights:corn_cob"
+        },
+        {
+          "item": "culturaldelights:corn_kernels"
+        },
+        {
+          "item": "extradelight:corn_on_cob"
+        },
+        {
+          "item": "extradelight:corn_seeds"
+        },
+        {
+          "item": "farmersdelight:rice"
+        },
+        {
+          "item": "herbsandharvest:barley"
+        },
+        {
+          "item": "herbsandharvest:corn"
+        },
+        {
+          "item": "herbsandharvest:rice_item"
+        },
+        {
+          "item": "sushigocrafting:rice"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:grain"
+      },
+      "subtracted": [
+        {
+          "item": "actuallyadditions:rice"
+        },
+        {
+          "item": "croptopia:corn"
+        },
+        {
+          "item": "croptopia:corn_seed"
+        },
+        {
+          "item": "croptopia:rice"
+        },
+        {
+          "item": "culturaldelights:corn_cob"
+        },
+        {
+          "item": "culturaldelights:corn_kernels"
+        },
+        {
+          "item": "extradelight:corn_on_cob"
+        },
+        {
+          "item": "extradelight:corn_seeds"
+        },
+        {
+          "item": "farmersdelight:rice"
+        },
+        {
+          "item": "herbsandharvest:barley"
+        },
+        {
+          "item": "herbsandharvest:corn"
+        },
+        {
+          "item": "herbsandharvest:rice_item"
+        },
+        {
+          "item": "sushigocrafting:rice"
+        }
+      ]
+    }
+  ]
+}

@@ -2,13 +2,24 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/radish"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:radish_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/radish"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:radish"
+        },
+        {
+          "item": "pamhc2crops:radishitem"
+        }
+      ]
+    }
+  ]
 }

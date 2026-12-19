@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "ad_astra:desh_ingot"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "ad_astra:desh_nuggets"
+      },
+      "subtracted": {
+        "item": "moremekanismprocessing:desh_nugget"
+      }
+    }
+  }
+}

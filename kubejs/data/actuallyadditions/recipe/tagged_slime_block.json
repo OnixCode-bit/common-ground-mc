@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "minecraft:slime_block"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:slime_balls"
+      },
+      "subtracted": [
+        {
+          "item": "industrialforegoing:pink_slime"
+        },
+        {
+          "item": "twilightforest:maze_slime_ball"
+        },
+        {
+          "item": "undergarden:goo_ball"
+        },
+        {
+          "item": "xycraft_machines:resin_ball"
+        }
+      ]
+    }
+  }
+}

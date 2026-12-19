@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "id": "glassential:iron_glass",
+    "count": 4
+  },
+  "pattern": [
+    "A A",
+    "ABA",
+    "BBB"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:glass"
+    },
+    "B": {
+      "item": "minecraft:iron_ingot"
+    }
+  }
+}

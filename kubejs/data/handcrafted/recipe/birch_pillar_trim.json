@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 4,
+    "id": "handcrafted:birch_pillar_trim"
+  },
+  "pattern": [
+    " A ",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:birch_planks"
+    }
+  }
+}

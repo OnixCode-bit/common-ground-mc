@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "culturaldelights:corn_kernels",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "culturaldelights:corn_cob"
+    }
+  ]
+}

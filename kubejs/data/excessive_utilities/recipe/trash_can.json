@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "excessive_utilities:trash_can"
+  },
+  "pattern": [
+    "AAA",
+    "BBB",
+    "BBC"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:stones"
+    },
+    "B": {
+      "tag": "c:cobblestones/normal"
+    },
+    "C": {
+      "tag": "c:chests/wooden"
+    }
+  }
+}

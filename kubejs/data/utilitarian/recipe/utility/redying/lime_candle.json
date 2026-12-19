@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "minecraft:lime_candle"
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/lime"
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:candles"
+      },
+      "subtracted": {
+        "item": "occultism:large_candle"
+      }
+    }
+  ]
+}

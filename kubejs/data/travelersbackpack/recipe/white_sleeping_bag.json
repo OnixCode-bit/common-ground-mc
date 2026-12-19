@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "sleeping_bag",
+  "result": {
+    "count": 1,
+    "id": "travelersbackpack:white_sleeping_bag"
+  },
+  "pattern": [
+    "A A",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:white_wool"
+    }
+  }
+}

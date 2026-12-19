@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "pamhc2foodextended:blackberrycobbleritem",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:tool_bakeware"
+    },
+    {
+      "tag": "c:crops/blackberry"
+    },
+    {
+      "tag": "c:sugar"
+    },
+    {
+      "tag": "c:dough"
+    },
+    {
+      "tag": "c:sugar"
+    }
+  ]
+}

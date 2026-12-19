@@ -2,13 +2,19 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "moremekanismprocessing:cobalt_nugget",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/cobalt_ingot"
-    }
-  ],
   "result": {
     "count": 9,
     "id": "moremekanismprocessing:cobalt_nugget"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cobalt_ingot"
+      },
+      "subtracted": {
+        "item": "chemlib:cobalt_ingot"
+      }
+    }
+  ]
 }

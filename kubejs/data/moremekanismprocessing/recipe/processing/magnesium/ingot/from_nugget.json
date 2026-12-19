@@ -2,21 +2,24 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "group": "moremekanismprocessing:magnesium_ingot",
-  "key": {
-    "#": {
-      "tag": "c:nuggets/magnesium"
-    },
-    "*": {
-      "tag": "kitchensink:unify/magnesium_nugget"
-    }
-  },
-  "pattern": [
-    "###",
-    "#*#",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "moremekanismprocessing:magnesium_ingot"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:nuggets/magnesium"
+      },
+      "subtracted": {
+        "item": "chemlib:magnesium_nugget"
+      }
+    }
   }
 }

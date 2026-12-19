@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "advanced_ae"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "megaenderdrives:ender_item_cell_housing"
+  },
+  "pattern": [
+    "A A",
+    "BCC",
+    "DEE"
+  ],
+  "key": {
+    "A": {
+      "item": "advanced_ae:quantum_alloy_plate"
+    },
+    "B": {
+      "tag": "c:chests/ender"
+    },
+    "C": {
+      "item": "ae2:quartz_vibrant_glass"
+    },
+    "D": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "E": {
+      "item": "ae2:sky_dust"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 9,
+    "id": "excessive_utilities:mini_chest"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:chests/wooden"
+      },
+      "subtracted": [
+        {
+          "item": "ars_nouveau:archwood_chest"
+        },
+        {
+          "item": "ascended_quark:skyroot_chest"
+        },
+        {
+          "item": "minecraft:chest"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "type": "zeta:flag",
+          "flag": "variant_chests"
+        },
+        {
+          "type": "zeta:flag",
+          "flag": "wood_to_chest_recipes"
+        }
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 4,
+    "id": "quark:birch_chest"
+  },
+  "pattern": [
+    "AAA",
+    "A A",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:birch_logs"
+      },
+      "subtracted": [
+        {
+          "item": "minecraft:birch_log"
+        },
+        {
+          "item": "minecraft:birch_wood"
+        },
+        {
+          "item": "minecraft:stripped_birch_log"
+        },
+        {
+          "item": "minecraft:stripped_birch_wood"
+        }
+      ]
+    }
+  }
+}

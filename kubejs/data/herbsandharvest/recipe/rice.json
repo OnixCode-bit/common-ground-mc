@@ -2,13 +2,13 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/rice"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:rice"
-  }
+  },
+  "ingredients": [
+    {
+      "item": "herbsandharvest:rice_item"
+    }
+  ]
 }

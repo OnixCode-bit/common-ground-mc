@@ -2,13 +2,24 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "moremekanismprocessing:palladium_nugget",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/palladium_ingot"
-    }
-  ],
   "result": {
     "count": 9,
     "id": "moremekanismprocessing:palladium_nugget"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/palladium_ingot"
+      },
+      "subtracted": [
+        {
+          "item": "chemlib:palladium_ingot"
+        },
+        {
+          "item": "galosphere:palladium_ingot"
+        }
+      ]
+    }
+  ]
 }

@@ -45,6 +45,7 @@
 "key.aether.open_accessories.desc" = ""
 "key.loadToolbarActivator" = ""
 "key.twilightforest.zoom" = ""
+"key.socialInteractions" = ""          # P do vanilla: dividia a tecla com o Stick It
 "key.kubejs.kubedex" = ""
 "key.immersiveengineering.magnetEquip" = "key.keyboard.w:ALT"
 "key.unmountVehicle" = "key.keyboard.end"  # RFTools Builder; \ fica com o Mekanism (módulos)
@@ -167,7 +168,7 @@ entries = [
 
 [[bundle]]
 name = "Building"
-key = "key.keyboard.grave.accent:SHIFT"
+key = "key.keyboard.h:CONTROL"  # Shift+` é a troca de forma do Ultimine (19/12); Ctrl+B é o narrador
 entries = [
   ["key.buildinggadgets2.settings_menu", "Building Gadgets", "minecraft:bricks"],
   ["key.blockprints.open_menu", "Blockprints", "minecraft:paper"],

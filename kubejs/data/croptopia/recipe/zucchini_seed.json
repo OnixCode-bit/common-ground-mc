@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:zucchini_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:zucchini"
+      },
+      "subtracted": [
+        {
+          "item": "herbsandharvest:zucchini"
+        },
+        {
+          "item": "pamhc2crops:zucchiniitem"
+        }
+      ]
+    }
+  ]
+}

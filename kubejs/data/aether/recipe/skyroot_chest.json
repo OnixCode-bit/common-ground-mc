@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "minecraft:chest",
+  "result": {
+    "count": 1,
+    "id": "minecraft:chest"
+  },
+  "pattern": [
+    "AAA",
+    "A A",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "aether:planks_crafting"
+      },
+      "subtracted": {
+        "item": "aether:skyroot_planks"
+      }
+    }
+  }
+}

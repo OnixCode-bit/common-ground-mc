@@ -1,5 +1,9 @@
 {
   "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "croptopia:peanut_butter_and_jam",
+    "count": 1
+  },
   "ingredients": [
     {
       "item": "minecraft:bread"
@@ -8,11 +12,21 @@
       "tag": "kitchensink:unify/peanut_butter"
     },
     {
-      "tag": "c:jams"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:jams"
+      },
+      "subtracted": [
+        {
+          "item": "expandeddelight:cranberry_jelly"
+        },
+        {
+          "item": "expandeddelight:glow_berry_jelly"
+        },
+        {
+          "item": "expandeddelight:sweet_berry_jelly"
+        }
+      ]
     }
-  ],
-  "result": {
-    "id": "croptopia:peanut_butter_and_jam",
-    "count": 1
-  }
+  ]
 }

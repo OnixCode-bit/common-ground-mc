@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "oritech:packed_wheat"
+  },
+  "pattern": [
+    " A ",
+    " A ",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:wheat"
+    }
+  }
+}

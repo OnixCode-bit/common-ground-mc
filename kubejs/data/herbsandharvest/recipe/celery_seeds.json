@@ -2,13 +2,24 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/celery"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:celery_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/celery"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:celery"
+        },
+        {
+          "item": "pamhc2crops:celeryitem"
+        }
+      ]
+    }
+  ]
 }

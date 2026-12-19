@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "ad_astra:ostrum_ingot"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "ad_astra:ostrum_nuggets"
+      },
+      "subtracted": {
+        "item": "moremekanismprocessing:ostrum_nugget"
+      }
+    }
+  }
+}

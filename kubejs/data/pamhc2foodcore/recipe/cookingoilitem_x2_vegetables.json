@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "pamhc2foodcore:cookingoilitem",
+    "count": 2
+  },
+  "ingredients": [
+    {
+      "tag": "c:tool_roller"
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:vegetables"
+      },
+      "subtracted": {
+        "item": "pamhc2crops:whitemushroomitem"
+      }
+    }
+  ]
+}

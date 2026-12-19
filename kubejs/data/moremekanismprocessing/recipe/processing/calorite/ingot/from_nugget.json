@@ -2,21 +2,24 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "group": "moremekanismprocessing:calorite_ingot",
-  "key": {
-    "#": {
-      "tag": "c:nuggets/calorite"
-    },
-    "*": {
-      "tag": "kitchensink:unify/calorite_nugget"
-    }
-  },
-  "pattern": [
-    "###",
-    "#*#",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "moremekanismprocessing:calorite_ingot"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:nuggets/calorite"
+      },
+      "subtracted": {
+        "item": "ad_astra:calorite_nugget"
+      }
+    }
   }
 }

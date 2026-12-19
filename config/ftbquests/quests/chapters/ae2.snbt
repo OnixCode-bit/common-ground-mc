@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ae2"
-	group: "7CB65E0817012991"
+	group: "254A37B0E102E41E"
 	icon: {
 		id: "ae2:controller"
 	}
 	id: "32F4545024F13413"
 	images: [ ]
-	order_index: 9
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{

@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/elderberry"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:elderberryseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/elderberry"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:elderberry"
+        },
+        {
+          "item": "productivetrees:elderberry"
+        }
+      ]
+    }
+  ]
 }

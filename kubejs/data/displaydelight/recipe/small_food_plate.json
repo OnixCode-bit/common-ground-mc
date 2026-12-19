@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "id": "displaydelight:small_food_plate",
+    "count": 2
+  },
+  "pattern": [
+    "A",
+    " ",
+    "A"
+  ],
+  "key": {
+    "A": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  }
+}

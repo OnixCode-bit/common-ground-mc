@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "bibliocraft:small_seat_backs",
+  "result": {
+    "count": 1,
+    "id": "bibliocraft:magenta_birch_small_seat_back"
+  },
+  "pattern": [
+    "A",
+    "B",
+    "C"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:magenta_wool"
+    },
+    "B": {
+      "item": "minecraft:birch_slab"
+    },
+    "C": {
+      "item": "minecraft:stick"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "bone_pile",
+  "result": {
+    "count": 18,
+    "id": "valhelsia_structures:bone_pile"
+  },
+  "pattern": [
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "valhelsia_structures:bone_pile_block"
+    }
+  }
+}

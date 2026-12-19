@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 3,
+    "id": "merrymaking:classic_multi_vertical_corner_right"
+  },
+  "ingredients": [
+    {
+      "item": "merrymaking:right_corner_template"
+    },
+    {
+      "item": "merrymaking:classic_lights_white"
+    },
+    {
+      "item": "merrymaking:classic_lights_white"
+    },
+    {
+      "item": "merrymaking:classic_lights_white"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    }
+  ]
+}

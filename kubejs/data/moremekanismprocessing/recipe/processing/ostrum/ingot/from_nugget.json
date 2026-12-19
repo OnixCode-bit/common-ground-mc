@@ -2,21 +2,24 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "group": "moremekanismprocessing:ostrum_ingot",
-  "key": {
-    "#": {
-      "tag": "c:nuggets/ostrum"
-    },
-    "*": {
-      "tag": "kitchensink:unify/ostrum_nugget"
-    }
-  },
-  "pattern": [
-    "###",
-    "#*#",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "moremekanismprocessing:ostrum_ingot"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:nuggets/ostrum"
+      },
+      "subtracted": {
+        "item": "ad_astra:ostrum_nugget"
+      }
+    }
   }
 }

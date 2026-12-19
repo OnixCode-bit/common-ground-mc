@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 2,
+    "id": "immersiveengineering:alloybrick"
+  },
+  "pattern": [
+    "AB",
+    "BA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:sandstone/blocks"
+      },
+      "subtracted": {
+        "item": "minecraft:sandstone"
+      }
+    },
+    "B": {
+      "tag": "c:bricks"
+    }
+  }
+}

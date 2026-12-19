@@ -1,5 +1,5 @@
 [General]
-	handheldWorkbench = true
+	handheldWorkbench = false
 
 ["Combination Crafting"]
 	enabled = true

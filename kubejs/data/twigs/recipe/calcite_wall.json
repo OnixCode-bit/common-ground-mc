@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "count": 6,
+    "id": "twigs:calcite_wall"
+  },
+  "pattern": [
+    " A ",
+    "AAA",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:calcite"
+    }
+  }
+}

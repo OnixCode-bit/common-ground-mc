@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/rutabaga"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:rutabagaseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/rutabaga"
+      },
+      "subtracted": {
+        "item": "croptopia:rutabaga"
+      }
+    }
+  ]
 }

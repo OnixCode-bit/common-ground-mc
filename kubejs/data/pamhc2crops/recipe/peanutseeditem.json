@@ -1,11 +1,25 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/peanut"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:peanutseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/peanut"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:peanut"
+        },
+        {
+          "item": "expandeddelight:peanut"
+        },
+        {
+          "item": "herbsandharvest:peanut"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,163 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "extradelight:grapefruit_crate_item"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/grapefruit"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:grapefruit"
+        },
+        {
+          "item": "pamhc2trees:grapefruititem"
+        },
+        {
+          "item": "productivetrees:grapefruit"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/grapefruit"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:grapefruit"
+        },
+        {
+          "item": "pamhc2trees:grapefruititem"
+        },
+        {
+          "item": "productivetrees:grapefruit"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/grapefruit"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:grapefruit"
+        },
+        {
+          "item": "pamhc2trees:grapefruititem"
+        },
+        {
+          "item": "productivetrees:grapefruit"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/grapefruit"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:grapefruit"
+        },
+        {
+          "item": "pamhc2trees:grapefruititem"
+        },
+        {
+          "item": "productivetrees:grapefruit"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/grapefruit"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:grapefruit"
+        },
+        {
+          "item": "pamhc2trees:grapefruititem"
+        },
+        {
+          "item": "productivetrees:grapefruit"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/grapefruit"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:grapefruit"
+        },
+        {
+          "item": "pamhc2trees:grapefruititem"
+        },
+        {
+          "item": "productivetrees:grapefruit"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/grapefruit"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:grapefruit"
+        },
+        {
+          "item": "pamhc2trees:grapefruititem"
+        },
+        {
+          "item": "productivetrees:grapefruit"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/grapefruit"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:grapefruit"
+        },
+        {
+          "item": "pamhc2trees:grapefruititem"
+        },
+        {
+          "item": "productivetrees:grapefruit"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/grapefruit"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:grapefruit"
+        },
+        {
+          "item": "pamhc2trees:grapefruititem"
+        },
+        {
+          "item": "productivetrees:grapefruit"
+        }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/blackberry"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:blackberryseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/blackberry"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:blackberry"
+        },
+        {
+          "item": "herbsandharvest:blackberry"
+        }
+      ]
+    }
+  ]
 }

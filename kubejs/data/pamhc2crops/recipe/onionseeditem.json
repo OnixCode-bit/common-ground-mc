@@ -1,11 +1,25 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/onion"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:onionseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/onion"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:onion"
+        },
+        {
+          "item": "farmersdelight:onion"
+        },
+        {
+          "item": "herbsandharvest:onion"
+        }
+      ]
+    }
+  ]
 }

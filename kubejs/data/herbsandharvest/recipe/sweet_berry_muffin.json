@@ -1,6 +1,10 @@
 {
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
+  "result": {
+    "count": 8,
+    "id": "herbsandharvest:sweet_berry_muffin"
+  },
   "ingredients": [
     {
       "tag": "c:foods/grain"
@@ -18,7 +22,13 @@
       "tag": "c:foods/butter"
     },
     {
-      "tag": "c:foods/berries"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:foods/berries"
+      },
+      "subtracted": {
+        "item": "herbsandharvest:blueberry"
+      }
     },
     {
       "tag": "kitchensink:unify/cinnamon"
@@ -26,9 +36,5 @@
     {
       "item": "minecraft:paper"
     }
-  ],
-  "result": {
-    "count": 8,
-    "id": "herbsandharvest:sweet_berry_muffin"
-  }
+  ]
 }

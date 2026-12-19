@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "pamhc2foodextended:candiedlemonitem",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:tool_saucepan"
+    },
+    {
+      "tag": "c:sugar"
+    },
+    {
+      "tag": "c:crops/lemon"
+    },
+    {
+      "tag": "c:sugar"
+    }
+  ]
+}

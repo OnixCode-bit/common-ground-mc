@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 4,
+    "id": "extradelight:wallpaper_white"
+  },
+  "pattern": [
+    " A ",
+    " A ",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:paper"
+    },
+    "B": {
+      "tag": "c:dyes/white"
+    }
+  }
+}

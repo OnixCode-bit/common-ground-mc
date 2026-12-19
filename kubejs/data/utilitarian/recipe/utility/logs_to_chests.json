@@ -1,0 +1,119 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 4,
+    "id": "minecraft:chest"
+  },
+  "pattern": [
+    "A A",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:logs"
+      },
+      "subtracted": [
+        {
+          "item": "meadow:alpine_birch_log"
+        },
+        {
+          "item": "minecraft:acacia_log"
+        },
+        {
+          "item": "minecraft:acacia_wood"
+        },
+        {
+          "item": "minecraft:cherry_log"
+        },
+        {
+          "item": "minecraft:cherry_wood"
+        },
+        {
+          "item": "minecraft:crimson_hyphae"
+        },
+        {
+          "item": "minecraft:crimson_stem"
+        },
+        {
+          "item": "minecraft:dark_oak_log"
+        },
+        {
+          "item": "minecraft:dark_oak_wood"
+        },
+        {
+          "item": "minecraft:stripped_acacia_log"
+        },
+        {
+          "item": "minecraft:stripped_acacia_wood"
+        },
+        {
+          "item": "minecraft:stripped_cherry_log"
+        },
+        {
+          "item": "minecraft:stripped_cherry_wood"
+        },
+        {
+          "item": "minecraft:stripped_crimson_hyphae"
+        },
+        {
+          "item": "minecraft:stripped_crimson_stem"
+        },
+        {
+          "item": "minecraft:stripped_dark_oak_log"
+        },
+        {
+          "item": "minecraft:stripped_dark_oak_wood"
+        },
+        {
+          "item": "quark:ancient_log"
+        },
+        {
+          "item": "quark:ancient_wood"
+        },
+        {
+          "item": "quark:azalea_log"
+        },
+        {
+          "item": "quark:azalea_wood"
+        },
+        {
+          "item": "quark:blossom_log"
+        },
+        {
+          "item": "quark:blossom_wood"
+        },
+        {
+          "item": "quark:stripped_ancient_log"
+        },
+        {
+          "item": "quark:stripped_ancient_wood"
+        },
+        {
+          "item": "quark:stripped_azalea_log"
+        },
+        {
+          "item": "quark:stripped_azalea_wood"
+        },
+        {
+          "item": "quark:stripped_blossom_log"
+        },
+        {
+          "item": "quark:stripped_blossom_wood"
+        },
+        {
+          "item": "regions_unexplored:silver_birch_log"
+        },
+        {
+          "item": "regions_unexplored:small_oak_log"
+        },
+        {
+          "item": "regions_unexplored:stripped_small_oak_log"
+        }
+      ]
+    }
+  }
+}

@@ -1,13 +1,19 @@
 {
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/tungsten_ingot"
-    }
-  ],
   "result": {
     "count": 9,
     "id": "chemlib:tungsten_nugget"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/tungsten_ingot"
+      },
+      "subtracted": {
+        "item": "moremekanismprocessing:tungsten_ingot"
+      }
+    }
+  ]
 }

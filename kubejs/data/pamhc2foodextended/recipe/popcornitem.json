@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "pamhc2foodextended:popcornitem",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:tool_pot"
+    },
+    {
+      "tag": "c:butter"
+    },
+    {
+      "tag": "c:salt"
+    },
+    {
+      "tag": "c:crops/corn"
+    },
+    {
+      "item": "pamhc2foodcore:cookingoilitem"
+    }
+  ]
+}

@@ -1,18 +1,24 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "key": {
-    "#": {
-      "tag": "kitchensink:unify/azure_silver_nugget"
-    }
-  },
-  "pattern": [
-    "###",
-    "###",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "silentgear:azure_silver_ingot"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/azure_silver_nugget"
+      },
+      "subtracted": {
+        "item": "moremekanismprocessing:azure_silver_nugget"
+      }
+    }
   }
 }

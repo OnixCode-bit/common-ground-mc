@@ -1,17 +1,34 @@
 {
   "type": "minecraft:crafting_shaped",
-  "pattern": [
-    "###",
-    "###",
-    "###"
-  ],
-  "key": {
-    "#": {
-      "tag": "kitchensink:unify/avocado"
-    }
-  },
   "result": {
     "id": "culturaldelights:avocado_crate",
     "count": 1
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/avocado"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:avocado"
+        },
+        {
+          "item": "pamhc2trees:avocadoitem"
+        },
+        {
+          "item": "productivetrees:avocado"
+        },
+        {
+          "item": "sushigocrafting:avocado"
+        }
+      ]
+    }
   }
 }

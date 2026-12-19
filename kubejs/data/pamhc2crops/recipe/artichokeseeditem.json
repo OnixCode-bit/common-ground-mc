@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/artichoke"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:artichokeseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/artichoke"
+      },
+      "subtracted": {
+        "item": "croptopia:artichoke"
+      }
+    }
+  ]
 }

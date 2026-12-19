@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "iceandfire:pixie_jar_empty"
+  },
+  "pattern": [
+    "ABA",
+    "A A",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:glass_blocks/colorless"
+    },
+    "B": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:planks"
+      },
+      "subtracted": {
+        "item": "forbidden_arcanus:edelwood_planks"
+      }
+    }
+  }
+}

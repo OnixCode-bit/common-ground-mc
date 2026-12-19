@@ -2,21 +2,24 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "group": "moremekanismprocessing:titanium_ingot",
-  "key": {
-    "#": {
-      "tag": "c:nuggets/titanium"
-    },
-    "*": {
-      "tag": "kitchensink:unify/titanium_nugget"
-    }
-  },
-  "pattern": [
-    "###",
-    "#*#",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "moremekanismprocessing:titanium_ingot"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:nuggets/titanium"
+      },
+      "subtracted": {
+        "item": "chemlib:titanium_nugget"
+      }
+    }
   }
 }

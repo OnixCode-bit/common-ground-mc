@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 3,
+    "id": "handcrafted:wood_cup"
+  },
+  "pattern": [
+    " A ",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  }
+}

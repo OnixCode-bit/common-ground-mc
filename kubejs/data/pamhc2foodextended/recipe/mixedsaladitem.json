@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "pamhc2foodextended:mixedsaladitem",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:tool_cuttingboard"
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:vegetables"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:lettuce"
+        },
+        {
+          "item": "herbsandharvest:lettuce"
+        },
+        {
+          "item": "pamhc2crops:lettuceitem"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:vegetables"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:lettuce"
+        },
+        {
+          "item": "herbsandharvest:lettuce"
+        },
+        {
+          "item": "pamhc2crops:lettuceitem"
+        }
+      ]
+    },
+    {
+      "tag": "c:condiments/saladdressing"
+    }
+  ]
+}

@@ -7,16 +7,20 @@
 	chapter.10138904D2605D92.title: "Mekanism"
 	chapter.11569FFA6FC2983E.chapter_subtitle: ["From wild crops to a full kitchen"]
 	chapter.11569FFA6FC2983E.title: "Cooking and Farming"
-	chapter.14197BF18E4259E8.chapter_subtitle: ["From the first log to the Nether"]
+	chapter.14197BF18E4259E8.chapter_subtitle: ["From the first log to the End"]
 	chapter.14197BF18E4259E8.title: "First Days"
 	chapter.1D6D168994F5F61E.chapter_subtitle: ["Multiblocks, wires and oil"]
 	chapter.1D6D168994F5F61E.title: "Immersive Engineering"
+	chapter.205652DC83C29231.chapter_subtitle: ["Grow your metals, gems and mob drops"]
+	chapter.205652DC83C29231.title: "Mystical Agriculture"
 	chapter.2181BE7E48E9F7E8.chapter_subtitle: ["Pipes, backpacks, drawers and networks"]
 	chapter.2181BE7E48E9F7E8.title: "Logistics and Storage"
 	chapter.22342087C3E31DF2.chapter_subtitle: ["Rotation, contraptions and trains"]
 	chapter.22342087C3E31DF2.title: "Create"
 	chapter.32F4545024F13413.chapter_subtitle: ["Digital storage and autocrafting"]
 	chapter.32F4545024F13413.title: "Applied Energistics 2"
+	chapter.3EA614D2C4DAFA76.chapter_subtitle: ["Three metals past netherite, and a world made for mining"]
+	chapter.3EA614D2C4DAFA76.title: "Mining Dimension and Allthemodium"
 	chapter.45ADC3D897E2E7E3.chapter_subtitle: ["Animated machines, lasers and particles"]
 	chapter.45ADC3D897E2E7E3.title: "Oritech"
 	chapter.5BB7BDFC3B3721F0.chapter_subtitle: ["Reactors and turbines"]
@@ -29,15 +33,18 @@
 	chapter.7A46ADF0010DA400.title: "Ender IO"
 	chapter_group.11126F25DD9ABA67.title: "Farming and Food"
 	chapter_group.180CAF1EC895B878.title: "Getting Started"
+	chapter_group.254A37B0E102E41E.title: "Automation and Storage"
 	chapter_group.31F2791D46746604.title: "Endgame"
 	chapter_group.5EAE308D346065D4.title: "Magic"
 	chapter_group.6F1E073C46BCCFFD.title: "Exploration"
 	chapter_group.7CB65E0817012991.title: "Technology"
 	file.0000000000000001.title: "Common Ground"
+	quest.0007D8C3993927F8.quest_desc: ["Tier 2. Each seed needs essence of its own tier. The tooltip in JEI shows it, so check before you plan the next crop."]
+	quest.0007D8C3993927F8.title: "Prudentium"
 	quest.007CE84242139649.quest_desc: [
 		"Light the portal with flint and steel and step in."
 		""
-		"The Nether has quartz, gold, ancient debris and several mod metals. Netherite only shows up in Nether and End chests: elsewhere it turns into scrap, to keep progression."
+		"The Nether has quartz, gold, ancient debris and several mod ores. Wear a piece of gold armor so piglins leave you alone, and write down the portal's coordinates."
 		""
 		"{\"text\": \"» Open in the pack guide: Chest Loot\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia mundo/loot\"}}"
 	]
@@ -56,6 +63,13 @@
 	quest.00BC4B04C714ACEE.title: "Soul Binder"
 	quest.013B63B72581C435.quest_desc: ["Burns lava: each bucket is worth 10,000 FE. Higher tiers burn it faster but never get more FE from the same bucket."]
 	quest.013B63B72581C435.title: "Magmator"
+	quest.01B0D348DA27282F.quest_desc: [
+		"Infuse a seed base with 4 essence and 4 of the resource. Any of these counts: iron, copper, coal, redstone, gold or diamond."
+		""
+		"Pick what you run out of most often."
+	]
+	quest.01B0D348DA27282F.quest_subtitle: "Plant it once, harvest forever"
+	quest.01B0D348DA27282F.title: "First Resource Seed"
 	quest.0219662118767286.quest_desc: [
 		"Tools break for real at zero durability, so repair them in time: at an anvil (fairer costs in this pack), with Mending, or with each mod's repair options."
 		""
@@ -78,6 +92,8 @@
 	quest.02F19CDF047023B3.title: "Drone Port"
 	quest.03703EC2B6F92A30.quest_desc: ["These pattern providers act as Extended Crafting tables, Basic to Ultimate, plus the Ender and Flux Crafters. Encode the table recipe as a pattern and AE2 crafts it."]
 	quest.03703EC2B6F92A30.title: "Applied Extended Crafting"
+	quest.03A9AC2D7C6E3FB1.quest_desc: ["Ruby, sapphire and peridot also come from All The Ores. Any mod that asks for one of them accepts these."]
+	quest.03A9AC2D7C6E3FB1.title: "Gemstones"
 	quest.03B3BB4682217356.quest_desc: [
 		"More Immersive Wires lets IE-style wires carry AE2 networks (ME coils) and Integrated Dynamics networks (logic coils) between connectors."
 		""
@@ -110,6 +126,8 @@
 		"Keep it: Turbines and the Reprocessor are made of it."
 	]
 	quest.04F843ADB25C34D3.title: "Cyanite"
+	quest.063AD73EC6A2B8C6.quest_desc: ["Iron, redstone and stone. The machines of this mod and of Mystical Automation are built from this block."]
+	quest.063AD73EC6A2B8C6.title: "Machine Frame"
 	quest.06D88907B01B2251.quest_desc: ["Each cell tier holds four times more. In the Cell Workbench you can partition a cell or add cards such as the Void Card. Shift-right-click an empty cell to take its housing back."]
 	quest.06D88907B01B2251.title: "Bigger Cells"
 	quest.06ED5A1CE13A5093.quest_desc: [
@@ -148,6 +166,12 @@
 		"Toggle the first two upgrades with &eAlt+Z&r and &eAlt+X&r without opening the backpack."
 	]
 	quest.07D0F07220A215BD.title: "Magnet Upgrade"
+	quest.07D53D453708952E.quest_desc: [
+		"Till dirt near water with a hoe and plant seeds from tall grass. Right click a ripe crop to harvest and replant it in one move."
+		""
+		"Wheat also breeds cows and sheep, so a small field gives you bread, leather and wool. The Cooking and Farming chapter goes on from here."
+	]
+	quest.07D53D453708952E.title: "First Farm"
 	quest.07DAB7B24FF12F68.quest_desc: ["Mekanism: More Machine adds the Recycler (junk into Scrap), the Planting Station, the CNC Stamper, Lathe and Rolling Mill, large machines, chemical factories and wireless charging."]
 	quest.07DAB7B24FF12F68.title: "More Machines"
 	quest.08746D6F4FA22D1A.quest_desc: [
@@ -228,6 +252,12 @@
 	quest.0A092A3B6BF12D72.title: "Akashic Tome"
 	quest.0A250C1636F19478.quest_desc: ["Iron and gold in the Orb make 2 Energized Steel for 10,000 FE. Energized Steel and a Large Capacitor give the Hardened Capacitor."]
 	quest.0A250C1636F19478.title: "Hardened Tier"
+	quest.0A455F6A9FA5A02D.quest_desc: [
+		"Sculk sensors hear your steps and shriekers call the Warden. Sneak, and place wool around a sensor: wool blocks vibrations."
+		""
+		"Don't fight the Warden here. If it comes, leave."
+	]
+	quest.0A455F6A9FA5A02D.title: "Quiet Steps"
 	quest.0AAF6BFEBF766836.quest_desc: [
 		"Upgrade a Blaze Burner with an Enchanting Table at a smithing table, using the Blaze Upgrade template from Create: Dragons Plus."
 		""
@@ -261,6 +291,12 @@
 		"{\"text\": \"» Open in the pack guide: Teams and Claims\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia multijogador/claims\"}}"
 	]
 	quest.0C43210F5B801552.title: "Playing Together"
+	quest.0CE6B0C0872A12ED.quest_desc: [
+		"Look for the ships next to End cities. In this pack, chests only give an Elytra inside the End; in any other dimension it is taken out of the loot."
+		""
+		"{\"text\": \"» Open in the pack guide: Chest Loot\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia mundo/loot\"}}"
+	]
+	quest.0CE6B0C0872A12ED.title: "Wings"
 	quest.0CEDE8F85D2A9F57.quest_desc: ["A big multiblock battery. Its core needs a Magentite block and Anglesite crystals from End ore; each Energizer Cell also takes Benitoite from Nether ore."]
 	quest.0CEDE8F85D2A9F57.title: "Energizer"
 	quest.0D9CACA432B28A06.quest_desc: ["Burns biomass and organic items for 64 RF/t and takes addons. Pulverize crops and saplings into biomass; Create Crafts \\& Additions biomass counts too."]
@@ -272,12 +308,25 @@
 	]
 	quest.0DB2E867AAED9978.quest_subtitle: "IF is the same as FE"
 	quest.0DB2E867AAED9978.title: "Low Voltage"
+	quest.0E04479499907B4E.quest_desc: [
+		"Upgrade your netherite pickaxe at a smithing table. The enchantments stay."
+		""
+		"Vibranium ore does not drop with anything weaker than this."
+	]
+	quest.0E04479499907B4E.quest_subtitle: "The key to vibranium"
+	quest.0E04479499907B4E.title: "Allthemodium Pickaxe"
 	quest.0E152EB25BA3E3E4.quest_desc: [
 		"Crafting patterns need a Molecular Assembler next to the provider; processing patterns push inputs into the machine it faces."
 		""
 		"Turn on Blocking Mode so a machine gets one full batch at a time."
 	]
 	quest.0E152EB25BA3E3E4.title: "Pattern Provider"
+	quest.0E381DBE9057467D.quest_desc: [
+		"This is the place for a quarry. The RFTools Builder with a quarry card, or the QuarryPlus quarry, empties whole chunks while you do something else."
+		""
+		"Claim the chunk and force load it in FTB Chunks so it keeps working when you leave."
+	]
+	quest.0E381DBE9057467D.title: "Let It Dig"
 	quest.0E7587699E05404D.quest_desc: [
 		"Made in the Dissolution Chamber: a Pity Frame, 2 Plastic, 2 Nether Bricks, 2 iron ingots, a gold gear and 250 mB of Latex."
 		""
@@ -296,6 +345,12 @@
 		"They are cheap starters: the Ender IO Energy Conduit is far better as soon as you have Conductive Alloy."
 	]
 	quest.0F88F6E36292CCD1.title: "Endergy: Crude Conduits"
+	quest.0FA0E2537F022B58.quest_desc: [
+		"Two diamonds, four obsidian and a book. Apotheosis changes how the table works: different shelves raise different stats, and levels can go past the vanilla limit."
+		""
+		"Look for Efficiency, Unbreaking and Fortune on your pickaxe first."
+	]
+	quest.0FA0E2537F022B58.title: "Enchanting"
 	quest.0FAB33E0514F7CE0.quest_desc: [
 		"Storage upgrades multiply capacity: Copper x8, Gold x16, Diamond x24, Netherite x32. The Void Upgrade deletes what doesn't fit, so a full drawer never blocks a farm."
 		""
@@ -358,10 +413,17 @@
 		"A grinding ball in its side slot changes the result: Conductive gives +35% main output, Dark Steel doubles bonus chances and uses 30% less power. Flint works as a cheap first ball."
 	]
 	quest.117B935D75CD4F49.title: "SAG Mill"
-	quest.11A8731801B09A3A.quest_desc: ["A sleeping bag skips the night without moving your spawn point: perfect for long trips."]
+	quest.11A8731801B09A3A.quest_desc: ["A sleeping bag skips the night without moving your spawn point: perfect for long trips. Any color counts."]
 	quest.11A8731801B09A3A.title: "Camping Out"
 	quest.11C76D1AC490A752.quest_desc: ["A 3x3 tower 7 blocks tall, casings plus one of each port. Every recipe takes 2 waste ingots and 1,000 mB of fluid and uses power. The Collector needs a netherite ingot."]
 	quest.11C76D1AC490A752.title: "Reprocessor"
+	quest.11D252776B9D889A.quest_desc: [
+		"Vibranium generates in the Nether, high up on the cave ceilings. Bring blocks to build up to it, and fire protection."
+		""
+		"The Other also has it, in its deep caves."
+	]
+	quest.11D252776B9D889A.quest_subtitle: "High in the Nether"
+	quest.11D252776B9D889A.title: "Vibranium"
 	quest.11E49261D55BD38E.quest_desc: ["Place Growth Accelerators next to budding certus to speed up the buds; they need AE power. Growth Accelerator Tiers adds versions that are 8x faster."]
 	quest.11E49261D55BD38E.title: "Growth Accelerator"
 	quest.122EA6216F27E952.quest_desc: [
@@ -376,6 +438,12 @@
 		"PCBs go into the Assembly System, drones, the Programmer and all pneumatic armor. Make extra."
 	]
 	quest.130CCB32363A9574.title: "Printed Circuit Board"
+	quest.1351DA68476AE31C.quest_desc: [
+		"Right click farmland with essence to upgrade it. Any tier gives a 10% chance of a second seed, and matching the tier of the crop adds another 10%."
+		""
+		"Inferium seeds gain the most: they drop more essence on higher tiers."
+	]
+	quest.1351DA68476AE31C.title: "Essence Farmland"
 	quest.135755E0F378090A.quest_desc: [
 		"From Mekanism: Engineering. It keeps upgrades in a vault and puts them into every machine within 8 blocks, and takes them back out."
 		""
@@ -409,6 +477,8 @@
 	quest.14F8D4ABF4BB191C.title: "Advanced Machine Frame"
 	quest.150438E5060C73E8.quest_desc: ["Pipes that show items moving, plus request terminals. Pipes do nothing on their own: put an Extraction Module in the pipe next to the source."]
 	quest.150438E5060C73E8.title: "Pretty Pipes"
+	quest.156C02B6806AC419.quest_desc: ["A shield stops arrows, melee hits and creeper blasts from the front. It costs one iron ingot and six planks, and saves more lives than any early armor."]
+	quest.156C02B6806AC419.title: "Block It"
 	quest.162934C1CEA62B22.quest_desc: ["A plain Item Card moves 8 items every 20 ticks; Card Overclockers raise it up to 64 every tick. Energy Cards move up to 1,000,000 FE/t; Fluid Cards start at 5,000 mB per 20 ticks."]
 	quest.162934C1CEA62B22.title: "Overclockers and Other Cards"
 	quest.16981667E9B9D0E2.quest_desc: [
@@ -424,6 +494,19 @@
 	]
 	quest.16ADB7FEB9D78D22.quest_subtitle: "Variety is the trick"
 	quest.16ADB7FEB9D78D22.title: "Bioreactor"
+	quest.175D65C61FB61EE3.quest_desc: [
+		"Silent Gear lets you choose the material of each part of a tool. A &6template&r gives the shape and is used up; a &6blueprint&r does the same job and you keep it."
+		""
+		"Make template boards from wood, then a pickaxe template. Or make blueprint paper and go straight to the blueprint."
+	]
+	quest.175D65C61FB61EE3.title: "Build Your Own Tool"
+	quest.1783CABA1BF29B1F.quest_desc: [
+		"A crystal turns 4 essence of its tier into 1 of the next, right in the crafting grid. It comes back after each craft and lasts 256 uses."
+		""
+		"In this pack every tier has its own crystal (Tiered Crystals addon) and the old Infusion Crystal is gone. Upgrade this one with shards and the new essence: each tier lasts twice as long."
+	]
+	quest.1783CABA1BF29B1F.quest_subtitle: "Four become one"
+	quest.1783CABA1BF29B1F.title: "Inferium Crystal"
 	quest.17DA7F32191DF32E.quest_desc: ["Jet Boots Upgrades go into the boots in the Charging Station, up to five tiers. Hold Space to fly; they drink air quickly."]
 	quest.17DA7F32191DF32E.title: "Jet Boots"
 	quest.189A1C2BCB8C3533.quest_desc: [
@@ -432,6 +515,13 @@
 		"A pellet takes 1,000 mB of Polonium in the Pressurized Reaction Chamber. The MekaSuit and Meka-Tool need them."
 	]
 	quest.189A1C2BCB8C3533.title: "Polonium Pellets"
+	quest.18A51EBFD28621E2.quest_desc: [
+		"Fill the portal in the stronghold and jump in. Destroy the crystals on the pillars first, because they heal the dragon."
+		""
+		"The outer islands have chorus, shulkers and End cities, and later the unobtainium ore."
+	]
+	quest.18A51EBFD28621E2.quest_subtitle: "Last stop of the first days"
+	quest.18A51EBFD28621E2.title: "The End"
 	quest.18A5DDAD57B7A473.quest_desc: [
 		"A normal cable carries 8 channels and a dense cable 32; each terminal, bus or drive uses one. Smart cables show used channels as lit lines."
 		""
@@ -439,6 +529,8 @@
 	]
 	quest.18A5DDAD57B7A473.quest_subtitle: "8 per cable, 32 per dense"
 	quest.18A5DDAD57B7A473.title: "Channels"
+	quest.18B51093CB5E931F.quest_desc: ["Soulium ore generates inside the soulstone veins of the Nether. The dust goes into the machines and into everything that deals with mobs."]
+	quest.18B51093CB5E931F.title: "Soulium"
 	quest.18F0D0C90F31AECA.quest_desc: [
 		"It projects any IE multiblock in the world as a hologram so you can place blocks over it. Use it on the air to pick a structure, sneak + scroll to rotate, right-click to lock."
 		""
@@ -451,6 +543,13 @@
 		"Circuits are tagged, so circuits from any Mekanism addon work in recipes that ask for that tier."
 	]
 	quest.192E748D8663F6F3.title: "Control Circuits"
+	quest.1A3A358DC117B4EC.quest_desc: [
+		"Use a teleport pad in the &6Nether&r to get here. It is a very hostile place: piglin cities underground, dungeons, and pyramids full of monsters and loot."
+		""
+		"Come with full armor, food and a second pad to leave."
+	]
+	quest.1A3A358DC117B4EC.quest_subtitle: "Where the piglins come from"
+	quest.1A3A358DC117B4EC.title: "The Other"
 	quest.1A760F58BAC41BD4.quest_desc: [
 		"Two Crushing Wheels spinning toward each other crush what falls between them. A raw ore gives about 1.75 Crushed Ore plus XP Nuggets."
 		""
@@ -475,6 +574,12 @@
 	]
 	quest.1AEA2DCBD17FBF0D.quest_subtitle: "Nothing is lost"
 	quest.1AEA2DCBD17FBF0D.title: "When You Die"
+	quest.1B43C511F2D46329.quest_desc: [
+		"The Harvester picks ripe crops and replants them. It burns solid fuel such as coal, keeps the items inside and stops on a redstone signal."
+		""
+		"The Farmer, from Mystical Automation, also counts. Pipe the essence into your storage."
+	]
+	quest.1B43C511F2D46329.title: "Hands-Free Harvest"
 	quest.1B6D8EBA07F9B52D.quest_desc: [
 		"Kills mobs as a player would: real drops plus Essence, the liquid XP. Essence is the same as every other XP fluid in the pack: 20 mB is 1 XP point."
 		""
@@ -488,6 +593,19 @@
 	]
 	quest.1B81E070EC3E030D.quest_subtitle: "Sequenced Assembly"
 	quest.1B81E070EC3E030D.title: "Precision Mechanism"
+	quest.1BE84D71E96D14B2.quest_desc: [
+		"The shape tells you what a quest is:"
+		""
+		"&6Hexagon&r: a milestone on the main path."
+		"&6Circle&r: a normal step."
+		"&6Rounded square&r: optional. Skip it freely, it never blocks the path."
+		"&6Gear&r: a boss."
+		"&6Octagon&r: the final goal of a chapter."
+		""
+		"Milestones and some middle steps give a crate with one random item. Follow the lines from left to right."
+	]
+	quest.1BE84D71E96D14B2.quest_subtitle: "Shapes, crates and direction"
+	quest.1BE84D71E96D14B2.title: "Reading This Book"
 	quest.1BFF6109855F260D.quest_desc: [
 		"A chest from any mod works where a recipe asks for a vanilla chest."
 		""
@@ -502,12 +620,23 @@
 		"Iron Ender Chests and DimStorage offer bigger or frequency-based versions."
 	]
 	quest.1C6AB9FEEDD13D41.title: "Ender Tank and Pouch"
+	quest.1CC0B5CB4CB4EB2D.quest_desc: [
+		"Allthemodium ore only drops when you mine it with a &6netherite pickaxe&r or better."
+		""
+		"Look for the upgrade template in Nether bastions. Chests outside the Nether and the End never have it in this pack."
+		""
+		"{\"text\": \"» Open in the pack guide: Chest Loot\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia mundo/loot\"}}"
+	]
+	quest.1CC0B5CB4CB4EB2D.title: "One Last Vanilla Step"
 	quest.1CF51360F87CBD5E.quest_desc: [
 		"Mekanism: Engineering's upgrade of the Digital Miner, which is used up in the recipe. Its radius goes up to 128 blocks."
 		""
 		"It can send energy and items through a frequency, and the Digital Miner Companion moves it to a new zone."
 	]
 	quest.1CF51360F87CBD5E.title: "Quantum Digital Miner"
+	quest.1CFFB678778CC2EC.quest_desc: ["Tier 6, from Mystical Agradditions: 4 supremium and a Supremium Crystal, or 1,024 inferium each. Its crops can't be rushed with fertilizer."]
+	quest.1CFFB678778CC2EC.quest_subtitle: "The sixth tier"
+	quest.1CFFB678778CC2EC.title: "Insanium"
 	quest.1D1377880483BDAD.quest_desc: [
 		"Oritech Things adds tier 2 to 9 versions of the speed, efficiency, processing, capacitor and acceptor addons: 2-5 from the Assembler, 6-9 from the Atomic Forge."
 		""
@@ -522,6 +651,12 @@
 	quest.1DCFE93E55814720.title: "Fried Rice"
 	quest.1E027D409B59CF43.quest_desc: ["The Import Bus pulls from the block it faces, the Export Bus pushes into it. The Storage Bus makes a chest, drawer or tank part of the network without moving anything."]
 	quest.1E027D409B59CF43.title: "Import, Export, Storage Bus"
+	quest.1E35FEC85230E827.quest_desc: [
+		"Stack accelerators in a column under the farmland. Each one makes the plant above grow faster, with no power."
+		""
+		"The tooltip shows the range: a higher tier works from further down."
+	]
+	quest.1E35FEC85230E827.title: "Growth Accelerators"
 	quest.1E3C2E4F8AA30121.quest_desc: [
 		"Applied Pneumatics stores PneumaticCraft air: each byte holds 250 mL. The ME Pressure Interface keeps a target pressure in your pipes."
 		""
@@ -546,6 +681,15 @@
 		"Change modes with &eN&r."
 	]
 	quest.1F0E2F21B3EFABE1.title: "Meka-Tool"
+	quest.1F20E993755159A8.quest_desc: [
+		"The Piglich rules The Other, and its heart is the one ingredient that every Allthemodium alloy asks for."
+		""
+		"Clear the smaller mobs first, fight at range and keep moving."
+		""
+		"{\"text\": \"» Open in the pack guide: Allthemodium Alloys\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia fim/ligas\"}}"
+	]
+	quest.1F20E993755159A8.quest_subtitle: "One heart for each alloy"
+	quest.1F20E993755159A8.title: "The Piglich"
 	quest.1F490FF2148816BD.quest_desc: [
 		"The Squeezer presses seeds into Plant Oil and coke dust into HOP Graphite dust. The Fermenter turns sugar cane, potatoes and other crops into Ethanol."
 		""
@@ -619,7 +763,7 @@
 	quest.222689405696C9D0.quest_desc: [
 		"Coal and sticks make torches. Mobs spawn only in darkness, so light up your base and the caves you mine."
 		""
-		"The Building menu (&eShift+`&r) has a light overlay that marks the spots where mobs can spawn."
+		"The Building menu (&eCtrl+H&r) has a light overlay that marks the spots where mobs can spawn."
 	]
 	quest.222689405696C9D0.title: "Light the Way"
 	quest.22EBCC02F780FE57.quest_desc: [
@@ -634,6 +778,8 @@
 		"The same plant can exist in several mods (tomato, rice, corn...). Grow whichever you find: they all work in each other's recipes."
 	]
 	quest.231389269A885153.title: "Seeds From Every Mod"
+	quest.232FD98F71ADCCB0.quest_desc: ["The Tinkering Table puts augments on essence tools and armor, such as speed or a larger mining area. There is even one for flight, made with nether stars."]
+	quest.232FD98F71ADCCB0.title: "Augments"
 	quest.242FF27F1CE35D40.quest_desc: [
 		"The Pitiful Generator burns any furnace fuel for 30 FE/t. It is wasteful on purpose: it keeps burning even when its buffer is full."
 		""
@@ -672,14 +818,29 @@
 	quest.25A13EA50F98E6F8.title: "Assembler"
 	quest.26479636271D49B8.quest_desc: ["An emerald becomes a Spirited Crystal for 1,000,000 FE. Nitro is the top tier: a Nether Star, redstone blocks and a Block of Blazing Crystal give 16 for 20,000,000 FE."]
 	quest.26479636271D49B8.title: "Spirited and Nitro"
+	quest.2680CA9EAA104E79.quest_desc: [
+		"Fill it at a water source and use it over the field: crops grow faster."
+		""
+		"The essence versions reach further, and sneaking while you right click turns on automatic watering."
+	]
+	quest.2680CA9EAA104E79.title: "Watering Can"
 	quest.26CA4D6A29D8BE1A.quest_desc: [
 		"Infinity tools get stronger the more energy they hold, from Common at 4M FE up to Artifact. The mining area grows with the tier (&eSneak + Right Click&r)."
 		""
 		"Keep Biofuel inside and it burns that instead of FE. The Infinity Charger fills them fast."
 	]
 	quest.26CA4D6A29D8BE1A.title: "Infinity Drill"
+	quest.26DCB602EE193CF5.quest_desc: ["Tier 5, the top of the base mod: 256 inferium each. It opens the most valuable crops, strong tools and the awakened tier."]
+	quest.26DCB602EE193CF5.quest_subtitle: "256 inferium in one item"
+	quest.26DCB602EE193CF5.title: "Supremium"
 	quest.27540B6551672CEF.quest_desc: ["A multiblock that replaces rows of Molecular Assemblers: walls and frame outside, crafter, pattern and speed cores inside. At most 6 blocks per side."]
 	quest.27540B6551672CEF.title: "Assembler Matrix"
+	quest.275509C92025D83D.quest_desc: [
+		"A crafting table on a stick opens the 3x3 grid anywhere, with no block to place and pick up again."
+		""
+		"The same mod has an anvil, a stonecutter, a loom, a grindstone and a smithing table on a stick."
+	]
+	quest.275509C92025D83D.title: "Pocket Crafting Table"
 	quest.27D557CF3E9FD7EA.quest_desc: [
 		"Milling sand gives Silicon for the Slice'n'Splice parts; silicon from AE2 or Oritech works the same."
 		""
@@ -720,10 +881,16 @@
 		"Reactor Glass can replace casing on the faces."
 	]
 	quest.284CD1765E424036.title: "Reactor Casing"
+	quest.292FAF50D7EEA038.quest_desc: [
+		"Sophisticated Storage chests and barrels can be upgraded in place: a tier upgrade makes them bigger without moving the items."
+		""
+		"They also take upgrades that sort, smelt or stack more. Start with these and you won't need to rebuild your storage room."
+	]
+	quest.292FAF50D7EEA038.title: "Better Storage"
 	quest.294084B64F77471B.quest_desc: [
 		"Diamonds are deep: dig down near the bottom of the world (below Y 0)."
 		""
-		"From here on many mods open up. Look at the other chapters to choose a path: technology, magic, exploration or farming."
+		"They make the pickaxe that mines obsidian, the enchanting table and the first machines of many mods. From here on the pack opens up."
 	]
 	quest.294084B64F77471B.title: "Diamonds!"
 	quest.2983B0EA19083923.quest_desc: [
@@ -738,6 +905,16 @@
 		"Pink Slime makes the Advanced Frame and, with iron and gold in the Dissolution Chamber, the Pink Slime Ingot."
 	]
 	quest.29898F04525F3635.title: "Pink Slime"
+	quest.2997D9490DCD6248.quest_desc: [
+		"You have what most mods ask for at the start. Pick one chapter and follow it; none of them locks the others."
+		""
+		"&6Technology&r: Create needs no power and is a gentle start. Immersive Engineering and Mekanism bring power and ore processing."
+		"&6Automation and Storage&r: pipes, drawers and the AE2 network."
+		"&6Farming and Food&r: cooking for extra hearts, and Mystical Agriculture to grow resources."
+		"&6Exploration&r: netherite, then Allthemodium and the Mining Dimension."
+	]
+	quest.2997D9490DCD6248.quest_subtitle: "Technology, storage, farming or exploration"
+	quest.2997D9490DCD6248.title: "Choose Your Path"
 	quest.29C1C36EB5B11437.quest_desc: [
 		"Hypertubes carry players at high speed through glass tubes. The Entrance needs rotation to pull you in, and Accelerators keep you moving."
 		""
@@ -859,6 +1036,12 @@
 		"The Croptopia guide book (the reward) lists its crops, trees and recipes."
 	]
 	quest.2D8C1D308E1F7AAB.title: "Croptopia Cookware"
+	quest.2E2FB62D3DEEA494.quest_desc: [
+		"Allthemodium armor protects from fire and falls and lets you breathe underwater. Any piece counts here."
+		""
+		"You upgrade it from netherite armor and keep the enchantments."
+	]
+	quest.2E2FB62D3DEEA494.title: "Dressed for Anything"
 	quest.2EA36D62E966125A.quest_desc: [
 		"Face the Fluid Extractor at a log and it slowly drains Latex. The log is used up in stages, so put it next to a tree farm."
 		""
@@ -920,6 +1103,12 @@
 	quest.2F9924F6D5C86AF1.title: "Artillery"
 	quest.2FA226FCE5DD16E8.quest_desc: ["This Oritech Things addon lets a Drone Port deliver to another dimension. Each jump costs 10,000 RF with a 10-second cooldown."]
 	quest.2FA226FCE5DD16E8.title: "Cross-Dimensional Drones"
+	quest.2FE08734371CF807.quest_desc: [
+		"Use the template with your material to make a pickaxe head, then join the head and a rod."
+		""
+		"Materials change speed, durability and traits. Read the numbers in the material's tooltip before you spend it."
+	]
+	quest.2FE08734371CF807.title: "Custom Pickaxe"
 	quest.2FF8AED257A81866.quest_desc: ["A 3x3x3 cube of 27 Concrete Bricks formed with the hammer. It cooks many foods at once."]
 	quest.2FF8AED257A81866.quest_subtitle: "Immersive Cooking"
 	quest.2FF8AED257A81866.title: "Grill Oven"
@@ -1119,6 +1308,13 @@
 		"It runs Farmer's Delight Cooking Pot recipes automatically: items in through the back hatches, food out of the bottom one, power at the top."
 	]
 	quest.38046FD504D13D89.title: "Industrial Cookpot"
+	quest.390F5B6209C54480.quest_desc: [
+		"It generates in the &6End Highlands&r, on the outer islands where chorus and End cities are."
+		""
+		"Its template is in the library chests of The Other's dungeons."
+	]
+	quest.390F5B6209C54480.quest_subtitle: "The last metal"
+	quest.390F5B6209C54480.title: "Unobtainium"
 	quest.3927D66D083B8375.quest_desc: ["Applied Flux stores FE in cells: each byte holds 1,048,576 FE. Redstone Crystal comes from a redstone block, fluix and glowstone in water, then the Charger."]
 	quest.3927D66D083B8375.title: "Energy Cells (FE)"
 	quest.39A019455C968A9C.quest_desc: [
@@ -1149,6 +1345,19 @@
 		"Rings of metal coil blocks go around the shaft; engage them in the Controller."
 	]
 	quest.3B28E527016AFA9F.title: "Rotor and Coils"
+	quest.3B433F9429DAC7EC.quest_desc: [
+		"This pack adds seeds for the three Allthemodium metals. Allthemodium is tier 5; vibranium and unobtainium are tier 6."
+		""
+		"Eight essence in a ring make 1 ingot."
+	]
+	quest.3B433F9429DAC7EC.quest_subtitle: "A seed made for this pack"
+	quest.3B433F9429DAC7EC.title: "Grow Allthemodium"
+	quest.3B55AD709116FDC4.quest_desc: [
+		"Eight essence around wheat seeds. Plant them on normal farmland and harvest with right click."
+		""
+		"Ripe crops sometimes drop a second seed, so one plant slowly becomes a whole field."
+	]
+	quest.3B55AD709116FDC4.title: "Inferium Seeds"
 	quest.3B65DBB61C48AE09.quest_desc: ["Needs no program: it moves items and fluids between Logistics Frames on inventories (provider, requester, storage). The system needs at least 3 bar."]
 	quest.3B65DBB61C48AE09.title: "Logistics Drone"
 	quest.3BA6FFBE4F9E36A0.quest_desc: [
@@ -1164,6 +1373,8 @@
 	]
 	quest.3BC51E7246DBAF93.quest_subtitle: "Chemicals are not fluids"
 	quest.3BC51E7246DBAF93.title: "Electrolytic Separator"
+	quest.3BE1DBF16B70BEBC.quest_desc: ["Eight nuggets around an apple. You can eat it at any time, and it gives strong Regeneration and Absorption for 30 seconds: carry one into every boss fight."]
+	quest.3BE1DBF16B70BEBC.title: "Golden Emergency"
 	quest.3C093C8BA2BCA2CD.quest_desc: ["A press in the top slot prints the middle item. For a processor: printed circuit on top, printed silicon on the bottom, material in the middle."]
 	quest.3C093C8BA2BCA2CD.title: "Inscriber"
 	quest.3C4B0DDD943B5034.quest_desc: ["The fifth press is not in meteorites: the Inscriber makes it from a Singularity. A Condenser needs 256,000 items for one; the Reaction Chamber or a PneumaticCraft Assembly Laser make one from 64 Matter Balls."]
@@ -1188,6 +1399,8 @@
 		"Tier 1 costs Latex and gold gears; tier 2 swaps in diamond gears."
 	]
 	quest.3D3931C4CF98C0C6.title: "Machine Addons"
+	quest.3D7B9A868C92F253.quest_desc: ["Four shards around wheat seeds. Resource seeds start from one of these."]
+	quest.3D7B9A868C92F253.title: "Seed Base"
 	quest.3D90664191FA2D57.quest_desc: ["AE2 runs on AE. The Energy Acceptor takes FE from any cable at 2 FE per AE. Energy Cells keep a buffer so the network does not blink off."]
 	quest.3D90664191FA2D57.title: "Feeding the Network"
 	quest.3D974CB0C3719D4D.quest_desc: [
@@ -1260,6 +1473,13 @@
 	]
 	quest.40D994A74D1F5378.quest_subtitle: "Any hoe counts"
 	quest.40D994A74D1F5378.title: "A Hungry Start"
+	quest.40E6986C287CA70F.quest_desc: [
+		"Allthemodium generates in the &6Deep Dark&r, on the walls and ceilings of its caves. Bring light: the ore stands out against the sculk."
+		""
+		"You only need a piece or two now. After that, the Mining Dimension has more, and no Warden."
+	]
+	quest.40E6986C287CA70F.quest_subtitle: "The first ore past netherite"
+	quest.40E6986C287CA70F.title: "Into the Deep Dark"
 	quest.41327417A5A343BB.quest_desc: [
 		"A hollow cube of Chest Walls with one core in the shell; 3x3x3 is the smallest and it can grow up to 20 wide. Metal walls multiply the space."
 		""
@@ -1295,6 +1515,13 @@
 		"Each Quarry addon multiplies the Destroyer's depth by 8."
 	]
 	quest.42B791FD47FF2A12.title: "Frame Machines"
+	quest.42BAC61B1D61F70C.quest_desc: [
+		"The Awakening Altar takes 4 pedestals and 4 essence vessels. It turns a supremium block into awakened supremium, using air, earth, water and fire essence and &6Cognizant Dust&r."
+		""
+		"For the dust, kill the Wither or the Ender Dragon with an essence weapon enchanted with Mystical Enlightenment."
+	]
+	quest.42BAC61B1D61F70C.quest_subtitle: "The best gear of the mod"
+	quest.42BAC61B1D61F70C.title: "Awakened Supremium"
 	quest.42EB0643055AF0D5.quest_desc: [
 		"A small machine of a piston, a Heavy Engineering block, scaffolding and two conveyors. Right-click it with a mold from the Molds blueprint."
 		""
@@ -1322,6 +1549,12 @@
 		"{\"text\": \"» Open in the pack guide: Identical Items Between Mods\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia recursos/iguais\"}}"
 	]
 	quest.43EA184EAFFC1FD2.title: "Something to Eat"
+	quest.443FD2531B4354E1.quest_desc: [
+		"Smelt the raw metal, or crush it first to get more out of it."
+		""
+		"Use the first ingot for the teleport pad: it takes only 4 nuggets. Tools can wait."
+	]
+	quest.443FD2531B4354E1.title: "Allthemodium Ingot"
 	quest.4471BB3AD68B95F9.quest_desc: [
 		"Stack Upgrades raise how many items fit in each slot: Starter x1.5, Tier 1 x2, up to Tier 4 x16. A backpack takes at most 3."
 		""
@@ -1518,6 +1751,10 @@
 		"Craft it from the machine, or upgrade a placed machine with a Tier Installer. Each slot works separately."
 	]
 	quest.4FE5F19DEDEEA7C2.title: "Factories"
+	quest.4FEA28BF41DA867D.quest_desc: ["The Infusion Altarnator does the work of the altar and its pedestals in one block, so seeds can be made automatically."]
+	quest.4FEA28BF41DA867D.title: "Altar in a Box"
+	quest.50211C976F28644D.quest_desc: ["Kill mobs with the dagger while you carry a Soul Jar, and the jar fills with their souls. Full jars are the ingredient for mob seeds."]
+	quest.50211C976F28644D.title: "Harvest Souls"
 	quest.503225C4D000445C.quest_desc: [
 		"Dank Storage holds a few item types in huge stacks: 256 per slot in tier 1, up to 2 billion in tier 7. &eShift+O&r picks up blocks as you mine, &eShift+I&r places from it."
 		""
@@ -1543,6 +1780,12 @@
 	]
 	quest.5222B3B5CDD51A5E.quest_subtitle: "A long chain"
 	quest.5222B3B5CDD51A5E.title: "Graphite Electrodes"
+	quest.5224E8F951D21B86.quest_desc: [
+		"A Botany Pot grows a crop in a single block. The hopper version also moves the harvest into the container below."
+		""
+		"Mystical seeds work in pots too: an easy way to start automating."
+	]
+	quest.5224E8F951D21B86.title: "Farm in a Pot"
 	quest.523437F1D19D36EF.quest_desc: [
 		"Makes advanced chips and high-end alloys. Energy pipes cannot power it: it holds only 1,024 RF and must be charged by Enderic Lasers."
 		""
@@ -1582,9 +1825,18 @@
 	quest.532780D9DB293403.title: "Brass"
 	quest.532DD10E1ABAFA69.quest_desc: ["The ME Cooking Pot is a Farmer's Delight pot that takes ingredients from the network. The Kitchen Station shows Cooking for Blockheads recipes from storage."]
 	quest.532DD10E1ABAFA69.title: "ME Kitchen"
+	quest.5366B68AC62CE661.quest_desc: ["The Infuser raises essence to the next tier by itself. Chain a few of them and your inferium field ends up as supremium."]
+	quest.5366B68AC62CE661.title: "Automatic Essence"
+	quest.539DA4F29242B4D9.quest_desc: [
+		"Blazes live in Nether fortresses. Fight them with a shield, a bow or fire resistance."
+		""
+		"Blaze rods make brewing stands and the Eyes of Ender that open the way to the End."
+	]
+	quest.539DA4F29242B4D9.quest_subtitle: "Blaze rods open the End"
+	quest.539DA4F29242B4D9.title: "Fortress Run"
 	quest.53D3E8C325E01626.quest_desc: [
 		"Rare actions live in &6radial menus&r instead of one key each: hold the menu key, point at the action and click."
-		"&e'&r Roots, &e0&r Magic, &eCtrl+`&r Tech, &eShift+`&r Building, &eCtrl+N&r Map and Info."
+		"&e'&r Roots, &e0&r Magic, &eCtrl+`&r Tech, &eCtrl+H&r Building, &eCtrl+N&r Map and Info."
 		""
 		"Armor and jetpack toggles use &eAlt+key&r. Forgot a key? &eCtrl+N&r → Keybind Atlas shows a keyboard with every key, and the Controls screen has a search box."
 		""
@@ -1615,18 +1867,38 @@
 		"{\"text\": \"» Open in the pack guide: Identical Items Between Mods\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia recursos/iguais\"}}"
 	]
 	quest.55625BFA5DD44551.title: "Pipes and Pumps"
+	quest.55C4F9EA839749C9.quest_desc: [
+		"&6Nature's Compass&r points to a biome and &6Explorer's Compass&r to a structure. Right click, search by name and follow the needle."
+		""
+		"This pack has many more biomes and structures than vanilla, so one of these saves hours of walking."
+	]
+	quest.55C4F9EA839749C9.title: "Find Anything"
 	quest.5605155EA109E16B.quest_desc: [
 		"Place the Skillet on a heat source and right-click it with raw food to cook a whole stack, one piece at a time. It is also a heavy melee weapon."
 		""
 		"Not the same as the HarvestCraft Skillet, which is a crafting tool that stays in the grid."
 	]
 	quest.5605155EA109E16B.title: "Skillet Skills"
+	quest.565B2F540276F6CB.quest_desc: [
+		"Blaze powder and an ender pearl make an Eye of Ender. Throw one and follow it: it flies toward the nearest stronghold and drops down when you are above it."
+		""
+		"The portal takes up to twelve. Bring a few spare for the search, because some break."
+	]
+	quest.565B2F540276F6CB.title: "Eyes of Ender"
 	quest.568446CB09DF6EB8.quest_desc: [
 		"Holds 5,000,000 RF and 32 buckets of turbofuel and charges your tools like the Exo Chestplate."
 		""
 		"With Oritech Things it gives creative-style flight while it has more than 10,000 RF. Watch the \"Energy Low\" warning."
 	]
 	quest.568446CB09DF6EB8.title: "Exo Jetpack"
+	quest.56A5E60DBD2E262A.quest_desc: [
+		"Ancient debris hides deep in the Nether, around Y 15. Four scraps and four gold ingots make one ingot."
+		""
+		"In chests, netherite only shows up in the Nether and the End; anywhere else it turns into scrap. A netherite pickaxe is the key to Allthemodium, in the Exploration chapters."
+		""
+		"{\"text\": \"» Open in the pack guide: Chest Loot\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia mundo/loot\"}}"
+	]
+	quest.56A5E60DBD2E262A.title: "Netherite"
 	quest.56ABADBECE4C3363.quest_desc: [
 		"A crafting station for Blueprints. \"Components\" makes electron tubes, circuit boards and electronic components; \"Molds\" makes the Metal Press molds."
 		""
@@ -1636,6 +1908,13 @@
 	quest.56ABADBECE4C3363.title: "Engineer's Workbench"
 	quest.56D93B2E826AB68E.quest_desc: ["Each piece does one thing: night vision, charging your powered tools, speed, no fall damage. Recharge them in the Equipment Charger."]
 	quest.56D93B2E826AB68E.title: "Exo Suit"
+	quest.57059E0513615A3A.quest_desc: [
+		"Prosperity ore generates underground and drops shards. They go into the seeds, crystals and machines of this mod, so mine every vein you see."
+		""
+		"The plan of this chapter: plant a resource, harvest its essence, craft the essence back into the resource."
+	]
+	quest.57059E0513615A3A.quest_subtitle: "A farm that replaces the mine"
+	quest.57059E0513615A3A.title: "Prosperity"
 	quest.5712BA82C961D682.quest_desc: [
 		"The Basic Collector picks up dropped items within 5 blocks into the inventory below it. Trash Cans delete items, fluids or energy piped into them."
 		""
@@ -1658,6 +1937,13 @@
 	]
 	quest.57DCE10EEF1265DB.quest_subtitle: "Fill the gauge, then the slot"
 	quest.57DCE10EEF1265DB.title: "Metallurgic Infuser"
+	quest.57EC0B98854928FE.quest_desc: [
+		"Seeds are made here. Place the altar and it shows you where the &68 pedestals&r go."
+		""
+		"Put the seed base on the altar and the other ingredients on the pedestals, then start it with a redstone signal or a wand."
+	]
+	quest.57EC0B98854928FE.quest_subtitle: "Where seeds are made"
+	quest.57EC0B98854928FE.title: "Infusion Altar"
 	quest.57F354D5035EE6F8.quest_desc: [
 		"A Steam Boiler addon makes a generator boil water instead of making RF; the Steam Engine turns steam back into RF, best at about 700% speed."
 		""
@@ -1690,6 +1976,14 @@
 		"{\"text\": \"» Open in the pack guide: Information in Game\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia inicio/info\"}}"
 	]
 	quest.58B720862CEFE2DF.title: "What Am I Looking At?"
+	quest.58D7CB403FB8A552.quest_desc: [
+		"Eight iron essence in a ring make 6 iron ingots. Most resources work the same way; JEI shows how many each one gives."
+		""
+		"The ingots you get are the same ones every mod uses, so they go straight into any recipe."
+		""
+		"{\"text\": \"» Open in the pack guide: Metals: All The Ores\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia recursos/ato\"}}"
+	]
+	quest.58D7CB403FB8A552.title: "From Essence to Ingot"
 	quest.595DA7BE6B500A18.quest_desc: [
 		"Hammer + ingot gives a plate; Wire Cutter + plate gives a wire."
 		""
@@ -1711,12 +2005,28 @@
 	]
 	quest.59A1ECC5F1ABD607.quest_subtitle: "Any uranium is fuel"
 	quest.59A1ECC5F1ABD607.title: "Graphite and Uranium"
+	quest.5A282C0D6C37C44F.quest_desc: [
+		"A flat world made for mining, so you never need to ruin the land around your base."
+		""
+		"Ores are &6twice&r as common here, including ores that other mods only place in the Nether or the End. Netherite is the exception: it is not doubled."
+		""
+		"{\"text\": \"» Open in the pack guide: Mining Dimension\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia recursos/mineracao\"}}"
+	]
+	quest.5A282C0D6C37C44F.quest_subtitle: "Every ore in one place"
+	quest.5A282C0D6C37C44F.title: "The Mining Dimension"
 	quest.5A3622F7890F21A0.quest_desc: [
 		"Mechanical Crafters form a grid of any size up to 9x9 for recipes too big for a crafting table. Place them in a wall, power them and insert the items."
 		""
 		"Several addons make their big parts here, like electric motors and jetpacks."
 	]
 	quest.5A3622F7890F21A0.title: "Mechanical Crafting"
+	quest.5A3DFE1E28B9D73A.quest_desc: [
+		"Vibranium and unobtainium growing on farmland. With both in the field, only the Piglich Hearts stand between you and the endgame alloys."
+		""
+		"{\"text\": \"» Open in the pack guide: Allthemodium Alloys\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia fim/ligas\"}}"
+	]
+	quest.5A3DFE1E28B9D73A.quest_subtitle: "Endgame metals from a field"
+	quest.5A3DFE1E28B9D73A.title: "The Last Harvest"
 	quest.5A9704ECAC6547E1.quest_desc: [
 		"Mekanism Tools adds tools and armor in osmium, bronze, steel, lapis, refined glowstone and refined obsidian."
 		""
@@ -1778,6 +2088,8 @@
 	]
 	quest.5D9CBDEE8EB10B9A.quest_subtitle: "Two or three inputs, one alloy"
 	quest.5D9CBDEE8EB10B9A.title: "Alloy Smelter"
+	quest.5E1DDD990DB23326.quest_desc: ["Soulberries grow on the cave vines of The Other. Take some home as a snack and a trophy."]
+	quest.5E1DDD990DB23326.title: "Local Food"
 	quest.5E40D3A5EF20B839.quest_desc: [
 		"Soularium is gold plus soul sand or soul soil, so a trip to the Nether is due."
 		""
@@ -1805,6 +2117,8 @@
 		"Run diamonds through the Enrichment Chamber first: one diamond goes much further that way."
 	]
 	quest.5EBB6E48C001B2DF.title: "Reinforced Alloy"
+	quest.5EDC01513A0365D1.quest_desc: ["Tier 3, or 16 inferium each. It takes a Prudentium Crystal. From here on the crops start to replace real mining, so keep the inferium field growing."]
+	quest.5EDC01513A0365D1.title: "Tertium"
 	quest.5EDC5661697B3E55.quest_desc: ["ExtendedAE's main machine (its recipe also needs a Crafting Terminal). It does the in-water and in-lava recipes in one block and makes processors four at a time."]
 	quest.5EDC5661697B3E55.title: "Crystal Assembler"
 	quest.5F50C26F41B8ED51.quest_desc: [
@@ -1850,6 +2164,16 @@
 		"Both keep working on moving contraptions: that is how tree farms and tunnel borers are built."
 	]
 	quest.60F79ED4EDEB4E08.title: "Cutting and Breaking"
+	quest.61514C6AFCE9AEE0.quest_desc: ["Tier 4, or 64 inferium each. If the field can't keep up, add accelerators and an automatic harvester before going on."]
+	quest.61514C6AFCE9AEE0.title: "Imperium"
+	quest.6172D1A45E4A0F43.quest_desc: [
+		"Good tools are worth repairing: use the anvil with the tool's material, or put &6Mending&r on it so that XP repairs it as you play."
+		""
+		"Tools break for real at zero durability, so don't wait for the last swing."
+		""
+		"{\"text\": \"» Open in the pack guide: Tools Break\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia regras/ferramentas\"}}"
+	]
+	quest.6172D1A45E4A0F43.title: "Keep It Alive"
 	quest.61A0651891259656.quest_desc: [
 		"Makes the blocks touching it run faster, paying energy only for the extra work. Basic tops out at x16, Supraquantum at x1024."
 		""
@@ -1876,6 +2200,12 @@
 		"{\"text\": \"» Open in the pack guide: Other Changes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia regras/configs\"}}"
 	]
 	quest.62446BC308C2D48D.title: "Fast Travel"
+	quest.6254C033299F900E.quest_desc: [
+		"Each metal has its own smithing template. The Allthemodium one is an archaeology find: brush suspicious blocks gently until the item pops out."
+		""
+		"Find one and you never need to search again: five netherite ingots and a deepslate copy it."
+	]
+	quest.6254C033299F900E.title: "The Right Template"
 	quest.626A0211C6694153.quest_desc: [
 		"Empty space inside the reactor is a moderator. Air barely works; Graphite blocks, metal blocks and water move heat much better."
 		""
@@ -1888,6 +2218,12 @@
 		"It shows every food you can make right now from what is in your inventory, from every mod at once."
 	]
 	quest.62706C45C01E5D73.title: "No Filter Edition"
+	quest.62799B730E1B9056.quest_desc: [
+		"The first of six essence tiers. It comes from inferium ore, and mobs can drop it too."
+		""
+		"Four of one tier make one of the next, so you will need a lot: a field works better than the mine."
+	]
+	quest.62799B730E1B9056.title: "Inferium Essence"
 	quest.634574BBF4D6D8EE.quest_desc: [
 		"Infuse iron with Carbon for Enriched Iron, infuse that again for steel dust, then smelt it."
 		""
@@ -1975,6 +2311,12 @@
 	]
 	quest.663241035399D354.quest_subtitle: "Every kitchen in the pack"
 	quest.663241035399D354.title: "Master Chef"
+	quest.663D0B6A83C16D1E.quest_desc: [
+		"Same idea as before: the vibranium template is also found by brushing suspicious blocks, and it upgrades your Allthemodium pickaxe."
+		""
+		"Unobtainium needs this pickaxe."
+	]
+	quest.663D0B6A83C16D1E.title: "Vibranium Pickaxe"
 	quest.665F0EED32D72D50.quest_desc: [
 		"Dark Steel is iron, coal dust and obsidian, two ingots per batch. The travel staff, VAT and the Ender sword all use it."
 		""
@@ -2060,6 +2402,15 @@
 	]
 	quest.6ABAC0C2657495ED.quest_subtitle: "Any steel counts"
 	quest.6ABAC0C2657495ED.title: "Steel"
+	quest.6B06B6EAA6984DF1.quest_desc: [
+		"Each alloy takes 1 ingot of two metals and 1 &6Piglich Heart&r. Make them in the Ender IO Alloy Smelter or, for far more energy, in the Powah Energizing Orb."
+		""
+		"The creative items at the end of the pack use them in bulk, so plan a steady supply. Mystical Agriculture can grow all three metals."
+		""
+		"{\"text\": \"» Open in the pack guide: Allthemodium Alloys\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia fim/ligas\"}}"
+	]
+	quest.6B06B6EAA6984DF1.quest_subtitle: "The door to the endgame"
+	quest.6B06B6EAA6984DF1.title: "The Three Alloys"
 	quest.6B805E8791743B9D.quest_desc: [
 		"Feasts are placed as a block and serve several portions."
 		""
@@ -2090,6 +2441,12 @@
 		"Drills, saws, harvesters and ploughs keep working while they move."
 	]
 	quest.6C10FB6C0D2EE99B.title: "Moving Structures"
+	quest.6C67546603F09FC8.quest_desc: [
+		"Put an &6Ore Hammer&r and an ore block in the crafting grid to get 2 dusts. Each dust smelts into an ingot, so you double your ore with no machine and no power."
+		""
+		"It needs the ore block itself, so mine with Silk Touch. Later, machines do this for you."
+	]
+	quest.6C67546603F09FC8.title: "Double Your Ore"
 	quest.6C8878CB278E68D4.quest_desc: [
 		"Etching Acid comes from the Pressure Chamber. The Etching Tank takes up to 25 exposed PCBs at once: 150 seconds cold, 30 seconds hot."
 		""
@@ -2187,6 +2544,12 @@
 		"Above a belt it adds parts to items passing under it: the core of Sequenced Assembly."
 	]
 	quest.723048BF1737D4ED.title: "Deployer"
+	quest.7261F26F4EA967A0.quest_desc: [
+		"The pad takes you to the &6Mining Dimension&r from the Overworld, and to &6The Other&r from the Nether."
+		""
+		"Place it, empty both hands and right click it while sneaking. Carry a second pad so you can always come back."
+	]
+	quest.7261F26F4EA967A0.title: "Teleport Pad"
 	quest.72D2C17D1EAA9249.quest_desc: [
 		"Two Ender Chests with the same three wool colours share one inventory at any distance and across dimensions. Right-click the bands with dye to change them."
 		""
@@ -2217,8 +2580,18 @@
 		"The bowl makes the batters, doughs and sauces used by the oven."
 	]
 	quest.73CCD9C7B03B3A0D.title: "Mix It Up"
+	quest.741AE6862535BF91.quest_desc: ["Insanium essence and shards around a Supremium Crystal. It works for every tier and never wears out: put it in your autocrafting and forget about it."]
+	quest.741AE6862535BF91.title: "Master Crystal"
 	quest.744EFF56EFE81324.quest_desc: ["Iron becomes Compressed Iron at 2 bar with no losses. Compress Blocks of Iron instead of ingots: the Interface pays per item, so blocks use a ninth of the air."]
 	quest.744EFF56EFE81324.title: "No More Losses"
+	quest.745FAD904D387921.quest_desc: [
+		"In ProjectE, items have an EMC value, and the Transmutation Table turns items into EMC and back. The Philosopher's Stone is the first step."
+		""
+		"In this pack an item is worth what its cheapest recipe costs, so there is no free profit: EMC converts what you already produce."
+		""
+		"{\"text\": \"» Open in the pack guide: Item Values\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia emc/valor\"}}"
+	]
+	quest.745FAD904D387921.title: "Equivalent Exchange"
 	quest.74973E7F6DDB23C1.quest_desc: [
 		"Goes in the chest slot and flies while you hold jump; it has no hover mode. Turbofuel is much faster than RF."
 		""
@@ -2264,6 +2637,14 @@
 		"Hover the machine icon in the top-left of its screen to see its quality."
 	]
 	quest.77B7D77994567CA7.title: "Addon Extenders"
+	quest.78B6F77142A7BD5D.quest_desc: [
+		"Osmium, lead, nickel, uranium and the rest all come from &6All The Ores&r. One ore works in the recipes of every mod, so don't look for a Mekanism or Immersive version."
+		""
+		"Bring Fortune, or Silk Touch if you have a machine that multiplies ore."
+		""
+		"{\"text\": \"» Open in the pack guide: Metals: All The Ores\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia recursos/ato\"}}"
+	]
+	quest.78B6F77142A7BD5D.title: "Every Metal"
 	quest.790CE1BFB4479546.quest_desc: [
 		"Farming for Blockheads fertilizers upgrade farmland: &cred&r speeds up growth, &agreen&r gives more crops and &eyellow&r stops trampling."
 		""
@@ -2367,6 +2748,12 @@
 		"Mending books and the anvil keep good tools alive; ore veins mined with Ultimine wear the tool once per block."
 	]
 	quest.7D50B329660C78A0.title: "Iron Tools"
+	quest.7D9392652944429D.quest_desc: [
+		"Every backpack upgrade starts from the Upgrade Base. Good first picks: &6Pickup&r puts mined blocks straight into the backpack, &6Crafting&r adds a 3x3 grid and &6Feeding&r eats for you."
+		""
+		"Better backpacks have more upgrade slots. The Logistics and Storage chapter covers the rest."
+	]
+	quest.7D9392652944429D.title: "Backpack Upgrades"
 	quest.7DB5DD8A8C48D869.quest_desc: [
 		"AdvancedAE's Reaction Chamber makes items with fluid and a lot of AE: Singularities from 64 Matter Balls, Sky Steel and Entro Crystals in stacks."
 		""
@@ -2436,6 +2823,12 @@
 		"The Overclocked circuit is an Ultimate circuit surrounded by 4 Hypercharged Alloys."
 	]
 	quest.7F9E7D79A51F62B6.title: "Beyond Atomic"
+	quest.7FDB870BDFF40F0A.quest_desc: [
+		"Azure silver normally needs a trip to the End. Here it generates in the stone, along with draconium, inferium, prosperity and many other mod ores."
+		""
+		"Before you plan a long trip for an ore, look for it here."
+	]
+	quest.7FDB870BDFF40F0A.title: "Ores From Elsewhere"
 	reward_table.028947594AC2854F.title: "Exploration Crate"
 	reward_table.31D00931133371A6.title: "Tech Crate"
 	reward_table.6DAA52B143CA7EC3.title: "Food Crate"
@@ -2453,7 +2846,9 @@
 	task.53F049B2EE759113.title: "Got it"
 	task.56DE5D5272631CC8.title: "Got it"
 	task.5FEAB094D321F41F.title: "Got it"
+	task.6ABE3D76E3AD2B2C.title: "Got it"
 	task.6CA17EBC1CD4D2D6.title: "Got it"
 	task.6DB8C2AC4F6912FC.title: "Got it"
+	task.6E0ECCE8552F44BD.title: "Got it"
 	task.7B2B3820DB3F68A6.title: "Got it"
 }

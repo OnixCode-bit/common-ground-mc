@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "result": {
+    "count": 1,
+    "id": "framedblocks:framed_sliced_sloped_stairs_slab"
+  },
+  "pattern": [
+    "A",
+    "B"
+  ],
+  "key": {
+    "A": {
+      "item": "framedblocks:framed_slab"
+    },
+    "B": {
+      "item": "framedblocks:framed_half_slope"
+    }
+  }
+}

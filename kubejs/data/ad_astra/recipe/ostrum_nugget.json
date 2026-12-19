@@ -1,13 +1,19 @@
 {
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/ostrum_ingot"
-    }
-  ],
   "result": {
     "count": 9,
     "id": "ad_astra:ostrum_nugget"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/ostrum_ingot"
+      },
+      "subtracted": {
+        "item": "moremekanismprocessing:ostrum_ingot"
+      }
+    }
+  ]
 }

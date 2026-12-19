@@ -11,6 +11,7 @@ const KS_REPLACE_DUPE_RECIPES = [
   'the_bumblezone:honey_bucket/from_honey_bottle',
   'quark:building/crafting/compressed/charcoal_block',
   'energizedpower:crafting/silicon_block',
+  'actuallyadditions:crafter_on_a_stick',
   'energizedpower:crafting/silicon_from_silicon_block',
 ]
 

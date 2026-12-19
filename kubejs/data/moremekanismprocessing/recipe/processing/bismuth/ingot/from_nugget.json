@@ -2,21 +2,24 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "group": "moremekanismprocessing:bismuth_ingot",
-  "key": {
-    "#": {
-      "tag": "c:nuggets/bismuth"
-    },
-    "*": {
-      "tag": "kitchensink:unify/bismuth_nugget"
-    }
-  },
-  "pattern": [
-    "###",
-    "#*#",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "moremekanismprocessing:bismuth_ingot"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:nuggets/bismuth"
+      },
+      "subtracted": {
+        "item": "chemlib:bismuth_nugget"
+      }
+    }
   }
 }

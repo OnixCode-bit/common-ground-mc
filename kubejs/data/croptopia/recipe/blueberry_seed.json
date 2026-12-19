@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:blueberry_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:blueberries"
+      },
+      "subtracted": [
+        {
+          "item": "herbsandharvest:blueberry"
+        },
+        {
+          "item": "pamhc2crops:blueberryitem"
+        }
+      ]
+    }
+  ]
+}

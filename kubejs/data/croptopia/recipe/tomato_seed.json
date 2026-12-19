@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:tomato_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:tomatoes"
+      },
+      "subtracted": [
+        {
+          "item": "farmersdelight:tomato"
+        },
+        {
+          "item": "herbsandharvest:tomato"
+        },
+        {
+          "item": "pamhc2crops:tomatoitem"
+        }
+      ]
+    }
+  ]
+}

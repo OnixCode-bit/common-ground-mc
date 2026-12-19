@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:cabbage_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:cabbage"
+      },
+      "subtracted": [
+        {
+          "item": "herbsandharvest:cabbage"
+        },
+        {
+          "item": "pamhc2crops:cabbageitem"
+        }
+      ]
+    }
+  ]
+}

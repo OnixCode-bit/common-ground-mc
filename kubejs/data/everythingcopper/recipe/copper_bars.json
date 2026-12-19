@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "everythingcopper",
+  "result": {
+    "count": 16,
+    "id": "everythingcopper:copper_bars"
+  },
+  "pattern": [
+    " A ",
+    "A A",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:ingots/copper"
+    }
+  }
+}

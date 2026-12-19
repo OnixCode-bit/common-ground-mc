@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "cookingforblockheads:spice_rack"
+  },
+  "pattern": [
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  }
+}

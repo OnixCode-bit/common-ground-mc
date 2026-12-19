@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/lettuce"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:lettuceseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/lettuce"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:lettuce"
+        },
+        {
+          "item": "herbsandharvest:lettuce"
+        }
+      ]
+    }
+  ]
 }

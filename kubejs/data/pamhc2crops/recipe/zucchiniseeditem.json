@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/zucchini"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:zucchiniseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/zucchini"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:zucchini"
+        },
+        {
+          "item": "herbsandharvest:zucchini"
+        }
+      ]
+    }
+  ]
 }

@@ -1,13 +1,19 @@
 {
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/bismuth_ingot"
-    }
-  ],
   "result": {
     "count": 9,
     "id": "chemlib:bismuth_nugget"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/bismuth_ingot"
+      },
+      "subtracted": {
+        "item": "moremekanismprocessing:bismuth_ingot"
+      }
+    }
+  ]
 }

@@ -1,0 +1,98 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "minecraft:crafting_table"
+  },
+  "show_notification": false,
+  "pattern": [
+    "AA",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:planks"
+      },
+      "subtracted": [
+        {
+          "item": "biomeswevegone:aspen_planks"
+        },
+        {
+          "item": "biomeswevegone:baobab_planks"
+        },
+        {
+          "item": "biomeswevegone:blue_enchanted_planks"
+        },
+        {
+          "item": "biomeswevegone:cika_planks"
+        },
+        {
+          "item": "biomeswevegone:cypress_planks"
+        },
+        {
+          "item": "biomeswevegone:ebony_planks"
+        },
+        {
+          "item": "biomeswevegone:fir_planks"
+        },
+        {
+          "item": "biomeswevegone:florus_planks"
+        },
+        {
+          "item": "biomeswevegone:green_enchanted_planks"
+        },
+        {
+          "item": "biomeswevegone:holly_planks"
+        },
+        {
+          "item": "biomeswevegone:ironwood_planks"
+        },
+        {
+          "item": "biomeswevegone:jacaranda_planks"
+        },
+        {
+          "item": "biomeswevegone:mahogany_planks"
+        },
+        {
+          "item": "biomeswevegone:maple_planks"
+        },
+        {
+          "item": "biomeswevegone:palm_planks"
+        },
+        {
+          "item": "biomeswevegone:pine_planks"
+        },
+        {
+          "item": "biomeswevegone:rainbow_eucalyptus_planks"
+        },
+        {
+          "item": "biomeswevegone:redwood_planks"
+        },
+        {
+          "item": "biomeswevegone:sakura_planks"
+        },
+        {
+          "item": "biomeswevegone:skyris_planks"
+        },
+        {
+          "item": "biomeswevegone:spirit_planks"
+        },
+        {
+          "item": "biomeswevegone:white_mangrove_planks"
+        },
+        {
+          "item": "biomeswevegone:willow_planks"
+        },
+        {
+          "item": "biomeswevegone:witch_hazel_planks"
+        },
+        {
+          "item": "biomeswevegone:zelkova_planks"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "simplyswords:iron_sai",
+    "count": 1
+  },
+  "pattern": [
+    " A",
+    "B "
+  ],
+  "key": {
+    "A": {
+      "tag": "c:wood_sticks"
+    },
+    "B": {
+      "item": "minecraft:iron_ingot"
+    }
+  }
+}

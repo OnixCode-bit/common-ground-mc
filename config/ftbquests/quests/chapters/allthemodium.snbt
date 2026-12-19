@@ -1,0 +1,594 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "allthemodium"
+	group: "6F1E073C46BCCFFD"
+	icon: {
+		id: "allthemodium:allthemodium_ingot"
+	}
+	id: "3EA614D2C4DAFA76"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:netherite_pickaxe"
+			}
+			id: "1CC0B5CB4CB4EB2D"
+			rewards: [{
+				id: "16E4B9A607DE53B1"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "48A9E21C51807355"
+				item: { count: 1, id: "minecraft:netherite_pickaxe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1CC0B5CB4CB4EB2D"]
+			icon: {
+				id: "allthemodium:raw_allthemodium"
+			}
+			id: "40E6986C287CA70F"
+			rewards: [
+				{
+					id: "3BB8070985741095"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1ADCC9986268FD39"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7C2C09906991E8A3"
+				item: { count: 1, id: "allthemodium:raw_allthemodium" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1CC0B5CB4CB4EB2D"]
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "0A455F6A9FA5A02D"
+			optional: true
+			rewards: [{
+				id: "7B48A60707A5E2F0"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				count: 16L
+				id: "63D529FFD032F584"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:glacian_fur)item(dyenamics:amber_wool)item(dyenamics:aquamarine_wool)item(dyenamics:bubblegum_wool)item(dyenamics:cherenkov_wool)item(dyenamics:conifer_wool)item(dyenamics:fluorescent_wool)item(dyenamics:honey_wool)item(dyenamics:icy_blue_wool)item(dyenamics:lavender_wool)item(dyenamics:maroon_wool)item(dyenamics:mint_wool)item(dyenamics:navy_wool)item(dyenamics:peach_wool)item(dyenamics:persimmon_wool)item(dyenamics:rose_wool)item(dyenamics:spring_green_wool)item(dyenamics:ultramarine_wool)item(dyenamics:wine_wool)item(meadow:chambray_wool)item(meadow:jacquard_wool)item(meadow:linen)item(meadow:plaid_wool)item(meadow:rustic_wool)item(meadow:tweed_wool)item(meadow:warped_wool)item(minecraft:black_wool)item(minecraft:blue_wool)item(minecraft:brown_wool)item(minecraft:cyan_wool)item(minecraft:gray_wool)item(minecraft:green_wool)item(minecraft:light_blue_wool)item(minecraft:light_gray_wool)item(minecraft:lime_wool)item(minecraft:magenta_wool)item(minecraft:orange_wool)item(minecraft:pink_wool)item(minecraft:purple_wool)item(minecraft:red_wool)item(minecraft:white_wool)item(minecraft:yellow_wool))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["40E6986C287CA70F"]
+			icon: {
+				id: "allthemodium:allthemodium_ingot"
+			}
+			id: "443FD2531B4354E1"
+			rewards: [
+				{
+					id: "6DF3BCDB8D2EE816"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3A5440978FB453E0"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "62A0BAA4104DA33A"
+				item: { count: 1, id: "allthemodium:allthemodium_ingot" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["443FD2531B4354E1"]
+			icon: {
+				id: "allthemodium:allthemodium_apple"
+			}
+			id: "3BE1DBF16B70BEBC"
+			optional: true
+			rewards: [{
+				id: "6FEDC2B903A0A0BE"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4FDAAC9C23E685EF"
+				item: { count: 1, id: "allthemodium:allthemodium_apple" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["443FD2531B4354E1"]
+			icon: {
+				id: "allthemodium:teleport_pad"
+			}
+			id: "7261F26F4EA967A0"
+			rewards: [{
+				id: "533C8C04A1744018"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "23C01B1081FCCBFB"
+				item: { count: 1, id: "allthemodium:teleport_pad" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7261F26F4EA967A0"]
+			icon: {
+				id: "allthemodium:allthemodium_ore"
+			}
+			id: "5A282C0D6C37C44F"
+			rewards: [
+				{
+					id: "2C50ABF71F7FBACB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "652B0744AB2FDF79"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "allthemodium:mining"
+				id: "01D53F1C1F9DE149"
+				type: "dimension"
+			}]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5A282C0D6C37C44F"]
+			icon: {
+				id: "alltheores:raw_osmium"
+			}
+			id: "78B6F77142A7BD5D"
+			rewards: [
+				{
+					id: "0881826EF346482E"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "50F0E4484E98878B"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "7511E71D939EF285"
+					item: { count: 1, id: "alltheores:raw_osmium" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6F9D4A3973C6ADD2"
+					item: { count: 1, id: "alltheores:raw_lead" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "129113590F5D5082"
+					item: { count: 1, id: "alltheores:raw_nickel" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "64A4F069DFE8EAF0"
+					item: { count: 1, id: "alltheores:raw_uranium" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5A282C0D6C37C44F"]
+			icon: {
+				id: "alltheores:ruby"
+			}
+			id: "03A9AC2D7C6E3FB1"
+			optional: true
+			rewards: [{
+				id: "7A062674A0F881CF"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 4L
+					id: "7E168CF33FBC6B90"
+					item: { count: 1, id: "alltheores:ruby" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2B83C75A23E81CEA"
+					item: { count: 1, id: "alltheores:sapphire" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5C0F8D1131AFA5E5"
+					item: { count: 1, id: "alltheores:peridot" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5A282C0D6C37C44F"]
+			icon: {
+				id: "silentgear:raw_azure_silver"
+			}
+			id: "7FDB870BDFF40F0A"
+			optional: true
+			rewards: [
+				{
+					id: "6DEE59F4C5645776"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "028A47C72405F2D7"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 4L
+				id: "69A38DF7DE446167"
+				item: { count: 1, id: "silentgear:raw_azure_silver" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["78B6F77142A7BD5D"]
+			icon: {
+				id: "rftoolsbuilder:builder"
+			}
+			id: "0E381DBE9057467D"
+			optional: true
+			rewards: [
+				{
+					id: "085685E0494C5CB3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "34599EE1894759BF"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "5F5F814E345F3CD1"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsbuilder:builder)item(quarryplus:quarry))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["443FD2531B4354E1"]
+			icon: {
+				id: "allthemodium:allthemodium_upgrade_smithing_template"
+			}
+			id: "6254C033299F900E"
+			rewards: [
+				{
+					id: "54F0B7E1211A88ED"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "297C7E41C46677F7"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "211102800C8F3194"
+				item: { count: 1, id: "allthemodium:allthemodium_upgrade_smithing_template" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6254C033299F900E"]
+			icon: {
+				id: "allthemodium:allthemodium_pickaxe"
+			}
+			id: "0E04479499907B4E"
+			rewards: [
+				{
+					id: "584FAD74D2B5CBDC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "18AE98B74DDFD7EB"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1C259E52812115A5"
+				item: { count: 1, id: "allthemodium:allthemodium_pickaxe" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E04479499907B4E"]
+			icon: {
+				id: "allthemodium:allthemodium_chestplate"
+			}
+			id: "2E2FB62D3DEEA494"
+			optional: true
+			rewards: [{
+				id: "3C493EE74FBD7FDB"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "65A417C1E4270D8A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(allthemodium:allthemodium_helmet)item(allthemodium:allthemodium_chestplate)item(allthemodium:allthemodium_leggings)item(allthemodium:allthemodium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0E04479499907B4E"]
+			icon: {
+				id: "allthemodium:raw_vibranium"
+			}
+			id: "11D252776B9D889A"
+			rewards: [
+				{
+					id: "52BB068498C14EAA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "2991249D8992CE41"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2D9CC5D066C8C28A"
+				item: { count: 1, id: "allthemodium:raw_vibranium" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11D252776B9D889A"]
+			icon: {
+				id: "allthemodium:ancient_stone"
+			}
+			id: "1A3A358DC117B4EC"
+			rewards: [
+				{
+					id: "43D5C590E941A19F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4CD7FA381FB6C905"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "allthemodium:the_other"
+				id: "7B92613EE0CE4A53"
+				type: "dimension"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A3A358DC117B4EC"]
+			icon: {
+				id: "allthemodium:ancient_soulberries"
+			}
+			id: "5E1DDD990DB23326"
+			optional: true
+			rewards: [{
+				id: "423BA9D3033BD694"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				count: 4L
+				id: "60D84208BA3B0891"
+				item: { count: 1, id: "allthemodium:ancient_soulberries" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A3A358DC117B4EC"]
+			icon: {
+				id: "allthemodium:piglich_heart"
+			}
+			id: "1F20E993755159A8"
+			rewards: [
+				{
+					id: "3EEB11CF2ADDEE17"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "41B17402EF069F9B"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "47145BCDA6E4D3D1"
+				item: { count: 1, id: "allthemodium:piglich_heart" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["11D252776B9D889A"]
+			icon: {
+				id: "allthemodium:vibranium_pickaxe"
+			}
+			id: "663D0B6A83C16D1E"
+			rewards: [
+				{
+					id: "59F99D89055095D3"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "785CED50C6C184F3"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "222C6722D7FBDC67"
+				item: { count: 1, id: "allthemodium:vibranium_pickaxe" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["663D0B6A83C16D1E"]
+			icon: {
+				id: "allthemodium:raw_unobtainium"
+			}
+			id: "390F5B6209C54480"
+			rewards: [
+				{
+					id: "243C2A37CA7263A1"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "16BEDED32BB15F36"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4F13B1095192F1BD"
+				item: { count: 1, id: "allthemodium:raw_unobtainium" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["390F5B6209C54480"]
+			icon: {
+				id: "allthemodium:unobtainium_vibranium_alloy_ingot"
+			}
+			id: "6B06B6EAA6984DF1"
+			rewards: [
+				{
+					id: "0C2AE8BEC0B6CD74"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "765D2E1D4D07D0FB"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "25F550BA2724114A"
+					item: { count: 1, id: "allthemodium:vibranium_allthemodium_alloy_ingot" }
+					type: "item"
+				}
+				{
+					id: "4832314B99070383"
+					item: { count: 1, id: "allthemodium:unobtainium_allthemodium_alloy_ingot" }
+					type: "item"
+				}
+				{
+					id: "7599959F35585182"
+					item: { count: 1, id: "allthemodium:unobtainium_vibranium_alloy_ingot" }
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: -2.5d
+		}
+	]
+}

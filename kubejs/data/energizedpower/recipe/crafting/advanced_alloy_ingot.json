@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 9,
+    "id": "energizedpower:advanced_alloy_ingot"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:storage_blocks/advanced_alloy"
+      },
+      "subtracted": {
+        "item": "synergy:advanced_alloy_block"
+      }
+    }
+  ]
+}

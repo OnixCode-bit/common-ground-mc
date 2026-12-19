@@ -2,13 +2,27 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/pineapple"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:pineapple_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/pineapple"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:pineapple"
+        },
+        {
+          "item": "fishofthieves:pineapple"
+        },
+        {
+          "item": "pamhc2crops:pineappleitem"
+        }
+      ]
+    }
+  ]
 }

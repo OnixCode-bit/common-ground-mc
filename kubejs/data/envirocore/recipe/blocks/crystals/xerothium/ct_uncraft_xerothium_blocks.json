@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "envirocore:xerothium",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "envirocore:xerothium_blocks"
+      },
+      "subtracted": {
+        "item": "envirocore:xerothium"
+      }
+    }
+  ]
+}

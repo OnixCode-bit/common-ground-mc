@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "components": {
+      "compactmachines:machine_color": "#FF2679",
+      "compactmachines:room_template": "compactexpansion:single"
+    },
+    "count": 1,
+    "id": "compactmachines:new_machine"
+  },
+  "pattern": [
+    "ABC",
+    "DDD",
+    "DDD"
+  ],
+  "key": {
+    "A": {
+      "item": "compactmachines:enlarging_module"
+    },
+    "B": {
+      "tag": "c:ingots/iron"
+    },
+    "C": {
+      "item": "compactmachines:shrinking_module"
+    },
+    "D": {
+      "item": "compactmachines:wall"
+    }
+  }
+}

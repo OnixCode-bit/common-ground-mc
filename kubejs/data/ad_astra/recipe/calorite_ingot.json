@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "ad_astra:calorite_ingot"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "ad_astra:calorite_nuggets"
+      },
+      "subtracted": {
+        "item": "moremekanismprocessing:calorite_nugget"
+      }
+    }
+  }
+}

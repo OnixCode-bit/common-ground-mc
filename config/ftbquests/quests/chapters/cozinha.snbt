@@ -8,7 +8,7 @@
 	}
 	id: "11569FFA6FC2983E"
 	images: [ ]
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -202,7 +202,7 @@
 			}]
 			tasks: [{
 				id: "28A49E0B9C85C6F1"
-				item: { components: { "ftbfiltersystem:filter": "or(item(abnormals_delight:waxed_copper_knife)item(abnormals_delight:waxed_exposed_copper_knife)item(abnormals_delight:waxed_oxidized_copper_knife)item(abnormals_delight:waxed_weathered_copper_knife)item(aquaculture:diamond_fillet_knife)item(aquaculture:gold_fillet_knife)item(aquaculture:iron_fillet_knife)item(aquaculture:neptunium_fillet_knife)item(aquaculture:stone_fillet_knife)item(aquaculture:wooden_fillet_knife)item(aquaculturedelight:neptunium_knife)item(arsdelight:enchanters_knife)item(butchercraft:bone_saw)item(butchercraft:butcher_knife)item(butchercraft:gut_knife)item(butchercraft:skinning_knife)item(croptopia:knife)item(dungeonsdelight:diamond_cleaver)item(dungeonsdelight:fiery_cleaver)item(dungeonsdelight:flint_cleaver)item(dungeonsdelight:golden_cleaver)item(dungeonsdelight:gravitite_cleaver)item(dungeonsdelight:iron_cleaver)item(dungeonsdelight:ironwood_cleaver)item(dungeonsdelight:knightmetal_cleaver)item(dungeonsdelight:netherite_cleaver)item(dungeonsdelight:stained_cleaver)item(dungeonsdelight:stained_knife)item(dungeonsdelight:steel_cleaver)item(dungeonsdelight:steeleaf_cleaver)item(dungeonsdelight:zanite_cleaver)item(ends_delight:dragon_egg_shell_knife)item(ends_delight:dragon_tooth_knife)item(ends_delight:end_stone_knife)item(ends_delight:purpur_knife)item(enigmaticdelicacy:curse_blade)item(enigmaticdelicacy:curse_crystal_knife)item(enigmaticdelicacy:etherium_machete)item(enigmaticdelicacy:forbidden_knife)item(farmersdelight:diamond_knife)item(farmersdelight:flint_knife)item(farmersdelight:golden_knife)item(farmersdelight:iron_knife)item(farmersdelight:netherite_knife)item(instrumentus:copper_knife)item(instrumentus:diamond_knife)item(instrumentus:energy_knife)item(instrumentus:golden_knife)item(instrumentus:iron_knife)item(instrumentus:netherite_knife)item(instrumentus:stone_knife)item(instrumentus:wooden_knife)item(malum:soul_stained_steel_knife)item(malum:sundering_anchor)item(occultism:butcher_knife)item(occultism:iesnium_butcher_knife)item(refurbished_furniture:knife)item(silentgear:crude_knife)item(silentgear:dagger)item(silentgear:knife)item(tmted:steel_knife)item(twilightdelight:fiery_knife)item(twilightdelight:helmet_crab_claw)item(twilightdelight:ice_knife)item(twilightdelight:ironwood_knife)item(twilightdelight:knightmetal_knife)item(twilightdelight:steeleaf_knife)item(undergardendelight:brute_tusk_knife)item(undergardendelight:cloggrum_knife)item(undergardendelight:depthrock_knife)item(undergardendelight:forgotten_knife)item(undergardendelight:frosteel_knife)item(undergardendelight:rogdorium_knife)item(undergardendelight:utherium_knife))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:tools/knife)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 2.5d

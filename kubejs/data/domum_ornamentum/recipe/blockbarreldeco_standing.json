@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "result": {
+    "count": 1,
+    "id": "domum_ornamentum:blockbarreldeco_standing"
+  },
+  "pattern": [
+    "AAA",
+    "BBB",
+    "BBB"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:planks"
+      },
+      "subtracted": [
+        {
+          "item": "minecraft:acacia_planks"
+        },
+        {
+          "item": "minecraft:bamboo_planks"
+        },
+        {
+          "item": "minecraft:birch_planks"
+        },
+        {
+          "item": "minecraft:cherry_planks"
+        }
+      ]
+    },
+    "B": {
+      "item": "minecraft:stick"
+    }
+  }
+}

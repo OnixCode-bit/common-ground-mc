@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/grape"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:grapeseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/grape"
+      },
+      "subtracted": {
+        "item": "croptopia:grape"
+      }
+    }
+  ]
 }

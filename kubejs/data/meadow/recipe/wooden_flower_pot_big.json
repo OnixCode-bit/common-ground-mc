@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "meadow:wooden_flower_pot_big",
+    "count": 1
+  },
+  "pattern": [
+    "A A",
+    "A A",
+    " A "
+  ],
+  "key": {
+    "A": [
+      {
+        "item": "meadow:pine_planks"
+      },
+      {
+        "item": "meadow:reclaimed_pine_planks"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:chile_pepper_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:chile_peppers"
+      },
+      "subtracted": {
+        "item": "extradelight:chili"
+      }
+    }
+  ]
+}

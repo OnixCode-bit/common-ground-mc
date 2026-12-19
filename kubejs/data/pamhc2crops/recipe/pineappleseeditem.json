@@ -1,11 +1,25 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/pineapple"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:pineappleseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/pineapple"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:pineapple"
+        },
+        {
+          "item": "fishofthieves:pineapple"
+        },
+        {
+          "item": "herbsandharvest:pineapple"
+        }
+      ]
+    }
+  ]
 }

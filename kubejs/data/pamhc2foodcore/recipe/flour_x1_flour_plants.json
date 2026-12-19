@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "pamhc2foodcore:flouritem",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:tool_grinder"
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:flour_plants"
+      },
+      "subtracted": [
+        {
+          "item": "pamhc2crops:cornitem"
+        },
+        {
+          "item": "pamhc2crops:peanutitem"
+        },
+        {
+          "item": "pamhc2foodcore:sunflowerseedsitem"
+        },
+        {
+          "item": "pamhc2trees:almonditem"
+        },
+        {
+          "item": "pamhc2trees:cashewitem"
+        },
+        {
+          "item": "pamhc2trees:chestnutitem"
+        },
+        {
+          "item": "pamhc2trees:hazelnutitem"
+        },
+        {
+          "item": "pamhc2trees:pecanitem"
+        },
+        {
+          "item": "pamhc2trees:pistachioitem"
+        },
+        {
+          "item": "pamhc2trees:walnutitem"
+        }
+      ]
+    }
+  ]
+}

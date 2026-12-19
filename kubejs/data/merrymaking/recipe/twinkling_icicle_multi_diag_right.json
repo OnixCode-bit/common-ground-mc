@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 3,
+    "id": "merrymaking:twinkling_icicle_multi_diagonal_right"
+  },
+  "ingredients": [
+    {
+      "item": "merrymaking:right_diag_template"
+    },
+    {
+      "item": "merrymaking:twinkling_lights_multi"
+    },
+    {
+      "item": "merrymaking:twinkling_lights_multi"
+    },
+    {
+      "item": "merrymaking:twinkling_lights_multi"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "friendsandfoes:crimson_beehive"
+  },
+  "pattern": [
+    "AAA",
+    "BAB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:crimson_planks"
+    },
+    "B": {
+      "item": "minecraft:honeycomb"
+    }
+  }
+}

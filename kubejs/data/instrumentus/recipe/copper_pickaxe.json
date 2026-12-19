@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "instrumentus:config_feature_enabled",
+      "feature": "COPPER_TOOLS"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "instrumentus",
+  "result": {
+    "count": 1,
+    "id": "instrumentus:copper_pickaxe"
+  },
+  "pattern": [
+    "AAA",
+    " BC",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:copper_ingot"
+    },
+    "B": {
+      "item": "minecraft:stick"
+    },
+    "C": {
+      "item": "minecraft:string"
+    }
+  }
+}

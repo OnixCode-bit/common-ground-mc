@@ -1,0 +1,91 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "extradelight:chili_crate"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/chili"
+      },
+      "subtracted": {
+        "item": "expandeddelight:chili_pepper"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/chili"
+      },
+      "subtracted": {
+        "item": "expandeddelight:chili_pepper"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/chili"
+      },
+      "subtracted": {
+        "item": "expandeddelight:chili_pepper"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/chili"
+      },
+      "subtracted": {
+        "item": "expandeddelight:chili_pepper"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/chili"
+      },
+      "subtracted": {
+        "item": "expandeddelight:chili_pepper"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/chili"
+      },
+      "subtracted": {
+        "item": "expandeddelight:chili_pepper"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/chili"
+      },
+      "subtracted": {
+        "item": "expandeddelight:chili_pepper"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/chili"
+      },
+      "subtracted": {
+        "item": "expandeddelight:chili_pepper"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/chili"
+      },
+      "subtracted": {
+        "item": "expandeddelight:chili_pepper"
+      }
+    }
+  ]
+}

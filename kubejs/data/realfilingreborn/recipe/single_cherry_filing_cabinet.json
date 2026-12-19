@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "realfilingreborn:single_cherry_filing_cabinet"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:cherry_planks"
+    },
+    "B": {
+      "tag": "c:chests"
+    }
+  }
+}

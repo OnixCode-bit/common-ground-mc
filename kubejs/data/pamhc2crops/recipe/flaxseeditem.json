@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/fiber_flax"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:flaxseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/fiber_flax"
+      },
+      "subtracted": {
+        "item": "supplementaries:flax"
+      }
+    }
+  ]
 }

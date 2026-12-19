@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "snowyspirit:flag",
+      "flag": "wreath"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "snowyspirit:flag",
+      "flag": "wreath"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "snowyspirit:wreath",
+    "count": 1
+  },
+  "pattern": [
+    " A ",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "tag": "minecraft:leaves"
+    },
+    "B": {
+      "item": "minecraft:sweet_berries"
+    }
+  }
+}

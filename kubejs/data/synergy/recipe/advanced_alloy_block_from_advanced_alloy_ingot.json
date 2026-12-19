@@ -1,18 +1,24 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "key": {
-    "#": {
-      "tag": "kitchensink:unify/ingots_advanced_alloy"
-    }
-  },
-  "pattern": [
-    "###",
-    "###",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "synergy:advanced_alloy_block"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/ingots_advanced_alloy"
+      },
+      "subtracted": {
+        "item": "energizedpower:advanced_alloy_ingot"
+      }
+    }
   }
 }

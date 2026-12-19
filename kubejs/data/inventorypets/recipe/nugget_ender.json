@@ -1,0 +1,16 @@
+{
+  "result": {
+    "id": "inventorypets:nugget_ender",
+    "count": 18
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A",
+    "A"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:ender_pearl"
+    }
+  }
+}

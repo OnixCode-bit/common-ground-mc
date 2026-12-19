@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "id": "glassential:cyan_glass_trapdoor",
+    "count": 2
+  },
+  "pattern": [
+    " A ",
+    " A ",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:cyan_stained_glass"
+    }
+  }
+}

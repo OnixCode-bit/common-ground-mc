@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/canola"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:canolaseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/canola"
+      },
+      "subtracted": {
+        "item": "actuallyadditions:canola"
+      }
+    }
+  ]
 }

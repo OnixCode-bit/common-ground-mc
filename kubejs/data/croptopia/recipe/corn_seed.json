@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:corn_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:corn"
+      },
+      "subtracted": [
+        {
+          "item": "culturaldelights:corn_cob"
+        },
+        {
+          "item": "pamhc2crops:cornitem"
+        }
+      ]
+    }
+  ]
+}

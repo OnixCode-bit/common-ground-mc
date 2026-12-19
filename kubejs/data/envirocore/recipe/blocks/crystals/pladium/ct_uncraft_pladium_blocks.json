@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "envirocore:pladium",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "envirocore:pladium_blocks"
+      },
+      "subtracted": {
+        "item": "envirocore:pladium"
+      }
+    }
+  ]
+}

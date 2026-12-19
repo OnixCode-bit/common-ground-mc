@@ -2,13 +2,24 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/zucchini"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:zucchini_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/zucchini"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:zucchini"
+        },
+        {
+          "item": "pamhc2crops:zucchiniitem"
+        }
+      ]
+    }
+  ]
 }

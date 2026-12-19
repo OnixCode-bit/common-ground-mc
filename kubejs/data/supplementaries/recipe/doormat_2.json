@@ -1,0 +1,41 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "supplementaries:flag",
+      "flag": "doormat"
+    },
+    {
+      "condition": "supplementaries:flag",
+      "flag": "flax"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "supplementaries:flag",
+      "flag": "doormat"
+    },
+    {
+      "type": "supplementaries:flag",
+      "flag": "flax"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "supplementaries:doormat",
+    "count": 1
+  },
+  "pattern": [
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/flax"
+      },
+      "subtracted": {
+        "item": "pamhc2crops:flaxitem"
+      }
+    }
+  }
+}

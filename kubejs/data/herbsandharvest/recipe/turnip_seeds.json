@@ -2,13 +2,24 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/turnip"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:turnip_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/turnip"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:turnip"
+        },
+        {
+          "item": "pamhc2crops:turnipitem"
+        }
+      ]
+    }
+  ]
 }

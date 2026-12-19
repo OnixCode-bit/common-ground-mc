@@ -1,36 +1,216 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/lemon"
-    },
-    {
-      "tag": "kitchensink:unify/lemon"
-    },
-    {
-      "tag": "kitchensink:unify/lemon"
-    },
-    {
-      "tag": "kitchensink:unify/lemon"
-    },
-    {
-      "tag": "kitchensink:unify/lemon"
-    },
-    {
-      "tag": "kitchensink:unify/lemon"
-    },
-    {
-      "tag": "kitchensink:unify/lemon"
-    },
-    {
-      "tag": "kitchensink:unify/lemon"
-    },
-    {
-      "tag": "kitchensink:unify/lemon"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "culturaldelights:lemon_crate"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/lemon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:lemon"
+        },
+        {
+          "item": "extradelight:lemon"
+        },
+        {
+          "item": "herbsandharvest:lemon"
+        },
+        {
+          "item": "pamhc2trees:lemonitem"
+        },
+        {
+          "item": "productivetrees:lemon"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/lemon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:lemon"
+        },
+        {
+          "item": "extradelight:lemon"
+        },
+        {
+          "item": "herbsandharvest:lemon"
+        },
+        {
+          "item": "pamhc2trees:lemonitem"
+        },
+        {
+          "item": "productivetrees:lemon"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/lemon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:lemon"
+        },
+        {
+          "item": "extradelight:lemon"
+        },
+        {
+          "item": "herbsandharvest:lemon"
+        },
+        {
+          "item": "pamhc2trees:lemonitem"
+        },
+        {
+          "item": "productivetrees:lemon"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/lemon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:lemon"
+        },
+        {
+          "item": "extradelight:lemon"
+        },
+        {
+          "item": "herbsandharvest:lemon"
+        },
+        {
+          "item": "pamhc2trees:lemonitem"
+        },
+        {
+          "item": "productivetrees:lemon"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/lemon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:lemon"
+        },
+        {
+          "item": "extradelight:lemon"
+        },
+        {
+          "item": "herbsandharvest:lemon"
+        },
+        {
+          "item": "pamhc2trees:lemonitem"
+        },
+        {
+          "item": "productivetrees:lemon"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/lemon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:lemon"
+        },
+        {
+          "item": "extradelight:lemon"
+        },
+        {
+          "item": "herbsandharvest:lemon"
+        },
+        {
+          "item": "pamhc2trees:lemonitem"
+        },
+        {
+          "item": "productivetrees:lemon"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/lemon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:lemon"
+        },
+        {
+          "item": "extradelight:lemon"
+        },
+        {
+          "item": "herbsandharvest:lemon"
+        },
+        {
+          "item": "pamhc2trees:lemonitem"
+        },
+        {
+          "item": "productivetrees:lemon"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/lemon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:lemon"
+        },
+        {
+          "item": "extradelight:lemon"
+        },
+        {
+          "item": "herbsandharvest:lemon"
+        },
+        {
+          "item": "pamhc2trees:lemonitem"
+        },
+        {
+          "item": "productivetrees:lemon"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/lemon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:lemon"
+        },
+        {
+          "item": "extradelight:lemon"
+        },
+        {
+          "item": "herbsandharvest:lemon"
+        },
+        {
+          "item": "pamhc2trees:lemonitem"
+        },
+        {
+          "item": "productivetrees:lemon"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "pamhc2foodcore:p8juiceitem",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:tool_juicer"
+    },
+    {
+      "tag": "c:vegetables"
+    },
+    {
+      "tag": "c:vegetables"
+    },
+    {
+      "item": "minecraft:beetroot"
+    }
+  ]
+}

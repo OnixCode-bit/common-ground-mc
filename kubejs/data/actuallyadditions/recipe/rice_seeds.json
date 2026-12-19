@@ -1,13 +1,27 @@
 {
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/rice"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "actuallyadditions:rice_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/rice"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:rice"
+        },
+        {
+          "item": "herbsandharvest:rice_item"
+        },
+        {
+          "item": "pamhc2crops:riceitem"
+        }
+      ]
+    }
+  ]
 }

@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/cauliflower"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:cauliflowerseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cauliflower"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:cauliflower"
+        },
+        {
+          "item": "herbsandharvest:cauliflower"
+        }
+      ]
+    }
+  ]
 }

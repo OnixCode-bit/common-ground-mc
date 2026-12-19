@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "additionallanterns:warped_chain",
+    "count": 8
+  },
+  "pattern": [
+    " A",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:warped_planks"
+    }
+  }
+}

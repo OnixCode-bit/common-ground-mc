@@ -1,16 +1,27 @@
 {
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
+  "result": {
+    "count": 2,
+    "id": "refurbished_furniture:dough"
+  },
   "ingredients": [
     {
-      "tag": "kitchensink:unify/wheat_flour"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/wheat_flour"
+      },
+      "subtracted": [
+        {
+          "item": "create:wheat_flour"
+        },
+        {
+          "item": "extradelight:flour"
+        }
+      ]
     },
     {
       "item": "minecraft:water_bucket"
     }
-  ],
-  "result": {
-    "count": 2,
-    "id": "refurbished_furniture:dough"
-  }
+  ]
 }

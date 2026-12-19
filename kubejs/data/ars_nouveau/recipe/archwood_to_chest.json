@@ -1,13 +1,18 @@
 {
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/wooden_chest"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "minecraft:chest"
-  }
+  },
+  "ingredients": [
+    [
+      {
+        "item": "ars_nouveau:archwood_chest"
+      },
+      {
+        "item": "minecraft:chest"
+      }
+    ]
+  ]
 }

@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 3,
+    "id": "handcrafted:wood_plate"
+  },
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:wooden_slabs"
+      },
+      "subtracted": [
+        {
+          "item": "minecraft:acacia_slab"
+        },
+        {
+          "item": "minecraft:bamboo_slab"
+        },
+        {
+          "item": "minecraft:birch_slab"
+        },
+        {
+          "item": "minecraft:cherry_slab"
+        },
+        {
+          "item": "minecraft:crimson_slab"
+        },
+        {
+          "item": "minecraft:dark_oak_slab"
+        },
+        {
+          "item": "minecraft:jungle_slab"
+        },
+        {
+          "item": "minecraft:mangrove_slab"
+        },
+        {
+          "item": "minecraft:oak_slab"
+        },
+        {
+          "item": "minecraft:spruce_slab"
+        },
+        {
+          "item": "minecraft:warped_slab"
+        },
+        {
+          "item": "twilightforest:canopy_slab"
+        },
+        {
+          "item": "twilightforest:dark_slab"
+        },
+        {
+          "item": "twilightforest:mangrove_slab"
+        },
+        {
+          "item": "twilightforest:mining_slab"
+        },
+        {
+          "item": "twilightforest:sorting_slab"
+        },
+        {
+          "item": "twilightforest:time_slab"
+        },
+        {
+          "item": "twilightforest:transformation_slab"
+        },
+        {
+          "item": "twilightforest:twilight_oak_slab"
+        }
+      ]
+    }
+  }
+}

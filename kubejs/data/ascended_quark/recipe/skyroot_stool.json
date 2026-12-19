@@ -1,0 +1,50 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "zeta:flag",
+      "flag": "stools"
+    },
+    {
+      "type": "zeta:flag",
+      "flag": "skyroot_stool"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "ascended_quark:skyroot_stool"
+  },
+  "pattern": [
+    "AAA",
+    "BBB"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:wool"
+      },
+      "subtracted": [
+        {
+          "item": "minecraft:black_wool"
+        },
+        {
+          "item": "minecraft:blue_wool"
+        },
+        {
+          "item": "minecraft:brown_wool"
+        },
+        {
+          "item": "minecraft:cyan_wool"
+        },
+        {
+          "item": "minecraft:gray_wool"
+        }
+      ]
+    },
+    "B": {
+      "item": "aether:skyroot_slab"
+    }
+  }
+}

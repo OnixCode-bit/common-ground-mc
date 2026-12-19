@@ -1,0 +1,52 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "pamhc2foodcore:rolleritem"
+  },
+  "pattern": [
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:rods/wooden"
+    },
+    "B": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:logs"
+      },
+      "subtracted": [
+        {
+          "item": "minecraft:acacia_log"
+        },
+        {
+          "item": "minecraft:birch_log"
+        },
+        {
+          "item": "minecraft:cherry_log"
+        },
+        {
+          "item": "minecraft:crimson_stem"
+        },
+        {
+          "item": "minecraft:dark_oak_log"
+        },
+        {
+          "item": "minecraft:jungle_log"
+        },
+        {
+          "item": "minecraft:mangrove_log"
+        },
+        {
+          "item": "minecraft:oak_log"
+        },
+        {
+          "item": "minecraft:spruce_log"
+        },
+        {
+          "item": "minecraft:warped_stem"
+        }
+      ]
+    }
+  }
+}

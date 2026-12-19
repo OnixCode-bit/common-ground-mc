@@ -1,0 +1,32 @@
+{
+  "blood_moon": {
+    "sounds": [
+      {
+        "name": "enhancedcelestials:blood_moon",
+        "volume": 1.0,
+        "pitch": 3.0
+      }
+    ],
+    "replace": true
+  },
+  "blue_moon": {
+    "sounds": [
+      {
+        "name": "enhancedcelestials:blue_moon",
+        "volume": 1.0,
+        "pitch": 3.0
+      }
+    ],
+    "replace": true
+  },
+  "harvest_moon": {
+    "sounds": [
+      {
+        "name": "enhancedcelestials:harvest_moon",
+        "volume": 1.0,
+        "pitch": 3.0
+      }
+    ],
+    "replace": true
+  }
+}

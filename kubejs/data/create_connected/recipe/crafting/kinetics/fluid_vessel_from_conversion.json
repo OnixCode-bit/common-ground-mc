@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_connected:feature_enabled",
+      "tag": "create:fluid_tank"
+    },
+    {
+      "type": "create_connected:feature_enabled",
+      "tag": "create_connected:fluid_vessel"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 2,
+    "id": "create_connected:fluid_vessel"
+  },
+  "pattern": [
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "create:fluid_tank"
+    }
+  }
+}

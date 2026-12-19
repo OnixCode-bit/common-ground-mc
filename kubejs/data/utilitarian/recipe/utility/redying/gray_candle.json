@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "minecraft:gray_candle"
+  },
+  "ingredients": [
+    {
+      "tag": "c:dyes/gray"
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:candles"
+      },
+      "subtracted": {
+        "item": "occultism:large_candle"
+      }
+    }
+  ]
+}

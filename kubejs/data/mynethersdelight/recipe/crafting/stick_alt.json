@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "minecraft:stick"
+  },
+  "pattern": [
+    "AA"
+  ],
+  "key": {
+    "A": [
+      {
+        "item": "minecraft:bamboo"
+      },
+      {
+        "item": "mynethersdelight:powder_cannon"
+      }
+    ]
+  }
+}

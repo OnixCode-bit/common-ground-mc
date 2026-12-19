@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:artichoke_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:artichokes"
+      },
+      "subtracted": {
+        "item": "pamhc2crops:artichokeitem"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "bibliocraft:fancy_lamp",
+  "result": {
+    "count": 1,
+    "id": "bibliocraft:light_gray_fancy_gold_lamp"
+  },
+  "pattern": [
+    "ABA",
+    " C ",
+    "DCD"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:light_gray_stained_glass"
+    },
+    "B": {
+      "item": "minecraft:glowstone"
+    },
+    "C": {
+      "tag": "c:ingots/gold"
+    },
+    "D": {
+      "tag": "c:nuggets/gold"
+    }
+  }
+}

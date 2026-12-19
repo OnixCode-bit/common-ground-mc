@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "minecraft:string"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:fiber"
+      },
+      "subtracted": {
+        "item": "supplementaries:flax"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:fiber"
+      },
+      "subtracted": {
+        "item": "supplementaries:flax"
+      }
+    }
+  ]
+}

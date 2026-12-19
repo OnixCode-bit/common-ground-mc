@@ -1,0 +1,50 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "type": "zeta:flag",
+          "flag": "variant_chests"
+        },
+        {
+          "type": "zeta:flag",
+          "flag": "wood_to_chest_recipes"
+        }
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 4,
+    "id": "quark:oak_chest"
+  },
+  "pattern": [
+    "AAA",
+    "A A",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:oak_logs"
+      },
+      "subtracted": [
+        {
+          "item": "minecraft:oak_log"
+        },
+        {
+          "item": "minecraft:oak_wood"
+        },
+        {
+          "item": "minecraft:stripped_oak_log"
+        },
+        {
+          "item": "minecraft:stripped_oak_wood"
+        }
+      ]
+    }
+  }
+}

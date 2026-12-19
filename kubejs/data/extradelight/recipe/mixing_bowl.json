@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "extradelight:mixing_bowl"
+  },
+  "pattern": [
+    "A A",
+    "A A",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:planks"
+      },
+      "subtracted": [
+        {
+          "item": "forbidden_arcanus:edelwood_planks"
+        },
+        {
+          "item": "meadow:pine_planks"
+        },
+        {
+          "item": "meadow:reclaimed_pine_planks"
+        }
+      ]
+    }
+  }
+}

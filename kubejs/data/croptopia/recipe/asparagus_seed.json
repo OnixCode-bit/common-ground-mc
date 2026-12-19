@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:asparagus_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:asparagus"
+      },
+      "subtracted": [
+        {
+          "item": "expandeddelight:asparagus"
+        },
+        {
+          "item": "herbsandharvest:asparagus"
+        },
+        {
+          "item": "pamhc2crops:asparagusitem"
+        }
+      ]
+    }
+  ]
+}

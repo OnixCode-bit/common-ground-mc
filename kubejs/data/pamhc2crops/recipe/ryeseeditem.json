@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/rye"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:ryeseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/rye"
+      },
+      "subtracted": {
+        "item": "herbsandharvest:rye"
+      }
+    }
+  ]
 }

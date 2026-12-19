@@ -2,21 +2,24 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "group": "moremekanismprocessing:crimson_iron_ingot",
-  "key": {
-    "#": {
-      "tag": "c:nuggets/crimson_iron"
-    },
-    "*": {
-      "tag": "kitchensink:unify/crimson_iron_nugget"
-    }
-  },
-  "pattern": [
-    "###",
-    "#*#",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "moremekanismprocessing:crimson_iron_ingot"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:nuggets/crimson_iron"
+      },
+      "subtracted": {
+        "item": "silentgear:crimson_iron_nugget"
+      }
+    }
   }
 }

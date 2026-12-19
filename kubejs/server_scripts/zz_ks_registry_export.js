@@ -1,4 +1,9 @@
+let ksExportOn = () => {
+  try { return !!JsonIO.read('kubejs/ks_export.json') } catch (e) { return false }
+}
+
 ServerEvents.loaded(event => {
+  if (!ksExportOn()) return
   try {
     let reg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
     let ids = []
@@ -48,7 +53,7 @@ ServerEvents.loaded(event => {
 
 let KS_EMC_EXPORTED = false
 PlayerEvents.loggedIn(event => {
-  if (KS_EMC_EXPORTED) return
+  if (KS_EMC_EXPORTED || !ksExportOn()) return
   KS_EMC_EXPORTED = true
   try {
     if (Platform.isLoaded('projecte')) {

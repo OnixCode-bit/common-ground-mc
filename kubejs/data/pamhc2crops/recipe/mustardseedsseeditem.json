@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/mustard_seeds"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:mustardseedsseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/mustard_seeds"
+      },
+      "subtracted": {
+        "item": "croptopia:mustard_seed"
+      }
+    }
+  ]
 }

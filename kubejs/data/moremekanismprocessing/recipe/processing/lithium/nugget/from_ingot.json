@@ -2,13 +2,19 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "moremekanismprocessing:lithium_nugget",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/lithium_ingot"
-    }
-  ],
   "result": {
     "count": 9,
     "id": "moremekanismprocessing:lithium_nugget"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/lithium_ingot"
+      },
+      "subtracted": {
+        "item": "chemlib:lithium_ingot"
+      }
+    }
+  ]
 }

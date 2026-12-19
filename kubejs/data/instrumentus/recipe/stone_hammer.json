@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "instrumentus:config_feature_enabled",
+      "feature": "HAMMERS"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "instrumentus",
+  "result": {
+    "count": 1,
+    "id": "instrumentus:stone_hammer"
+  },
+  "pattern": [
+    "ABA",
+    " C ",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "tag": "c:cobblestones"
+    },
+    "B": {
+      "item": "minecraft:stick"
+    },
+    "C": {
+      "tag": "c:stones"
+    }
+  }
+}

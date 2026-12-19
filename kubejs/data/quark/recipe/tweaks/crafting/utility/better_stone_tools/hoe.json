@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "zeta:flag",
+      "flag": "better_stone_tools"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "minecraft:stone_hoe"
+  },
+  "pattern": [
+    "AA",
+    " B",
+    " B"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "quark:stone_tool_materials"
+      },
+      "subtracted": {
+        "item": "minecraft:flint"
+      }
+    },
+    "B": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:rods/wooden"
+      },
+      "subtracted": {
+        "item": "aether:skyroot_stick"
+      }
+    }
+  }
+}

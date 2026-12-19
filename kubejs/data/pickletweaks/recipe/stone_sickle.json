@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "neoforge:conditions": [
+    {
+      "type": "cucumber:feature_flag",
+      "flag": "pickletweaks:sickles"
+    }
+  ],
+  "result": {
+    "id": "pickletweaks:stone_sickle"
+  },
+  "pattern": [
+    " A ",
+    " B ",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "tag": "minecraft:stone_tool_materials"
+    },
+    "B": {
+      "tag": "c:rods/wooden"
+    }
+  }
+}

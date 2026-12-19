@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/grain_oat"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:oatsseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/grain_oat"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:oat"
+        },
+        {
+          "item": "herbsandharvest:oats_item"
+        }
+      ]
+    }
+  ]
 }

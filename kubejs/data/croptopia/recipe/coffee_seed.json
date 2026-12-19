@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:coffee_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:coffee_beans"
+      },
+      "subtracted": [
+        {
+          "item": "rusticdelight:coffee_beans"
+        },
+        {
+          "item": "rusticdelight:roasted_coffee_beans"
+        }
+      ]
+    }
+  ]
+}

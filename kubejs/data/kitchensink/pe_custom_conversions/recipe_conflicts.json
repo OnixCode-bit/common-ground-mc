@@ -1,0 +1,191 @@
+{
+  "comment": "Gerado por recipe-conflicts --write. Receita que passou a aceitar só o item do próprio mod e ficaria sem EMC: mantém o custo do ingrediente equivalente que ela aceitava antes.",
+  "groups": {
+    "recipe_conflicts": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "synergy:advanced_alloy_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "energizedpower:advanced_alloy_block"
+          },
+          "count": 1
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "synergy:advanced_alloy_block",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "energizedpower:advanced_alloy_ingot"
+          },
+          "count": 9
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "croptopia:grapefruit",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:grapefruit_crate_item"
+          },
+          "count": 1
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pamhc2trees:hazelnutitem",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:hazelnut_in_shell_sack"
+          },
+          "count": 1
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "croptopia:lemon",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:lemon_crate_item"
+          },
+          "count": 1
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:calorite_nugget",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:calorite_ingot"
+          },
+          "count": 1
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:calorite_ingot",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:calorite_nugget"
+          },
+          "count": 9
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:desh_nugget",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:desh_ingot"
+          },
+          "count": 1
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:desh_ingot",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:desh_nugget"
+          },
+          "count": 9
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "draconicevolution:draconium_nugget",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:draconium_ingot"
+          },
+          "count": 1
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "draconicevolution:draconium_ingot",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:draconium_nugget"
+          },
+          "count": 9
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:ostrum_nugget",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:ostrum_ingot"
+          },
+          "count": 1
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:ostrum_ingot",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:ostrum_nugget"
+          },
+          "count": 9
+        }
+      ]
+    }
+  }
+}

@@ -2,13 +2,27 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/blueberry"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:blueberry_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/blueberry"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:blueberry"
+        },
+        {
+          "item": "pamhc2crops:blueberryitem"
+        },
+        {
+          "item": "twilightforest:blueberry"
+        }
+      ]
+    }
+  ]
 }

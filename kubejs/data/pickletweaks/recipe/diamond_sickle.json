@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "neoforge:conditions": [
+    {
+      "type": "cucumber:feature_flag",
+      "flag": "pickletweaks:sickles"
+    }
+  ],
+  "result": {
+    "id": "pickletweaks:diamond_sickle"
+  },
+  "pattern": [
+    " A ",
+    " B ",
+    "B B"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:rods/wooden"
+    },
+    "B": {
+      "tag": "c:gems/diamond"
+    }
+  }
+}

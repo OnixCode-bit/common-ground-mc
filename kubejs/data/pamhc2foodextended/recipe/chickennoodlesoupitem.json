@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "pamhc2foodextended:chickennoodlesoupitem",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:tool_pot"
+    },
+    {
+      "tag": "c:rawchicken"
+    },
+    {
+      "tag": "c:crops/carrot"
+    },
+    {
+      "tag": "c:pasta"
+    },
+    {
+      "tag": "c:stock"
+    },
+    {
+      "item": "minecraft:potato"
+    }
+  ]
+}

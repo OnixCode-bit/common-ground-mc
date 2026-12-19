@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "pamhc2foodextended:sprinklescupcakeitem",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:tool_bakeware"
+    },
+    {
+      "tag": "c:batter"
+    },
+    {
+      "tag": "c:sugar"
+    },
+    {
+      "tag": "c:cream"
+    },
+    {
+      "tag": "c:butter"
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:dyes"
+      },
+      "subtracted": [
+        {
+          "item": "minecraft:red_dye"
+        },
+        {
+          "item": "productivetrees:dracaena_sap"
+        },
+        {
+          "item": "productivetrees:haematoxylin"
+        },
+        {
+          "item": "woot_revived:red_dye_plate"
+        }
+      ]
+    }
+  ]
+}

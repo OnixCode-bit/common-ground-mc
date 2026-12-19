@@ -1,11 +1,25 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/cabbage"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:cabbageseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cabbage"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:cabbage"
+        },
+        {
+          "item": "farmersdelight:cabbage"
+        },
+        {
+          "item": "herbsandharvest:cabbage"
+        }
+      ]
+    }
+  ]
 }

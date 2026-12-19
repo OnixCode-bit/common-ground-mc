@@ -1,0 +1,12 @@
+{
+  "bedrock_extractor": {
+    "sounds": [
+      {
+        "name": "oritech:bedrock_extractor",
+        "volume": 1.0,
+        "pitch": 0.7
+      }
+    ],
+    "replace": true
+  }
+}

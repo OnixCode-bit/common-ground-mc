@@ -1,11 +1,25 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/ginger"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:gingerseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/ginger"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:ginger"
+        },
+        {
+          "item": "extradelight:ginger"
+        },
+        {
+          "item": "snowyspirit:ginger"
+        }
+      ]
+    }
+  ]
 }

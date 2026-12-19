@@ -1,0 +1,29 @@
+{
+  "type": "immersiveengineering:shaped_fluid",
+  "category": "misc",
+  "result": {
+    "count": 3,
+    "id": "immersiveengineering:steel_door"
+  },
+  "pattern": [
+    "AA",
+    "AA",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:ingots/steel"
+      },
+      "subtracted": [
+        {
+          "item": "oritech:biosteel_ingot"
+        },
+        {
+          "item": "oritech:steel_ingot"
+        }
+      ]
+    }
+  }
+}

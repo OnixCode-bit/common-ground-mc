@@ -1,35 +1,123 @@
 {
   "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "pamhc2trees:nutmeg_sapling"
+  },
   "ingredients": [
     {
-      "tag": "kitchensink:unify/nutmeg"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/nutmeg"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:nutmeg"
+        },
+        {
+          "item": "productivetrees:nutmeg"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/nutmeg"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/nutmeg"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:nutmeg"
+        },
+        {
+          "item": "productivetrees:nutmeg"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/nutmeg"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/nutmeg"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:nutmeg"
+        },
+        {
+          "item": "productivetrees:nutmeg"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/nutmeg"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/nutmeg"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:nutmeg"
+        },
+        {
+          "item": "productivetrees:nutmeg"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/nutmeg"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/nutmeg"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:nutmeg"
+        },
+        {
+          "item": "productivetrees:nutmeg"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/nutmeg"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/nutmeg"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:nutmeg"
+        },
+        {
+          "item": "productivetrees:nutmeg"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/nutmeg"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/nutmeg"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:nutmeg"
+        },
+        {
+          "item": "productivetrees:nutmeg"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/nutmeg"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/nutmeg"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:nutmeg"
+        },
+        {
+          "item": "productivetrees:nutmeg"
+        }
+      ]
     },
     {
       "tag": "minecraft:saplings"
     }
-  ],
-  "result": {
-    "id": "pamhc2trees:nutmeg_sapling"
-  }
+  ]
 }

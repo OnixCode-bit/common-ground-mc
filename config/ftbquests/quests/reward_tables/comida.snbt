@@ -496,7 +496,7 @@
 				count: 1
 				id: "aquaculturedelight:fish_and_chips"
 			}
-			random_bonus: 48
+			random_bonus: 43
 			weight: 10.0f
 		}
 		{
@@ -703,7 +703,6 @@
 				count: 1
 				id: "ars_nouveau:source_berry_pie"
 			}
-			random_bonus: 24
 			weight: 10.0f
 		}
 		{
@@ -712,7 +711,7 @@
 				count: 1
 				id: "ars_nouveau:source_berry_roll"
 			}
-			random_bonus: 63
+			random_bonus: 61
 			weight: 10.0f
 		}
 		{
@@ -766,7 +765,6 @@
 				count: 1
 				id: "arsdelight:bastion_hornbeer"
 			}
-			random_bonus: 18
 			weight: 10.0f
 		}
 		{
@@ -811,7 +809,6 @@
 				count: 1
 				id: "arsdelight:bombegrante_hornbeer"
 			}
-			random_bonus: 18
 			weight: 10.0f
 		}
 		{
@@ -864,7 +861,6 @@
 				count: 1
 				id: "arsdelight:flashpine_hornbeer"
 			}
-			random_bonus: 18
 			weight: 10.0f
 		}
 		{
@@ -900,7 +896,6 @@
 				count: 1
 				id: "arsdelight:frostaya_hornbeer"
 			}
-			random_bonus: 18
 			weight: 10.0f
 		}
 		{
@@ -989,7 +984,6 @@
 				count: 1
 				id: "arsdelight:mendosteen_hornbeer"
 			}
-			random_bonus: 18
 			weight: 10.0f
 		}
 		{
@@ -1061,7 +1055,6 @@
 				count: 1
 				id: "arsdelight:source_berry_hornbeer"
 			}
-			random_bonus: 27
 			weight: 10.0f
 		}
 		{
@@ -1088,7 +1081,7 @@
 				count: 1
 				id: "arsdelight:source_berry_pie_slice"
 			}
-			random_bonus: 63
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -1106,7 +1099,7 @@
 				count: 1
 				id: "arsdelight:unstable_cocktail"
 			}
-			random_bonus: 10
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -1214,7 +1207,7 @@
 				count: 1
 				id: "biomeswevegone:blooming_oddion"
 			}
-			random_bonus: 63
+			random_bonus: 56
 			weight: 10.0f
 		}
 		{
@@ -3768,7 +3761,7 @@
 				count: 1
 				id: "croptopia:pineapple_pepperoni_pizza"
 			}
-			random_bonus: 55
+			random_bonus: 54
 			weight: 10.0f
 		}
 		{
@@ -4227,7 +4220,7 @@
 				count: 1
 				id: "croptopia:supreme_pizza"
 			}
-			random_bonus: 31
+			random_bonus: 30
 			weight: 10.0f
 		}
 		{
@@ -5568,7 +5561,7 @@
 				count: 1
 				id: "dungeonsdelight:amethyst_rock_candy"
 			}
-			random_bonus: 63
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -5811,7 +5804,7 @@
 				count: 1
 				id: "enderio:enderios"
 			}
-			random_bonus: 63
+			random_bonus: 55
 			weight: 10.0f
 		}
 		{
@@ -5829,7 +5822,7 @@
 				count: 1
 				id: "endersdelight:chorus_pie_slice"
 			}
-			random_bonus: 35
+			random_bonus: 31
 			weight: 10.0f
 		}
 		{
@@ -5919,7 +5912,7 @@
 				count: 1
 				id: "endersdelight:strange_eclair"
 			}
-			random_bonus: 35
+			random_bonus: 27
 			weight: 10.0f
 		}
 		{
@@ -5937,7 +5930,7 @@
 				count: 1
 				id: "endersdelight:uncanny_cookies"
 			}
-			random_bonus: 63
+			random_bonus: 54
 			weight: 10.0f
 		}
 		{
@@ -5946,7 +5939,7 @@
 				count: 1
 				id: "enderzoology:enderios"
 			}
-			random_bonus: 32
+			random_bonus: 28
 			weight: 10.0f
 		}
 		{
@@ -6468,7 +6461,7 @@
 				count: 1
 				id: "enigmaticdelicacy:melted_amethyst_cheese"
 			}
-			random_bonus: 15
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -7183,6 +7176,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "288650215AABA4AD"
+			item: {
+				count: 1
+				id: "expandeddelight:snickerdoodle"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "7CA5AC1DFA18191E"
 			item: {
 				count: 1
@@ -7394,6 +7396,15 @@
 			item: {
 				count: 1
 				id: "extradelight:brownie"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "50E333509903E631"
+			item: {
+				count: 1
+				id: "extradelight:buttered_pasta"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -7858,6 +7869,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "73191592948CC801"
+			item: {
+				count: 1
+				id: "extradelight:cooked_pasta"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "55282625844A30E5"
 			item: {
 				count: 1
@@ -7971,7 +7991,7 @@
 				count: 1
 				id: "extradelight:dirt_cake"
 			}
-			random_bonus: 62
+			random_bonus: 60
 			weight: 10.0f
 		}
 		{
@@ -9843,7 +9863,7 @@
 				count: 1
 				id: "farmersdelight:pasta_with_mutton_chop"
 			}
-			random_bonus: 60
+			random_bonus: 59
 			weight: 10.0f
 		}
 		{
@@ -9887,6 +9907,15 @@
 			item: {
 				count: 1
 				id: "farmersdelight:ratatouille"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "25F8C7369EE10A95"
+			item: {
+				count: 1
+				id: "farmersdelight:raw_pasta"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -9968,6 +9997,15 @@
 			item: {
 				count: 1
 				id: "farmersdelight:vegetable_soup"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "2574AEF4C45D95FD"
+			item: {
+				count: 1
+				id: "farmersdelight:wheat_dough"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -11962,12 +12000,66 @@
 			weight: 10.0f
 		}
 		{
+			id: "57C0BDBB6171312C"
+			item: {
+				count: 1
+				id: "iceandfire:cooked_rice_with_fire_dragon_meat"
+			}
+			random_bonus: 18
+			weight: 10.0f
+		}
+		{
+			id: "2936029ECDE69107"
+			item: {
+				count: 1
+				id: "iceandfire:cooked_rice_with_ice_dragon_meat"
+			}
+			random_bonus: 18
+			weight: 10.0f
+		}
+		{
+			id: "53CA3CAB0803DE27"
+			item: {
+				count: 1
+				id: "iceandfire:cooked_rice_with_lightning_dragon_meat"
+			}
+			random_bonus: 18
+			weight: 10.0f
+		}
+		{
+			id: "254E2ACB5863AA99"
+			item: {
+				count: 1
+				id: "iceandfire:fire_dragon_flesh"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
 			id: "7E3F8DB13D06F280"
 			item: {
 				count: 1
 				id: "iceandfire:ghost_cream"
 			}
-			random_bonus: 5
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "763EA469030028BD"
+			item: {
+				count: 1
+				id: "iceandfire:ice_dragon_flesh"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "429144853EACB14F"
+			item: {
+				count: 1
+				id: "iceandfire:lightning_dragon_flesh"
+			}
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -12309,7 +12401,7 @@
 				count: 1
 				id: "merrymaking:latke"
 			}
-			random_bonus: 63
+			random_bonus: 62
 			weight: 10.0f
 		}
 		{
@@ -12336,7 +12428,7 @@
 				count: 1
 				id: "merrymaking:rugelach"
 			}
-			random_bonus: 56
+			random_bonus: 45
 			weight: 10.0f
 		}
 		{
@@ -13411,10 +13503,28 @@
 			weight: 10.0f
 		}
 		{
+			id: "48D41E97D3F69882"
+			item: {
+				count: 1
+				id: "mynethersdelight:ghast_dough"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "54BFF727D4477C56"
 			item: {
 				count: 1
 				id: "mynethersdelight:ghast_salad"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "70759CCF537FB6C5"
+			item: {
+				count: 1
+				id: "mynethersdelight:ghast_sourdough"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -16557,7 +16667,7 @@
 				count: 1
 				id: "pamhc2foodcore:fishpotpieitem"
 			}
-			random_bonus: 62
+			random_bonus: 61
 			weight: 10.0f
 		}
 		{
@@ -17038,6 +17148,24 @@
 			weight: 10.0f
 		}
 		{
+			id: "0CA32761AC389FD8"
+			item: {
+				count: 1
+				id: "pamhc2foodcore:p8juiceitem"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "1C95BB096DC67375"
+			item: {
+				count: 1
+				id: "pamhc2foodcore:pastaitem"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "3D7320D667D275C6"
 			item: {
 				count: 1
@@ -17106,7 +17234,7 @@
 				count: 1
 				id: "pamhc2foodcore:pumpkinbreaditem"
 			}
-			random_bonus: 37
+			random_bonus: 36
 			weight: 10.0f
 		}
 		{
@@ -17340,7 +17468,7 @@
 				count: 1
 				id: "pamhc2foodextended:anchovypepperonipizzaitem"
 			}
-			random_bonus: 41
+			random_bonus: 40
 			weight: 10.0f
 		}
 		{
@@ -17556,7 +17684,7 @@
 				count: 1
 				id: "pamhc2foodextended:baklavaitem"
 			}
-			random_bonus: 37
+			random_bonus: 36
 			weight: 10.0f
 		}
 		{
@@ -17789,6 +17917,15 @@
 			item: {
 				count: 1
 				id: "pamhc2foodextended:bibimbapitem"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "6319BFDD36101F83"
+			item: {
+				count: 1
+				id: "pamhc2foodextended:biscuititem"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -20526,7 +20663,7 @@
 				count: 1
 				id: "pamhc2foodextended:hamandpineapplepizzaitem"
 			}
-			random_bonus: 62
+			random_bonus: 61
 			weight: 10.0f
 		}
 		{
@@ -21048,7 +21185,7 @@
 				count: 1
 				id: "pamhc2foodextended:kohlundpinkelitem"
 			}
-			random_bonus: 32
+			random_bonus: 28
 			weight: 10.0f
 		}
 		{
@@ -21102,7 +21239,7 @@
 				count: 1
 				id: "pamhc2foodextended:lamingtonitem"
 			}
-			random_bonus: 56
+			random_bonus: 55
 			weight: 10.0f
 		}
 		{
@@ -21219,7 +21356,7 @@
 				count: 1
 				id: "pamhc2foodextended:lemonmeringueitem"
 			}
-			random_bonus: 57
+			random_bonus: 56
 			weight: 10.0f
 		}
 		{
@@ -21552,7 +21689,7 @@
 				count: 1
 				id: "pamhc2foodextended:meesuaitem"
 			}
-			random_bonus: 27
+			random_bonus: 26
 			weight: 10.0f
 		}
 		{
@@ -21835,6 +21972,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "63E190F185AB0B5F"
+			item: {
+				count: 1
+				id: "pamhc2foodextended:naanitem"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "7823E54570D95922"
 			item: {
 				count: 1
@@ -22056,7 +22202,7 @@
 				count: 1
 				id: "pamhc2foodextended:pambitsboxitem"
 			}
-			random_bonus: 48
+			random_bonus: 47
 			weight: 10.0f
 		}
 		{
@@ -22308,7 +22454,7 @@
 				count: 1
 				id: "pamhc2foodextended:peachcobbleritem"
 			}
-			random_bonus: 37
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -24108,7 +24254,7 @@
 				count: 1
 				id: "pamhc2foodextended:sweetpotatosouffleitem"
 			}
-			random_bonus: 37
+			random_bonus: 36
 			weight: 10.0f
 		}
 		{
@@ -24423,7 +24569,7 @@
 				count: 1
 				id: "pamhc2foodextended:walnutraisinbreaditem"
 			}
-			random_bonus: 37
+			random_bonus: 36
 			weight: 10.0f
 		}
 		{
@@ -26659,6 +26805,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "48693798BDF0244B"
+			item: {
+				count: 1
+				id: "rusticdelight:cherry_blossom_cookie"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "0F53AF6DA8D18661"
 			item: {
 				count: 1
@@ -26699,6 +26854,15 @@
 			item: {
 				count: 1
 				id: "rusticdelight:coffee_cheesecake_slice"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "086C7703A73833C5"
+			item: {
+				count: 1
+				id: "rusticdelight:coffee_cookie"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -27564,7 +27728,7 @@
 				count: 1
 				id: "twilightdelight:aurora_snowflake_crystal_dumplings"
 			}
-			random_bonus: 16
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -27716,7 +27880,7 @@
 				count: 1
 				id: "twilightdelight:crab_claw_pasta"
 			}
-			random_bonus: 41
+			random_bonus: 40
 			weight: 10.0f
 		}
 		{
@@ -28002,7 +28166,7 @@
 				count: 1
 				id: "twilightdelight:mushgloom_meef_pasta"
 			}
-			random_bonus: 51
+			random_bonus: 50
 			weight: 10.0f
 		}
 		{
@@ -28062,6 +28226,15 @@
 				count: 1
 				id: "twilightdelight:phantom_bone_broth"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "048A4F6AD183666F"
+			item: {
+				count: 1
+				id: "twilightdelight:phantom_energy_bar"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -28293,7 +28466,6 @@
 				count: 1
 				id: "twilightdelight:witchcraft_bone_broth"
 			}
-			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -28653,7 +28825,7 @@
 				count: 1
 				id: "undergarden:gloomgourd_pie"
 			}
-			random_bonus: 61
+			random_bonus: 58
 			weight: 10.0f
 		}
 		{

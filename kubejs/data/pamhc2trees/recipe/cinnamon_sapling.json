@@ -1,35 +1,123 @@
 {
   "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "pamhc2trees:cinnamon_sapling"
+  },
   "ingredients": [
     {
-      "tag": "kitchensink:unify/cinnamon"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cinnamon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:cinnamon"
+        },
+        {
+          "item": "productivetrees:cinnamon"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/cinnamon"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cinnamon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:cinnamon"
+        },
+        {
+          "item": "productivetrees:cinnamon"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/cinnamon"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cinnamon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:cinnamon"
+        },
+        {
+          "item": "productivetrees:cinnamon"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/cinnamon"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cinnamon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:cinnamon"
+        },
+        {
+          "item": "productivetrees:cinnamon"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/cinnamon"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cinnamon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:cinnamon"
+        },
+        {
+          "item": "productivetrees:cinnamon"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/cinnamon"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cinnamon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:cinnamon"
+        },
+        {
+          "item": "productivetrees:cinnamon"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/cinnamon"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cinnamon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:cinnamon"
+        },
+        {
+          "item": "productivetrees:cinnamon"
+        }
+      ]
     },
     {
-      "tag": "kitchensink:unify/cinnamon"
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/cinnamon"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:cinnamon"
+        },
+        {
+          "item": "productivetrees:cinnamon"
+        }
+      ]
     },
     {
       "tag": "minecraft:saplings"
     }
-  ],
-  "result": {
-    "id": "pamhc2trees:cinnamon_sapling"
-  }
+  ]
 }

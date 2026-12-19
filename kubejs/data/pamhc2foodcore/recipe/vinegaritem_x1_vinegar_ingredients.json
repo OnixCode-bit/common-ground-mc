@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "pamhc2foodcore:vinegaritem",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "c:tool_pot"
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:vinegar_ingredients"
+      },
+      "subtracted": {
+        "item": "pamhc2trees:bananaitem"
+      }
+    }
+  ]
+}

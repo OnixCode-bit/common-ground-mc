@@ -1,13 +1,27 @@
 {
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/asparagus"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "expandeddelight:asparagus_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/asparagus"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:asparagus"
+        },
+        {
+          "item": "herbsandharvest:asparagus"
+        },
+        {
+          "item": "pamhc2crops:asparagusitem"
+        }
+      ]
+    }
+  ]
 }

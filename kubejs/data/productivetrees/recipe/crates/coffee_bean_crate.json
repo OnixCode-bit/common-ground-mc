@@ -1,21 +1,18 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "key": {
-    "#": {
-      "tag": "c:coffee_beans"
-    },
-    "R": {
-      "tag": "kitchensink:unify/coffee_beans"
-    }
-  },
-  "pattern": [
-    "###",
-    "#R#",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "productivetrees:coffee_bean_crate"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "productivetrees:coffee_bean"
+    }
   }
 }

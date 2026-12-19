@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/garlic"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:garlicseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/garlic"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:garlic"
+        },
+        {
+          "item": "extradelight:garlic"
+        }
+      ]
+    }
+  ]
 }

@@ -1,13 +1,17 @@
 {
-  "type": "minecraft:crafting_shapeless",
+  "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "ingredients": [
-    {
+  "result": {
+    "count": 8,
+    "id": "synergy:tiny_wooden_chest"
+  },
+  "pattern": [
+    "A",
+    "A"
+  ],
+  "key": {
+    "A": {
       "tag": "kitchensink:unify/wooden_chest"
     }
-  ],
-  "result": {
-    "count": 4,
-    "id": "synergy:tiny_wooden_chest"
   }
 }

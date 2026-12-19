@@ -2,13 +2,13 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/cucumber"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:cucumber_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "item": "herbsandharvest:cucumber"
+    }
+  ]
 }

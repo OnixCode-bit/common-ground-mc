@@ -2,21 +2,24 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "group": "moremekanismprocessing:thorium_ingot",
-  "key": {
-    "#": {
-      "tag": "c:nuggets/thorium"
-    },
-    "*": {
-      "tag": "kitchensink:unify/thorium_nugget"
-    }
-  },
-  "pattern": [
-    "###",
-    "#*#",
-    "###"
-  ],
   "result": {
     "count": 1,
     "id": "moremekanismprocessing:thorium_ingot"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:nuggets/thorium"
+      },
+      "subtracted": {
+        "item": "chemlib:thorium_nugget"
+      }
+    }
   }
 }

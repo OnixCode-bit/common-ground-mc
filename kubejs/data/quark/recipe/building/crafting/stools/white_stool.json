@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "zeta:flag",
+      "flag": "stools"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "result": {
+    "count": 4,
+    "id": "quark:white_stool"
+  },
+  "pattern": [
+    "AAA",
+    "BBB"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:white_wool"
+    },
+    "B": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:wooden_slabs"
+      },
+      "subtracted": {
+        "item": "aether:skyroot_slab"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "envirocore:erodium",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "envirocore:erodium_blocks"
+      },
+      "subtracted": {
+        "item": "envirocore:erodium"
+      }
+    }
+  ]
+}

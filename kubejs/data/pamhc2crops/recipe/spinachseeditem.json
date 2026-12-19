@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/spinach"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:spinachseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/spinach"
+      },
+      "subtracted": {
+        "item": "croptopia:spinach"
+      }
+    }
+  ]
 }

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:soybean_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:soybeans"
+      },
+      "subtracted": {
+        "item": "pamhc2crops:soybeanitem"
+      }
+    }
+  ]
+}

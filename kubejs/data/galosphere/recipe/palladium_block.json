@@ -1,18 +1,29 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "key": {
-    "S": {
-      "tag": "kitchensink:unify/palladium_ingot"
-    }
-  },
-  "pattern": [
-    "SSS",
-    "SSS",
-    "SSS"
-  ],
   "result": {
     "count": 1,
     "id": "galosphere:palladium_block"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/palladium_ingot"
+      },
+      "subtracted": [
+        {
+          "item": "chemlib:palladium_ingot"
+        },
+        {
+          "item": "moremekanismprocessing:palladium_ingot"
+        }
+      ]
+    }
   }
 }

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "friendsandfoes:spruce_beehive"
+  },
+  "pattern": [
+    "ABA",
+    "BAB",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:spruce_planks"
+    },
+    "B": {
+      "item": "minecraft:honeycomb"
+    }
+  }
+}

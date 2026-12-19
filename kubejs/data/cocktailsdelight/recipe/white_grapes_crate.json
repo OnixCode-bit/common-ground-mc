@@ -1,18 +1,24 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "key": {
-    "h": {
-      "tag": "kitchensink:unify/white_grape"
-    }
-  },
-  "pattern": [
-    "hhh",
-    "hhh",
-    "hhh"
-  ],
   "result": {
     "id": "cocktailsdelight:white_grapes_crate"
   },
-  "show_notification": true
+  "show_notification": true,
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/white_grape"
+      },
+      "subtracted": {
+        "item": "vinery:white_grape"
+      }
+    }
+  }
 }

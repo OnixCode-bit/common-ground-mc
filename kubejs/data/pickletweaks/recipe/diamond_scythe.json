@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "neoforge:conditions": [
+    {
+      "type": "cucumber:feature_flag",
+      "flag": "pickletweaks:scythes"
+    }
+  ],
+  "result": {
+    "id": "pickletweaks:diamond_scythe"
+  },
+  "pattern": [
+    " A ",
+    " A ",
+    "BAB"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:rods/wooden"
+    },
+    "B": {
+      "tag": "c:gems/diamond"
+    }
+  }
+}

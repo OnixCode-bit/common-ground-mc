@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "zeta:flag",
+      "flag": "easy_sticks"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 8,
+    "id": "minecraft:stick"
+  },
+  "pattern": [
+    "A",
+    "A"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:bamboo_blocks"
+      },
+      "subtracted": [
+        {
+          "item": "regions_unexplored:bamboo_log"
+        },
+        {
+          "item": "regions_unexplored:stripped_bamboo_log"
+        }
+      ]
+    }
+  }
+}

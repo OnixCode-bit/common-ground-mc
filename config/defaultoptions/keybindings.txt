@@ -77,7 +77,7 @@ key_key.keybindatlas.open_keyboard:key.keyboard.unknown:NONE
 key_key.keybindbundles.bundle_19a8a1c7-3fe1-5694-95c1-7acf6821de7b:key.keyboard.n:CONTROL
 key_key.keybindbundles.bundle_851fdd96-5a19-5707-8304-2a4b76cb1ab8:key.keyboard.apostrophe:NONE
 key_key.keybindbundles.bundle_9cccafe6-4dce-53b1-bf9d-72402a74da8f:key.keyboard.0:NONE
-key_key.keybindbundles.bundle_9ec2d79b-4a1f-5ca6-b379-03fb96ff76b5:key.keyboard.grave.accent:SHIFT
+key_key.keybindbundles.bundle_9ec2d79b-4a1f-5ca6-b379-03fb96ff76b5:key.keyboard.h:CONTROL
 key_key.keybindbundles.bundle_af46ced2-b854-5deb-ae83-1a087e7033f7:key.keyboard.grave.accent:CONTROL
 key_key.kubejs.kubedex:key.keyboard.unknown:NONE
 key_key.loadToolbarActivator:key.keyboard.unknown:NONE
@@ -124,6 +124,7 @@ key_key.saveToolbarActivator:key.keyboard.unknown:NONE
 key_key.selectiveDisplacement:key.keyboard.h:SHIFT
 key_key.settingsGUI:key.keyboard.unknown:NONE
 key_key.silentgear.openItem:key.keyboard.unknown:NONE
+key_key.socialInteractions:key.keyboard.unknown:NONE
 key_key.specialAttack:key.keyboard.q:CONTROL
 key_key.spellstoneAbility:key.keyboard.unknown:NONE
 key_key.structurize.mirror:key.keyboard.m:CONTROL

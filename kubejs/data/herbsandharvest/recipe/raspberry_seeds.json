@@ -2,13 +2,27 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/raspberry"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:raspberry_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/raspberry"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:raspberry"
+        },
+        {
+          "item": "pamhc2crops:raspberryitem"
+        },
+        {
+          "item": "twilightforest:raspberry"
+        }
+      ]
+    }
+  ]
 }

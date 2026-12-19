@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "bibliocraft:small_seat_backs",
+  "result": {
+    "count": 1,
+    "id": "bibliocraft:cyan_spruce_small_seat_back"
+  },
+  "pattern": [
+    "A",
+    "B",
+    "C"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:cyan_wool"
+    },
+    "B": {
+      "item": "minecraft:spruce_slab"
+    },
+    "C": {
+      "item": "minecraft:stick"
+    }
+  }
+}

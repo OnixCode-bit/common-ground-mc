@@ -1,18 +1,24 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "key": {
-    "I": {
-      "tag": "kitchensink:unify/manganese_ingot"
-    }
-  },
-  "pattern": [
-    "III",
-    "III",
-    "III"
-  ],
   "result": {
     "count": 1,
     "id": "chemlib:manganese_metal_block"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/manganese_ingot"
+      },
+      "subtracted": {
+        "item": "tropicraft:manganese_ingot"
+      }
+    }
   }
 }

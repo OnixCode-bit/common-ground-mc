@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/corn"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:cornseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/corn"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:corn"
+        },
+        {
+          "item": "herbsandharvest:corn"
+        }
+      ]
+    }
+  ]
 }

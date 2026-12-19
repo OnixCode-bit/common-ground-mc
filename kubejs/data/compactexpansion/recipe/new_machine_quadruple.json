@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "components": {
+      "compactmachines:machine_color": "#26FFAC",
+      "compactmachines:room_template": "compactexpansion:quadruple"
+    },
+    "count": 1,
+    "id": "compactmachines:new_machine"
+  },
+  "pattern": [
+    "ABC",
+    "DDD",
+    "DDD"
+  ],
+  "key": {
+    "A": {
+      "item": "compactmachines:enlarging_module"
+    },
+    "B": {
+      "tag": "c:obsidians"
+    },
+    "C": {
+      "item": "compactmachines:shrinking_module"
+    },
+    "D": {
+      "item": "compactmachines:wall"
+    }
+  }
+}

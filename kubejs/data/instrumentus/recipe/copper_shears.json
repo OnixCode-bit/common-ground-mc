@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "instrumentus:config_feature_enabled",
+      "feature": "COPPER_TOOLS"
+    },
+    {
+      "type": "instrumentus:config_feature_enabled",
+      "feature": "SHEARS"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "instrumentus",
+  "result": {
+    "count": 1,
+    "id": "instrumentus:copper_shears"
+  },
+  "pattern": [
+    "A",
+    " ",
+    "A"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:copper_ingot"
+    }
+  }
+}

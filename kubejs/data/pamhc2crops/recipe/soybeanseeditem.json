@@ -1,11 +1,25 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/soy_bean"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:soybeanseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/soy_bean"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:soybean"
+        },
+        {
+          "item": "extradelight:soybeans"
+        },
+        {
+          "item": "sushigocrafting:soy_bean"
+        }
+      ]
+    }
+  ]
 }

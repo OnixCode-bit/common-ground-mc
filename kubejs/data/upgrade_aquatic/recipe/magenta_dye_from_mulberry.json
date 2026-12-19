@@ -2,13 +2,19 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "magenta_dye",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/mulberry"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "minecraft:magenta_dye"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/mulberry"
+      },
+      "subtracted": {
+        "item": "pamhc2crops:mulberryitem"
+      }
+    }
+  ]
 }

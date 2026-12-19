@@ -509,10 +509,34 @@ const ATO_LOOT_UNIFY_GLM = {
 }
 
 LootJS.lootTables(event => {
-  const tables = event.modifyLootTables(/.*/)
-  Object.keys(ATO_LOOT_UNIFY_ITEMS).filter(id => Item.exists(id)).forEach(id => {
-    try { tables.replaceItem(id, ATO_LOOT_UNIFY_ITEMS[id]) } catch (e) { console.warn(`ATO loot: ${id} ignorado (${e})`) }
-  })
+  let start = Date.now()
+  let ids = Object.keys(ATO_LOOT_UNIFY_ITEMS).filter(id => Item.exists(id))
+  let tables = event.modifyLootTables(/.*/)
+  try {
+
+    let target = {}
+    ids.forEach(id => {
+      let to = ATO_LOOT_UNIFY_ITEMS[id]
+      for (let i = 0; i < 5 && ids.includes(to); i++) to = ATO_LOOT_UNIFY_ITEMS[to]
+      target[id] = to
+    })
+    let registry = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
+    let replaced = 0
+    tables.modifyItemEntry(entry => {
+      let to = target[String(registry.getKey(entry.getItem()))]
+      if (to) {
+        entry.setItem(to)
+        replaced++
+      }
+      return entry
+    })
+    console.info(`ATO loot: ${replaced} entradas trocadas (${ids.length} itens) em ${Date.now() - start} ms`)
+  } catch (e) {
+    console.warn(`ATO loot: passagem única falhou, trocando item a item (${e})`)
+    ids.forEach(id => {
+      try { tables.replaceItem(id, ATO_LOOT_UNIFY_ITEMS[id]) } catch (e) { console.warn(`ATO loot: ${id} ignorado (${e})`) }
+    })
+  }
 })
 
 if (Object.keys(ATO_LOOT_UNIFY_GLM).length > 0) {

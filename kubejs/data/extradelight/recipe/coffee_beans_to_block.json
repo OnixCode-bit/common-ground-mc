@@ -1,0 +1,91 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "extradelight:coffee_bean_sack"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/coffee/cooked"
+      },
+      "subtracted": {
+        "item": "rusticdelight:coffee_beans"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/coffee/cooked"
+      },
+      "subtracted": {
+        "item": "rusticdelight:coffee_beans"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/coffee/cooked"
+      },
+      "subtracted": {
+        "item": "rusticdelight:coffee_beans"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/coffee/cooked"
+      },
+      "subtracted": {
+        "item": "rusticdelight:coffee_beans"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/coffee/cooked"
+      },
+      "subtracted": {
+        "item": "rusticdelight:coffee_beans"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/coffee/cooked"
+      },
+      "subtracted": {
+        "item": "rusticdelight:coffee_beans"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/coffee/cooked"
+      },
+      "subtracted": {
+        "item": "rusticdelight:coffee_beans"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/coffee/cooked"
+      },
+      "subtracted": {
+        "item": "rusticdelight:coffee_beans"
+      }
+    },
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops/coffee/cooked"
+      },
+      "subtracted": {
+        "item": "rusticdelight:coffee_beans"
+      }
+    }
+  ]
+}

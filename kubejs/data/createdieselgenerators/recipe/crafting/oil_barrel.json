@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "createdieselgenerators:oil_barrel"
+  },
+  "pattern": [
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:plates/iron"
+      },
+      "subtracted": {
+        "item": "alltheores:iron_plate"
+      }
+    },
+    "B": {
+      "tag": "c:barrels/wooden"
+    }
+  }
+}

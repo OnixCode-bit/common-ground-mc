@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wood",
+  "result": {
+    "count": 3,
+    "id": "vinery:dark_cherry_beam"
+  },
+  "pattern": [
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "vinery:dark_cherry_log"
+    }
+  }
+}

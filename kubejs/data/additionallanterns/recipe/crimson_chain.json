@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "additionallanterns:crimson_chain",
+    "count": 8
+  },
+  "pattern": [
+    " A",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:crimson_planks"
+    }
+  }
+}

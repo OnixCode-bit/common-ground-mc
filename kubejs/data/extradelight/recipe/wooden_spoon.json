@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "extradelight:wooden_spoon"
+  },
+  "pattern": [
+    "  A",
+    " B ",
+    "B  "
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:planks"
+      },
+      "subtracted": [
+        {
+          "item": "malum:runewood_planks"
+        },
+        {
+          "item": "malum:runewood_tiles"
+        },
+        {
+          "item": "malum:rustic_runewood_planks"
+        },
+        {
+          "item": "malum:rustic_runewood_tiles"
+        },
+        {
+          "item": "malum:vertical_runewood_planks"
+        },
+        {
+          "item": "malum:vertical_rustic_runewood_planks"
+        }
+      ]
+    },
+    "B": {
+      "item": "minecraft:stick"
+    }
+  }
+}

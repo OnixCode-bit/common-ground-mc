@@ -1,11 +1,25 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/tomato"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:tomatoseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/tomato"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:tomato"
+        },
+        {
+          "item": "farmersdelight:tomato"
+        },
+        {
+          "item": "herbsandharvest:tomato"
+        }
+      ]
+    }
+  ]
 }

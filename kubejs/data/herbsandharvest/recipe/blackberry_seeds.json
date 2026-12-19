@@ -2,13 +2,27 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "seeds",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/blackberry"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "herbsandharvest:blackberry_seeds"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/blackberry"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:blackberry"
+        },
+        {
+          "item": "pamhc2crops:blackberryitem"
+        },
+        {
+          "item": "twilightforest:blackberry"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 2,
+    "id": "ars_nouveau:sourcestone"
+  },
+  "pattern": [
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "ars_nouveau:smooth_sourcestone"
+    }
+  }
+}

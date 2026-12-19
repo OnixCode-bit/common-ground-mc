@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "cb_microblock:stone_rod"
+  },
+  "pattern": [
+    "A",
+    " ",
+    "A"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:cobblestones"
+    }
+  }
+}

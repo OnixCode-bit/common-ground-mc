@@ -2,13 +2,19 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "moremekanismprocessing:magnesium_nugget",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/magnesium_ingot"
-    }
-  ],
   "result": {
     "count": 9,
     "id": "moremekanismprocessing:magnesium_nugget"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/magnesium_ingot"
+      },
+      "subtracted": {
+        "item": "chemlib:magnesium_ingot"
+      }
+    }
+  ]
 }

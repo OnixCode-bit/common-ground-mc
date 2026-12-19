@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "croptopia:rice_seed"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:rice"
+      },
+      "subtracted": [
+        {
+          "item": "actuallyadditions:rice"
+        },
+        {
+          "item": "farmersdelight:rice"
+        },
+        {
+          "item": "herbsandharvest:rice_item"
+        },
+        {
+          "item": "pamhc2crops:riceitem"
+        },
+        {
+          "item": "sushigocrafting:rice"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "ornament",
+  "result": {
+    "count": 4,
+    "id": "mcwholidays:purple_ornament"
+  },
+  "pattern": [
+    " A ",
+    "AAA",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:glass"
+    },
+    "B": {
+      "item": "minecraft:purple_dye"
+    }
+  }
+}

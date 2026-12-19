@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "bibliocraft:small_seat_backs",
+  "result": {
+    "count": 1,
+    "id": "bibliocraft:light_gray_warped_small_seat_back"
+  },
+  "pattern": [
+    "A",
+    "B",
+    "C"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:light_gray_wool"
+    },
+    "B": {
+      "item": "minecraft:warped_slab"
+    },
+    "C": {
+      "item": "minecraft:stick"
+    }
+  }
+}

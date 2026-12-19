@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "envirocore:litherite",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "envirocore:litherite_blocks"
+      },
+      "subtracted": {
+        "item": "envirocore:litherite"
+      }
+    }
+  ]
+}

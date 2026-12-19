@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "envirocore:obsidian_plate",
+    "count": 8
+  },
+  "pattern": [
+    "AA",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:obsidians"
+      },
+      "subtracted": {
+        "item": "minecraft:obsidian"
+      }
+    }
+  }
+}

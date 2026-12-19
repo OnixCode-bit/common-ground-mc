@@ -471,11 +471,6 @@ cocktailsdelight/recipe/black_russian.json
 cocktailsdelight/recipe/brass_monkey.json
 cocktailsdelight/recipe/emptying/gin.json
 cocktailsdelight/recipe/espresso_martini.json
-cocktailsdelight/recipe/fermenting/bock_from_water.json
-cocktailsdelight/recipe/fermenting/ipa_from_water.json
-cocktailsdelight/recipe/fermenting/pilsner_from_water.json
-cocktailsdelight/recipe/fermenting/porter_from_water.json
-cocktailsdelight/recipe/fermenting/red_ale_from_water.json
 cocktailsdelight/recipe/gimlet.json
 cocktailsdelight/recipe/gin_and_juice.json
 cocktailsdelight/recipe/gin_and_tonic.json
@@ -3433,8 +3428,8 @@ roots/recipe/silver_ingot_from_silver_storage.json
 roots/recipe/silver_ingot_from_smelting_raw_silver.json
 roots/recipe/silver_ingot_from_smelting_silver_ore.json
 roots/recipe/silver_nugget_from_silver_ingot.json
-roots/recipe/transmute/gold_to_silver.json
-roots/recipe/transmute/gold_to_silver_nugget.json
+roots/recipe/transmute/expensive/gold_to_silver.json
+roots/recipe/transmute/expensive/gold_to_silver_nugget.json
 rootsclassic/recipe/component/allium.json
 rootsclassic/recipe/component/sunflower.json
 rootsclassic/recipe/fruit_salad.json

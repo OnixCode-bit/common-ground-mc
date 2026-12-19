@@ -1,11 +1,22 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/raspberry"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:raspberryseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/raspberry"
+      },
+      "subtracted": [
+        {
+          "item": "croptopia:raspberry"
+        },
+        {
+          "item": "herbsandharvest:raspberry"
+        }
+      ]
+    }
+  ]
 }

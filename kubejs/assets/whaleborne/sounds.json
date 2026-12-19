@@ -1,0 +1,70 @@
+{
+  "entity.hullback.ambient": {
+    "sounds": [
+      {
+        "name": "whaleborne:entity/hullback/ambient_1",
+        "attenuation_distance": 64,
+        "volume": 1.0
+      },
+      {
+        "name": "whaleborne:entity/hullback/ambient_2",
+        "attenuation_distance": 64,
+        "volume": 1.0
+      },
+      {
+        "name": "whaleborne:entity/hullback/ambient_3",
+        "attenuation_distance": 64,
+        "volume": 1.0
+      },
+      {
+        "name": "whaleborne:entity/hullback/ambient_4",
+        "attenuation_distance": 64,
+        "volume": 1.0
+      },
+      {
+        "name": "whaleborne:entity/hullback/ambient_5",
+        "attenuation_distance": 64,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.entity.hullback.ambient",
+    "replace": true
+  },
+  "entity.hullback.breathe": {
+    "sounds": [
+      {
+        "name": "whaleborne:entity/hullback/breathe_1",
+        "attenuation_distance": 64,
+        "volume": 1.0
+      },
+      {
+        "name": "whaleborne:entity/hullback/breathe_2",
+        "attenuation_distance": 64,
+        "volume": 1.0
+      },
+      {
+        "name": "whaleborne:entity/hullback/breathe_3",
+        "attenuation_distance": 64,
+        "volume": 1.0
+      },
+      {
+        "name": "whaleborne:entity/hullback/breathe_4",
+        "attenuation_distance": 64,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.entity.hullback.breathe",
+    "replace": true
+  },
+  "entity.hullback.death": {
+    "sounds": [
+      {
+        "name": "whaleborne:entity/hullback/death",
+        "attenuation_distance": 64,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.entity.hullback.death",
+    "replace": true
+  }
+}

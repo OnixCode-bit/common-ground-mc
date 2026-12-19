@@ -2,13 +2,19 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "moremekanismprocessing:thorium_nugget",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/thorium_ingot"
-    }
-  ],
   "result": {
     "count": 9,
     "id": "moremekanismprocessing:thorium_nugget"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/thorium_ingot"
+      },
+      "subtracted": {
+        "item": "chemlib:thorium_ingot"
+      }
+    }
+  ]
 }

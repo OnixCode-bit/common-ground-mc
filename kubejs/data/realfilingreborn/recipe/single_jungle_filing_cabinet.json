@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "realfilingreborn:single_jungle_filing_cabinet"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:jungle_planks"
+    },
+    "B": {
+      "tag": "c:chests"
+    }
+  }
+}

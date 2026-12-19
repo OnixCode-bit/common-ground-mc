@@ -1,11 +1,17 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/kale"
-    }
-  ],
   "result": {
     "id": "pamhc2crops:kaleseeditem"
-  }
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "kitchensink:unify/kale"
+      },
+      "subtracted": {
+        "item": "croptopia:kale"
+      }
+    }
+  ]
 }

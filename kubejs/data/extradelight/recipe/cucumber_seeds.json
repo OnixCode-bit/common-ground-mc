@@ -1,13 +1,13 @@
 {
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
-  "ingredients": [
-    {
-      "tag": "kitchensink:unify/cucumber"
-    }
-  ],
   "result": {
     "count": 1,
     "id": "extradelight:cucumber_seed"
-  }
+  },
+  "ingredients": [
+    {
+      "item": "extradelight:cucumber"
+    }
+  ]
 }

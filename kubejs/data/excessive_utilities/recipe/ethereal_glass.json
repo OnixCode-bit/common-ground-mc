@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 8,
+    "id": "excessive_utilities:ethereal_glass"
+  },
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:glass_blocks"
+      },
+      "subtracted": {
+        "item": "minecraft:tinted_glass"
+      }
+    },
+    "B": {
+      "item": "excessive_utilities:moon_stone"
+    }
+  }
+}
