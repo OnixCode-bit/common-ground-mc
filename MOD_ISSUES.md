@@ -14,7 +14,6 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [\[NoCube's\] Undergarden Delight (A Farmer's Delight Add-on)](https://www.curseforge.com/minecraft/mc-mods/undergarden-delight) | CurseForge page |
 | [Aaron](https://www.curseforge.com/minecraft/mc-mods/aaron) | [issues](https://github.com/Berry-Club/aaron-lib/issues) |
 | [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) | [issues](https://github.com/team-abnormals/abnormals-delight/issues) |
-| [Accelerated Decay](https://www.curseforge.com/minecraft/mc-mods/accelerated-decay) | [issues](https://github.com/Nanite/AcceleratedDecay/issues) |
 | [Ace's Spell Utils](https://www.curseforge.com/minecraft/mc-mods/aces-spell-utils) | CurseForge page |
 | [Actually Additions](https://www.curseforge.com/minecraft/mc-mods/actually-additions) | [issues](https://github.com/Ellpeck/ActuallyAdditions/issues) |
 | [Ad Astra](https://www.curseforge.com/minecraft/mc-mods/ad-astra) | [issues](https://github.com/terrarium-earth/Ad-Astra/issues) |
@@ -26,7 +25,6 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Advanced Hook Launchers](https://www.curseforge.com/minecraft/mc-mods/advanced-hook-launchers) | CurseForge page |
 | [Advanced Netherite (Forge / NeoForge)](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite) | [issues](https://github.com/Autovw/AdvancedNetherite/issues) |
 | [AdvancedAE](https://www.curseforge.com/minecraft/mc-mods/advancedae) | [issues](https://github.com/pedroksl/AdvancedAE/issues) |
-| [Advancement Plaques \[Neo/Forge\]](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques) | [issues](https://discord.gg/UCKjnamDaW) |
 | [AE2 Draconic Fusion Autocrafter](https://www.curseforge.com/minecraft/mc-mods/ae2-draconic-fusion-autocrafter) | CurseForge page |
 | [AE2 Import Export Card](https://www.curseforge.com/minecraft/mc-mods/ae2-import-export-card) | [issues](https://github.com/starforcraft/AE2-Import-Export-Card/issues) |
 | [AE2 JEI Integration](https://www.curseforge.com/minecraft/mc-mods/ae2-jei-integration) | [issues](https://github.com/Tamaized/AE2-JEI-Integration/issues) |
@@ -127,7 +125,6 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Baubley Heart Canisters](https://www.curseforge.com/minecraft/mc-mods/baubley-heart-canisters) | [issues](https://github.com/Radient-Sora/Baubley-Heart-Canisters/issues) |
 | [BBL Routers](https://www.curseforge.com/minecraft/mc-mods/bbl-routers) | CurseForge page |
 | [Beautify!](https://www.curseforge.com/minecraft/mc-mods/beautify-decorate) | [issues](https://github.com/Pandarix/Beautify/issues) |
-| [Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements) | [issues](https://github.com/way2muchnoise/BetterAdvancements/issues) |
 | [Better P2P](https://www.curseforge.com/minecraft/mc-mods/betterp2p) | [issues](https://github.com/LasmGratel/BetterP2P/issues) |
 | [Better Spawner Control](https://www.curseforge.com/minecraft/mc-mods/better-spawner-control) | [issues](https://github.com/Serilum/.issue-tracker/labels/Mod: Better Spawner Control) |
 | [Better Third Person](https://www.curseforge.com/minecraft/mc-mods/better-third-person) | CurseForge page |
@@ -507,6 +504,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Just Enough Effect Descriptions (JEED)](https://www.curseforge.com/minecraft/mc-mods/just-enough-effect-descriptions-jeed) | [issues](https://github.com/MehVahdJukaar/JustEnoughEffectDescriptions/issues) |
 | [Just Enough Immersive Multiblocks](https://www.curseforge.com/minecraft/mc-mods/just-enough-immersive-multiblocks) | [issues](https://github.com/sguest/jei-multiblocks/issues) |
 | [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) | [issues](https://github.com/mezz/JustEnoughItems/issues?q=is%3Aissue) |
+| [Just Enough Loading](https://www.curseforge.com/minecraft/mc-mods/just-enough-loading) | CurseForge page |
 | [Just Enough Mekanism Multiblocks](https://www.curseforge.com/minecraft/mc-mods/just-enough-mekanism-multiblocks) | [issues](https://github.com/gisellevonbingen-Minecraft/JustEnoughMekanismMultiblocks/issues) |
 | [Just Enough Resources (JER)](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer) | [issues](https://github.com/way2muchnoise/JustEnoughResources/issues) |
 | [Just Zoom](https://www.curseforge.com/minecraft/mc-mods/just-zoom) | [issues](https://github.com/Keksuccino/JustZoom/issues) |
