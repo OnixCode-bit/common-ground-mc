@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_counter",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_counter",
+    "fallback": "Mcwfurnitures Counter"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:acacia_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:birch_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:cherry_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:crimson_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:dark_oak_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:jungle_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:mangrove_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:oak_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:spruce_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:warped_counter"
+      }
+    ]
+  }
+}

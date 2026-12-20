@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwpaths_planks_path",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwpaths_planks_path",
+    "fallback": "Planks Path"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwpaths:acacia_planks_path"
+      },
+      {
+        "type": "item",
+        "id": "mcwpaths:bamboo_planks_path"
+      },
+      {
+        "type": "item",
+        "id": "mcwpaths:birch_planks_path"
+      },
+      {
+        "type": "item",
+        "id": "mcwpaths:cherry_planks_path"
+      },
+      {
+        "type": "item",
+        "id": "mcwpaths:crimson_planks_path"
+      },
+      {
+        "type": "item",
+        "id": "mcwpaths:dark_oak_planks_path"
+      },
+      {
+        "type": "item",
+        "id": "mcwpaths:jungle_planks_path"
+      },
+      {
+        "type": "item",
+        "id": "mcwpaths:mangrove_planks_path"
+      },
+      {
+        "type": "item",
+        "id": "mcwpaths:oak_planks_path"
+      },
+      {
+        "type": "item",
+        "id": "mcwpaths:spruce_planks_path"
+      },
+      {
+        "type": "item",
+        "id": "mcwpaths:warped_planks_path"
+      }
+    ]
+  }
+}

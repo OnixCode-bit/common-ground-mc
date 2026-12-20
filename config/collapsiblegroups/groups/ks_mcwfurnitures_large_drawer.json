@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_large_drawer",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_large_drawer",
+    "fallback": "Large Drawer"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:acacia_large_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:birch_large_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:cherry_large_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:crimson_large_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:dark_oak_large_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:jungle_large_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:mangrove_large_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:oak_large_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:spruce_large_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:warped_large_drawer"
+      }
+    ]
+  }
+}

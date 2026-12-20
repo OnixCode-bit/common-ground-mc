@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamicsandfriends_cookingforblockheads_fridge",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamicsandfriends_cookingforblockheads_fridge",
+    "fallback": "Dyenamics Cookingforblockheads Fridge"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_amber_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_aquamarine_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_bubblegum_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_cherenkov_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_conifer_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_fluorescent_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_honey_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_icy_blue_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_lavender_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_maroon_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_mint_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_navy_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_peach_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_persimmon_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_rose_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_spring_green_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_ultramarine_fridge"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_wine_fridge"
+      }
+    ]
+  }
+}

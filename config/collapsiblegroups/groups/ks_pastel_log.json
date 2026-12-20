@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_pastel_log",
+  "name": {
+    "translate": "collapsible_groups.group.ks_pastel_log",
+    "fallback": "Pastel Log"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "pastel:black_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:blue_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:brown_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:cyan_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:gray_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:green_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_blue_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_gray_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lime_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:magenta_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:orange_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:pink_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:purple_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:red_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:white_log"
+      },
+      {
+        "type": "item",
+        "id": "pastel:yellow_log"
+      }
+    ]
+  }
+}

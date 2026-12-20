@@ -1,0 +1,301 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "extended"
+	group: "31F2791D46746604"
+	icon: {
+		id: "extendedcrafting:ultimate_table"
+	}
+	id: "3CBDA1628902B16F"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "extendedcrafting:black_iron_ingot"
+			}
+			id: "0EAE683C9610264D"
+			rewards: [{
+				id: "4713C5824912EFA8"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5652DEFC844A7DA9"
+				item: { components: { "ftbfiltersystem:filter": "or(item(extendedcrafting:black_iron_ingot)item(extendedcrafting:black_iron_slate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["0EAE683C9610264D"]
+			icon: {
+				id: "extendedcrafting:luminessence"
+			}
+			id: "444D5B0D2FDF9190"
+			rewards: [{
+				id: "3929ACBE780B4F04"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "7DE6D19BD7F5DF09"
+				item: { components: { "ftbfiltersystem:filter": "or(item(extendedcrafting:luminessence)item(extendedcrafting:basic_component))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["444D5B0D2FDF9190"]
+			icon: {
+				id: "extendedcrafting:basic_table"
+			}
+			id: "07BADC4E73BA9B8C"
+			rewards: [{
+				id: "1F53454C451791F2"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "73C239D5B5E0BF3F"
+				item: { count: 1, id: "extendedcrafting:basic_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["07BADC4E73BA9B8C"]
+			icon: {
+				id: "extendedcrafting:advanced_table"
+			}
+			id: "0E5074A561430871"
+			rewards: [{
+				id: "6A8E8F81E47839FB"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "3FE78B6102E0BDF2"
+				item: { count: 1, id: "extendedcrafting:advanced_table" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["0E5074A561430871"]
+			icon: {
+				id: "extendedcrafting:elite_table"
+			}
+			id: "6CC2B0038E83FE5C"
+			rewards: [
+				{
+					id: "79892400C1EE861B"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2166D8D089F718FC"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0783E0275BADE3E8"
+				item: { count: 1, id: "extendedcrafting:elite_table" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6CC2B0038E83FE5C"]
+			icon: {
+				id: "extendedcrafting:ultimate_table"
+			}
+			id: "5C204E821B5DAEDF"
+			rewards: [
+				{
+					id: "73805C780701D982"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3A00E11B05390ABA"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "7DE0062D8503A301"
+				item: { count: 1, id: "extendedcrafting:ultimate_table" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["07BADC4E73BA9B8C"]
+			icon: {
+				id: "extendedcrafting:basic_auto_table"
+			}
+			id: "4B4C01CDBACD8208"
+			rewards: [{
+				id: "09BE0C9FD6DAAFB3"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "0B1B6C86F096A5FE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(extendedcrafting:basic_auto_table)item(extendedcrafting:advanced_auto_table)item(extendedcrafting:elite_auto_table))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["07BADC4E73BA9B8C"]
+			icon: {
+				id: "extendedcrafting:flux_crafter"
+			}
+			id: "31E001929A4AAD6F"
+			rewards: [{
+				id: "5503EEB1FEC6E606"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "73CCAE39C7108ECB"
+				item: { components: { "ftbfiltersystem:filter": "or(item(extendedcrafting:flux_crafter)item(extendedcrafting:pedestal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["31E001929A4AAD6F"]
+			icon: {
+				id: "extendedcrafting:ender_crafter"
+			}
+			id: "74FE1471A7328489"
+			optional: true
+			rewards: [{
+				id: "570AF03D41FF7DD3"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "273D77E8C50F318C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(extendedcrafting:ender_crafter)item(extendedcrafting:ender_alternator))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["31E001929A4AAD6F"]
+			icon: {
+				id: "extendedcrafting:crafting_core"
+			}
+			id: "2B8B558F2D24CC7F"
+			rewards: [
+				{
+					id: "17AC78F2397E3161"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3894542C526C9963"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7D2DB2047869D01C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(extendedcrafting:crafting_core)item(extendedcrafting:pedestal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2B8B558F2D24CC7F"]
+			icon: {
+				id: "extendedcrafting:compressor"
+			}
+			id: "179A89FA4AF43AB9"
+			rewards: [{
+				id: "79E5ABDB7C75F90B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7FA51D0F094710D1"
+				item: { count: 1, id: "extendedcrafting:compressor" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2B8B558F2D24CC7F"]
+			icon: {
+				id: "extendedcrafting:crystaltine_ingot"
+			}
+			id: "721A2D647394CB48"
+			rewards: [{
+				id: "1978289EF81F5955"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "71DD1D9D5275D2A7"
+				item: { count: 1, id: "extendedcrafting:crystaltine_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["721A2D647394CB48"]
+			icon: {
+				id: "extendedcrafting:the_ultimate_ingot"
+			}
+			id: "44486A1B0BA446BB"
+			rewards: [
+				{
+					id: "642C8AA6B4B1A25F"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "33874E7A8BB13086"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "442EEC0ACB5507EE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(extendedcrafting:the_ultimate_catalyst)item(extendedcrafting:the_ultimate_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

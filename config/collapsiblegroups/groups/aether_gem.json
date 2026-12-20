@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "aether_gem",
+  "name": {
+    "translate": "collapsible_groups.group.aether_gem",
+    "fallback": "Aether Gem"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:aether",
+              "apotheosis:purity": "flawed"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:aether",
+              "apotheosis:purity": "normal"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:aether",
+              "apotheosis:purity": "flawless"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:aether",
+              "apotheosis:purity": "perfect"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

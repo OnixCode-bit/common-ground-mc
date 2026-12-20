@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_fence_gate",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_fence_gate",
+    "fallback": "Productivetrees Fence Gate"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:aspen_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:black_cherry_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:brown_amber_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:holly_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:kapok_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:lime_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:mahogany_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:orange_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:peach_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:persimmon_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:red_maple_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:white_willow_fence_gate"
+      }
+    ]
+  }
+}

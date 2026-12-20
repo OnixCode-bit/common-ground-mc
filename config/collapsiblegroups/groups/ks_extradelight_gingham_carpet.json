@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_gingham_carpet",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_gingham_carpet",
+    "fallback": "Gingham Carpet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_black"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_blue"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_brown"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_cyan"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_gray"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_green"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_lime"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_magenta"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_orange"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_pink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_purple"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_red"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_white"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_carpet_yellow"
+      }
+    ]
+  }
+}

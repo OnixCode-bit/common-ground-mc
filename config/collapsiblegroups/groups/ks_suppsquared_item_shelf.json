@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "id": "ks_suppsquared_item_shelf",
+  "name": {
+    "translate": "collapsible_groups.group.ks_suppsquared_item_shelf",
+    "fallback": "Item Shelf"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "suppsquared:aether/item_shelf_skyroot"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:ars_nouveau/item_shelf_archwood"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:biomeswevegone/item_shelf_aspen"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:biomeswevegone/item_shelf_baobab"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:biomeswevegone/item_shelf_cypress"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:biomeswevegone/item_shelf_fir"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:biomeswevegone/item_shelf_holly"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:biomeswevegone/item_shelf_jacaranda"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:biomeswevegone/item_shelf_mahogany"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:biomeswevegone/item_shelf_maple"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:biomeswevegone/item_shelf_palm"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:biomeswevegone/item_shelf_pine"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:biomeswevegone/item_shelf_redwood"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:biomeswevegone/item_shelf_white_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:biomeswevegone/item_shelf_willow"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:crabbersdelight/item_shelf_palm"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:ecologics/item_shelf_maple"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:item_shelf_acacia"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:item_shelf_bamboo"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:item_shelf_birch"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:item_shelf_cherry"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:item_shelf_crimson"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:item_shelf_dark_oak"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:item_shelf_jungle"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:item_shelf_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:item_shelf_spruce"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:item_shelf_warped"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:meadow/item_shelf_pine"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_black"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_blue"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_brown"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_cyan"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_gray"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_green"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_lime"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_magenta"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_orange"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_pink"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_purple"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_red"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_white"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:pastel/item_shelf_yellow"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:productivetrees/item_shelf_aspen"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:productivetrees/item_shelf_black_cherry"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:productivetrees/item_shelf_brown_amber"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:productivetrees/item_shelf_holly"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:productivetrees/item_shelf_kapok"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:productivetrees/item_shelf_lime"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:productivetrees/item_shelf_mahogany"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:productivetrees/item_shelf_orange"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:productivetrees/item_shelf_peach"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:productivetrees/item_shelf_persimmon"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:productivetrees/item_shelf_red_maple"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:productivetrees/item_shelf_white_willow"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:regions_unexplored/item_shelf_baobab"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:regions_unexplored/item_shelf_cypress"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:regions_unexplored/item_shelf_kapok"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:regions_unexplored/item_shelf_maple"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:regions_unexplored/item_shelf_palm"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:regions_unexplored/item_shelf_pine"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:regions_unexplored/item_shelf_redwood"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:regions_unexplored/item_shelf_willow"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:thaumon/item_shelf_greatwood"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:thaumon/item_shelf_silverwood"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:tropicraft/item_shelf_mahogany"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:tropicraft/item_shelf_palm"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:twilightforest/item_shelf_mangrove"
+      }
+    ]
+  }
+}

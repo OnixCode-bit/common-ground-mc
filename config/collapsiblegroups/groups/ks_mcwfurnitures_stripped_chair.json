@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_stripped_chair",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_stripped_chair",
+    "fallback": "Stripped Chair"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_warped_chair"
+      }
+    ]
+  }
+}

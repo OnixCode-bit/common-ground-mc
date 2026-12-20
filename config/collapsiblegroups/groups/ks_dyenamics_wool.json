@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamics_wool",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamics_wool",
+    "fallback": "Wool"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamics:amber_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:aquamarine_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:bubblegum_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:cherenkov_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:conifer_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:fluorescent_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:honey_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:icy_blue_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:lavender_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:maroon_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:mint_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:navy_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:peach_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:persimmon_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:rose_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:spring_green_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:ultramarine_wool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:wine_wool"
+      }
+    ]
+  }
+}

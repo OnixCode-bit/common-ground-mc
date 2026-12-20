@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_create_window",
+  "name": {
+    "translate": "collapsible_groups.group.ks_create_window",
+    "fallback": "Window"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "create:acacia_window"
+      },
+      {
+        "type": "item",
+        "id": "create:bamboo_window"
+      },
+      {
+        "type": "item",
+        "id": "create:birch_window"
+      },
+      {
+        "type": "item",
+        "id": "create:cherry_window"
+      },
+      {
+        "type": "item",
+        "id": "create:crimson_window"
+      },
+      {
+        "type": "item",
+        "id": "create:dark_oak_window"
+      },
+      {
+        "type": "item",
+        "id": "create:jungle_window"
+      },
+      {
+        "type": "item",
+        "id": "create:mangrove_window"
+      },
+      {
+        "type": "item",
+        "id": "create:oak_window"
+      },
+      {
+        "type": "item",
+        "id": "create:spruce_window"
+      },
+      {
+        "type": "item",
+        "id": "create:warped_window"
+      }
+    ]
+  }
+}

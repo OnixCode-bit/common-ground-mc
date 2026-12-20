@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwstairs_platform",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwstairs_platform",
+    "fallback": "Platform"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwstairs:acacia_platform"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:birch_platform"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:cherry_platform"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:crimson_platform"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:dark_oak_platform"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:jungle_platform"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:mangrove_platform"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:oak_platform"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:spruce_platform"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:warped_platform"
+      }
+    ]
+  }
+}

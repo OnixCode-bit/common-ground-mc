@@ -1,54 +1,68 @@
 {
-  "type": "extendedcrafting:shaped_table",
-  "pattern": [
-    "N12321N",
-    "4EFFFE4",
-    "5F6Q6F5",
-    "7FQXQF7",
-    "5F6Q6F5",
-    "4EFFFE4",
-    "N12321N"
-  ],
-  "key": {
-    "1": {
-      "item": "mekanism:pellet_antimatter"
-    },
-    "2": {
-      "item": "evolvedmekanism:alloy_exoversal"
-    },
-    "3": {
-      "item": "ae2:singularity"
-    },
-    "4": {
-      "item": "allthecompressed:nitro_crystal_block_2x"
-    },
-    "5": {
-      "item": "bigreactors:insanite_block"
-    },
-    "6": {
-      "item": "industrialforegoing:machine_frame_supreme"
-    },
-    "7": {
-      "item": "oritech:unholy_intelligence"
-    },
-    "E": {
-      "tag": "kitchensink:unify/ender_star"
-    },
-    "F": {
-      "item": "extendedcrafting:flux_star"
-    },
-    "N": {
-      "item": "allthecompressed:nether_star_block_2x"
-    },
-    "Q": {
-      "item": "fluxnetworks:gargantuan_flux_storage"
-    },
-    "X": {
-      "item": "draconicevolution:chaotic_core"
-    }
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "draconicevolution:chaotic_core"
   },
+  "ingredients": [
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "mekanism:pellet_antimatter"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "evolvedmekanism:alloy_exoversal"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "enderio_endergy:stellar_alloy_block"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "powah:nitro_crystal_block"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "bigreactors:insanite_block"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "industrialforegoing:machine_frame_supreme"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "oritech:unholy_intelligence"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "fluxnetworks:gargantuan_flux_storage"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "allthecompressed:nether_star_block_2x"
+      }
+    }
+  ],
   "result": {
-    "id": "kitchensink:tech_core",
-    "count": 1
-  }
+    "count": 1,
+    "id": "kitchensink:tech_core"
+  },
+  "techLevel": "chaotic",
+  "totalEnergy": 512000000
 }

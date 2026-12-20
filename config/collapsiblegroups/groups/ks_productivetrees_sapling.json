@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_sapling",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_sapling",
+    "fallback": "Productivetrees Sapling"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:aspen_sapling"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:black_cherry_sapling"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:brown_amber_sapling"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:holly_sapling"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:kapok_sapling"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:lime_sapling"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:mahogany_sapling"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:orange_sapling"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:peach_sapling"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:persimmon_sapling"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:red_maple_sapling"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:white_willow_sapling"
+      }
+    ]
+  }
+}

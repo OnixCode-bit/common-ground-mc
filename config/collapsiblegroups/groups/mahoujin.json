@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "mahoujin",
+  "name": {
+    "translate": "collapsible_groups.group.mahoujin",
+    "fallback": "Mahoujin"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_probability_alter"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_cup_of_heaven"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_ordered_displacement"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_catalyst_exchange"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_power_consolidation"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_equivalent_displacement"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_chronal_exchange"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_ascension"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_scrying"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_durability_exchange"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_drain_life_barrier"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_raise_enclosure"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_alchemical_exchange"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_gravity_barrier"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_contract"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_tangible_barrier"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_displacement_barrier"
+      },
+      {
+        "type": "stepsword.mahoutsukai.integration.jei.MahoujinJeiIngredient",
+        "id": "mahoutsukai:mahoujin/mahoujin_alarm_barrier"
+      }
+    ]
+  }
+}

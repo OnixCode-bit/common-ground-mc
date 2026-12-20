@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "kitchen_cabinet",
+  "name": {
+    "translate": "collapsible_groups.group.kitchen_cabinet",
+    "fallback": "Kitchen Cabinet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "cookingforblockheads:cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:white_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:orange_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:magenta_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:light_blue_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:yellow_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:lime_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:pink_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:gray_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:light_gray_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:cyan_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:purple_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:black_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:red_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:green_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:brown_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:blue_cabinet"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivemetalworks_foundry_drain",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivemetalworks_foundry_drain",
+    "fallback": "Foundry Drain"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivemetalworks:black_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:blue_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:brown_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:cyan_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:gray_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:green_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:light_blue_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:light_gray_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:lime_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:magenta_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:orange_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:pink_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:purple_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:red_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:white_foundry_drain"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:yellow_foundry_drain"
+      }
+    ]
+  }
+}

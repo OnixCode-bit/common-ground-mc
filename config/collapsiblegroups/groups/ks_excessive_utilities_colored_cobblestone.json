@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_excessive_utilities_colored_cobblestone",
+  "name": {
+    "translate": "collapsible_groups.group.ks_excessive_utilities_colored_cobblestone",
+    "fallback": "Colored Cobblestone"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_cobblestone_yellow"
+      }
+    ]
+  }
+}

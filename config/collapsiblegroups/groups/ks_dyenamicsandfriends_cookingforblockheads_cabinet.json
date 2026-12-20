@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamicsandfriends_cookingforblockheads_cabinet",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamicsandfriends_cookingforblockheads_cabinet",
+    "fallback": "Dyenamics Cookingforblockheads Cabinet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_amber_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_aquamarine_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_bubblegum_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_cherenkov_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_conifer_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_fluorescent_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_honey_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_icy_blue_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_lavender_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_maroon_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_mint_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_navy_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_peach_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_persimmon_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_rose_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_spring_green_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_ultramarine_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_wine_cabinet"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "reinforced_plastic_block",
+  "name": {
+    "translate": "collapsible_groups.group.reinforced_plastic_block",
+    "fallback": "Reinforced Plastic Block"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanismadditions:pink_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:brown_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:white_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:yellow_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:magenta_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:red_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:aqua_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:lime_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:light_blue_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:gray_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:light_gray_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:orange_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:purple_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:dark_red_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:cyan_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:green_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:blue_reinforced_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:black_reinforced_plastic"
+      }
+    ]
+  }
+}

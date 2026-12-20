@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_xycraft_world_aurey_block_fx",
+  "name": {
+    "translate": "collapsible_groups.group.ks_xycraft_world_aurey_block_fx",
+    "fallback": "Aurey Block Fx"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_black"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_blue"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_brown"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_cyan"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_gray"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_green"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_lime"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_magenta"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_orange"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_pink"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_purple"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_red"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_white"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:aurey_block_fx_yellow"
+      }
+    ]
+  }
+}

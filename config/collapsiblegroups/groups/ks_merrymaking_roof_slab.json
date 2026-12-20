@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_merrymaking_roof_slab",
+  "name": {
+    "translate": "collapsible_groups.group.ks_merrymaking_roof_slab",
+    "fallback": "Roof Slab"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "merrymaking:acacia_roof_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:bamboo_roof_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:birch_roof_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:cherry_roof_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:crimson_roof_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:dark_oak_roof_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:jungle_roof_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:mangrove_roof_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:oak_roof_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:spruce_roof_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:warped_roof_slab"
+      }
+    ]
+  }
+}

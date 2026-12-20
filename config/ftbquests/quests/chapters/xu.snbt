@@ -1,0 +1,311 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "xu"
+	group: "7CB65E0817012991"
+	icon: {
+		id: "excessive_utilities:ender_quarry"
+	}
+	id: "2A062156A43D7AC4"
+	images: [ ]
+	order_index: 44
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "excessive_utilities:furnace_generator"
+			}
+			id: "3606AD59E6CC1D5F"
+			rewards: [{
+				id: "4C73CAE8023B3060"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "378967FFEFE606E7"
+				item: { components: { "ftbfiltersystem:filter": "or(item(excessive_utilities:furnace_generator)item(excessive_utilities:survivalist_generator)item(excessive_utilities:culinary_generator)item(excessive_utilities:magmatic_generator))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["3606AD59E6CC1D5F"]
+			icon: {
+				id: "excessive_utilities:ender_generator"
+			}
+			id: "779522AAA61BE81A"
+			optional: true
+			rewards: [{
+				id: "62ED6E9B799551AB"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5A72134F95C41A12"
+				item: { count: 1, id: "excessive_utilities:ender_generator" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["3606AD59E6CC1D5F"]
+			icon: {
+				id: "excessive_utilities:transfer_pipe"
+			}
+			id: "4EA2088D5204FAEC"
+			rewards: [{
+				id: "5010CACCB9829483"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				count: 8L
+				id: "06CA50D9180AB2CD"
+				item: { count: 1, id: "excessive_utilities:transfer_pipe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["4EA2088D5204FAEC"]
+			icon: {
+				id: "excessive_utilities:energy_transfer_node"
+			}
+			id: "5AC336FE7707001B"
+			rewards: [
+				{
+					id: "39C9EAD2673DBFB5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "11A51C317D1AEDF3"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "33FC26CE1F395877"
+				item: { components: { "ftbfiltersystem:filter": "or(item(excessive_utilities:energy_transfer_node)item(excessive_utilities:item_transfer_node)item(excessive_utilities:fluid_transfer_node))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5AC336FE7707001B"]
+			icon: {
+				id: "excessive_utilities:ender_infused_obsidian"
+			}
+			id: "0B154A6902BECB23"
+			rewards: [{
+				id: "7B6D3139541C3A1D"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				count: 4L
+				id: "4D4C9133E532B3EE"
+				item: { count: 1, id: "excessive_utilities:ender_infused_obsidian" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0B154A6902BECB23"]
+			icon: {
+				id: "excessive_utilities:qed"
+			}
+			id: "78980C554A781AB8"
+			rewards: [
+				{
+					id: "220719BA9D78FE9D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "26B4939D26CCB215"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7F38FF8FFE5AAB9D"
+				item: { count: 1, id: "excessive_utilities:qed" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78980C554A781AB8"]
+			icon: {
+				id: "excessive_utilities:item_retrieval_node"
+			}
+			id: "006BDEDCAA4D093E"
+			optional: true
+			rewards: [{
+				id: "06F1800AB4AAC920"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2DF33D78006F5C8A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(excessive_utilities:item_retrieval_node)item(excessive_utilities:energy_retrieval_node))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3606AD59E6CC1D5F"]
+			icon: {
+				id: "excessive_utilities:filing_cabinet"
+			}
+			id: "580F4A83D0783895"
+			optional: true
+			rewards: [{
+				id: "38BDD4B1F99302DF"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "286D8704D03B360B"
+				item: { count: 1, id: "excessive_utilities:filing_cabinet" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["580F4A83D0783895"]
+			icon: {
+				id: "excessive_utilities:bag_of_holding"
+			}
+			id: "4213A81DDC1A0E77"
+			optional: true
+			rewards: [{
+				id: "797D63B0785C5D24"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3F1EF7826E718362"
+				item: { count: 1, id: "excessive_utilities:bag_of_holding" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["4EA2088D5204FAEC"]
+			icon: {
+				id: "excessive_utilities:tesseract"
+			}
+			id: "74FE4764968F4DDB"
+			rewards: [{
+				id: "27B7BC5715F5C645"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "0B3921F631D21A78"
+				item: { count: 1, id: "excessive_utilities:tesseract" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["580F4A83D0783895"]
+			icon: {
+				id: "excessive_utilities:peaceful_table"
+			}
+			id: "121C8EF6F05ED5AA"
+			optional: true
+			rewards: [{
+				id: "4A90999EDCF90CDE"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0E0CD7977E3D765B"
+				item: { count: 1, id: "excessive_utilities:peaceful_table" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["78980C554A781AB8"]
+			icon: {
+				id: "excessive_utilities:destruction_pickaxe"
+			}
+			id: "7654C10D3DB0B4DC"
+			optional: true
+			rewards: [
+				{
+					id: "2E85659817FEE27F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4D700561401C0E21"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "0E1A9BCB58DF6D82"
+				item: { count: 1, id: "excessive_utilities:destruction_pickaxe" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78980C554A781AB8"]
+			icon: {
+				id: "excessive_utilities:ender_quarry"
+			}
+			id: "31A5919E76D93613"
+			rewards: [
+				{
+					id: "382C2C642B7CBA09"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "3D37E3A5770E584B"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "1F28326E2C128C69"
+				item: { count: 1, id: "excessive_utilities:ender_quarry" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+	]
+}

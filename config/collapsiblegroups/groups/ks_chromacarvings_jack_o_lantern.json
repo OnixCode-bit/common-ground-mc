@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_chromacarvings_jack_o_lantern",
+  "name": {
+    "translate": "collapsible_groups.group.ks_chromacarvings_jack_o_lantern",
+    "fallback": "Jack O Lantern"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chromacarvings:black_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:blue_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:brown_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:cyan_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:gray_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:green_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:light_blue_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:light_gray_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:lime_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:magenta_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:orange_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:pink_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:purple_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:red_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:white_jack_o_lantern"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:yellow_jack_o_lantern"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_bibliocraft_fancy_iron_lamp",
+  "name": {
+    "translate": "collapsible_groups.group.ks_bibliocraft_fancy_iron_lamp",
+    "fallback": "Fancy Iron Lamp"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "bibliocraft:black_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:blue_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:brown_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cyan_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:gray_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:green_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_blue_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_gray_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:lime_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:magenta_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:orange_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:pink_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:purple_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:red_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:white_fancy_iron_lamp"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:yellow_fancy_iron_lamp"
+      }
+    ]
+  }
+}

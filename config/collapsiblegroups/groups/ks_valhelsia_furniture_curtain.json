@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_valhelsia_furniture_curtain",
+  "name": {
+    "translate": "collapsible_groups.group.ks_valhelsia_furniture_curtain",
+    "fallback": "Valhelsia Furniture Curtain"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_curtain"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_curtain"
+      }
+    ]
+  }
+}

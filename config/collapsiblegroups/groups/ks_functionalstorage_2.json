@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_functionalstorage_2",
+  "name": {
+    "translate": "collapsible_groups.group.ks_functionalstorage_2",
+    "fallback": "Drawer 1x2"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "functionalstorage:acacia_2"
+      },
+      {
+        "type": "item",
+        "id": "functionalstorage:birch_2"
+      },
+      {
+        "type": "item",
+        "id": "functionalstorage:cherry_2"
+      },
+      {
+        "type": "item",
+        "id": "functionalstorage:crimson_2"
+      },
+      {
+        "type": "item",
+        "id": "functionalstorage:dark_oak_2"
+      },
+      {
+        "type": "item",
+        "id": "functionalstorage:jungle_2"
+      },
+      {
+        "type": "item",
+        "id": "functionalstorage:mangrove_2"
+      },
+      {
+        "type": "item",
+        "id": "functionalstorage:oak_2"
+      },
+      {
+        "type": "item",
+        "id": "functionalstorage:spruce_2"
+      },
+      {
+        "type": "item",
+        "id": "functionalstorage:warped_2"
+      }
+    ]
+  }
+}

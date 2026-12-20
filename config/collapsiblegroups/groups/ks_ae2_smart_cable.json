@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "id": "ks_ae2_smart_cable",
+  "name": {
+    "translate": "collapsible_groups.group.ks_ae2_smart_cable",
+    "fallback": "Smart Cable"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:amber_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:aquamarine_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:black_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:blue_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:brown_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:bubblegum_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:cherenkov_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:conifer_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:cyan_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluorescent_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:gray_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:green_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:honey_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:icy_blue_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:lavender_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:light_blue_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:light_gray_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:lime_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:magenta_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:maroon_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:mint_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:navy_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:orange_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:peach_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:persimmon_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:pink_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:purple_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:red_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:rose_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:spring_green_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:ultramarine_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:white_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:wine_smart_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:yellow_smart_cable"
+      }
+    ]
+  }
+}

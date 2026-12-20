@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_double_wardrobe",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_double_wardrobe",
+    "fallback": "Double Wardrobe"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:acacia_double_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:birch_double_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:cherry_double_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:crimson_double_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:dark_oak_double_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:jungle_double_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:mangrove_double_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:oak_double_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:spruce_double_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:warped_double_wardrobe"
+      }
+    ]
+  }
+}

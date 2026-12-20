@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamicsandfriends_cookingforblockheads_oven",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamicsandfriends_cookingforblockheads_oven",
+    "fallback": "Dyenamics Cookingforblockheads Oven"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_amber_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_aquamarine_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_bubblegum_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_cherenkov_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_conifer_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_fluorescent_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_honey_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_icy_blue_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_lavender_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_maroon_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_mint_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_navy_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_peach_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_persimmon_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_rose_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_spring_green_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_ultramarine_oven"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_wine_oven"
+      }
+    ]
+  }
+}

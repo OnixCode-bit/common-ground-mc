@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_swamp_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_swamp_door",
+    "fallback": "Swamp Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_swamp_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_swamp_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_swamp_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_swamp_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_swamp_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_swamp_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_swamp_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_swamp_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_swamp_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_swamp_door"
+      }
+    ]
+  }
+}

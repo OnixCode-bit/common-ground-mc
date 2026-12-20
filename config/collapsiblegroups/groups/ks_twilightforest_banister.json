@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_twilightforest_banister",
+  "name": {
+    "translate": "collapsible_groups.group.ks_twilightforest_banister",
+    "fallback": "Banister"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "twilightforest:acacia_banister"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:bamboo_banister"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:birch_banister"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:cherry_banister"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:crimson_banister"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_oak_banister"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:jungle_banister"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_banister"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:oak_banister"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:spruce_banister"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:warped_banister"
+      }
+    ]
+  }
+}

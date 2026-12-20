@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamicsandfriends_productivebees_petrified",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamicsandfriends_productivebees_petrified",
+    "fallback": "Dyenamics Productivebees Petrified"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_amber_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_aquamarine_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_bubblegum_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_cherenkov_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_conifer_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_fluorescent_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_honey_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_icy_blue_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_lavender_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_maroon_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_mint_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_navy_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_peach_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_persimmon_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_rose_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_spring_green_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_ultramarine_petrified_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:productivebees_wine_petrified_honey"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "etheric_gem",
+  "name": {
+    "translate": "collapsible_groups.group.etheric_gem",
+    "fallback": "Etheric Gem"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "apothic_compats:malum/etheric",
+              "apotheosis:purity": "cracked"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "apothic_compats:malum/etheric",
+              "apotheosis:purity": "chipped"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "apothic_compats:malum/etheric",
+              "apotheosis:purity": "flawed"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "apothic_compats:malum/etheric",
+              "apotheosis:purity": "normal"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "apothic_compats:malum/etheric",
+              "apotheosis:purity": "flawless"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "apothic_compats:malum/etheric",
+              "apotheosis:purity": "perfect"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_twilightforest_drying_rack",
+  "name": {
+    "translate": "collapsible_groups.group.ks_twilightforest_drying_rack",
+    "fallback": "Twilightforest Drying Rack"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "twilightforest:acacia_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:bamboo_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:birch_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:cherry_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:crimson_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_oak_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:jungle_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:oak_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:spruce_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:warped_drying_rack"
+      }
+    ]
+  }
+}

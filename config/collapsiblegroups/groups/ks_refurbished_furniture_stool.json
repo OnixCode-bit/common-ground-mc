@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_refurbished_furniture_stool",
+  "name": {
+    "translate": "collapsible_groups.group.ks_refurbished_furniture_stool",
+    "fallback": "Refurbished Furniture Stool"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "refurbished_furniture:black_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:blue_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:brown_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:cyan_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:gray_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:green_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:light_blue_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:light_gray_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:lime_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:magenta_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:orange_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:pink_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:purple_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:red_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:white_stool"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:yellow_stool"
+      }
+    ]
+  }
+}

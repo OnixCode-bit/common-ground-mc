@@ -8,7 +8,6 @@ assets/auroral/lang/en_us.json
 assets/biomeswevegone/lang/en_us.json
 assets/brewinandchewin/lang/en_us.json
 assets/butchercraft/lang/en_us.json
-assets/cocktailsdelight/lang/en_us.json
 assets/crabbersdelight/lang/en_us.json
 assets/create/lang/en_us.json
 assets/crittersandcompanions/lang/en_us.json

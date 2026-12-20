@@ -1,0 +1,316 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "roots"
+	group: "5EAE308D346065D4"
+	icon: {
+		id: "roots:mortar"
+	}
+	id: "0BDAC3229DF78180"
+	images: [ ]
+	order_index: 42
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "roots:wildroot"
+			}
+			id: "7EA7CD90BE6BEFAC"
+			rewards: [{
+				id: "7441176DAAC86639"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "53362D5B4E295173"
+				item: { count: 1, id: "roots:wildroot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["7EA7CD90BE6BEFAC"]
+			icon: {
+				id: "roots:stone_knife"
+			}
+			id: "548A4C60F0553021"
+			rewards: [{
+				id: "74CBE652F2179C7B"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "33C29818558AE492"
+				item: { components: { "ftbfiltersystem:filter": "or(item(roots:stone_knife)item(roots:iron_knife))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7EA7CD90BE6BEFAC"]
+			icon: {
+				id: "roots:mortar"
+			}
+			id: "687E8DD7448641FD"
+			rewards: [{
+				id: "634D1042B1E80DB6"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "5F95ABE2FE5201C4"
+				item: { components: { "ftbfiltersystem:filter": "or(item(roots:mortar)item(roots:pestle))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["548A4C60F0553021"]
+			icon: {
+				id: "roots:runestone"
+			}
+			id: "2B1494F1A565A261"
+			rewards: [{
+				id: "620F6BD793604E65"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				count: 8L
+				id: "1AB63D629E7A7BFD"
+				item: { count: 1, id: "roots:runestone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2B1494F1A565A261"]
+			icon: {
+				id: "roots:grove_crafter"
+			}
+			id: "152E98C09A8C3349"
+			rewards: [{
+				id: "27E5773FE844F7CE"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C96382B509CEB7F"
+				item: { count: 1, id: "roots:grove_crafter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["152E98C09A8C3349"]
+			icon: {
+				id: "roots:herb_pouch"
+			}
+			id: "18B3EA9A0A646E91"
+			optional: true
+			rewards: [{
+				id: "7F332A1FBD275BC9"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0EDA5CC0F7E741EA"
+				item: { count: 1, id: "roots:herb_pouch" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["152E98C09A8C3349"]
+			icon: {
+				id: "roots:pyre"
+			}
+			id: "1D3A4A2C8648C191"
+			rewards: [{
+				id: "062C5ACF36812F96"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "2E7824103FA78FDE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(roots:pyre)item(roots:soul_pyre))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D3A4A2C8648C191"]
+			icon: {
+				id: "roots:ritual_pedestal"
+			}
+			id: "305A0BFD8B7C19F5"
+			rewards: [{
+				id: "402BB5F71EB7C504"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				count: 4L
+				id: "250E91B82A9B9BBD"
+				item: { count: 1, id: "roots:ritual_pedestal" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["152E98C09A8C3349"]
+			icon: {
+				id: "roots:gramary"
+			}
+			id: "6E7BDED0DC4CCB37"
+			rewards: [{
+				id: "70936760B15BEB31"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "58C3D0F16F941EA1"
+				item: { count: 1, id: "roots:gramary" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6E7BDED0DC4CCB37"]
+			icon: {
+				id: "roots:empty_spell"
+			}
+			id: "40218D99D40C4EF2"
+			rewards: [{
+				id: "4105D2A57282F72F"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "71028130FFB9E908"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B1494F1A565A261"]
+			icon: {
+				id: "roots:elemental_soil"
+			}
+			id: "49379446126B997A"
+			optional: true
+			rewards: [{
+				id: "6A0AD5975B50BBBD"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6226F01F00F0A88E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(roots:elemental_soil)item(roots:magmatic_soil)item(roots:aqueous_soil)item(roots:caelic_soil)item(roots:terran_soil))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2B1494F1A565A261"]
+			icon: {
+				id: "alltheores:silver_ingot"
+			}
+			id: "489661BE22D59771"
+			rewards: [{
+				id: "7E166FB64FDA699E"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				count: 4L
+				id: "29BD48AEA78D740D"
+				item: { count: 1, id: "alltheores:silver_ingot" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["489661BE22D59771"]
+			icon: {
+				id: "roots:warded_sword"
+			}
+			id: "040E3AFDBB1303B3"
+			rewards: [{
+				id: "4AC2945935927AD6"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "48EBAA76F5D48F61"
+				item: { components: { "ftbfiltersystem:filter": "or(item(roots:wardstone)item(roots:wardstone_brick))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7EA7CD90BE6BEFAC"]
+			icon: {
+				id: "roots:aubergine"
+			}
+			id: "37FD55418C1FC89E"
+			optional: true
+			rewards: [{
+				id: "34F47750837CAE8F"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4A6D4987EDD25460"
+				item: { components: { "ftbfiltersystem:filter": "or(item(roots:aubergine)item(roots:cooked_aubergine)item(roots:aubergine_salad))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["040E3AFDBB1303B3"]
+			icon: {
+				id: "roots:beetle_helmet"
+			}
+			id: "759C670ED7BB1096"
+			optional: true
+			rewards: [{
+				id: "0A78EEEF7AA72EB5"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5B7C551E5A69661A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(roots:beetle_helmet)item(roots:beetle_boots)item(roots:beetle_leggings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -2.5d
+		}
+	]
+}

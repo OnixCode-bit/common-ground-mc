@@ -8,7 +8,7 @@
 	}
 	id: "11569FFA6FC2983E"
 	images: [ ]
-	order_index: 2
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -37,7 +37,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["40D994A74D1F5378"]
@@ -56,7 +56,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -2.5d
+			y: -12.5d
 		}
 		{
 			dependencies: ["40D994A74D1F5378"]
@@ -74,8 +74,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(farmersdelight:wild_crops)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 5.0d
+			x: -2.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["4551848B1CF1F646"]
@@ -94,8 +94,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:seeds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 5.0d
+			x: -5.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["231389269A885153"]
@@ -121,8 +121,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:crops)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 5.0d
+			x: -7.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["231389269A885153"]
@@ -143,8 +143,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:fruits)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 7.5d
+			x: -5.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["073F4E78912C4B94"]
@@ -165,8 +165,8 @@
 				item: { count: 1, id: "farmersdelight:rich_soil" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 5.0d
+			x: -10.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["073F4E78912C4B94"]
@@ -186,8 +186,8 @@
 				item: { count: 1, id: "farmingforblockheads:red_fertilizer" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 7.5d
+			x: -7.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["40D994A74D1F5378"]
@@ -205,8 +205,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:tools/knife)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 0.0d
+			x: 0.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["2819FB2125209207"]
@@ -224,8 +224,8 @@
 				item: { count: 1, id: "farmersdelight:cutting_board" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 0.0d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["231389269A885153"]
@@ -244,8 +244,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:crops/tomato)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 7.5d
+			x: -5.0d
+			y: -12.5d
 		}
 		{
 			dependencies: ["231389269A885153"]
@@ -264,8 +264,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:crops/rice)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 2.5d
+			x: -7.5d
+			y: -12.5d
 		}
 		{
 			dependencies: ["3E14645689849AF6"]
@@ -283,8 +283,8 @@
 				item: { count: 1, id: "farmersdelight:stove" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6FE82F0E52CC334E"]
@@ -311,7 +311,7 @@
 				item: { count: 1, id: "farmersdelight:cooking_pot" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -330,8 +330,8 @@
 				item: { count: 1, id: "farmersdelight:skillet" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 2.5d
+			x: 2.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["335871F725153BB5"]
@@ -349,7 +349,7 @@
 				item: { count: 1, id: "farmersdelight:beef_stew" }
 				type: "item"
 			}]
-			x: 12.5d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -368,7 +368,7 @@
 				item: { count: 1, id: "farmersdelight:fried_rice" }
 				type: "item"
 			}]
-			x: 15.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
@@ -387,7 +387,7 @@
 				item: { count: 1, id: "farmersdelight:pasta_with_meatballs" }
 				type: "item"
 			}]
-			x: 17.5d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -408,7 +408,7 @@
 				item: { count: 1, id: "farmersdelight:roast_chicken_block" }
 				type: "item"
 			}]
-			x: 20.0d
+			x: 10.0d
 			y: 0.0d
 		}
 		{
@@ -427,7 +427,7 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:foods/cheese)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 2.5d
 			y: -5.0d
 		}
 		{
@@ -447,7 +447,7 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(kitchensink:unify/dough)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 5.0d
 			y: -5.0d
 		}
 		{
@@ -466,7 +466,7 @@
 				item: { count: 1, id: "pamhc2foodcore:potitem" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 7.5d
 			y: -5.0d
 		}
 		{
@@ -492,7 +492,7 @@
 				item: { count: 1, id: "pamhc2foodcore:grilledcheeseitem" }
 				type: "item"
 			}]
-			x: 12.5d
+			x: 10.0d
 			y: -5.0d
 		}
 		{
@@ -516,8 +516,8 @@
 				item: { count: 1, id: "croptopia:cooking_pot" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -7.5d
+			x: 5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["4C38A8DC6D2ADF0A"]
@@ -537,8 +537,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:juices)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: -7.5d
+			x: 7.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["335871F725153BB5"]
@@ -556,8 +556,8 @@
 				item: { count: 1, id: "brewinandchewin:keg" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 2.5d
+			x: -2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["11191EC770097ECD"]
@@ -575,8 +575,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(kitchensink:unify/beer)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 2.5d
+			x: -5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["11191EC770097ECD"]
@@ -596,8 +596,8 @@
 				item: { count: 1, id: "brewinandchewin:flaxen_cheese_wheel" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 5.0d
+			x: -2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["335871F725153BB5"]
@@ -615,8 +615,8 @@
 				item: { count: 1, id: "extradelight:wooden_spoon" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: -2.5d
+			x: 0.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["2C739E74BBC49B92"]
@@ -634,8 +634,8 @@
 				item: { count: 1, id: "extradelight:mixing_bowl" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: -2.5d
+			x: -2.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["73CCD9C7B03B3A0D"]
@@ -653,8 +653,8 @@
 				item: { count: 1, id: "extradelight:oven" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: -2.5d
+			x: -5.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["713EB660D684B288"]
@@ -672,8 +672,8 @@
 				item: { count: 1, id: "cookingforblockheads:recipe_book" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: -10.0d
+			x: 2.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["62706C45C01E5D73"]
@@ -700,8 +700,8 @@
 				item: { count: 1, id: "cookingforblockheads:cooking_table" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -10.0d
+			x: 5.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["3D220F6C4D5CCD2F"]
@@ -721,8 +721,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(cookingforblockheads:fridges)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: -10.0d
+			x: 7.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["3D220F6C4D5CCD2F"]
@@ -749,8 +749,8 @@
 				item: { count: 1, id: "farmersdelight:honey_glazed_ham_block" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -12.5d
+			x: 5.0d
+			y: -10.0d
 		}
 	]
 }

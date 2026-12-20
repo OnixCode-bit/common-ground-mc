@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_pastel_lamp",
+  "name": {
+    "translate": "collapsible_groups.group.ks_pastel_lamp",
+    "fallback": "Pastel Lamp"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "pastel:black_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:blue_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:brown_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:cyan_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:gray_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:green_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_blue_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_gray_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lime_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:magenta_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:orange_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:pink_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:purple_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:red_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:white_lamp"
+      },
+      {
+        "type": "item",
+        "id": "pastel:yellow_lamp"
+      }
+    ]
+  }
+}

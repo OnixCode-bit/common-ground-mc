@@ -1,0 +1,394 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "colonies"
+	group: "11126F25DD9ABA67"
+	icon: {
+		id: "minecolonies:blockhutbuilder"
+	}
+	id: "21A91F42ACAD414E"
+	images: [ ]
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecolonies:supplycampdeployer"
+			}
+			id: "1AFE61C9226C39F7"
+			rewards: [{
+				id: "1A15AF6C5066F080"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "231800A426B44B88"
+				item: { count: 1, id: "minecolonies:supplycampdeployer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1AFE61C9226C39F7"]
+			icon: {
+				id: "minecolonies:blockhutcitizen"
+			}
+			id: "4EF72250EBF4D0B1"
+			rewards: [{
+				id: "147D99C0965AEBB7"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "4DEEC4E68C1DCC21"
+				item: { count: 1, id: "minecolonies:blockhutcitizen" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1AFE61C9226C39F7"]
+			icon: {
+				id: "minecolonies:blockhutbuilder"
+			}
+			id: "15F30092C08E49A8"
+			rewards: [
+				{
+					id: "0CB9BA15CABAADC1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5F1E64DE16DD699D"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6DBF2C79764F2DFC"
+				item: { count: 1, id: "minecolonies:blockhutbuilder" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1AFE61C9226C39F7"]
+			icon: {
+				id: "minecolonies:clipboard"
+			}
+			id: "3AFFCF965AF7E83D"
+			optional: true
+			rewards: [{
+				id: "0276D5F51C6FD6E9"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2C7DEE2DC2C41540"
+				item: { count: 1, id: "minecolonies:clipboard" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["15F30092C08E49A8"]
+			icon: {
+				id: "minecolonies:blockhutwarehouse"
+			}
+			id: "72C9899335CAF8D1"
+			rewards: [{
+				id: "3EA305A2BAA2E61D"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "00FB6961ECE6CA3F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecolonies:blockhutwarehouse)item(minecolonies:blockpostbox))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72C9899335CAF8D1"]
+			icon: {
+				id: "minecolonies:blockhutlumberjack"
+			}
+			id: "1DEB3E956A95FE59"
+			rewards: [{
+				id: "122DA2AF7D80DCB1"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "0293EC548C5AB302"
+				item: { count: 1, id: "minecolonies:blockhutlumberjack" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["72C9899335CAF8D1"]
+			icon: {
+				id: "minecolonies:blockhutfarmer"
+			}
+			id: "28411521B9829EBE"
+			rewards: [{
+				id: "22F93681707F636A"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "64D51A07D65F6E72"
+				item: { count: 1, id: "minecolonies:blockhutfarmer" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72C9899335CAF8D1"]
+			icon: {
+				id: "minecolonies:blockhutminer"
+			}
+			id: "24FB5D3D83186BDA"
+			rewards: [{
+				id: "1403A501D5C23CB9"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "3CB352977EFFB578"
+				item: { count: 1, id: "minecolonies:blockhutminer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["28411521B9829EBE"]
+			icon: {
+				id: "minecolonies:blockhutcook"
+			}
+			id: "7EEEFC93B25FD6EB"
+			rewards: [{
+				id: "6303AD9E275C10EB"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "7452EE3D780B27DA"
+				item: { count: 1, id: "minecolonies:blockhutcook" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15F30092C08E49A8"]
+			icon: {
+				id: "minecolonies:blockhutguardtower"
+			}
+			id: "557FFDCEB321863B"
+			rewards: [
+				{
+					id: "051F4FDEB58185FD"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "644EEB5A2F3E4EF6"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "769A66A4C158E0AF"
+				item: { count: 1, id: "minecolonies:blockhutguardtower" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["557FFDCEB321863B"]
+			icon: {
+				id: "minecolonies:blockhutbarracks"
+			}
+			id: "5434E419CEF948DF"
+			rewards: [{
+				id: "2F0F32D0E1506446"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "0D5D1214B9497F58"
+				item: { count: 1, id: "minecolonies:blockhutbarracks" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["24FB5D3D83186BDA"]
+			icon: {
+				id: "minecolonies:blockhutsmeltery"
+			}
+			id: "257D7BBF6F18C436"
+			rewards: [{
+				id: "1D1A404841794CBC"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "66EF2A7B4E1EDC2D"
+				item: { count: 1, id: "minecolonies:blockhutsmeltery" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24FB5D3D83186BDA"]
+			icon: {
+				id: "minecolonies:blockhutcrusher"
+			}
+			id: "2101827AB348E516"
+			optional: true
+			rewards: [{
+				id: "31249E17035C5727"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "03B0963A83B193B2"
+				item: { count: 1, id: "minecolonies:blockhutcrusher" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["15F30092C08E49A8"]
+			icon: {
+				id: "minecolonies:blockhutuniversity"
+			}
+			id: "5E8A5259B7D36107"
+			rewards: [
+				{
+					id: "22D6D69B246BCF31"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5EB575DE044E7523"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4073993681F323C4"
+				item: { count: 1, id: "minecolonies:blockhutuniversity" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5E8A5259B7D36107"]
+			icon: {
+				id: "minecolonies:blockhuttavern"
+			}
+			id: "690EB87BCAFC1021"
+			rewards: [{
+				id: "343D410421D70325"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "0B507ECBD733F594"
+				item: { count: 1, id: "minecolonies:blockhuttavern" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3AFFCF965AF7E83D"]
+			icon: {
+				id: "structurize:sceptergold"
+			}
+			id: "656ACB224137E0DD"
+			optional: true
+			rewards: [{
+				id: "4580545F080928CA"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4F892074E3CDD9CF"
+				item: { components: { "ftbfiltersystem:filter": "or(item(structurize:sceptergold)item(structurize:shapetool)item(structurize:blocksubstitution))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["656ACB224137E0DD"]
+			icon: {
+				id: "domum_ornamentum:architectscutter"
+			}
+			id: "039BBC2D03092E2A"
+			optional: true
+			rewards: [{
+				id: "13652D879E67879D"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "65387DA399AABB54"
+				item: { count: 1, id: "domum_ornamentum:architectscutter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["690EB87BCAFC1021"]
+			icon: {
+				id: "minecolonies:questlog"
+			}
+			id: "1A7C01A3CF4CF7FF"
+			optional: true
+			rewards: [{
+				id: "17A577D624D30875"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "16B8423BC09B76DA"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+	]
+}

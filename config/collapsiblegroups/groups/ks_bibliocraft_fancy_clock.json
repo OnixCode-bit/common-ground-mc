@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_bibliocraft_fancy_clock",
+  "name": {
+    "translate": "collapsible_groups.group.ks_bibliocraft_fancy_clock",
+    "fallback": "Fancy Clock"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "bibliocraft:acacia_fancy_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:bamboo_fancy_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:birch_fancy_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cherry_fancy_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:crimson_fancy_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:dark_oak_fancy_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:jungle_fancy_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:mangrove_fancy_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:oak_fancy_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:spruce_fancy_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:warped_fancy_clock"
+      }
+    ]
+  }
+}

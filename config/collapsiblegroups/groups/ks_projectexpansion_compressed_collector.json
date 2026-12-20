@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_projectexpansion_compressed_collector",
+  "name": {
+    "translate": "collapsible_groups.group.ks_projectexpansion_compressed_collector",
+    "fallback": "Compressed Collector"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "projectexpansion:blue_compressed_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:cyan_compressed_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:green_compressed_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:lime_compressed_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:magenta_compressed_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:orange_compressed_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:pink_compressed_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:purple_compressed_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:red_compressed_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:violet_compressed_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:white_compressed_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:yellow_compressed_collector"
+      }
+    ]
+  }
+}

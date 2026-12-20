@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "aerocloud_gem",
+  "name": {
+    "translate": "collapsible_groups.group.aerocloud_gem",
+    "fallback": "Aerocloud Gem"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:aerocloud",
+              "apotheosis:purity": "cracked"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:aerocloud",
+              "apotheosis:purity": "chipped"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:aerocloud",
+              "apotheosis:purity": "flawed"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:aerocloud",
+              "apotheosis:purity": "normal"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:aerocloud",
+              "apotheosis:purity": "flawless"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:aerocloud",
+              "apotheosis:purity": "perfect"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

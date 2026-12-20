@@ -1,0 +1,1438 @@
+{
+  "schema_version": 1,
+  "id": "tipped_arrows_copy",
+  "name": {
+    "translate": "collapsible_groups.group.tipped_arrows_copy",
+    "fallback": "Tipped Arrows Copy"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:tipped_arrow"
+      },
+      {
+        "type": "item",
+        "id": "cataclysm:void_scatter_arrow"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:absorption",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 187
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:absorption",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 281
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:absorption",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 2,
+                    "duration": 937
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:blindness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 93
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:fire_resistance",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 93
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:haste",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 93
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:haste",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 187
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:saturation",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 9,
+                    "duration": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:saturation",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 8,
+                    "duration": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:saturation",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 7,
+                    "duration": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:saturation",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 6,
+                    "duration": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:saturation",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 5,
+                    "duration": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:resistance",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 281
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:resistance",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 218
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:regeneration",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 93
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:regeneration",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 31
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:poison",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "honey",
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 93
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:night_vision",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 218
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:nausea",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 62
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:mining_fatigue",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 2,
+                    "duration": 375
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:mining_fatigue",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 312
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:mining_fatigue",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 62
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:jump_boost",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 843
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:jump_boost",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 218
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:invisibility",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 62
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:instant_health",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:instant_health",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:instant_damage",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 2,
+                    "duration": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:instant_damage",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:instant_damage",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:hunger",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 93
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:health_boost",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 2,
+                    "duration": 937
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:health_boost",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 281
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:health_boost",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 187
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:saturation",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 10,
+                    "duration": 1
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:slowness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 62
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:slowness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 125
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:speed",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 218
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:speed",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 281
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:speed",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 2,
+                    "duration": 375
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:strength",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 93
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:strength",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 187
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:water_breathing",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 93
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:weakness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 62
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:weakness",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 125
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:wither",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 31
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "minecraft:wither",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 62
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "reliquary:cure",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 62
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "reliquary:cure",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 1,
+                    "duration": 62
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "reliquary:flight",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "duration": 62
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "reliquary:cure",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 3,
+                    "duration": 62
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "reliquary:tipped_arrow",
+            "components": {
+              "minecraft:potion_contents": {
+                "custom_effects": [
+                  {
+                    "id": "reliquary:cure",
+                    "show_icon": true,
+                    "neoforge:cures": [
+                      "milk",
+                      "protected_by_totem"
+                    ],
+                    "amplifier": 2,
+                    "duration": 62
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "wyrmroost:blue_geode_tipped_arrow"
+      },
+      {
+        "type": "item",
+        "id": "wyrmroost:red_geode_tipped_arrow"
+      },
+      {
+        "type": "item",
+        "id": "wyrmroost:purple_geode_tipped_arrow"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:aethersent_arrow"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:glacite_arrow"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:malarite_arrow"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:amaramber_arrow"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:thioquartz_arrow"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:air_sac_arrow"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:spiral_arrow"
+      },
+      {
+        "type": "item",
+        "id": "pastel:malachite_glass_arrow"
+      },
+      {
+        "type": "item",
+        "id": "pastel:topaz_glass_arrow"
+      },
+      {
+        "type": "item",
+        "id": "pastel:amethyst_glass_arrow"
+      },
+      {
+        "type": "item",
+        "id": "pastel:citrine_glass_arrow"
+      },
+      {
+        "type": "item",
+        "id": "pastel:onyx_glass_arrow"
+      },
+      {
+        "type": "item",
+        "id": "pastel:moonstone_glass_arrow"
+      },
+      {
+        "type": "item",
+        "id": "quark:torch_arrow"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:quill_arrow"
+      },
+      {
+        "type": "item",
+        "id": "roots:living_arrow"
+      },
+      {
+        "type": "item",
+        "id": "sgjourney:trinium_arrow"
+      },
+      {
+        "type": "item",
+        "id": "iceandfire:amphithere_arrow"
+      },
+      {
+        "type": "item",
+        "id": "iceandfire:sea_serpent_arrow"
+      },
+      {
+        "type": "item",
+        "id": "iceandfire:hydra_arrow"
+      },
+      {
+        "type": "item",
+        "id": "iceandfire:dragonbone_arrow"
+      },
+      {
+        "type": "item",
+        "id": "iceandfire:stymphalian_arrow"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:rope_arrow"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:amplify_arrow"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:split_arrow"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:pierce_arrow"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:boom_arrow"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:draco_arcanus_arrow"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:voracious_arrow"
+      },
+      {
+        "type": "item",
+        "id": "minecolonies:firearrow"
+      },
+      {
+        "type": "item",
+        "id": "ascended_quark:ambrosium_torch_arrow"
+      },
+      {
+        "type": "item",
+        "id": "dungeonsdelight:gunk_arrow"
+      }
+    ]
+  }
+}

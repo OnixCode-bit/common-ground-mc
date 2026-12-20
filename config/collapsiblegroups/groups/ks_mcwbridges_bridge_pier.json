@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwbridges_bridge_pier",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwbridges_bridge_pier",
+    "fallback": "Bridge Pier"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwbridges:acacia_bridge_pier"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:bamboo_bridge_pier"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:birch_bridge_pier"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:cherry_bridge_pier"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:crimson_bridge_pier"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:dark_oak_bridge_pier"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:jungle_bridge_pier"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:mangrove_bridge_pier"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:oak_bridge_pier"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:spruce_bridge_pier"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:warped_bridge_pier"
+      }
+    ]
+  }
+}

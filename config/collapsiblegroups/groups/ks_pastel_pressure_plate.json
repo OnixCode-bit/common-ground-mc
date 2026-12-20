@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_pastel_pressure_plate",
+  "name": {
+    "translate": "collapsible_groups.group.ks_pastel_pressure_plate",
+    "fallback": "Pastel Pressure Plate"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "pastel:black_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:blue_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:brown_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:cyan_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:gray_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:green_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_blue_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_gray_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lime_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:magenta_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:orange_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:pink_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:purple_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:red_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:white_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:yellow_pressure_plate"
+      }
+    ]
+  }
+}

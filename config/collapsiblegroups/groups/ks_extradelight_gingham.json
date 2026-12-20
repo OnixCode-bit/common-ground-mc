@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_gingham",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_gingham",
+    "fallback": "Gingham"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:gingham_black"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_blue"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_brown"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_cyan"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_gray"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_green"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_lime"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_magenta"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_orange"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_pink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_purple"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_red"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_white"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingham_yellow"
+      }
+    ]
+  }
+}

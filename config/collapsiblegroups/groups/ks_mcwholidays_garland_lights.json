@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwholidays_garland_lights",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwholidays_garland_lights",
+    "fallback": "Garland Lights"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwholidays:garland_blue_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:garland_green_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:garland_orange_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:garland_purple_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:garland_red_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:garland_yellow_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:white_garland_blue_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:white_garland_green_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:white_garland_orange_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:white_garland_purple_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:white_garland_red_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:white_garland_yellow_lights"
+      }
+    ]
+  }
+}

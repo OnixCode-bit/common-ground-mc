@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_refurbished_furniture_grill",
+  "name": {
+    "translate": "collapsible_groups.group.ks_refurbished_furniture_grill",
+    "fallback": "Grill"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "refurbished_furniture:black_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:blue_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:brown_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:cyan_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:gray_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:green_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:light_blue_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:light_gray_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:lime_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:magenta_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:orange_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:pink_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:purple_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:red_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:white_grill"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:yellow_grill"
+      }
+    ]
+  }
+}

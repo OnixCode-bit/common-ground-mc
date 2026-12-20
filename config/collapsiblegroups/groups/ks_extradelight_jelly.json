@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_jelly",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_jelly",
+    "fallback": "Jelly"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:jelly_black"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_blue"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_brown"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_cyan"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_green"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_lime"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_magenta"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_orange"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_pink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_purple"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_red"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_white"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_yellow"
+      }
+    ]
+  }
+}

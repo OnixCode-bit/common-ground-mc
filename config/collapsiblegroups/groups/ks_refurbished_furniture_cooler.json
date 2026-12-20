@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_refurbished_furniture_cooler",
+  "name": {
+    "translate": "collapsible_groups.group.ks_refurbished_furniture_cooler",
+    "fallback": "Cooler"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "refurbished_furniture:black_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:blue_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:brown_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:cyan_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:gray_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:green_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:light_blue_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:light_gray_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:lime_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:magenta_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:orange_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:pink_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:purple_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:red_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:white_cooler"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:yellow_cooler"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_dried_corn_fence",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_dried_corn_fence",
+    "fallback": "Dried Corn Fence"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:acacia_dried_corn_fence"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_dried_corn_fence"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_dried_corn_fence"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_dried_corn_fence"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_dried_corn_fence"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_dried_corn_fence"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_dried_corn_fence"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_dried_corn_fence"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_dried_corn_fence"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_dried_corn_fence"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_dried_corn_fence"
+      }
+    ]
+  }
+}

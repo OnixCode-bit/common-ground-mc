@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "id": "ks_supplementaries_way_sign",
+  "name": {
+    "translate": "collapsible_groups.group.ks_supplementaries_way_sign",
+    "fallback": "Way Sign"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "supplementaries:aether/way_sign_skyroot"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:ars_nouveau/way_sign_archwood"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/way_sign_aspen"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/way_sign_baobab"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/way_sign_cypress"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/way_sign_fir"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/way_sign_holly"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/way_sign_jacaranda"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/way_sign_mahogany"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/way_sign_maple"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/way_sign_palm"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/way_sign_pine"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/way_sign_redwood"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/way_sign_white_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/way_sign_willow"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:crabbersdelight/way_sign_palm"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:ecologics/way_sign_maple"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:meadow/way_sign_pine"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_black"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_blue"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_brown"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_cyan"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_gray"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_green"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_lime"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_magenta"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_orange"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_pink"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_purple"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_red"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_white"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:pastel/way_sign_yellow"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:productivetrees/way_sign_aspen"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:productivetrees/way_sign_black_cherry"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:productivetrees/way_sign_brown_amber"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:productivetrees/way_sign_holly"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:productivetrees/way_sign_kapok"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:productivetrees/way_sign_lime"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:productivetrees/way_sign_mahogany"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:productivetrees/way_sign_orange"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:productivetrees/way_sign_peach"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:productivetrees/way_sign_persimmon"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:productivetrees/way_sign_red_maple"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:productivetrees/way_sign_white_willow"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/way_sign_baobab"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/way_sign_cypress"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/way_sign_kapok"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/way_sign_maple"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/way_sign_palm"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/way_sign_pine"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/way_sign_redwood"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/way_sign_willow"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:thaumon/way_sign_greatwood"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:thaumon/way_sign_silverwood"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:tropicraft/way_sign_mahogany"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:tropicraft/way_sign_palm"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:twilightforest/way_sign_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_acacia"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_bamboo"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_birch"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_cherry"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_crimson"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_dark_oak"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_jungle"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_oak"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_spruce"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:way_sign_warped"
+      }
+    ]
+  }
+}

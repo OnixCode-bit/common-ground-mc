@@ -1,0 +1,94 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "draconicevolution:chaotic_sword"
+    },
+    "A": {
+      "item": "allthemodium:alloy_sword"
+    },
+    "B": {
+      "item": "mysticalagriculture:awakened_supremium_sword"
+    },
+    "C": {
+      "item": "projecte:rm_sword"
+    },
+    "D": {
+      "item": "justdirethings:eclipsealloy_sword"
+    },
+    "E": {
+      "item": "evolvedmekanism:noctis_rozuli_sword"
+    },
+    "F": {
+      "item": "iceandfire:dragonsteel_lightning_sword"
+    },
+    "G": {
+      "item": "deeperdarker:warden_sword"
+    },
+    "H": {
+      "item": "simplymore:netherite_grandsword"
+    },
+    "I": {
+      "item": "iceandfire:dragonsteel_fire_sword"
+    },
+    "J": {
+      "item": "iceandfire:dragonsteel_ice_sword"
+    },
+    "K": {
+      "item": "simplyswords:netherite_claymore"
+    },
+    "L": {
+      "item": "wstweaks:immolation_blade"
+    },
+    "M": {
+      "item": "gaze:spirit_saber"
+    },
+    "N": {
+      "item": "advancednetherite:netherite_diamond_sword"
+    },
+    "O": {
+      "item": "twilightforest:fiery_sword"
+    },
+    "P": {
+      "item": "draconicevolution:draconic_sword"
+    },
+    "Q": {
+      "item": "undergarden:forgotten_sword"
+    },
+    "R": {
+      "item": "eternal_starlight:moonring_greatsword"
+    },
+    "S": {
+      "item": "born_in_chaos_v1:darkwarblade"
+    },
+    "T": {
+      "item": "somakespells:hallow_sword"
+    },
+    "U": {
+      "item": "minecraft:netherite_sword"
+    },
+    "V": {
+      "item": "aquamirae:shatterblade"
+    },
+    "W": {
+      "item": "malum:soul_stained_steel_sword"
+    },
+    "Y": {
+      "item": "cognition:cognitive_sword"
+    }
+  },
+  "pattern": [
+    "IJKLM",
+    "NABCO",
+    "PDXEQ",
+    "RFGHS",
+    "TUVWY"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kitchensink:blade_nexus"
+  },
+  "show_notification": false
+}

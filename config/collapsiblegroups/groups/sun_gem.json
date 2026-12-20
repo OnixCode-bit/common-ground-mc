@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "sun_gem",
+  "name": {
+    "translate": "collapsible_groups.group.sun_gem",
+    "fallback": "Sun Gem"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:sun",
+              "apotheosis:purity": "flawed"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:sun",
+              "apotheosis:purity": "normal"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:sun",
+              "apotheosis:purity": "flawless"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "aether_apotheosis:sun",
+              "apotheosis:purity": "perfect"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

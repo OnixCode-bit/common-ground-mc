@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "id": "ks_snowyspirit_sled",
+  "name": {
+    "translate": "collapsible_groups.group.ks_snowyspirit_sled",
+    "fallback": "Sled"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "snowyspirit:aether/sled_skyroot"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:ars_nouveau/sled_archwood"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:biomeswevegone/sled_aspen"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:biomeswevegone/sled_baobab"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:biomeswevegone/sled_cypress"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:biomeswevegone/sled_fir"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:biomeswevegone/sled_holly"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:biomeswevegone/sled_jacaranda"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:biomeswevegone/sled_mahogany"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:biomeswevegone/sled_maple"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:biomeswevegone/sled_palm"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:biomeswevegone/sled_pine"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:biomeswevegone/sled_redwood"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:biomeswevegone/sled_white_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:biomeswevegone/sled_willow"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:crabbersdelight/sled_palm"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:ecologics/sled_maple"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:meadow/sled_pine"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_black"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_blue"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_brown"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_cyan"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_gray"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_green"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_lime"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_magenta"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_orange"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_pink"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_purple"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_red"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_white"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:pastel/sled_yellow"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:productivetrees/sled_aspen"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:productivetrees/sled_black_cherry"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:productivetrees/sled_holly"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:productivetrees/sled_kapok"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:productivetrees/sled_lime"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:productivetrees/sled_mahogany"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:productivetrees/sled_orange"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:productivetrees/sled_peach"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:productivetrees/sled_persimmon"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:productivetrees/sled_red_maple"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:productivetrees/sled_white_willow"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:regions_unexplored/sled_baobab"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:regions_unexplored/sled_cypress"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:regions_unexplored/sled_kapok"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:regions_unexplored/sled_maple"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:regions_unexplored/sled_palm"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:regions_unexplored/sled_pine"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:regions_unexplored/sled_redwood"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:regions_unexplored/sled_willow"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:sled_acacia"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:sled_bamboo"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:sled_birch"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:sled_cherry"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:sled_dark_oak"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:sled_jungle"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:sled_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:sled_oak"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:sled_spruce"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:thaumon/sled_greatwood"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:thaumon/sled_silverwood"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:tropicraft/sled_mahogany"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:tropicraft/sled_palm"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:twilightforest/sled_mangrove"
+      }
+    ]
+  }
+}

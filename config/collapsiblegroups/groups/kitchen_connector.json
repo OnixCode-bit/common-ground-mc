@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "kitchen_connector",
+  "name": {
+    "translate": "collapsible_groups.group.kitchen_connector",
+    "fallback": "Kitchen Connector"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "cookingforblockheads:connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:white_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:orange_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:magenta_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:light_blue_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:yellow_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:lime_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:pink_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:gray_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:light_gray_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:cyan_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:purple_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:blue_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:brown_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:green_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:red_connector"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:black_connector"
+      }
+    ]
+  }
+}

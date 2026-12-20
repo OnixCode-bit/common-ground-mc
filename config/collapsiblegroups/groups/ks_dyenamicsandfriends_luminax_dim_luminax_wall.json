@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamicsandfriends_luminax_dim_luminax_wall",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamicsandfriends_luminax_dim_luminax_wall",
+    "fallback": "Dyenamics Luminax Dim Luminax Wall"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_amber_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_aquamarine_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_bubblegum_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_cherenkov_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_conifer_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_fluorescent_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_honey_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_icy_blue_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_lavender_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_maroon_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_mint_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_navy_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_peach_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_persimmon_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_rose_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_spring_green_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_ultramarine_luminax_wall"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:luminax_dim_wine_luminax_wall"
+      }
+    ]
+  }
+}

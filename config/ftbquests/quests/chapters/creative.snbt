@@ -1,0 +1,837 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "creative"
+	group: "31F2791D46746604"
+	icon: {
+		id: "evolvedmekanism:alloy_creative"
+	}
+	id: "565AE3DF85FC15E1"
+	images: [ ]
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "extendedcrafting:elite_table"
+			}
+			id: "61423F20690EC00D"
+			rewards: [{
+				id: "7D833E493F9A38A5"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "54826D08816F9E0E"
+				item: { count: 1, id: "extendedcrafting:elite_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["61423F20690EC00D"]
+			icon: {
+				id: "kitchensink:tech_core"
+			}
+			id: "6C0FEE511B67D427"
+			rewards: [{
+				id: "09BF7F1220DF3C90"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "7EBCC9D2922D8E2C"
+				item: { count: 1, id: "kitchensink:tech_core" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6C0FEE511B67D427"]
+			icon: {
+				id: "kitchensink:infinite_gear"
+			}
+			id: "2EB0FD97B6D00234"
+			rewards: [{
+				id: "251D632A56450202"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "61FA519F0177504C"
+				item: { count: 1, id: "kitchensink:infinite_gear" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6C0FEE511B67D427"]
+			icon: {
+				id: "kitchensink:network_crystal"
+			}
+			id: "6181BF21DB887CDF"
+			rewards: [{
+				id: "6EBFA7BF7C57038F"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "2D9D0E85F9AF6EFF"
+				item: { count: 1, id: "kitchensink:network_crystal" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["61423F20690EC00D"]
+			icon: {
+				id: "kitchensink:arcane_essence"
+			}
+			id: "792D7C24E84F3FAA"
+			rewards: [{
+				id: "4D520118B4DFCDA0"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "457702D57461D84D"
+				item: { count: 1, id: "kitchensink:arcane_essence" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["792D7C24E84F3FAA"]
+			icon: {
+				id: "kitchensink:creation_seed"
+			}
+			id: "18025742F3A29152"
+			rewards: [{
+				id: "38D8FF6AF1A75376"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "51653409CF74720B"
+				item: { count: 1, id: "kitchensink:creation_seed" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["792D7C24E84F3FAA"]
+			icon: {
+				id: "kitchensink:dragon_heart"
+			}
+			id: "14579876C1ADF6FB"
+			rewards: [{
+				id: "260595DFEAB4A147"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "0BC43DE7BEF95FC4"
+				item: { count: 1, id: "kitchensink:dragon_heart" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["14579876C1ADF6FB"]
+			icon: {
+				id: "kitchensink:primordial_matter"
+			}
+			id: "50CEBEDB6A466F80"
+			rewards: [{
+				id: "541B6D16DF18563E"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "4469AFE17BB03E3E"
+				item: { count: 1, id: "kitchensink:primordial_matter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["14579876C1ADF6FB"]
+			icon: {
+				id: "kitchensink:dimensional_shard"
+			}
+			id: "2F8498E7EE697816"
+			rewards: [{
+				id: "51266887999EC3A0"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "46FFDD527EEF02DA"
+				item: { count: 1, id: "kitchensink:dimensional_shard" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["14579876C1ADF6FB"]
+			icon: {
+				id: "kitchensink:atm_core"
+			}
+			id: "52D07C40AEE6FC8A"
+			rewards: [{
+				id: "5F64B3E9C595DB6D"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "51F3C2EFC73169D2"
+				item: { count: 1, id: "kitchensink:atm_core" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6C0FEE511B67D427"]
+			icon: {
+				id: "kitchensink:energy_core"
+			}
+			id: "26B3E78B8A4EA345"
+			rewards: [{
+				id: "02AD0EADB4AC9EFE"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "3B8BE5FEE5D15AF1"
+				item: { count: 1, id: "kitchensink:energy_core" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["792D7C24E84F3FAA"]
+			icon: {
+				id: "kitchensink:machine_core"
+			}
+			id: "47E440938A301D94"
+			rewards: [{
+				id: "279672C1CC92DD23"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "58AFA93DDE08ADEE"
+				item: { count: 1, id: "kitchensink:machine_core" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["50CEBEDB6A466F80"]
+			icon: {
+				id: "kitchensink:arsenal_core"
+			}
+			id: "375DF46B9FE9B65F"
+			rewards: [{
+				id: "48D21E4EB9733943"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "222BD0E36D2BEEA8"
+				item: { count: 1, id: "kitchensink:arsenal_core" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["375DF46B9FE9B65F"]
+			icon: {
+				id: "kitchensink:blade_nexus"
+			}
+			id: "462C4ED535150CE9"
+			rewards: [{
+				id: "39F33EC2E0D3043F"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "26B7BE9768A90A8F"
+				item: { count: 1, id: "kitchensink:blade_nexus" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["61423F20690EC00D"]
+			icon: {
+				id: "extendedcrafting:ultimate_table"
+			}
+			id: "08DC8F7FE843FAEE"
+			rewards: [{
+				id: "27261B4FF2862F5F"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0E8799C03CBEA0B7"
+				item: { count: 1, id: "extendedcrafting:ultimate_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["08DC8F7FE843FAEE"]
+			icon: {
+				id: "evolvedmekanism:alloy_creative"
+			}
+			id: "2A856460C73A68BB"
+			rewards: [{
+				id: "371B29AAFECEB7FB"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "79E9FB8F36F150E9"
+				item: { count: 1, id: "evolvedmekanism:alloy_creative" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A856460C73A68BB"]
+			icon: {
+				id: "ae2:creative_energy_cell"
+			}
+			id: "7F81E671AD2A9D80"
+			rewards: [{
+				id: "44A7C49328DA22C1"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5F8CE102389B279A"
+				item: { count: 1, id: "ae2:creative_energy_cell" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F81E671AD2A9D80"]
+			icon: {
+				id: "draconicevolution:creative_op_capacitor"
+			}
+			id: "48760E73B6F075CC"
+			rewards: [{
+				id: "7859D72125AA48A2"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "618FDA454457E998"
+				item: { count: 1, id: "draconicevolution:creative_op_capacitor" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F81E671AD2A9D80"]
+			icon: {
+				id: "powah:energy_cell_creative"
+			}
+			id: "467796DA89CC1B7B"
+			rewards: [{
+				id: "5712F2ADFF70F377"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "69FE4D8A85DD2E4D"
+				item: { count: 1, id: "powah:energy_cell_creative" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7F81E671AD2A9D80"]
+			icon: {
+				id: "mekanism:creative_energy_cube"
+			}
+			id: "0FE5B498D0A6B693"
+			rewards: [{
+				id: "78BF7B8D71961E00"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "06C8C48742D1EDEB"
+				item: { count: 1, id: "mekanism:creative_energy_cube" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["48760E73B6F075CC"]
+			icon: {
+				id: "enderio:creative_power"
+			}
+			id: "2237A2AACD202956"
+			rewards: [{
+				id: "3EDA127A492F0DEF"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4144B1AFA67F9C09"
+				item: { count: 1, id: "enderio:creative_power" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48760E73B6F075CC"]
+			icon: {
+				id: "create:creative_motor"
+			}
+			id: "19600FFBF5C1F7AE"
+			rewards: [{
+				id: "65FB21B10E455DA8"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "11ADDDABF60ADE8A"
+				item: { count: 1, id: "create:creative_motor" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["467796DA89CC1B7B"]
+			icon: {
+				id: "rftoolspower:dimensionalcell_creative"
+			}
+			id: "5E74016E00B59518"
+			rewards: [{
+				id: "3CBAEF923E3B08F5"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7BA726E619A45F6A"
+				item: { count: 1, id: "rftoolspower:dimensionalcell_creative" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0FE5B498D0A6B693"]
+			icon: {
+				id: "evolvedmekanism:creative_induction_cell"
+			}
+			id: "03537EE3BFF373D3"
+			rewards: [{
+				id: "36E825C9D4039553"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "40E5245DA79FD2FC"
+				item: { count: 1, id: "evolvedmekanism:creative_induction_cell" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0FE5B498D0A6B693"]
+			icon: {
+				id: "evolvedmekanism:creative_solar_generator"
+			}
+			id: "0A80827D15C09F04"
+			rewards: [{
+				id: "319A83B328769E6C"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0919F164CCFC95E6"
+				item: { count: 1, id: "evolvedmekanism:creative_solar_generator" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2A856460C73A68BB"]
+			icon: {
+				id: "mekanism:creative_fluid_tank"
+			}
+			id: "719B9FF8891F2297"
+			rewards: [{
+				id: "176DA7491657742C"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "634EDD7ED092757B"
+				item: { count: 1, id: "mekanism:creative_fluid_tank" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["719B9FF8891F2297"]
+			icon: {
+				id: "mekanism:creative_chemical_tank"
+			}
+			id: "5311D4D3EF7D3214"
+			rewards: [{
+				id: "7B38C71BB29ADBDA"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "769B3C92DEBDB1E6"
+				item: { count: 1, id: "mekanism:creative_chemical_tank" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["719B9FF8891F2297"]
+			icon: {
+				id: "create:creative_fluid_tank"
+			}
+			id: "4D72741101978C31"
+			rewards: [{
+				id: "1753E96C44185069"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "352045C29498C3B9"
+				item: { count: 1, id: "create:creative_fluid_tank" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["719B9FF8891F2297"]
+			icon: {
+				id: "oritech:creative_tank_block"
+			}
+			id: "1CFD3AAB8353D913"
+			rewards: [{
+				id: "226DC24742809863"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "6E8C0B1F37EE0E88"
+				item: { count: 1, id: "oritech:creative_tank_block" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5311D4D3EF7D3214"]
+			icon: {
+				id: "ars_nouveau:creative_source_jar"
+			}
+			id: "016DD5ED570B584C"
+			rewards: [{
+				id: "0CFD68A3F50448F3"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0014E88DA42B30B6"
+				item: { count: 1, id: "ars_nouveau:creative_source_jar" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["016DD5ED570B584C"]
+			icon: {
+				id: "ars_nouveau:creative_spell_book"
+			}
+			id: "062BFCEF9BFF47E3"
+			rewards: [{
+				id: "327E68ABD09E344E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "16E10A210CF1F28A"
+				item: { count: 1, id: "ars_nouveau:creative_spell_book" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["016DD5ED570B584C"]
+			icon: {
+				id: "evilcraft:creative_blood_drop"
+			}
+			id: "056A66C64498DB94"
+			rewards: [{
+				id: "12EF192640BBDA72"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5BC2FD9373EDD347"
+				item: { count: 1, id: "evilcraft:creative_blood_drop" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["062BFCEF9BFF47E3"]
+			icon: {
+				id: "neovitae:activation_crystal_creative"
+			}
+			id: "59C601141C604BF3"
+			rewards: [{
+				id: "65EE03099D032462"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "3D839341C164D094"
+				item: { count: 1, id: "neovitae:activation_crystal_creative" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59C601141C604BF3"]
+			icon: {
+				id: "mysticalagradditions:creative_essence"
+			}
+			id: "676A7AC7ECA66450"
+			rewards: [{
+				id: "39E5BD4562D2FCCB"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "55ADB5B10855E9DB"
+				item: { count: 1, id: "mysticalagradditions:creative_essence" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A856460C73A68BB"]
+			icon: {
+				id: "ae2:creative_storage_cell"
+			}
+			id: "4BC39D522D4EB659"
+			rewards: [{
+				id: "441F40D35B97A6CC"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "13781C42EC119FF1"
+				item: { count: 1, id: "ae2:creative_storage_cell" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4BC39D522D4EB659"]
+			icon: {
+				id: "mekanism:creative_bin"
+			}
+			id: "6A7EDC18C528E2F5"
+			rewards: [{
+				id: "1C5CCC625359E256"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5AF2C85E1C93B1D0"
+				item: { count: 1, id: "mekanism:creative_bin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["4BC39D522D4EB659"]
+			icon: {
+				id: "evolvedmekanism:qio_drive_creative"
+			}
+			id: "362F2B167E69D427"
+			rewards: [{
+				id: "7B5FA75324C4FA48"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "28BE5643A097DB8D"
+				item: { count: 1, id: "evolvedmekanism:qio_drive_creative" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4BC39D522D4EB659"]
+			icon: {
+				id: "enderdrives:ender_disk_creative"
+			}
+			id: "388E57E69B63364C"
+			rewards: [{
+				id: "11C52D1F85564E33"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "773593B62B28FF43"
+				item: { count: 1, id: "enderdrives:ender_disk_creative" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6A7EDC18C528E2F5"]
+			icon: {
+				id: "oritech:creative_storage_block"
+			}
+			id: "6103F9418D5CD458"
+			rewards: [{
+				id: "3777BD7254FADFC1"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0AB3E57B72FE40F0"
+				item: { count: 1, id: "oritech:creative_storage_block" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["6A7EDC18C528E2F5"]
+			icon: {
+				id: "functionalstorage:creative_vending_upgrade"
+			}
+			id: "4F24E6F7B4E41EED"
+			rewards: [{
+				id: "5920BD2782694291"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "36E3F0AC808593ED"
+				item: { count: 1, id: "functionalstorage:creative_vending_upgrade" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["362F2B167E69D427"]
+			icon: {
+				id: "evolvedmekanism:creative_tier_installer"
+			}
+			id: "2132A8679664C975"
+			rewards: [{
+				id: "1C8B1842F8B8C331"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "04D5F805B1818F8B"
+				item: { count: 1, id: "evolvedmekanism:creative_tier_installer" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["362F2B167E69D427"]
+			icon: {
+				id: "modularrouters:creative_module"
+			}
+			id: "3BD81E9200965F6B"
+			rewards: [{
+				id: "2E2E60CE5ADCEDA9"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "2A5EA3865081DD1B"
+				item: { count: 1, id: "modularrouters:creative_module" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["2132A8679664C975"]
+			icon: {
+				id: "evolvedmekanism:creative_smelting_factory"
+			}
+			id: "360AF1C9B1EB24C4"
+			rewards: [{
+				id: "5A58A3359476E315"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4798CD05B1FC674B"
+				item: { count: 1, id: "evolvedmekanism:creative_smelting_factory" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 10.0d
+		}
+	]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "plastic_barrier",
+  "name": {
+    "translate": "collapsible_groups.group.plastic_barrier",
+    "fallback": "Plastic Barrier"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanismadditions:pink_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:brown_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:white_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:yellow_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:magenta_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:red_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:aqua_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:lime_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:light_blue_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:gray_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:light_gray_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:orange_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:purple_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:dark_red_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:cyan_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:green_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:blue_plastic_fence"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:black_plastic_fence"
+      }
+    ]
+  }
+}

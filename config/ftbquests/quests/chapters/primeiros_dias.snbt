@@ -8,7 +8,7 @@
 	}
 	id: "14197BF18E4259E8"
 	images: [ ]
-	order_index: 8
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{
@@ -30,7 +30,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: -30.0d
 		}
 		{
 			dependencies: ["64216B11D0D43062"]
@@ -48,8 +48,8 @@
 				item: { count: 1, id: "minecraft:crafting_table" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 0.0d
+			x: 0.0d
+			y: -27.5d
 		}
 		{
 			dependencies: ["64216B11D0D43062"]
@@ -71,7 +71,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -5.0d
+			y: -32.5d
 		}
 		{
 			dependencies: ["64216B11D0D43062"]
@@ -91,8 +91,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:chests/wooden)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 7.5d
+			x: 2.5d
+			y: -30.0d
 		}
 		{
 			dependencies: ["76A5E156F4442E74"]
@@ -110,8 +110,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:stone_pickaxe)item(silentgear:pickaxe)item(minecraft:iron_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 0.0d
+			x: 0.0d
+			y: -25.0d
 		}
 		{
 			dependencies: ["76A5E156F4442E74"]
@@ -131,8 +131,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:beds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 5.0d
+			x: 7.5d
+			y: -27.5d
 		}
 		{
 			dependencies: ["7C7D9659F2DF650F"]
@@ -150,8 +150,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:furnace)item(minecraft:blast_furnace)item(ironfurnaces:copper_furnace)item(ironfurnaces:iron_furnace))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 0.0d
+			y: -22.5d
 		}
 		{
 			dependencies: ["7C7D9659F2DF650F"]
@@ -170,8 +170,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:coals)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 2.5d
+			x: 2.5d
+			y: -25.0d
 		}
 		{
 			dependencies: ["364AA86D77C31EED"]
@@ -199,8 +199,8 @@
 				item: { count: 1, id: "minecraft:iron_ingot" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: 0.0d
+			y: -20.0d
 		}
 		{
 			dependencies: ["364AA86D77C31EED"]
@@ -219,8 +219,8 @@
 				item: { count: 1, id: "minecraft:copper_ingot" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -5.0d
+			x: 2.5d
+			y: -22.5d
 		}
 		{
 			dependencies: ["65A9008F086108AC"]
@@ -239,8 +239,8 @@
 				item: { count: 1, id: "alltheores:tin_ingot" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: -5.0d
+			x: 5.0d
+			y: -22.5d
 		}
 		{
 			dependencies: ["54B18924A2524D55"]
@@ -258,8 +258,8 @@
 				item: { count: 1, id: "minecraft:bucket" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 5.0d
+			x: -5.0d
+			y: -20.0d
 		}
 		{
 			dependencies: ["54B18924A2524D55"]
@@ -277,8 +277,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:iron_pickaxe)item(silentgear:pickaxe)item(minecraft:diamond_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 0.0d
+			x: 0.0d
+			y: -17.5d
 		}
 		{
 			dependencies: ["54B18924A2524D55"]
@@ -298,8 +298,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:iron_helmet)item(minecraft:iron_chestplate)item(minecraft:iron_leggings)item(minecraft:iron_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: -2.5d
+			x: 2.5d
+			y: -20.0d
 		}
 		{
 			dependencies: ["7D50B329660C78A0"]
@@ -327,8 +327,8 @@
 				item: { count: 1, id: "minecraft:diamond" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 0.0d
+			x: 0.0d
+			y: -15.0d
 		}
 		{
 			dependencies: ["294084B64F77471B"]
@@ -347,8 +347,8 @@
 				item: { count: 1, id: "minecraft:obsidian" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 0.0d
+			x: 0.0d
+			y: -12.5d
 		}
 		{
 			dependencies: ["3FED46BC41A5C72D"]
@@ -375,8 +375,8 @@
 				id: "46241793FA4047CE"
 				type: "dimension"
 			}]
-			x: 20.0d
-			y: 0.0d
+			x: 0.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["7BECAE08981C7242"]
@@ -397,8 +397,8 @@
 				item: { count: 1, id: "minecraft:torch" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 2.5d
+			x: 5.0d
+			y: -25.0d
 		}
 		{
 			dependencies: ["3D974CB0C3719D4D"]
@@ -418,8 +418,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(comforts:sleeping_bag_white)item(comforts:sleeping_bag_orange)item(comforts:sleeping_bag_magenta)item(comforts:sleeping_bag_light_blue)item(comforts:sleeping_bag_yellow)item(comforts:sleeping_bag_lime)item(comforts:sleeping_bag_pink)item(comforts:sleeping_bag_gray)item(comforts:sleeping_bag_light_gray)item(comforts:sleeping_bag_cyan)item(comforts:sleeping_bag_purple)item(comforts:sleeping_bag_blue)item(comforts:sleeping_bag_brown)item(comforts:sleeping_bag_green)item(comforts:sleeping_bag_red)item(comforts:sleeping_bag_black))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 5.0d
+			x: 10.0d
+			y: -27.5d
 		}
 		{
 			dependencies: ["2F3BDBB2D5F6EDA7"]
@@ -446,8 +446,8 @@
 				item: { count: 1, id: "waystones:waystone" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 5.0d
+			x: -7.5d
+			y: -20.0d
 		}
 		{
 			dependencies: ["76A5E156F4442E74"]
@@ -467,8 +467,8 @@
 				item: { count: 1, id: "crafting_on_a_stick:crafting_table" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: -2.5d
+			x: -2.5d
+			y: -30.0d
 		}
 		{
 			dependencies: ["43EA184EAFFC1FD2"]
@@ -503,8 +503,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -5.0d
+			x: -2.5d
+			y: -32.5d
 		}
 		{
 			dependencies: ["1BFF6109855F260D"]
@@ -524,8 +524,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:barrel)item(sophisticatedstorage:chest))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 7.5d
+			x: 5.0d
+			y: -30.0d
 		}
 		{
 			dependencies: ["292FAF50D7EEA038"]
@@ -545,8 +545,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 7.5d
+			x: 7.5d
+			y: -30.0d
 		}
 		{
 			dependencies: ["7C7D9659F2DF650F"]
@@ -566,8 +566,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(silentgear:pickaxe_template)item(silentgear:pickaxe_blueprint))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: -7.5d
+			x: -2.5d
+			y: -27.5d
 		}
 		{
 			dependencies: ["175D65C61FB61EE3"]
@@ -594,8 +594,8 @@
 				item: { count: 1, id: "silentgear:pickaxe" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -7.5d
+			x: -5.0d
+			y: -27.5d
 		}
 		{
 			dependencies: ["0FE7E0B50537AA8A"]
@@ -615,8 +615,8 @@
 				item: { count: 1, id: "minecraft:shield" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: -2.5d
+			x: 5.0d
+			y: -20.0d
 		}
 		{
 			dependencies: ["62446BC308C2D48D"]
@@ -643,8 +643,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(naturescompass:naturescompass)item(explorerscompass:explorerscompass))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 5.0d
+			x: -10.0d
+			y: -20.0d
 		}
 		{
 			dependencies: ["3537FE53FCB699F5"]
@@ -671,8 +671,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(alltheores:copper_ore_hammer)item(alltheores:iron_ore_hammer)item(alltheores:bronze_ore_hammer)item(alltheores:invar_ore_hammer)item(alltheores:platinum_ore_hammer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: -5.0d
+			x: 7.5d
+			y: -22.5d
 		}
 		{
 			dependencies: ["294084B64F77471B"]
@@ -698,8 +698,8 @@
 				id: "6E0ECCE8552F44BD"
 				type: "checkmark"
 			}]
-			x: 15.0d
-			y: -2.5d
+			x: 2.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["294084B64F77471B"]
@@ -726,8 +726,8 @@
 				item: { count: 1, id: "minecraft:enchanting_table" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 2.5d
+			x: -2.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["0FA0E2537F022B58"]
@@ -747,8 +747,8 @@
 				item: { count: 1, id: "minecraft:anvil" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 2.5d
+			x: -5.0d
+			y: -15.0d
 		}
 		{
 			dependencies: ["007CE84242139649"]
@@ -767,8 +767,8 @@
 				item: { count: 1, id: "minecraft:blaze_rod" }
 				type: "item"
 			}]
-			x: 22.5d
-			y: 0.0d
+			x: 0.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["007CE84242139649"]
@@ -795,8 +795,8 @@
 				item: { count: 1, id: "minecraft:netherite_ingot" }
 				type: "item"
 			}]
-			x: 20.0d
-			y: 2.5d
+			x: 2.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["007CE84242139649"]
@@ -823,8 +823,8 @@
 				item: { count: 1, id: "projecte:philosophers_stone" }
 				type: "item"
 			}]
-			x: 20.0d
-			y: -2.5d
+			x: -2.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["539DA4F29242B4D9"]
@@ -843,8 +843,8 @@
 				item: { count: 1, id: "minecraft:ender_eye" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: 0.0d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["565B2F540276F6CB"]
@@ -871,8 +871,8 @@
 				id: "037461C1ACED8A60"
 				type: "dimension"
 			}]
-			x: 27.5d
-			y: 0.0d
+			x: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["18A51EBFD28621E2"]
@@ -899,8 +899,296 @@
 				item: { count: 1, id: "minecraft:elytra" }
 				type: "item"
 			}]
-			x: 30.0d
+			x: 0.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["43EA184EAFFC1FD2"]
+			icon: {
+				id: "minecraft:oak_sapling"
+			}
+			id: "0DEF20AB86CBE77F"
+			optional: true
+			rewards: [{
+				id: "46CAC280BA5C342D"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				count: 4L
+				id: "21E3414647606C53"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:saplings)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -35.0d
+		}
+		{
+			dependencies: ["07D53D453708952E"]
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "2DEC8D7BE69222E2"
+			optional: true
+			rewards: [{
+				id: "3587C0B570DFC0C0"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "165B5959E5D449A6"
+				item: { count: 1, id: "minecraft:lead" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -32.5d
+		}
+		{
+			dependencies: ["3D974CB0C3719D4D"]
+			icon: {
+				id: "minecraft:iron_door"
+			}
+			id: "11CA7A03EEC37BBF"
+			optional: true
+			rewards: [{
+				id: "3540059990B07421"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2BEC940C0AABD1A1"
+				item: { count: 1, id: "minecraft:iron_door" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -25.0d
+		}
+		{
+			dependencies: ["364AA86D77C31EED"]
+			icon: {
+				id: "minecraft:blast_furnace"
+			}
+			id: "727C248ED34A5CC5"
+			optional: true
+			rewards: [{
+				id: "55E271A891C79C0F"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "34FE394975A87009"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:blast_furnace)item(minecraft:smoker))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -25.0d
+		}
+		{
+			dependencies: ["727C248ED34A5CC5"]
+			icon: {
+				id: "ironfurnaces:iron_furnace"
+			}
+			id: "350190DE82A4D904"
+			optional: true
+			rewards: [{
+				id: "662100376B9F05FE"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6CD3FFB2BE4102E0"
+				item: { count: 1, id: "ironfurnaces:iron_furnace" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -25.0d
+		}
+		{
+			dependencies: ["2F3BDBB2D5F6EDA7"]
+			icon: {
+				id: "minecraft:water_bucket"
+			}
+			id: "3B7C57A5EEF976C9"
+			optional: true
+			rewards: [{
+				id: "0B484424BF8D011D"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "36C5CD13CFD6FBA3"
+				item: { count: 1, id: "minecraft:water_bucket" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["2F3BDBB2D5F6EDA7"]
+			icon: {
+				id: "minecraft:lava_bucket"
+			}
+			id: "54E8423461F8896E"
+			optional: true
+			rewards: [{
+				id: "4785F1E3DDF6D6C7"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3285F3243F21ED07"
+				item: { count: 1, id: "minecraft:lava_bucket" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["7D50B329660C78A0"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "06F6FD00E960A51C"
+			optional: true
+			rewards: [{
+				id: "0D1DA9CD9EF2B8F2"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				count: 8L
+				id: "439ED57793EC5891"
+				item: { count: 1, id: "minecraft:emerald" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["539DA4F29242B4D9"]
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
+			id: "08105D51D67E92E3"
+			optional: true
+			rewards: [{
+				id: "1C0E99A5E52DACE3"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "779FE17D70E40278"
+				item: { count: 1, id: "minecraft:brewing_stand" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["539DA4F29242B4D9"]
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "6D97A792BC0D966F"
+			optional: true
+			rewards: [{
+				id: "1750CB73137F323B"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				count: 16L
+				id: "178B2FC1DDAC0D9F"
+				item: { count: 1, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["2997D9490DCD6248"]
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "094CD27FAEB3151D"
+			rewards: [
+				{
+					id: "76789E1792578FBC"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1A748018E913976E"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "066AB9AAE8261594"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["2997D9490DCD6248"]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "30126B26110E69A3"
+			rewards: [
+				{
+					id: "0B5AF11F8103C38B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "336B0646AFCF9764"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "40DB08D6E736145D"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["2997D9490DCD6248"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "53811834526D3E88"
+			rewards: [
+				{
+					id: "5228B3A1FAD6641F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2C711C4ABFCF285F"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "6D4054DBFA99DC3D"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -17.5d
 		}
 	]
 }

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_stripped_coffee_table",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_stripped_coffee_table",
+    "fallback": "Stripped Coffee Table"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_acacia_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_birch_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_cherry_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_crimson_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_dark_oak_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_jungle_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_mangrove_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_oak_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_spruce_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_warped_coffee_table"
+      }
+    ]
+  }
+}

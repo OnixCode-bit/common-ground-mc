@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_storagedelight_drawer",
+  "name": {
+    "translate": "collapsible_groups.group.ks_storagedelight_drawer",
+    "fallback": "Storagedelight Drawer"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "storagedelight:acacia_drawer"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:bamboo_drawer"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:birch_drawer"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:cherry_drawer"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:crimson_drawer"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:dark_oak_drawer"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:jungle_drawer"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:mangrove_drawer"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:oak_drawer"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:spruce_drawer"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:warped_drawer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_jelly_block_item",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_jelly_block_item",
+    "fallback": "Jelly Block Item"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:jelly_black_block_item"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_blue_block_item"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_brown_block_item"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_cyan_block_item"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_green_block_item"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_light_blue_block_item"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_lime_block_item"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_magenta_block_item"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_orange_block_item"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_pink_block_item"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_purple_block_item"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_red_block_item"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_white_block_item"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jelly_yellow_block_item"
+      }
+    ]
+  }
+}

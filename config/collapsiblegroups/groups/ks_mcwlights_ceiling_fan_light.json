@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwlights_ceiling_fan_light",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwlights_ceiling_fan_light",
+    "fallback": "Ceiling Fan Light"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwlights:acacia_ceiling_fan_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:birch_ceiling_fan_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:cherry_ceiling_fan_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:crimson_ceiling_fan_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:dark_oak_ceiling_fan_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:jungle_ceiling_fan_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:mangrove_ceiling_fan_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:oak_ceiling_fan_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:spruce_ceiling_fan_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:warped_ceiling_fan_light"
+      }
+    ]
+  }
+}

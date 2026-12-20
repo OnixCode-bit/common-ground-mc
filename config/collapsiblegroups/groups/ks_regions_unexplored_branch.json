@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "ks_regions_unexplored_branch",
+  "name": {
+    "translate": "collapsible_groups.group.ks_regions_unexplored_branch",
+    "fallback": "Branch"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "regions_unexplored:acacia_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:baobab_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:birch_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:cherry_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:cypress_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:dark_oak_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:jungle_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:kapok_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:mangrove_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:maple_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:oak_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:pine_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:redwood_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:spruce_branch"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:willow_branch"
+      }
+    ]
+  }
+}

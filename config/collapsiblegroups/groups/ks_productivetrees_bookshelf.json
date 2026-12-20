@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_bookshelf",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_bookshelf",
+    "fallback": "Productivetrees Bookshelf"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:aspen_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:black_cherry_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:brown_amber_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:holly_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:kapok_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:lime_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:mahogany_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:orange_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:peach_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:persimmon_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:red_maple_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:white_willow_bookshelf"
+      }
+    ]
+  }
+}

@@ -7,6 +7,11 @@ const KS_COMPONENTS = [
   ['creation_seed', 'kitchensink:item/creation_seed'],
   ['infinite_gear', 'kitchensink:item/infinite_gear'],
   ['network_crystal', 'kitchensink:item/network_crystal'],
+  ['atm_core', 'kitchensink:item/atm_core'],
+  ['energy_core', 'kitchensink:item/energy_core'],
+  ['machine_core', 'kitchensink:item/machine_core'],
+  ['arsenal_core', 'kitchensink:item/arsenal_core'],
+  ['blade_nexus', 'kitchensink:item/blade_nexus'],
 ]
 
 StartupEvents.registry('item', event => {

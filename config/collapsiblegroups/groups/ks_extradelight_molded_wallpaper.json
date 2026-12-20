@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_molded_wallpaper",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_molded_wallpaper",
+    "fallback": "Molded Wallpaper"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_black_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_brown_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_cyan_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_green_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_light_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_light_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_lime_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_magenta_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_orange_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_pink_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_purple_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_red_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_white_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:acacia_molded_yellow_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_black_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_brown_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_cyan_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_green_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_light_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_light_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_lime_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_magenta_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_orange_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_pink_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_purple_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_red_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_white_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_molded_yellow_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_black_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_brown_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_cyan_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_green_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_light_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_light_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_lime_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_magenta_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_orange_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_pink_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_purple_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_red_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_white_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_molded_yellow_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_black_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_brown_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_cyan_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_green_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_light_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_light_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_lime_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_magenta_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_orange_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_pink_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_purple_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_red_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_white_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_molded_yellow_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_black_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_brown_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_cyan_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_green_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_light_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_light_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_lime_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_magenta_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_orange_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_pink_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_purple_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_red_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_white_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_molded_yellow_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_black_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_brown_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_cyan_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_green_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_light_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_light_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_lime_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_magenta_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_orange_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_pink_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_purple_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_red_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_white_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_molded_yellow_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_black_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_brown_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_cyan_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_green_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_light_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_light_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_lime_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_magenta_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_orange_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_pink_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_purple_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_red_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_white_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_molded_yellow_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_black_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_brown_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_cyan_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_green_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_light_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_light_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_lime_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_magenta_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_orange_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_pink_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_purple_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_red_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_white_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_molded_yellow_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_black_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_brown_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_cyan_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_green_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_light_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_light_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_lime_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_magenta_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_orange_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_pink_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_purple_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_red_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_white_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_molded_yellow_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_black_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_brown_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_cyan_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_green_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_light_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_light_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_lime_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_magenta_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_orange_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_pink_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_purple_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_red_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_white_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_molded_yellow_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_black_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_brown_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_cyan_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_green_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_light_blue_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_light_gray_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_lime_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_magenta_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_orange_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_pink_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_purple_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_red_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_white_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_molded_yellow_wallpaper"
+      }
+    ]
+  }
+}

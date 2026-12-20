@@ -1,0 +1,292 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "forbidden"
+	group: "5EAE308D346065D4"
+	icon: {
+		id: "forbidden_arcanus:arcane_crystal"
+	}
+	id: "6428CE3A4F971EB7"
+	images: [ ]
+	order_index: 32
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "forbidden_arcanus:arcane_crystal"
+			}
+			id: "7A93A322D82AED7E"
+			rewards: [{
+				id: "334AE349ED2EADE0"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5089B78B2542A51E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:arcane_crystal)item(forbidden_arcanus:arcane_crystal_dust_speck))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7A93A322D82AED7E"]
+			icon: {
+				id: "forbidden_arcanus:arcane_crystal_dust"
+			}
+			id: "5F8D75FB4AF29557"
+			rewards: [{
+				id: "14C1EE742B6FB78C"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "24A34331F18ADA29"
+				item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5F8D75FB4AF29557"]
+			icon: {
+				id: "forbidden_arcanus:deorum_ingot"
+			}
+			id: "7EEC5E1737F39F86"
+			rewards: [
+				{
+					id: "095A47CF52A607BD"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4FA0093D608FDD30"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0426FD1B634BBD46"
+				item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F8D75FB4AF29557"]
+			icon: {
+				id: "forbidden_arcanus:edelwood_bucket"
+			}
+			id: "46BDF9A79B23895B"
+			rewards: [{
+				id: "37C1DE934CD37C87"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "1FA89118704D0817"
+				item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:edelwood_log)item(forbidden_arcanus:edelwood_bucket))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["46BDF9A79B23895B"]
+			icon: {
+				id: "forbidden_arcanus:utrem_jar"
+			}
+			id: "7738965DABA11B18"
+			rewards: [{
+				id: "7CA29EDADA2617E1"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "2F15D98BB286FBA6"
+				item: { count: 1, id: "forbidden_arcanus:utrem_jar" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7738965DABA11B18"]
+			icon: {
+				id: "forbidden_arcanus:soul_extractor"
+			}
+			id: "6762DB561AC34B72"
+			rewards: [{
+				id: "57BF4A5D7813C6F8"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "404F9DFD366B67BD"
+				item: { count: 1, id: "forbidden_arcanus:soul_extractor" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7EEC5E1737F39F86"]
+			icon: {
+				id: "forbidden_arcanus:rune"
+			}
+			id: "4C736DF529B00875"
+			rewards: [{
+				id: "21C76365587D96E4"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4603D50EF810E088"
+				item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:rune)item(forbidden_arcanus:rune_block))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C736DF529B00875"]
+			icon: {
+				id: "forbidden_arcanus:darkstone_pedestal"
+			}
+			id: "136E832EB26466B3"
+			rewards: [{
+				id: "73ACCE8115563BE2"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "2FF23A8C8CCA793D"
+				item: { count: 1, id: "forbidden_arcanus:darkstone_pedestal" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7EEC5E1737F39F86"]
+			icon: {
+				id: "forbidden_arcanus:dark_nether_star"
+			}
+			id: "3C432B305770AB11"
+			rewards: [
+				{
+					id: "0B31052D63AAC150"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "195849B469284C27"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7511108A8E86C6CF"
+				item: { count: 1, id: "forbidden_arcanus:dark_nether_star" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C432B305770AB11"]
+			icon: {
+				id: "forbidden_arcanus:spectral_eye_amulet"
+			}
+			id: "59793F3D8A8C5602"
+			optional: true
+			rewards: [{
+				id: "3C7DF604B4F64013"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "54BC067E660BC0AC"
+				item: { count: 1, id: "forbidden_arcanus:spectral_eye_amulet" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7EEC5E1737F39F86"]
+			icon: {
+				id: "forbidden_arcanus:netherite_blacksmith_gavel"
+			}
+			id: "0F35FFC10FC24148"
+			rewards: [{
+				id: "4296896DFC1D7EB1"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "50ED726A6BB6863D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:wooden_blacksmith_gavel)item(forbidden_arcanus:stone_blacksmith_gavel)item(forbidden_arcanus:diamond_blacksmith_gavel)item(forbidden_arcanus:netherite_blacksmith_gavel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0F35FFC10FC24148"]
+			icon: {
+				id: "forbidden_arcanus:tyr_helmet"
+			}
+			id: "69DDC5DDC7DDFC89"
+			rewards: [{
+				id: "140115AE13A9D12E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3A4F4A0286932046"
+				item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:tyr_helmet)item(forbidden_arcanus:tyr_chestplate)item(forbidden_arcanus:tyr_leggings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3C432B305770AB11"]
+			icon: {
+				id: "forbidden_arcanus:draco_arcanus_helmet"
+			}
+			id: "7F0AEDA20EB5BDF6"
+			rewards: [
+				{
+					id: "6DDB3077F1DE3478"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "715FD5CE18BD3A48"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "001DD6F2058D1506"
+				item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:draco_arcanus_helmet)item(forbidden_arcanus:draco_arcanus_leggings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+	]
+}

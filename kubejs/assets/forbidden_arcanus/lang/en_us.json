@@ -1,4 +1,14 @@
 {
+  "block.forbidden_arcanus.desk": "Desk",
+  "block.forbidden_arcanus.forbiddenomicon": "Forbiddenomicon",
+  "block.forbidden_arcanus.research_desk": "Research Desk",
   "item.forbidden_arcanus.bat_soup": "Hearty Bat Soup",
-  "item.forbidden_arcanus.bat_wing": "Large Bat Wing"
+  "item.forbidden_arcanus.bat_wing": "Large Bat Wing",
+  "item.forbidden_arcanus.edelwood_powder_snow_bucket": "Edelwood Powder Snow Bucket",
+  "item.forbidden_arcanus.omega_arcoin": "Omega Arcoin",
+  "item.forbidden_arcanus.reinforced_deorum_axe": "Reinforced Deorum Axe",
+  "item.forbidden_arcanus.reinforced_deorum_hoe": "Reinforced Deorum Hoe",
+  "item.forbidden_arcanus.reinforced_deorum_pickaxe": "Reinforced Deorum Pickaxe",
+  "item.forbidden_arcanus.reinforced_deorum_shovel": "Reinforced Deorum Shovel",
+  "item.forbidden_arcanus.reinforced_deorum_sword": "Reinforced Deorum Sword"
 }

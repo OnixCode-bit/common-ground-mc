@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_icarus_light_wings",
+  "name": {
+    "translate": "collapsible_groups.group.ks_icarus_light_wings",
+    "fallback": "Light Wings"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "icarus:black_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:blue_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:brown_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:cyan_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:gray_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:green_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:light_blue_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:light_gray_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:lime_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:magenta_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:orange_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:pink_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:purple_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:red_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:white_light_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:yellow_light_wings"
+      }
+    ]
+  }
+}

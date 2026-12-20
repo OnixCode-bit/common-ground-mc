@@ -1,0 +1,366 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aa"
+	group: "7CB65E0817012991"
+	icon: {
+		id: "actuallyadditions:atomic_reconstructor"
+	}
+	id: "7F8DB9C7C5A67A67"
+	images: [ ]
+	order_index: 47
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "actuallyadditions:booklet"
+			}
+			id: "137AD5D7DAF57732"
+			rewards: [{
+				id: "4D0310B9AD77FCD9"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "52F1941D93D1E2D9"
+				item: { count: 1, id: "actuallyadditions:booklet" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["137AD5D7DAF57732"]
+			icon: {
+				id: "actuallyadditions:restonia_crystal"
+			}
+			id: "0A73ADE1457F0765"
+			rewards: [{
+				id: "6C70211A5DD2C096"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "147164D3A4431384"
+				item: { components: { "ftbfiltersystem:filter": "or(item(actuallyadditions:restonia_crystal)item(actuallyadditions:palis_crystal)item(actuallyadditions:diamatine_crystal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0A73ADE1457F0765"]
+			icon: {
+				id: "actuallyadditions:basic_coil"
+			}
+			id: "7F9902E4C0CC3FD3"
+			rewards: [{
+				id: "1284D53D93E46278"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "77E03BF4A917442A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(actuallyadditions:iron_casing)item(actuallyadditions:basic_coil)item(actuallyadditions:advanced_coil))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F9902E4C0CC3FD3"]
+			icon: {
+				id: "actuallyadditions:atomic_reconstructor"
+			}
+			id: "4BAA3410E39E9789"
+			rewards: [
+				{
+					id: "09919E5CBA41A62E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6FD144A23DC17375"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "635A93FAC74BCA37"
+				item: { count: 1, id: "actuallyadditions:atomic_reconstructor" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F9902E4C0CC3FD3"]
+			icon: {
+				id: "actuallyadditions:crusher"
+			}
+			id: "09212453C2C0B4D0"
+			rewards: [{
+				id: "1BE5880FD6156F53"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "060DF567BEA1EA4F"
+				item: { count: 1, id: "actuallyadditions:crusher" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7F9902E4C0CC3FD3"]
+			icon: {
+				id: "actuallyadditions:coal_generator"
+			}
+			id: "56D05C6A6F7BAED8"
+			rewards: [{
+				id: "3B970307803AB063"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "5183545EE065167A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(actuallyadditions:coal_generator)item(actuallyadditions:oil_generator)item(actuallyadditions:bio_reactor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["09212453C2C0B4D0"]
+			icon: {
+				id: "actuallyadditions:powered_furnace"
+			}
+			id: "37DF5FCD0E8BBAB8"
+			optional: true
+			rewards: [{
+				id: "76CE1C5DB52650CB"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "216BD15162FC676E"
+				item: { count: 1, id: "actuallyadditions:powered_furnace" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["56D05C6A6F7BAED8"]
+			icon: {
+				id: "actuallyadditions:laser_relay"
+			}
+			id: "7544BFAEE8C8F0FE"
+			rewards: [
+				{
+					id: "3BCDC3682D3779D5"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2E0EE608AD00B219"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "70B02D39E09289B6"
+				item: { components: { "ftbfiltersystem:filter": "or(item(actuallyadditions:laser_relay)item(actuallyadditions:laser_wrench))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7544BFAEE8C8F0FE"]
+			icon: {
+				id: "actuallyadditions:battery_box"
+			}
+			id: "68F004E716994690"
+			optional: true
+			rewards: [{
+				id: "6CFAFBDE1BAEB19D"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "64604C1E458B8E8F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(actuallyadditions:battery_box)item(actuallyadditions:energizer)item(actuallyadditions:enervator))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7544BFAEE8C8F0FE"]
+			icon: {
+				id: "actuallyadditions:item_interface"
+			}
+			id: "5B82CFDA5EF4CD67"
+			rewards: [{
+				id: "0687C79E436FC55E"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "68021C8D38330C11"
+				item: { components: { "ftbfiltersystem:filter": "or(item(actuallyadditions:item_interface)item(actuallyadditions:phantom_placer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["56D05C6A6F7BAED8"]
+			icon: {
+				id: "actuallyadditions:canola_seeds"
+			}
+			id: "1C68DFD0AE5EAE07"
+			optional: true
+			rewards: [{
+				id: "713609FAE7A11938"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "15548E427A4EC2B9"
+				item: { count: 1, id: "actuallyadditions:canola_seeds" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4BAA3410E39E9789"]
+			icon: {
+				id: "actuallyadditions:empowerer"
+			}
+			id: "2E411982A6B9E29A"
+			rewards: [
+				{
+					id: "017ED36C0A767035"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3FD4635C6AD23F16"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4E2B5F703BC9E85A"
+				item: { count: 1, id: "actuallyadditions:empowerer" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E411982A6B9E29A"]
+			icon: {
+				id: "actuallyadditions:lava_factory_controller"
+			}
+			id: "742D4D610FAEA50A"
+			optional: true
+			rewards: [{
+				id: "7BBB97DADAA3F300"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0AD47719537F5EAC"
+				item: { count: 1, id: "actuallyadditions:lava_factory_controller" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2E411982A6B9E29A"]
+			icon: {
+				id: "actuallyadditions:xp_solidifier"
+			}
+			id: "0193E9B0E56D9B08"
+			optional: true
+			rewards: [{
+				id: "0B9DCC96B92B5A67"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "52BFDE06D6F97584"
+				item: { count: 1, id: "actuallyadditions:xp_solidifier" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2E411982A6B9E29A"]
+			icon: {
+				id: "actuallyadditions:drill_black"
+			}
+			id: "7037B8E6C87326DB"
+			rewards: [{
+				id: "30B0301D0AB1F918"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7E0950D7F31D7899"
+				item: { components: { "ftbfiltersystem:filter": "or(item(actuallyadditions:drill_black)item(actuallyadditions:drill_blue)item(actuallyadditions:drill_red))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7037B8E6C87326DB"]
+			icon: {
+				id: "actuallyadditions:vertical_digger"
+			}
+			id: "2274413D7F80E979"
+			rewards: [
+				{
+					id: "01A579F9949BA4F3"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "185EE2A60E4CAEFC"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "4172B95EF12101B1"
+				item: { count: 1, id: "actuallyadditions:vertical_digger" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

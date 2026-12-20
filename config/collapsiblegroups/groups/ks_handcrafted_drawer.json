@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_handcrafted_drawer",
+  "name": {
+    "translate": "collapsible_groups.group.ks_handcrafted_drawer",
+    "fallback": "Handcrafted Drawer"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "handcrafted:acacia_drawer"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:bamboo_drawer"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:birch_drawer"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:cherry_drawer"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:crimson_drawer"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:dark_oak_drawer"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:jungle_drawer"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:mangrove_drawer"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:oak_drawer"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:spruce_drawer"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:warped_drawer"
+      }
+    ]
+  }
+}

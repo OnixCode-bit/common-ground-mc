@@ -8,7 +8,7 @@
 	}
 	id: "45ADC3D897E2E7E3"
 	images: [ ]
-	order_index: 12
+	order_index: 36
 	quest_links: [ ]
 	quests: [
 		{
@@ -41,7 +41,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["09CBD294768AAA71"]
@@ -59,8 +59,8 @@
 				item: { count: 1, id: "oritech:pulverizer_block" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 0.0d
+			x: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["09CBD294768AAA71"]
@@ -93,7 +93,7 @@
 				}
 			]
 			x: 0.0d
-			y: 10.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["2BAC2352DFE9D717"]
@@ -121,7 +121,7 @@
 				item: { count: 1, id: "oritech:machine_core_1" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -148,7 +148,7 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -189,7 +189,7 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
@@ -208,7 +208,7 @@
 				item: { count: 1, id: "oritech:atomic_forge_block" }
 				type: "item"
 			}]
-			x: 12.5d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -236,8 +236,8 @@
 				item: { count: 1, id: "oritech:deep_drill_block" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 0.0d
+			x: 7.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["7E2820E88438E577"]
@@ -280,8 +280,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 2.5d
+			x: 5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["3DF6B1B362937F0B"]
@@ -313,8 +313,8 @@
 					type: "item"
 				}
 			]
-			x: 12.5d
-			y: 2.5d
+			x: 7.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["7E2820E88438E577"]
@@ -333,8 +333,8 @@
 				item: { count: 1, id: "oritech:drone_port_block" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: -2.5d
+			x: 5.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["02F19CDF047023B3"]
@@ -354,8 +354,8 @@
 				item: { count: 1, id: "oritechthings:addon_block_cross_dimensional" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: -2.5d
+			x: 7.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["145DDF34E5F32D1F"]
@@ -381,7 +381,7 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
+			x: 0.0d
 			y: 5.0d
 		}
 		{
@@ -408,7 +408,7 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
+			x: 0.0d
 			y: 7.5d
 		}
 		{
@@ -436,7 +436,7 @@
 				item: { count: 1, id: "oritech:fragment_forge_block" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: -2.5d
 			y: 7.5d
 		}
 		{
@@ -462,7 +462,7 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
+			x: -2.5d
 			y: 5.0d
 		}
 		{
@@ -498,7 +498,7 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: -5.0d
 			y: 5.0d
 		}
 		{
@@ -526,36 +526,8 @@
 				item: { count: 1, id: "oritech:exo_jetpack" }
 				type: "item"
 			}]
-			x: 12.5d
+			x: -7.5d
 			y: 5.0d
-		}
-		{
-			dependencies: ["25A13EA50F98E6F8"]
-			icon: {
-				id: "applied_oritech:me_dock"
-			}
-			id: "5AAC1ADF9FE5FD24"
-			optional: true
-			rewards: [{
-				id: "674BF99B5B96C4DC"
-				type: "xp"
-				xp: 30
-			}]
-			shape: "rsquare"
-			tasks: [
-				{
-					id: "09056A9BC3F7CD8B"
-					item: { count: 1, id: "applied_oritech:me_dock" }
-					type: "item"
-				}
-				{
-					id: "4D52AAF5263B3786"
-					item: { count: 1, id: "applied_oritech:me_pattern_provider_addon" }
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 7.5d
 		}
 		{
 			dependencies: ["145DDF34E5F32D1F"]
@@ -580,8 +552,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: -5.0d
+			x: -2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0F86C95117EA082B"]
@@ -599,8 +571,8 @@
 				item: { count: 1, id: "oritech:machine_extender" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -5.0d
+			x: -5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["77B7D77994567CA7"]
@@ -620,8 +592,8 @@
 				item: { count: 1, id: "oritechthings:addon_block_speed_tier_2" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: -5.0d
+			x: -7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0F86C95117EA082B"]
@@ -647,8 +619,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: -7.5d
+			x: -2.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["42B791FD47FF2A12"]
@@ -668,8 +640,8 @@
 				item: { count: 1, id: "oritechthings:frame_placer" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -7.5d
+			x: -5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["2B108A7CFD5D4967"]
@@ -696,7 +668,7 @@
 				}
 			]
 			x: 2.5d
-			y: 10.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["0D9CACA432B28A06"]
@@ -722,7 +694,7 @@
 				}
 			]
 			x: 5.0d
-			y: 10.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["57F354D5035EE6F8"]
@@ -748,7 +720,7 @@
 				}
 			]
 			x: 7.5d
-			y: 10.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["2B5B87AAB536D8FB"]
@@ -774,7 +746,247 @@
 				}
 			]
 			x: 10.0d
-			y: 10.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["47FB5AEFFE91D3D7"]
+			icon: {
+				id: "alltheores:copper_dust"
+			}
+			id: "70727D7E7FBA9EF2"
+			rewards: [{
+				id: "1292CE6BE93CD068"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "0BFEF359224F3E68"
+				item: { components: { "ftbfiltersystem:filter": "or(item(alltheores:copper_dust)item(alltheores:gold_dust)item(oritech:small_nickel_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["70727D7E7FBA9EF2"]
+			icon: {
+				id: "alltheores:platinum_ingot"
+			}
+			id: "426720F7D883A987"
+			rewards: [{
+				id: "4727640502C4849C"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "3F2FC4E4FE177A63"
+				item: { components: { "ftbfiltersystem:filter": "or(item(alltheores:platinum_ingot)item(alltheores:nickel_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6986D749C5552A89"]
+			icon: {
+				id: "alltheores:steel_ingot"
+			}
+			id: "0192405A42DE40BB"
+			rewards: [{
+				id: "2CCB91E7A2A57859"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "6B0486564581C7CC"
+				item: { count: 1, id: "alltheores:steel_ingot" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0192405A42DE40BB"]
+			icon: {
+				id: "oritech:machine_core_2"
+			}
+			id: "437D51C2ACD3C255"
+			rewards: [{
+				id: "6ABB058A77C44476"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "5E289AD955A3CFDC"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oritech:machine_core_2)item(oritech:machine_core_4)item(oritech:machine_core_7))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0F86C95117EA082B"]
+			icon: {
+				id: "oritech:simple_augment_station"
+			}
+			id: "713F7A7D0CDE8E0C"
+			optional: true
+			rewards: [{
+				id: "06C8D2201130F85C"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7CF15D9846669D7C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oritech:simple_augment_station)item(oritech:advanced_augment_station))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["77B7D77994567CA7"]
+			icon: {
+				id: "oritech:white_paint"
+			}
+			id: "199A1463D3EAD84C"
+			optional: true
+			rewards: [{
+				id: "1F7EA86325A98703"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "40AF09EB4C63D3A7"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oritech:white_paint)item(oritech:camo_paint))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["523437F1D19D36EF"]
+			icon: {
+				id: "oritech:small_uranium_pellet"
+			}
+			id: "39FBDD212004E578"
+			rewards: [{
+				id: "39D6F70B6CDED956"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "48F939E5A740EDDB"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oritech:small_uranium_pellet)item(oritech:plutonium_pellet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["39FBDD212004E578"]
+			icon: {
+				id: "oritech:reactor_reflector"
+			}
+			id: "438802BE26F1EAF5"
+			optional: true
+			rewards: [{
+				id: "396BAE68EE064C82"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "137C635A39DA2A08"
+				item: { count: 1, id: "oritech:reactor_reflector" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["568446CB09DF6EB8"]
+			icon: {
+				id: "oritech:promethium_pickaxe"
+			}
+			id: "2B3B7A025015D14F"
+			rewards: [{
+				id: "4ADC44B35DAE1736"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "32743DA1F451EDCE"
+				item: { count: 1, id: "oritech:promethium_pickaxe" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1D1377880483BDAD"]
+			icon: {
+				id: "oritechthings:addon_block_speed_tier_5"
+			}
+			id: "248B61F6001E68C4"
+			optional: true
+			rewards: [{
+				id: "197A29B632D244FA"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "080FC855D3F81D72"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oritechthings:addon_block_speed_tier_3)item(oritechthings:addon_block_speed_tier_6)item(oritechthings:addon_block_speed_tier_9))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["248B61F6001E68C4"]
+			icon: {
+				id: "oritechthings:addon_block_efficient_speed_tier_5"
+			}
+			id: "07274B728928DA81"
+			optional: true
+			rewards: [{
+				id: "73A22732DD634F95"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0B9899F405513DCE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oritechthings:addon_block_efficient_speed_tier_3)item(oritechthings:addon_block_efficient_speed_tier_6))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D1377880483BDAD"]
+			icon: {
+				id: "oritechthings:addon_block_acceptor_tier_5"
+			}
+			id: "4C0E4BF50BC39A7D"
+			optional: true
+			rewards: [{
+				id: "2731B17805CF7D95"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "22B02B67A9CEB0B4"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oritechthings:addon_block_acceptor_tier_3)item(oritechthings:addon_block_acceptor_tier_6))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 2.5d
 		}
 	]
 }

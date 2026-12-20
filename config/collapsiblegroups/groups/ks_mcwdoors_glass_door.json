@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_glass_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_glass_door",
+    "fallback": "Mcwdoors Glass Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_glass_door"
+      }
+    ]
+  }
+}

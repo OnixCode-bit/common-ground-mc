@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_forbidden_arcanus_quantum_catcher",
+  "name": {
+    "translate": "collapsible_groups.group.ks_forbidden_arcanus_quantum_catcher",
+    "fallback": "Quantum Catcher"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:black_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:blue_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:brown_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:cyan_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:gray_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:green_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:light_blue_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:light_gray_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:lime_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:magenta_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:orange_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:pink_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:purple_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:red_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:white_quantum_catcher"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:yellow_quantum_catcher"
+      }
+    ]
+  }
+}

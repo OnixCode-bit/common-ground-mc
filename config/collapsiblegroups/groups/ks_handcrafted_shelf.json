@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_handcrafted_shelf",
+  "name": {
+    "translate": "collapsible_groups.group.ks_handcrafted_shelf",
+    "fallback": "Handcrafted Shelf"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "handcrafted:acacia_shelf"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:bamboo_shelf"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:birch_shelf"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:cherry_shelf"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:crimson_shelf"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:dark_oak_shelf"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:jungle_shelf"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:mangrove_shelf"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:oak_shelf"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:spruce_shelf"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:warped_shelf"
+      }
+    ]
+  }
+}

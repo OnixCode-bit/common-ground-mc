@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_tropicraft_beach_float",
+  "name": {
+    "translate": "collapsible_groups.group.ks_tropicraft_beach_float",
+    "fallback": "Beach Float"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "tropicraft:black_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:blue_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:brown_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:cyan_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:gray_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:green_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:light_blue_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:light_gray_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:lime_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:magenta_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:orange_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:pink_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:purple_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:red_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:white_beach_float"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:yellow_beach_float"
+      }
+    ]
+  }
+}

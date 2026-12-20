@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "id": "ks_glassential_glass_trapdoor",
+  "name": {
+    "translate": "collapsible_groups.group.ks_glassential_glass_trapdoor",
+    "fallback": "Glass Trapdoor"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "glassential:acacia_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:bamboo_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:birch_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:black_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:blue_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:brown_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:cherry_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:crimson_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:cyan_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:dark_oak_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:gray_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:green_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:jungle_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:light_blue_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:light_gray_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:lime_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:magenta_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:mangrove_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:oak_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:orange_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:pink_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:purple_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:red_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:spruce_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:warped_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:white_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "glassential:yellow_glass_trapdoor"
+      }
+    ]
+  }
+}

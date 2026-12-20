@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_snowyspirit_glow_lights",
+  "name": {
+    "translate": "collapsible_groups.group.ks_snowyspirit_glow_lights",
+    "fallback": "Glow Lights"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_black"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_blue"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_brown"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_cyan"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_gray"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_green"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_lime"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_magenta"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_orange"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_pink"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_purple"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_red"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_white"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:glow_lights_yellow"
+      }
+    ]
+  }
+}

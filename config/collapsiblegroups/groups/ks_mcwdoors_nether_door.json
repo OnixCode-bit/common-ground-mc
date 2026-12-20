@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_nether_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_nether_door",
+    "fallback": "Nether Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_nether_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_nether_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_nether_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_nether_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_nether_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_nether_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_nether_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_nether_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_nether_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_nether_door"
+      }
+    ]
+  }
+}

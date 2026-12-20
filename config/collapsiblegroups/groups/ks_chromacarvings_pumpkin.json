@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_chromacarvings_pumpkin",
+  "name": {
+    "translate": "collapsible_groups.group.ks_chromacarvings_pumpkin",
+    "fallback": "Pumpkin"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chromacarvings:black_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:blue_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:brown_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:cyan_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:gray_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:green_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:light_blue_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:light_gray_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:lime_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:magenta_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:orange_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:pink_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:purple_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:red_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:white_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:yellow_pumpkin"
+      }
+    ]
+  }
+}

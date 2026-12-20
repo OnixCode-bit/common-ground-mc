@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_projectexpansion_fuel_block",
+  "name": {
+    "translate": "collapsible_groups.group.ks_projectexpansion_fuel_block",
+    "fallback": "Fuel Block"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "projectexpansion:blue_fuel_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:cyan_fuel_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:green_fuel_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:lime_fuel_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:magenta_fuel_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:orange_fuel_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:pink_fuel_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:purple_fuel_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:violet_fuel_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:white_fuel_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:yellow_fuel_block"
+      }
+    ]
+  }
+}

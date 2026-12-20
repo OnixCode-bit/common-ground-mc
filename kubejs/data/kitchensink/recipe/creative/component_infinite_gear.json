@@ -1,54 +1,145 @@
 {
-  "type": "extendedcrafting:shaped_table",
-  "pattern": [
-    "N12321N",
-    "4EFFFE4",
-    "5F6Q6F5",
-    "7FQXQF7",
-    "5F6Q6F5",
-    "4EFFFE4",
-    "N12321N"
-  ],
-  "key": {
-    "1": {
-      "item": "create:precision_mechanism"
-    },
-    "2": {
-      "item": "create:sturdy_sheet"
-    },
-    "3": {
-      "item": "createaddition:tesla_coil"
-    },
-    "4": {
-      "item": "create_sa:vault_component"
-    },
-    "5": {
-      "item": "create:steam_engine"
-    },
-    "6": {
-      "item": "createdieselgenerators:huge_diesel_engine"
-    },
-    "7": {
-      "item": "create:mechanical_crafter"
-    },
-    "E": {
-      "tag": "kitchensink:unify/ender_star"
-    },
-    "F": {
-      "item": "extendedcrafting:flux_star"
-    },
-    "N": {
-      "item": "allthecompressed:nether_star_block_2x"
-    },
-    "Q": {
-      "item": "create:rotation_speed_controller"
-    },
-    "X": {
-      "item": "createbigcannons:nethersteel_block"
-    }
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createbigcannons:nethersteel_block"
   },
-  "result": {
-    "id": "kitchensink:infinite_gear",
-    "count": 1
-  }
+  "loops": 1,
+  "transitional_item": {
+    "id": "create:incomplete_precision_mechanism"
+  },
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create:incomplete_precision_mechanism"
+        },
+        {
+          "item": "create:precision_mechanism"
+        }
+      ],
+      "results": [
+        {
+          "id": "create:incomplete_precision_mechanism"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create:incomplete_precision_mechanism"
+        },
+        {
+          "item": "createaddition:alternator"
+        }
+      ],
+      "results": [
+        {
+          "id": "create:incomplete_precision_mechanism"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create:incomplete_precision_mechanism"
+        },
+        {
+          "item": "createaddition:tesla_coil"
+        }
+      ],
+      "results": [
+        {
+          "id": "create:incomplete_precision_mechanism"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create:incomplete_precision_mechanism"
+        },
+        {
+          "item": "create_sa:vault_component"
+        }
+      ],
+      "results": [
+        {
+          "id": "create:incomplete_precision_mechanism"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create:incomplete_precision_mechanism"
+        },
+        {
+          "item": "create_sa:hydraulic_engine"
+        }
+      ],
+      "results": [
+        {
+          "id": "create:incomplete_precision_mechanism"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create:incomplete_precision_mechanism"
+        },
+        {
+          "item": "createdieselgenerators:huge_diesel_engine"
+        }
+      ],
+      "results": [
+        {
+          "id": "create:incomplete_precision_mechanism"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create:incomplete_precision_mechanism"
+        },
+        {
+          "item": "create_sa:heat_engine"
+        }
+      ],
+      "results": [
+        {
+          "id": "create:incomplete_precision_mechanism"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create:incomplete_precision_mechanism"
+        },
+        {
+          "item": "create:rotation_speed_controller"
+        }
+      ],
+      "results": [
+        {
+          "id": "create:incomplete_precision_mechanism"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "kitchensink:infinite_gear"
+    }
+  ]
 }

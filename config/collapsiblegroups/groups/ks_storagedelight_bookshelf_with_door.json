@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_storagedelight_bookshelf_with_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_storagedelight_bookshelf_with_door",
+    "fallback": "Bookshelf With Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "storagedelight:acacia_bookshelf_with_door"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:bamboo_bookshelf_with_door"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:birch_bookshelf_with_door"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:cherry_bookshelf_with_door"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:crimson_bookshelf_with_door"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:dark_oak_bookshelf_with_door"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:jungle_bookshelf_with_door"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:mangrove_bookshelf_with_door"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:oak_bookshelf_with_door"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:spruce_bookshelf_with_door"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:warped_bookshelf_with_door"
+      }
+    ]
+  }
+}

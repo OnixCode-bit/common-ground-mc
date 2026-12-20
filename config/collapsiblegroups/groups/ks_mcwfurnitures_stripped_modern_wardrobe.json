@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_stripped_modern_wardrobe",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_stripped_modern_wardrobe",
+    "fallback": "Stripped Modern Wardrobe"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_acacia_modern_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_birch_modern_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_cherry_modern_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_crimson_modern_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_dark_oak_modern_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_jungle_modern_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_mangrove_modern_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_oak_modern_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_spruce_modern_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_warped_modern_wardrobe"
+      }
+    ]
+  }
+}

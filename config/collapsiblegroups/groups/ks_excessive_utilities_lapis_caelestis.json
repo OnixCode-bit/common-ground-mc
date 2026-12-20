@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_excessive_utilities_lapis_caelestis",
+  "name": {
+    "translate": "collapsible_groups.group.ks_excessive_utilities_lapis_caelestis",
+    "fallback": "Lapis Caelestis"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:lapis_caelestis_yellow"
+      }
+    ]
+  }
+}

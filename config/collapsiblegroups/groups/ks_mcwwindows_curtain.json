@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwwindows_curtain",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwwindows_curtain",
+    "fallback": "Mcwwindows Curtain"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwwindows:black_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:blue_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:brown_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:cyan_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:gray_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:green_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:light_blue_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:light_gray_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:lime_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:magenta_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:orange_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:pink_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:purple_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:red_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:white_curtain"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:yellow_curtain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_western_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_western_door",
+    "fallback": "Western Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_western_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_western_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_western_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_western_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_western_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_western_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_western_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_western_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_western_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_western_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_western_door"
+      }
+    ]
+  }
+}

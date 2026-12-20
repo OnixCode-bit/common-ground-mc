@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_spice_rack_full",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_spice_rack_full",
+    "fallback": "Spice Rack Full"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:acacia_spice_rack_full"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_spice_rack_full"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_spice_rack_full"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_spice_rack_full"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_spice_rack_full"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_spice_rack_full"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_spice_rack_full"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_spice_rack_full"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_spice_rack_full"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_spice_rack_full"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_spice_rack_full"
+      }
+    ]
+  }
+}

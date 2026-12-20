@@ -1,0 +1,37 @@
+{
+  "comment": "EMC dos materiais de salvage do Apotheosis (20/12). Eram dados pelo mod EMC for Apotheosis, que exige o Apotheosis exatamente na 8.9.0 e saiu do pack; os mesmos 6 valores ficam aqui. Editado à mão. A godforged_pearl entra na conversão de machine_energy.json.",
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "id": "apotheosis:gem_dust",
+        "emc_value": 8192
+      },
+      {
+        "type": "projecte:item",
+        "id": "apotheosis:mysterious_scrap_metal",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "apotheosis:timeworn_fabric",
+        "emc_value": 128
+      },
+      {
+        "type": "projecte:item",
+        "id": "apotheosis:luminous_crystal_shard",
+        "emc_value": 1024
+      },
+      {
+        "type": "projecte:item",
+        "id": "apotheosis:arcane_sands",
+        "emc_value": 8192
+      },
+      {
+        "type": "projecte:item",
+        "id": "apotheosis:godforged_pearl",
+        "emc_value": 16384
+      }
+    ]
+  }
+}

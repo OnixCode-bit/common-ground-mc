@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_merrymaking_snowy_slab",
+  "name": {
+    "translate": "collapsible_groups.group.ks_merrymaking_snowy_slab",
+    "fallback": "Snowy Slab"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "merrymaking:acacia_snowy_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:bamboo_snowy_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:birch_snowy_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:cherry_snowy_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:crimson_snowy_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:dark_oak_snowy_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:jungle_snowy_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:mangrove_snowy_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:oak_snowy_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:spruce_snowy_slab"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:warped_snowy_slab"
+      }
+    ]
+  }
+}

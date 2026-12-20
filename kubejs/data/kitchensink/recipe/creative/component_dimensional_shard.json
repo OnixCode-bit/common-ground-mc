@@ -1,54 +1,46 @@
 {
-  "type": "extendedcrafting:shaped_table",
-  "pattern": [
-    "N12321N",
-    "4EFFFE4",
-    "5F6Q6F5",
-    "7FQXQF7",
-    "5F6Q6F5",
-    "4EFFFE4",
-    "N12321N"
-  ],
-  "key": {
-    "1": {
+  "type": "occultism:ritual",
+  "activation_item": {
+    "item": "occultism:book_of_binding_bound_marid"
+  },
+  "duration": 1200,
+  "ingredients": [
+    {
+      "item": "allthecompressed:unobtainium_block_2x"
+    },
+    {
       "item": "ad_astra:calorite_engine"
     },
-    "2": {
+    {
       "item": "ad_astra:calorite_block"
     },
-    "3": {
+    {
       "item": "rftoolsbase:dimensionalshard"
     },
-    "4": {
-      "item": "dimstorage:solid_dim_core"
+    {
+      "item": "allthemodium:piglich_heart_block"
     },
-    "5": {
+    {
       "item": "deeperdarker:soul_elytra"
     },
-    "6": {
+    {
       "item": "eternal_starlight:golem_steel_block"
     },
-    "7": {
+    {
       "item": "occultism:mining_dim_core"
     },
-    "E": {
-      "tag": "kitchensink:unify/ender_star"
-    },
-    "F": {
-      "item": "extendedcrafting:flux_star"
-    },
-    "N": {
-      "item": "allthecompressed:nether_star_block_2x"
-    },
-    "Q": {
+    {
       "item": "aether:enchanted_gravitite"
-    },
-    "X": {
-      "item": "allthecompressed:unobtainium_block_2x"
     }
-  },
+  ],
+  "pentacle_id": "occultism:craft_marid",
   "result": {
-    "id": "kitchensink:dimensional_shard",
-    "count": 1
-  }
+    "count": 1,
+    "id": "kitchensink:dimensional_shard"
+  },
+  "ritual_dummy": {
+    "count": 1,
+    "id": "occultism:ritual_dummy/custom_ritual_craft"
+  },
+  "ritual_type": "occultism:craft"
 }

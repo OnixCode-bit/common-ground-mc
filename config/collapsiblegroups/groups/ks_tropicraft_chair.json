@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_tropicraft_chair",
+  "name": {
+    "translate": "collapsible_groups.group.ks_tropicraft_chair",
+    "fallback": "Tropicraft Chair"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "tropicraft:black_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:blue_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:brown_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:cyan_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:gray_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:green_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:light_blue_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:light_gray_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:lime_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:magenta_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:orange_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:pink_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:purple_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:red_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:white_chair"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:yellow_chair"
+      }
+    ]
+  }
+}

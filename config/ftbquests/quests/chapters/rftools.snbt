@@ -1,0 +1,713 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rftools"
+	group: "254A37B0E102E41E"
+	icon: {
+		id: "rftoolsbase:machine_frame"
+	}
+	id: "00FDA744B23C7ADA"
+	images: [ ]
+	order_index: 26
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "rftoolsbase:manual"
+			}
+			id: "0448B6302EB26F41"
+			rewards: [{
+				id: "69208EE4E9543C29"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0834B8F0278D822B"
+				item: { count: 1, id: "rftoolsbase:manual" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0448B6302EB26F41"]
+			icon: {
+				id: "rftoolsbase:machine_base"
+			}
+			id: "6EEFA580CBF3D2EE"
+			rewards: [{
+				id: "2B396EAF55AD73DE"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "69C2FEF21FC72369"
+				item: { count: 1, id: "rftoolsbase:machine_base" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0448B6302EB26F41"]
+			icon: {
+				id: "rftoolsbase:machine_frame"
+			}
+			id: "30D2E230532CC861"
+			rewards: [{
+				id: "37441C7773CFEE83"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				count: 4L
+				id: "621C2A21180B089D"
+				item: { count: 1, id: "rftoolsbase:machine_frame" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0448B6302EB26F41"]
+			icon: {
+				id: "rftoolsbase:smartwrench"
+			}
+			id: "58839AE59EF01EE0"
+			optional: true
+			rewards: [{
+				id: "48B8C3E3EAFE4F85"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7CC74EA23F294793"
+				item: { count: 1, id: "rftoolsbase:smartwrench" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["30D2E230532CC861"]
+			icon: {
+				id: "rftoolsbase:dimensionalshard"
+			}
+			id: "7262AA21A179337F"
+			rewards: [{
+				id: "6AC3E0205B004721"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "663E3513804D5687"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsbase:dimensionalshard)item(rftoolsbase:dimensionalshard_overworld)item(rftoolsbase:dimensionalshard_nether)item(rftoolsbase:dimensionalshard_end))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7262AA21A179337F"]
+			icon: {
+				id: "rftoolsbase:machine_infuser"
+			}
+			id: "22C1C604C6955F63"
+			rewards: [
+				{
+					id: "455F2F55636F0574"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "15AAC75F802A6CA0"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1041C0CA976A3EB5"
+				item: { count: 1, id: "rftoolsbase:machine_infuser" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7262AA21A179337F"]
+			icon: {
+				id: "rftoolsbase:infused_diamond"
+			}
+			id: "1D5A5565910F1469"
+			rewards: [{
+				id: "378904C87C3D8CB6"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "384EA68B2EFD2417"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsbase:infused_diamond)item(rftoolsbase:infused_enderpearl))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["30D2E230532CC861"]
+			icon: {
+				id: "rftoolspower:coalgenerator"
+			}
+			id: "5D1D4ABBA5303255"
+			rewards: [{
+				id: "5B21FCF514D28886"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "4B742EAABA478F3F"
+				item: { count: 1, id: "rftoolspower:coalgenerator" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D1D4ABBA5303255"]
+			icon: {
+				id: "rftoolspower:cell1"
+			}
+			id: "7DD0F0F46EAA8CE8"
+			rewards: [{
+				id: "70816729B129F420"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "76EC7980D63A8B32"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolspower:cell1)item(rftoolspower:power_core1)item(rftoolspower:power_monitor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7DD0F0F46EAA8CE8"]
+			icon: {
+				id: "rftoolspower:endergenic"
+			}
+			id: "692D6089BB13F8D9"
+			rewards: [
+				{
+					id: "762F6279651AA87B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "38C5FED3334AEE12"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "21EC1597F564052C"
+					item: { count: 1, id: "rftoolspower:endergenic" }
+					type: "item"
+				}
+				{
+					id: "1051A7907811D25D"
+					item: { count: 1, id: "rftoolspower:pearl_injector" }
+					type: "item"
+				}
+			]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7DD0F0F46EAA8CE8"]
+			icon: {
+				id: "rftoolspower:blazing_generator"
+			}
+			id: "43C4307ED696C5DE"
+			rewards: [{
+				id: "2ACCA591AA6B6474"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7163C34167513757"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolspower:blazing_generator)item(rftoolspower:blazing_agitator)item(rftoolspower:blazing_infuser))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7DD0F0F46EAA8CE8"]
+			icon: {
+				id: "rftoolspower:dimensionalcell_simple"
+			}
+			id: "2457306E271F5B1D"
+			rewards: [
+				{
+					id: "4AC0B76ADF08DD1E"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "6B96509C4388ECDD"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "728EDF15C159D5CF"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolspower:dimensionalcell_simple)item(rftoolspower:dimensionalcell)item(rftoolspower:dimensionalcell_advanced))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["30D2E230532CC861"]
+			icon: {
+				id: "rftoolsbuilder:builder"
+			}
+			id: "4A61887A731E2B1E"
+			rewards: [
+				{
+					id: "4DBBA17BB44F08D0"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6BA097C68AED1975"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4870D146511B60D6"
+					item: { count: 1, id: "rftoolsbuilder:builder" }
+					type: "item"
+				}
+				{
+					id: "07B54F1D2DDD30F1"
+					item: { count: 1, id: "rftoolsbuilder:shape_card_def" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4A61887A731E2B1E"]
+			icon: {
+				id: "rftoolsbuilder:scanner"
+			}
+			id: "77D5CB43006F2C5E"
+			optional: true
+			rewards: [{
+				id: "7CD25B2DBD5BA245"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "540FC520CECB018D"
+				item: { count: 1, id: "rftoolsbuilder:scanner" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4A61887A731E2B1E"]
+			icon: {
+				id: "rftoolsbuilder:composer"
+			}
+			id: "76E9832E6DE66B24"
+			optional: true
+			rewards: [{
+				id: "511AA5FBC609FF76"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4E71D1D76D209076"
+				item: { count: 1, id: "rftoolsbuilder:composer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["77D5CB43006F2C5E"]
+			icon: {
+				id: "rftoolsbuilder:mover"
+			}
+			id: "07D750C4E6B0656D"
+			optional: true
+			rewards: [{
+				id: "6384B8EB22B2D1AF"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7C1AB52115174373"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsbuilder:space_chamber)item(rftoolsbuilder:mover))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4A61887A731E2B1E"]
+			icon: {
+				id: "rftoolsbuilder:shield_block1"
+			}
+			id: "69CCB605E7F5B0EB"
+			rewards: [
+				{
+					id: "215C430A8AB65C55"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "53459D320CB564D9"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "2D4661F6018A935A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsbuilder:shield_block1)item(rftoolsbuilder:projector))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6EEFA580CBF3D2EE"]
+			icon: {
+				id: "rftoolsstorage:modular_storage"
+			}
+			id: "4E01B2C1CB1FAF72"
+			rewards: [
+				{
+					id: "1BD0FB91BCF3C7BA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7ABC5153CAFB0C18"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "520AC8D57656C76D"
+					item: { count: 1, id: "rftoolsstorage:modular_storage" }
+					type: "item"
+				}
+				{
+					id: "31C7D751FAD42656"
+					item: { count: 1, id: "rftoolsstorage:storage_module0" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["4E01B2C1CB1FAF72"]
+			icon: {
+				id: "rftoolsstorage:storage_scanner"
+			}
+			id: "4AE72DB8C29A7BC7"
+			optional: true
+			rewards: [{
+				id: "021643E6EA08F85F"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3C7B39106FCF42AC"
+				item: { count: 1, id: "rftoolsstorage:storage_scanner" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6EEFA580CBF3D2EE"]
+			icon: {
+				id: "rftoolsutility:crafter1"
+			}
+			id: "27D4C425FC6164B5"
+			rewards: [{
+				id: "60F3978897D5963C"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "772DB5192002E619"
+				item: { count: 1, id: "rftoolsutility:crafter1" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6EEFA580CBF3D2EE"]
+			icon: {
+				id: "rftoolsutility:screen"
+			}
+			id: "6A03E84E0D1F15E8"
+			optional: true
+			rewards: [{
+				id: "26D0F6F197A11DD0"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "788C44867422DD16"
+					item: { count: 1, id: "rftoolsutility:screen" }
+					type: "item"
+				}
+				{
+					id: "0AC82775FF0430BF"
+					item: { count: 1, id: "rftoolsutility:screen_controller" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5D1D4ABBA5303255"]
+			icon: {
+				id: "rftoolsutility:matter_transmitter"
+			}
+			id: "044D66CC0B039858"
+			rewards: [
+				{
+					id: "0B13511C3B517C2F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "643DE2B49FE0E0FF"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "726FC15632632ED0"
+					item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsutility:matter_transmitter)item(rftoolsutility:matter_receiver))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "4A8E5E5625340734"
+					item: { count: 1, id: "rftoolsutility:dialing_device" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["27D4C425FC6164B5"]
+			icon: {
+				id: "rftoolsutility:syringe"
+			}
+			id: "2792E09BDB6514FC"
+			rewards: [
+				{
+					id: "02EBA91BA89C7D63"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "166C0B1CF6A4BE65"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "0BA7D99BFCC21E96"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsutility:speed_module)item(rftoolsutility:flight_module)item(rftoolsutility:regeneration_module)item(rftoolsutility:saturation_module)item(rftoolsutility:syringe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2792E09BDB6514FC"]
+			icon: {
+				id: "rftoolsutility:environmental_controller"
+			}
+			id: "2B3C077260BB1414"
+			optional: true
+			rewards: [{
+				id: "797E05B6F498E929"
+				type: "xp"
+				xp: 125
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "58425610F9ED4B45"
+				item: { count: 1, id: "rftoolsutility:environmental_controller" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["27D4C425FC6164B5"]
+			icon: {
+				id: "rftoolscontrol:processor"
+			}
+			id: "1BFD1DFF4E14B3C1"
+			rewards: [
+				{
+					id: "1F39B7EC9FB39EE7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "18A59E4D798EE99E"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5043A1DE43354772"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolscontrol:processor)item(rftoolscontrol:programmer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1BFD1DFF4E14B3C1"]
+			icon: {
+				id: "rftoolscontrol:cpu_core_500"
+			}
+			id: "08A6B0B06DC02174"
+			optional: true
+			rewards: [{
+				id: "12FE86252E386BD3"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "40FBA4A13465E875"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolscontrol:cpu_core_500)item(rftoolscontrol:ram_chip))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["7262AA21A179337F"]
+			icon: {
+				id: "rftoolsdim:empty_dimlet"
+			}
+			id: "55BAADF0DA7CF0ED"
+			rewards: [
+				{
+					id: "09FC71395CAFBD8F"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2399959D103F73D6"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "383859726B04BCFF"
+				item: { count: 1, id: "rftoolsdim:empty_dimlet" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55BAADF0DA7CF0ED"]
+			icon: {
+				id: "rftoolsdim:dimlet_workbench"
+			}
+			id: "6D25DFA1807AAA47"
+			rewards: [{
+				id: "112502E824B9955F"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "06C06851CD85D557"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsdim:dimlet_workbench)item(rftoolsdim:knowledge_holder))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D25DFA1807AAA47"]
+			icon: {
+				id: "rftoolsdim:dimension_builder"
+			}
+			id: "20498E328B385029"
+			rewards: [
+				{
+					id: "52DDF1D8FFFF6377"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "08CC4585CD40BDEE"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "207F579B9F9011FA"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsdim:dimension_builder)item(rftoolsdim:enscriber))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

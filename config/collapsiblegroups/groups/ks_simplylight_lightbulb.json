@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "ks_simplylight_lightbulb",
+  "name": {
+    "translate": "collapsible_groups.group.ks_simplylight_lightbulb",
+    "fallback": "Lightbulb"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_black"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_blue"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_brown"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_cyan"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_gray"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_green"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_lime"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_magenta"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_orange"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_pink"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_purple"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_red"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:lightbulb_yellow"
+      }
+    ]
+  }
+}

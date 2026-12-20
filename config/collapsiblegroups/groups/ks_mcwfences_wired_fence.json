@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfences_wired_fence",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfences_wired_fence",
+    "fallback": "Wired Fence"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfences:acacia_wired_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:bamboo_wired_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:birch_wired_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:cherry_wired_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:crimson_wired_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:dark_oak_wired_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:jungle_wired_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:mangrove_wired_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:oak_wired_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:spruce_wired_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:warped_wired_fence"
+      }
+    ]
+  }
+}

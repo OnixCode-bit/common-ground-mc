@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_whispering_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_whispering_door",
+    "fallback": "Whispering Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_whispering_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_whispering_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_whispering_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_whispering_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_whispering_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_whispering_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_whispering_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_whispering_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_whispering_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_whispering_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_whispering_door"
+      }
+    ]
+  }
+}

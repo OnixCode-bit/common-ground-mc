@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "id": "ks_supplementaries_cannon_boat",
+  "name": {
+    "translate": "collapsible_groups.group.ks_supplementaries_cannon_boat",
+    "fallback": "Cannon Boat"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "supplementaries:aether/cannon_boat_skyroot"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:ars_nouveau/cannon_boat_archwood"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/cannon_boat_aspen"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/cannon_boat_baobab"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/cannon_boat_cypress"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/cannon_boat_fir"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/cannon_boat_holly"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/cannon_boat_jacaranda"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/cannon_boat_mahogany"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/cannon_boat_maple"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/cannon_boat_palm"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/cannon_boat_pine"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/cannon_boat_redwood"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/cannon_boat_white_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:biomeswevegone/cannon_boat_willow"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_acacia"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_birch"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_cherry"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_dark_oak"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_jungle"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_oak"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_spruce"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:crabbersdelight/cannon_boat_palm"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:ecologics/cannon_boat_maple"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:meadow/cannon_boat_pine"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/cannon_boat_baobab"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/cannon_boat_cypress"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/cannon_boat_kapok"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/cannon_boat_maple"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/cannon_boat_palm"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/cannon_boat_pine"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/cannon_boat_redwood"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:regions_unexplored/cannon_boat_willow"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:twilightforest/cannon_boat_mangrove"
+      }
+    ]
+  }
+}

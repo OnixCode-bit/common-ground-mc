@@ -1,0 +1,28 @@
+{
+  "type": "powah:energizing",
+  "energy": 500000000,
+  "ingredients": [
+    {
+      "item": "allthecompressed:unobtainium_block_2x"
+    },
+    {
+      "item": "allthemodium:piglich_heart_block"
+    },
+    {
+      "item": "allthemodium:vibranium_allthemodium_alloy_block"
+    },
+    {
+      "item": "allthemodium:unobtainium_vibranium_alloy_block"
+    },
+    {
+      "item": "allthemodium:unobtainium_allthemodium_alloy_block"
+    },
+    {
+      "item": "allthemodium:alloy_paxel"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "kitchensink:atm_core"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_chaise",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_chaise",
+    "fallback": "Chaise"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:black_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:blue_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:brown_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:cyan_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:gray_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:green_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:light_blue_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:light_gray_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:lime_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:magenta_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:orange_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:pink_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:purple_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:red_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:white_chaise"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:yellow_chaise"
+      }
+    ]
+  }
+}

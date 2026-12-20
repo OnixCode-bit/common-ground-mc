@@ -8,7 +8,7 @@
 	}
 	id: "091F443D16F9D169"
 	images: [ ]
-	order_index: 14
+	order_index: 39
 	quest_links: [ ]
 	quests: [
 		{
@@ -45,7 +45,7 @@
 				}
 			]
 			x: 0.0d
-			y: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["439B6D7B7AA7AB1D"]
@@ -72,7 +72,7 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -100,7 +100,7 @@
 				item: { count: 1, id: "powah:furnator_starter" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -128,7 +128,7 @@
 				}
 			]
 			x: 5.0d
-			y: 2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["68D7140CC93008D4"]
@@ -156,7 +156,7 @@
 				}
 			]
 			x: 7.5d
-			y: 2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["31F6A6CBC3AE2031"]
@@ -174,8 +174,8 @@
 				item: { count: 1, id: "powah:magmator_starter" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 2.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["013B63B72581C435"]
@@ -193,8 +193,8 @@
 				item: { count: 1, id: "powah:thermo_generator_starter" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: 5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["68E639BFE2742B5D"]
@@ -214,8 +214,8 @@
 				item: { count: 1, id: "powah:solar_panel_starter" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 0.0d
+			x: 7.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["0B5A7D7B5E3A1314"]
@@ -249,8 +249,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -2.5d
+			x: -2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3255BD40F2F326EB"]
@@ -276,8 +276,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: -2.5d
+			x: -5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0A250C1636F19478"]
@@ -304,7 +304,7 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
+			x: -5.0d
 			y: -2.5d
 		}
 		{
@@ -333,7 +333,7 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: -7.5d
 			y: -2.5d
 		}
 		{
@@ -359,8 +359,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: -5.0d
+			x: -7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3255BD40F2F326EB"]
@@ -388,7 +388,207 @@
 				item: { count: 1, id: "powah:reactor_starter" }
 				type: "item"
 			}]
-			x: 2.5d
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["439B6D7B7AA7AB1D"]
+			icon: {
+				id: "powah:battery_basic"
+			}
+			id: "77388AE08E571F93"
+			rewards: [{
+				id: "0E98BDBFBC3AAF19"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "6FDAC26E2C1444BA"
+				item: { components: { "ftbfiltersystem:filter": "or(item(powah:battery_starter)item(powah:battery_basic)item(powah:battery_hardened))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["526C9AED0B160F2E"]
+			icon: {
+				id: "powah:binding_card"
+			}
+			id: "28D45519BA78EDAA"
+			rewards: [{
+				id: "3386F7D57F980D2B"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "25C7AF5146D69122"
+				item: { components: { "ftbfiltersystem:filter": "or(item(powah:binding_card)item(powah:blank_card))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["472AF1CF151760BF"]
+			icon: {
+				id: "powah:solar_panel_basic"
+			}
+			id: "189177F62D8A5E5B"
+			rewards: [{
+				id: "189D8B9DAA61F8A2"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "50916189903B7ACD"
+				item: { components: { "ftbfiltersystem:filter": "or(item(powah:solar_panel_basic)item(powah:solar_panel_hardened)item(powah:solar_panel_blazing))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7F3AA378CBA9D538"]
+			icon: {
+				id: "powah:energy_cell_hardened"
+			}
+			id: "4CCC77D971B8985B"
+			rewards: [{
+				id: "6BD0C8126FD726E8"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "19952246DD106FB4"
+				item: { components: { "ftbfiltersystem:filter": "or(item(powah:energy_cell_hardened)item(powah:energy_cell_blazing)item(powah:energy_cell_nitro))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["68D7140CC93008D4"]
+			icon: {
+				id: "powah:energy_hopper_basic"
+			}
+			id: "26C29280F1AAE862"
+			optional: true
+			rewards: [{
+				id: "4CC34344AF28E3CA"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "42577E4DAFD8B457"
+				item: { components: { "ftbfiltersystem:filter": "or(item(powah:energy_hopper_basic)item(powah:energy_hopper_hardened))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["26C29280F1AAE862"]
+			icon: {
+				id: "powah:energy_discharger_hardened"
+			}
+			id: "178EEE3C3ECC54E3"
+			optional: true
+			rewards: [{
+				id: "085AA867F90DD609"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5395352BEB83FF57"
+				item: { components: { "ftbfiltersystem:filter": "or(item(powah:energy_discharger_hardened)item(powah:energy_discharger_blazing))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6FBC9AB5665E9A9B"]
+			icon: {
+				id: "powah:reactor_basic"
+			}
+			id: "43254E87A2918673"
+			rewards: [{
+				id: "5AF91F153FF40E02"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5247F5CACEC09C42"
+				item: { components: { "ftbfiltersystem:filter": "or(item(powah:reactor_basic)item(powah:reactor_blazing)item(powah:reactor_nitro))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7F3AA378CBA9D538"]
+			icon: {
+				id: "powah:ender_gate_basic"
+			}
+			id: "7CB93101024E3871"
+			optional: true
+			rewards: [{
+				id: "124A21998D6E029D"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7B5E1CDDC195ECC9"
+				item: { components: { "ftbfiltersystem:filter": "or(item(powah:ender_gate_basic)item(powah:ender_gate_blazing))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7CB93101024E3871"]
+			icon: {
+				id: "powah:player_transmitter_basic"
+			}
+			id: "75EA0292455F7660"
+			optional: true
+			rewards: [{
+				id: "68F6132CE909D294"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5A1CA5606C41DEC1"
+				item: { components: { "ftbfiltersystem:filter": "or(item(powah:player_transmitter_basic)item(powah:player_transmitter_blazing))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68E639BFE2742B5D"]
+			icon: {
+				id: "powah:thermo_generator_blazing"
+			}
+			id: "7F251A6D9E6BA64F"
+			optional: true
+			rewards: [{
+				id: "7E930E346DE3ED11"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4DB39064C6136DA4"
+				item: { components: { "ftbfiltersystem:filter": "or(item(powah:thermo_generator_basic)item(powah:thermo_generator_blazing))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
 			y: -5.0d
 		}
 	]

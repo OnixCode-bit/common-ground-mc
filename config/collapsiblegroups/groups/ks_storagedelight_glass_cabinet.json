@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_storagedelight_glass_cabinet",
+  "name": {
+    "translate": "collapsible_groups.group.ks_storagedelight_glass_cabinet",
+    "fallback": "Glass Cabinet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "storagedelight:glass_acacia_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:glass_bamboo_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:glass_birch_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:glass_cherry_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:glass_crimson_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:glass_dark_oak_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:glass_jungle_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:glass_mangrove_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:glass_oak_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:glass_spruce_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:glass_warped_cabinet"
+      }
+    ]
+  }
+}

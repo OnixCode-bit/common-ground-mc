@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_stable_head_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_stable_head_door",
+    "fallback": "Stable Head Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_stable_head_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_stable_head_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_stable_head_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_stable_head_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_stable_head_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_stable_head_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_stable_head_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_stable_head_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_stable_head_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_stable_head_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_stable_head_door"
+      }
+    ]
+  }
+}

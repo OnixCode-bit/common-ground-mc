@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_end_table",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_end_table",
+    "fallback": "End Table"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:acacia_end_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:birch_end_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:cherry_end_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:crimson_end_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:dark_oak_end_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:jungle_end_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:mangrove_end_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:oak_end_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:spruce_end_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:warped_end_table"
+      }
+    ]
+  }
+}

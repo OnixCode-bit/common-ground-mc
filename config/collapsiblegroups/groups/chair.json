@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "chair",
+  "name": {
+    "translate": "collapsible_groups.group.chair",
+    "fallback": "Chair"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "handcrafted:acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:bamboo_chair"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:spruce_chair"
+      }
+    ]
+  }
+}

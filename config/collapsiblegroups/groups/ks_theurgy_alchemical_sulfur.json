@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "ks_theurgy_alchemical_sulfur",
+  "name": {
+    "translate": "collapsible_groups.group.ks_theurgy_alchemical_sulfur",
+    "fallback": "Alchemical Sulfur"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_archwood"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_cherry"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_fir"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_jacaranda"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_lime"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_mahogany"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_maple"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_orange"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_palm"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_peach"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_persimmon"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_red"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_redwood"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_skyroot"
+      },
+      {
+        "type": "item",
+        "id": "theurgy:alchemical_sulfur_willow"
+      }
+    ]
+  }
+}

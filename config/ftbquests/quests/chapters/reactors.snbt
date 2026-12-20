@@ -8,7 +8,7 @@
 	}
 	id: "5BB7BDFC3B3721F0"
 	images: [ ]
-	order_index: 15
+	order_index: 41
 	quest_links: [ ]
 	quests: [
 		{
@@ -46,7 +46,7 @@
 				}
 			]
 			x: 0.0d
-			y: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["59A1ECC5F1ABD607"]
@@ -65,8 +65,8 @@
 				item: { count: 1, id: "bigreactors:basic_reactorcasing" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 0.0d
+			x: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["284CD1765E424036"]
@@ -115,7 +115,7 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -135,7 +135,7 @@
 				item: { count: 1, id: "bigreactors:cyanite_ingot" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: -2.5d
 			y: 0.0d
 		}
 		{
@@ -181,7 +181,7 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: -5.0d
 			y: 0.0d
 		}
 		{
@@ -201,7 +201,7 @@
 				item: { count: 1, id: "bigreactors:blutonium_ingot" }
 				type: "item"
 			}]
-			x: 12.5d
+			x: -7.5d
 			y: 0.0d
 		}
 		{
@@ -230,7 +230,7 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
+			x: -10.0d
 			y: 0.0d
 		}
 		{
@@ -252,7 +252,7 @@
 				item: { count: 1, id: "bigreactors:graphite_block" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 0.0d
 			y: 2.5d
 		}
 		{
@@ -279,8 +279,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: -2.5d
+			x: 2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7DC49992D5C67491"]
@@ -308,8 +308,8 @@
 				item: { count: 1, id: "bigreactors:reinforced_reactorfluidport_forge_active" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -2.5d
+			x: 5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["603FE02F0E13D8F3"]
@@ -346,8 +346,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -2.5d
+			x: 7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["761F82BF187E04C3"]
@@ -388,8 +388,8 @@
 					type: "item"
 				}
 			]
-			x: 12.5d
-			y: -2.5d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["67B6CBE4BB3C793F"]
@@ -416,8 +416,187 @@
 					type: "item"
 				}
 			]
-			x: 12.5d
+			x: -7.5d
 			y: 2.5d
+		}
+		{
+			dependencies: ["67B6CBE4BB3C793F"]
+			icon: {
+				id: "bigreactors:ludicrite_ingot"
+			}
+			id: "2DCCEE4E955035D8"
+			rewards: [{
+				id: "2492C9729BC82FD8"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0B18E2464CBC7CB6"
+				item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:magentite_ingot)item(bigreactors:ridiculite_ingot)item(bigreactors:inanite_ingot)item(bigreactors:insanite_ingot)item(bigreactors:ludicrite_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["284CD1765E424036"]
+			icon: {
+				id: "bigreactors:basic_reactorpowertapfe_passive"
+			}
+			id: "6A0147FB2B7609C9"
+			rewards: [{
+				id: "20241E38A4372DA1"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "36912F9FB41E2EB6"
+				item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:basic_reactorpowertapfe_passive)item(bigreactors:basic_reactorredstoneport)item(bigreactors:basic_reactorchargingportfe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["761F82BF187E04C3"]
+			icon: {
+				id: "bigreactors:basic_turbinepowertapfe_passive"
+			}
+			id: "0278F8F30626DDE0"
+			rewards: [{
+				id: "5C8B4CC99986394D"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "22414C786EDDC344"
+				item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:basic_turbinepowertapfe_passive)item(bigreactors:basic_turbineredstoneport))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3B28E527016AFA9F"]
+			icon: {
+				id: "bigreactors:reinforced_turbinecontroller"
+			}
+			id: "257076EE1D72951D"
+			rewards: [{
+				id: "04A6FB85A04DB381"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "04C01E6E702E87F0"
+				item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:reinforced_turbinecontroller)item(bigreactors:reinforced_turbinecasing)item(bigreactors:reinforced_turbinerotorblade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7DC49992D5C67491"]
+			icon: {
+				id: "bigreactors:reinforced_reactorfuelrod"
+			}
+			id: "2D39056C2D071359"
+			rewards: [{
+				id: "423387BD3DBC098E"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "54933D253F803CF9"
+				item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:reinforced_reactorfuelrod)item(bigreactors:reinforced_reactorcontrolrod))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["603FE02F0E13D8F3"]
+			icon: {
+				id: "bigreactors:reinforced_reactorfluidaccessport"
+			}
+			id: "1550057CAFFC343B"
+			optional: true
+			rewards: [{
+				id: "174FF7FD2090FCDD"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "05DFFD03BE46EB2C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:reinforced_reactorsolidaccessport)item(bigreactors:reinforced_reactorfluidaccessport))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0CEDE8F85D2A9F57"]
+			icon: {
+				id: "bigreactors:energizercasing"
+			}
+			id: "400153025CD36A0E"
+			optional: true
+			rewards: [{
+				id: "6BA555DBF5F5DA6C"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6C4A0C20396B3FE5"
+				item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:energizercasing)item(bigreactors:energizerpowerport_fe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300934F60E6DB47F"]
+			icon: {
+				id: "bigreactors:fluidizercasing"
+			}
+			id: "401AEBBC0271FC36"
+			optional: true
+			rewards: [{
+				id: "3D5325E647857B03"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2155A6EBB041B31E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:fluidizercasing)item(bigreactors:fluidizerfluidinjector))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1550057CAFFC343B"]
+			icon: {
+				id: "bigreactors:reinforced_reactorcreativewatergenerator"
+			}
+			id: "73B5FDFA858025CC"
+			optional: true
+			rewards: [{
+				id: "0FC5D13555144D4F"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2B875854FE817303"
+				item: { count: 1, id: "bigreactors:reinforced_reactorcreativewatergenerator" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.5d
 		}
 	]
 }

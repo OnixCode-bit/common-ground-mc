@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwstairs_railing",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwstairs_railing",
+    "fallback": "Railing"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwstairs:acacia_railing"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:birch_railing"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:cherry_railing"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:crimson_railing"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:dark_oak_railing"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:jungle_railing"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:mangrove_railing"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:oak_railing"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:spruce_railing"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:warped_railing"
+      }
+    ]
+  }
+}

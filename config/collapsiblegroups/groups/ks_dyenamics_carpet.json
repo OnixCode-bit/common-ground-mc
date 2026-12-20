@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamics_carpet",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamics_carpet",
+    "fallback": "Carpet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamics:amber_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:aquamarine_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:bubblegum_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:cherenkov_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:conifer_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:fluorescent_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:honey_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:icy_blue_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:lavender_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:maroon_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:mint_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:navy_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:peach_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:persimmon_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:rose_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:spring_green_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:ultramarine_carpet"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:wine_carpet"
+      }
+    ]
+  }
+}

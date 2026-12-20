@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_eternal_starlight_starfire_bird_aviary",
+  "name": {
+    "translate": "collapsible_groups.group.ks_eternal_starlight_starfire_bird_aviary",
+    "fallback": "Starfire Bird Aviary"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "eternal_starlight:acacia_starfire_bird_aviary"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:bamboo_starfire_bird_aviary"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:birch_starfire_bird_aviary"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:cherry_starfire_bird_aviary"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:crimson_starfire_bird_aviary"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:dark_oak_starfire_bird_aviary"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:jungle_starfire_bird_aviary"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:mangrove_starfire_bird_aviary"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:oak_starfire_bird_aviary"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:spruce_starfire_bird_aviary"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:warped_starfire_bird_aviary"
+      }
+    ]
+  }
+}

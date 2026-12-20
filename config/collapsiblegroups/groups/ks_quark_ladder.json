@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_quark_ladder",
+  "name": {
+    "translate": "collapsible_groups.group.ks_quark_ladder",
+    "fallback": "Ladder"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "quark:acacia_ladder"
+      },
+      {
+        "type": "item",
+        "id": "quark:bamboo_ladder"
+      },
+      {
+        "type": "item",
+        "id": "quark:birch_ladder"
+      },
+      {
+        "type": "item",
+        "id": "quark:cherry_ladder"
+      },
+      {
+        "type": "item",
+        "id": "quark:crimson_ladder"
+      },
+      {
+        "type": "item",
+        "id": "quark:dark_oak_ladder"
+      },
+      {
+        "type": "item",
+        "id": "quark:jungle_ladder"
+      },
+      {
+        "type": "item",
+        "id": "quark:mangrove_ladder"
+      },
+      {
+        "type": "item",
+        "id": "quark:spruce_ladder"
+      },
+      {
+        "type": "item",
+        "id": "quark:warped_ladder"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_fence",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_fence",
+    "fallback": "Productivetrees Fence"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:aspen_fence"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:black_cherry_fence"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:brown_amber_fence"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:holly_fence"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:kapok_fence"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:lime_fence"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:mahogany_fence"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:orange_fence"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:peach_fence"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:persimmon_fence"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:red_maple_fence"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:white_willow_fence"
+      }
+    ]
+  }
+}

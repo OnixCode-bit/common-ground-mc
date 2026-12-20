@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamicsandfriends_chromacarvings_pumpkin",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamicsandfriends_chromacarvings_pumpkin",
+    "fallback": "Dyenamics Chromacarvings Pumpkin"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_amber_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_aquamarine_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_bubblegum_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_cherenkov_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_conifer_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_fluorescent_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_honey_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_icy_blue_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_lavender_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_maroon_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_mint_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_navy_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_peach_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_persimmon_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_rose_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_spring_green_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_ultramarine_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:chromacarvings_wine_pumpkin"
+      }
+    ]
+  }
+}

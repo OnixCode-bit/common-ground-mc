@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwbridges_rope_bridge_stair",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwbridges_rope_bridge_stair",
+    "fallback": "Rope Bridge Stair"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwbridges:acacia_rope_bridge_stair"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:birch_rope_bridge_stair"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:cherry_rope_bridge_stair"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:crimson_rope_bridge_stair"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:dark_oak_rope_bridge_stair"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:jungle_rope_bridge_stair"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:mangrove_rope_bridge_stair"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:oak_rope_bridge_stair"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:spruce_rope_bridge_stair"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:warped_rope_bridge_stair"
+      }
+    ]
+  }
+}

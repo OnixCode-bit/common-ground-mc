@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwwindows_plank_parapet",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwwindows_plank_parapet",
+    "fallback": "Plank Parapet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwwindows:acacia_plank_parapet"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:birch_plank_parapet"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:cherry_plank_parapet"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:crimson_plank_parapet"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:dark_oak_plank_parapet"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:jungle_plank_parapet"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:mangrove_plank_parapet"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:oak_plank_parapet"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:spruce_plank_parapet"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:warped_plank_parapet"
+      }
+    ]
+  }
+}

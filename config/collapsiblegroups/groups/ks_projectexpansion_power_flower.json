@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_projectexpansion_power_flower",
+  "name": {
+    "translate": "collapsible_groups.group.ks_projectexpansion_power_flower",
+    "fallback": "Power Flower"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "projectexpansion:blue_power_flower"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:cyan_power_flower"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:green_power_flower"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:lime_power_flower"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:magenta_power_flower"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:orange_power_flower"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:pink_power_flower"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:purple_power_flower"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:red_power_flower"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:violet_power_flower"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:white_power_flower"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:yellow_power_flower"
+      }
+    ]
+  }
+}

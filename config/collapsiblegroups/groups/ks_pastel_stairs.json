@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_pastel_stairs",
+  "name": {
+    "translate": "collapsible_groups.group.ks_pastel_stairs",
+    "fallback": "Pastel Stairs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "pastel:black_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:blue_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:brown_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:cyan_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:gray_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:green_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_blue_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_gray_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lime_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:magenta_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:orange_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:pink_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:purple_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:red_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:white_stairs"
+      },
+      {
+        "type": "item",
+        "id": "pastel:yellow_stairs"
+      }
+    ]
+  }
+}

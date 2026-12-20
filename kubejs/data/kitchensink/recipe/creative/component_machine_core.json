@@ -1,0 +1,32 @@
+{
+  "type": "industrialforegoing:dissolution_chamber",
+  "input": [
+    {
+      "item": "industrialforegoing:machine_frame_supreme"
+    },
+    {
+      "item": "industrialforegoing:mob_duplicator"
+    },
+    {
+      "item": "evolvedmekanism:multiversal_control_circuit"
+    },
+    {
+      "item": "excessive_utilities:block_of_bedrockium"
+    },
+    {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    {
+      "item": "justdirethings:time_crystal_block"
+    }
+  ],
+  "inputFluid": {
+    "amount": 8000,
+    "fluid": "industrialforegoing:latex"
+  },
+  "output": {
+    "count": 1,
+    "id": "kitchensink:machine_core"
+  },
+  "processingTime": 1200
+}

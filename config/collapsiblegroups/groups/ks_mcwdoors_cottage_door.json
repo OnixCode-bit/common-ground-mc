@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_cottage_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_cottage_door",
+    "fallback": "Cottage Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_cottage_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_cottage_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_cottage_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_cottage_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_cottage_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_cottage_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_cottage_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_cottage_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_cottage_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_cottage_door"
+      }
+    ]
+  }
+}

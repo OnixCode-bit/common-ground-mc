@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_merrymaking_picket_fence",
+  "name": {
+    "translate": "collapsible_groups.group.ks_merrymaking_picket_fence",
+    "fallback": "Merrymaking Picket Fence"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "merrymaking:acacia_picket_fence"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:bamboo_picket_fence"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:birch_picket_fence"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:cherry_picket_fence"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:crimson_picket_fence"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:dark_oak_picket_fence"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:jungle_picket_fence"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:mangrove_picket_fence"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:oak_picket_fence"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:spruce_picket_fence"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:warped_picket_fence"
+      }
+    ]
+  }
+}

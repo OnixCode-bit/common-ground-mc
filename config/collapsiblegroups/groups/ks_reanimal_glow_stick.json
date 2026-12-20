@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_reanimal_glow_stick",
+  "name": {
+    "translate": "collapsible_groups.group.ks_reanimal_glow_stick",
+    "fallback": "Glow Stick"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_black"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_blue"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_brown"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_cyan"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_gray"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_green"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_lime"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_magenta"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_orange"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_pink"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_purple"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_red"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_white"
+      },
+      {
+        "type": "item",
+        "id": "reanimal:glow_stick_yellow"
+      }
+    ]
+  }
+}

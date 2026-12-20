@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "soul_stained_gem",
+  "name": {
+    "translate": "collapsible_groups.group.soul_stained_gem",
+    "fallback": "Soul Stained Gem"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "apothic_compats:malum/soul_stained",
+              "apotheosis:purity": "cracked"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "apothic_compats:malum/soul_stained",
+              "apotheosis:purity": "chipped"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "apothic_compats:malum/soul_stained",
+              "apotheosis:purity": "flawed"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "apothic_compats:malum/soul_stained",
+              "apotheosis:purity": "normal"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "apothic_compats:malum/soul_stained",
+              "apotheosis:purity": "flawless"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "apotheosis:gem",
+            "components": {
+              "apotheosis:gem": "apothic_compats:malum/soul_stained",
+              "apotheosis:purity": "perfect"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwroofs_planks_lower_roof",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwroofs_planks_lower_roof",
+    "fallback": "Planks Lower Roof"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwroofs:acacia_planks_lower_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:bamboo_planks_lower_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:birch_planks_lower_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:cherry_planks_lower_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:crimson_planks_lower_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:dark_oak_planks_lower_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:jungle_planks_lower_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:mangrove_planks_lower_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:oak_planks_lower_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:spruce_planks_lower_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:warped_planks_lower_roof"
+      }
+    ]
+  }
+}

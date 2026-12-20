@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_pastel_fence_gate",
+  "name": {
+    "translate": "collapsible_groups.group.ks_pastel_fence_gate",
+    "fallback": "Pastel Fence Gate"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "pastel:black_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:blue_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:brown_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:cyan_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:gray_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:green_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_blue_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_gray_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lime_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:magenta_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:orange_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:pink_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:purple_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:red_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:white_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "pastel:yellow_fence_gate"
+      }
+    ]
+  }
+}

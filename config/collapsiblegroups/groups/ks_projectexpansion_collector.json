@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_projectexpansion_collector",
+  "name": {
+    "translate": "collapsible_groups.group.ks_projectexpansion_collector",
+    "fallback": "Collector"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "projectexpansion:blue_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:cyan_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:green_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:lime_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:magenta_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:orange_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:pink_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:purple_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:red_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:violet_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:white_collector"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:yellow_collector"
+      }
+    ]
+  }
+}

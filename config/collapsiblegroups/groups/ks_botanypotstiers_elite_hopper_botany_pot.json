@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_botanypotstiers_elite_hopper_botany_pot",
+  "name": {
+    "translate": "collapsible_groups.group.ks_botanypotstiers_elite_hopper_botany_pot",
+    "fallback": "Elite Hopper Botany Pot"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_black_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_blue_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_brown_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_cyan_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_gray_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_green_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_light_blue_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_light_gray_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_lime_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_magenta_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_orange_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_pink_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_purple_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_red_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_white_terracotta_hopper_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:elite_yellow_terracotta_hopper_botany_pot"
+      }
+    ]
+  }
+}

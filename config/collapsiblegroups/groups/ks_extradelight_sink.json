@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_sink",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_sink",
+    "fallback": "Sink"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:acacia_sink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_sink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_sink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_sink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_sink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_sink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_sink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_sink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_sink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_sink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_sink"
+      }
+    ]
+  }
+}

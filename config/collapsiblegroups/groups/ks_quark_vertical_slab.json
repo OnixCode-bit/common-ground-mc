@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_quark_vertical_slab",
+  "name": {
+    "translate": "collapsible_groups.group.ks_quark_vertical_slab",
+    "fallback": "Vertical Slab"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "quark:acacia_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:bamboo_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:birch_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:cherry_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:crimson_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:dark_oak_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:jungle_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:mangrove_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:oak_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:spruce_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:warped_vertical_slab"
+      }
+    ]
+  }
+}

@@ -1,0 +1,359 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "reliquary"
+	group: "5EAE308D346065D4"
+	icon: {
+		id: "reliquary:handgun"
+	}
+	id: "76FD490B7EBFFB07"
+	images: [ ]
+	order_index: 48
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "reliquary:apothecary_mortar"
+			}
+			id: "21E9DB45D201D43B"
+			rewards: [{
+				id: "28B80E8033DC7A43"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6345332826B5986D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(reliquary:apothecary_mortar)item(reliquary:apothecary_cauldron))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["21E9DB45D201D43B"]
+			icon: {
+				id: "reliquary:empty_potion_vial"
+			}
+			id: "07736BA4FC0C13F3"
+			rewards: [{
+				id: "745BE78C1FF29CC6"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "1B875F7EB824D948"
+				item: { count: 1, id: "reliquary:empty_potion_vial" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["07736BA4FC0C13F3"]
+			icon: {
+				id: "reliquary:fertile_potion"
+			}
+			id: "367A301C4EB88678"
+			optional: true
+			rewards: [{
+				id: "18992B81F7FEC748"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "33AEAD5AD7C0C80C"
+				item: { count: 1, id: "reliquary:fertile_potion" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["21E9DB45D201D43B"]
+			icon: {
+				id: "reliquary:alkahestry_altar"
+			}
+			id: "2EBA34B4638D86FD"
+			rewards: [{
+				id: "142A153FD2BC9528"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4CD667D2F1FF83D0"
+				item: { components: { "ftbfiltersystem:filter": "or(item(reliquary:alkahestry_altar)item(reliquary:alkahestry_tome))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["21E9DB45D201D43B"]
+			icon: {
+				id: "reliquary:handgun"
+			}
+			id: "76A29EB90B94761E"
+			rewards: [{
+				id: "72D9A0DE78E49362"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "307925118EA9A43D"
+				item: { count: 1, id: "reliquary:handgun" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["76A29EB90B94761E"]
+			icon: {
+				id: "reliquary:bullets/neutral_bullet"
+			}
+			id: "1ABC27C8EEDFBDD7"
+			rewards: [{
+				id: "0A703032650ED60C"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "0B4F45D1D6292742"
+				item: { components: { "ftbfiltersystem:filter": "or(item(reliquary:bullets/neutral_bullet)item(reliquary:bullets/blaze_bullet)item(reliquary:bullets/storm_bullet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["1ABC27C8EEDFBDD7"]
+			icon: {
+				id: "reliquary:magazines/blaze_magazine"
+			}
+			id: "78D38F61840515B2"
+			rewards: [{
+				id: "781689BB931EE727"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "36E7B382EC4B91AD"
+				item: { components: { "ftbfiltersystem:filter": "or(item(reliquary:magazines/blaze_magazine)item(reliquary:magazines/ender_magazine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["2EBA34B4638D86FD"]
+			icon: {
+				id: "reliquary:ice_magus_rod"
+			}
+			id: "69AE61834020AB5C"
+			rewards: [{
+				id: "03D78BE3900ACE2C"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "2F9CC2480612D94F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(reliquary:ice_magus_rod)item(reliquary:glacial_staff)item(reliquary:pyromancer_staff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["2EBA34B4638D86FD"]
+			icon: {
+				id: "reliquary:mob_charm"
+			}
+			id: "67F306E1AE2AED11"
+			rewards: [{
+				id: "111007ABA6B853B1"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "19FF40233C181E4F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(reliquary:mob_charm)item(reliquary:mob_charm_belt))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["69AE61834020AB5C"]
+			icon: {
+				id: "reliquary:hero_medallion"
+			}
+			id: "184F5458FF3FE051"
+			optional: true
+			rewards: [{
+				id: "180F8CBCF7108AEC"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3C0DE70ECFFB39F0"
+				item: { count: 1, id: "reliquary:hero_medallion" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["67F306E1AE2AED11"]
+			icon: {
+				id: "reliquary:harvest_rod"
+			}
+			id: "2C60EFC444A743C7"
+			optional: true
+			rewards: [{
+				id: "782963C6704E40DE"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "430960820912EED9"
+				item: { count: 1, id: "reliquary:harvest_rod" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["184F5458FF3FE051"]
+			icon: {
+				id: "reliquary:phoenix_down"
+			}
+			id: "263A4539454C1770"
+			optional: true
+			rewards: [{
+				id: "0EC8F49B5D48FDF7"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "72483DAF7376C63D"
+				item: { count: 1, id: "reliquary:phoenix_down" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["263A4539454C1770"]
+			icon: {
+				id: "reliquary:angelic_feather"
+			}
+			id: "525AF3CFD814C09F"
+			optional: true
+			rewards: [{
+				id: "74D2963A31BF49EA"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "326C850ABAEDCC78"
+				item: { count: 1, id: "reliquary:angelic_feather" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["2C60EFC444A743C7"]
+			icon: {
+				id: "reliquary:lantern_of_paranoia"
+			}
+			id: "4C1BE2418559BB09"
+			optional: true
+			rewards: [{
+				id: "3BC9C9F188AD1091"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0DE8BBE2260EF0BA"
+				item: { count: 1, id: "reliquary:lantern_of_paranoia" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["4C1BE2418559BB09"]
+			icon: {
+				id: "reliquary:holy_hand_grenade"
+			}
+			id: "6297C002499B82DF"
+			optional: true
+			rewards: [{
+				id: "34BF966ECD26EDF3"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2EDF43E943CB2A25"
+				item: { count: 1, id: "reliquary:holy_hand_grenade" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6297C002499B82DF"]
+			icon: {
+				id: "reliquary:midas_touchstone"
+			}
+			id: "0BF4C6584E4FCB7B"
+			optional: true
+			rewards: [{
+				id: "03D25CEF574160AF"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "46B2B1E7369CC4FA"
+				item: { count: 1, id: "reliquary:midas_touchstone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0BF4C6584E4FCB7B"]
+			icon: {
+				id: "reliquary:emperor_chalice"
+			}
+			id: "0A8570AD7D6352E9"
+			optional: true
+			rewards: [{
+				id: "09BC2AF47AE68075"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "212A60F692CDAB39"
+				item: { components: { "ftbfiltersystem:filter": "or(item(reliquary:emperor_chalice)item(reliquary:infernal_chalice))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_bibliocraft_typewriter",
+  "name": {
+    "translate": "collapsible_groups.group.ks_bibliocraft_typewriter",
+    "fallback": "Typewriter"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "bibliocraft:black_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:blue_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:brown_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cyan_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:gray_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:green_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_blue_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_gray_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:lime_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:magenta_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:orange_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:pink_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:purple_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:red_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:white_typewriter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:yellow_typewriter"
+      }
+    ]
+  }
+}

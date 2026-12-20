@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_icarus_mechanical_leather_wings",
+  "name": {
+    "translate": "collapsible_groups.group.ks_icarus_mechanical_leather_wings",
+    "fallback": "Mechanical Leather Wings"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "icarus:black_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:blue_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:brown_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:cyan_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:gray_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:green_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:light_blue_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:light_gray_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:lime_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:magenta_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:orange_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:pink_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:purple_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:red_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:white_mechanical_leather_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:yellow_mechanical_leather_wings"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_modern_chair",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_modern_chair",
+    "fallback": "Modern Chair"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:acacia_modern_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:birch_modern_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:cherry_modern_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:crimson_modern_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:dark_oak_modern_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:jungle_modern_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:mangrove_modern_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:oak_modern_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:spruce_modern_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:warped_modern_chair"
+      }
+    ]
+  }
+}

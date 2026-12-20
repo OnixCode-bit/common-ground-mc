@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivebees_advanced_beehive",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivebees_advanced_beehive",
+    "fallback": "Productivebees Advanced Beehive"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivebees:advanced_acacia_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:advanced_bamboo_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:advanced_birch_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:advanced_cherry_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:advanced_crimson_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:advanced_dark_oak_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:advanced_jungle_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:advanced_mangrove_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:advanced_oak_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:advanced_spruce_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:advanced_warped_beehive"
+      }
+    ]
+  }
+}

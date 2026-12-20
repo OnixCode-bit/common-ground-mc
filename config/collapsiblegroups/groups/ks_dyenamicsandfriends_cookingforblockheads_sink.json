@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamicsandfriends_cookingforblockheads_sink",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamicsandfriends_cookingforblockheads_sink",
+    "fallback": "Dyenamics Cookingforblockheads Sink"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_amber_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_aquamarine_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_bubblegum_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_cherenkov_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_conifer_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_fluorescent_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_honey_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_icy_blue_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_lavender_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_maroon_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_mint_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_navy_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_peach_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_persimmon_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_rose_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_spring_green_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_ultramarine_sink"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_wine_sink"
+      }
+    ]
+  }
+}

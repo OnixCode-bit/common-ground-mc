@@ -379,6 +379,16 @@
       },
       {
         "type": "projecte:item",
+        "id": "cataclysm_spellbooks:desert_spell_book",
+        "emc_value": 505528
+      },
+      {
+        "type": "projecte:item",
+        "id": "cataclysm_spellbooks:necklace_of_thoth",
+        "emc_value": 505528
+      },
+      {
+        "type": "projecte:item",
         "id": "chococraft:chocobo_drumstick_raw",
         "emc_value": 139
       },
@@ -809,6 +819,11 @@
       },
       {
         "type": "projecte:item",
+        "id": "iceandfire:cyclops_eye",
+        "emc_value": 224679
+      },
+      {
+        "type": "projecte:item",
         "id": "iceandfire:deathworm_chitin_red",
         "emc_value": 6
       },
@@ -921,6 +936,11 @@
         "type": "projecte:item",
         "id": "iceandfire:sea_serpent_scales_blue",
         "emc_value": 95
+      },
+      {
+        "type": "projecte:item",
+        "id": "iceandfire:siren_tear",
+        "emc_value": 9250
       },
       {
         "type": "projecte:item",

@@ -1,0 +1,21 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "croptopia:kiwi_crop"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "croptopia:kiwi_crop",
+  "input": {
+    "item": "croptopia:kiwi_seed"
+  }
+}

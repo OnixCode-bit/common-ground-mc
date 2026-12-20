@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_chromacarvings_carved_pumpkin",
+  "name": {
+    "translate": "collapsible_groups.group.ks_chromacarvings_carved_pumpkin",
+    "fallback": "Carved Pumpkin"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chromacarvings:black_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:blue_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:brown_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:cyan_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:gray_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:green_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:light_blue_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:light_gray_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:lime_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:magenta_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:orange_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:pink_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:purple_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:red_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:white_carved_pumpkin"
+      },
+      {
+        "type": "item",
+        "id": "chromacarvings:yellow_carved_pumpkin"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_actuallyadditions_lamp",
+  "name": {
+    "translate": "collapsible_groups.group.ks_actuallyadditions_lamp",
+    "fallback": "Actuallyadditions Lamp"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_black"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_blue"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_brown"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_cyan"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_gray"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_green"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_lime"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_magenta"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_orange"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_pink"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_purple"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_red"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_white"
+      },
+      {
+        "type": "item",
+        "id": "actuallyadditions:lamp_yellow"
+      }
+    ]
+  }
+}

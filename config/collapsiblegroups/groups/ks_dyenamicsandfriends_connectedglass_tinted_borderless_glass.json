@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamicsandfriends_connectedglass_tinted_borderless_glass",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamicsandfriends_connectedglass_tinted_borderless_glass",
+    "fallback": "Dyenamics Connectedglass Tinted Borderless Glass"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_amber"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_aquamarine"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_bubblegum"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_cherenkov"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_conifer"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_fluorescent"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_honey"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_icy_blue"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_lavender"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_maroon"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_mint"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_navy"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_peach"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_persimmon"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_rose"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_spring_green"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_ultramarine"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_tinted_borderless_glass_wine"
+      }
+    ]
+  }
+}

@@ -8,7 +8,7 @@
 	}
 	id: "2181BE7E48E9F7E8"
 	images: [ ]
-	order_index: 4
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
@@ -45,7 +45,7 @@
 				}
 			]
 			x: 0.0d
-			y: 0.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["3512AB4AC4AC7F64"]
@@ -64,7 +64,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -7.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["4E179564176CC819"]
@@ -82,8 +82,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: -7.5d
+			x: -2.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["4764AA05CDC0BDF3"]
@@ -101,8 +101,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: -7.5d
+			x: -5.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["07D0F07220A215BD"]
@@ -122,8 +122,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_starter_tier" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -7.5d
+			x: -7.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["4E179564176CC819"]
@@ -151,7 +151,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -10.0d
+			y: -12.5d
 		}
 		{
 			dependencies: ["33E1333AF9C53984"]
@@ -171,8 +171,8 @@
 				item: { count: 1, id: "travelersbackpack:standard" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: -10.0d
+			x: -2.5d
+			y: -12.5d
 		}
 		{
 			dependencies: ["7387A66301A12C1E"]
@@ -192,8 +192,8 @@
 				item: { count: 1, id: "dankstorage:dank_1" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: -10.0d
+			x: -5.0d
+			y: -12.5d
 		}
 		{
 			dependencies: ["3512AB4AC4AC7F64"]
@@ -212,8 +212,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(functionalstorage:drawer)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 10.0d
+			x: 2.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["2B26972F31A5582C"]
@@ -247,8 +247,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 10.0d
+			x: 5.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["4B73A51276CD7F43"]
@@ -266,8 +266,8 @@
 				item: { count: 1, id: "functionalstorage:compacting_drawer" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 10.0d
+			x: 7.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["421A42FE719D257F"]
@@ -292,8 +292,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 10.0d
+			x: 10.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["2B26972F31A5582C"]
@@ -318,8 +318,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 12.5d
+			x: 2.5d
+			y: -12.5d
 		}
 		{
 			dependencies: ["7B975835699307FA"]
@@ -344,8 +344,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 12.5d
+			x: 5.0d
+			y: -12.5d
 		}
 		{
 			dependencies: ["4A013EF17E6E48F9"]
@@ -373,8 +373,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 12.5d
+			x: 7.5d
+			y: -12.5d
 		}
 		{
 			dependencies: ["3512AB4AC4AC7F64"]
@@ -401,8 +401,8 @@
 				item: { count: 1, id: "pipez:improved_upgrade" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 0.0d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["4A9C17F4DA6E803F"]
@@ -429,8 +429,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 0.0d
+			x: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["3BA6FFBE4F9E36A0"]
@@ -455,7 +455,7 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -486,8 +486,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 2.5d
+			x: 2.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["4A9C17F4DA6E803F"]
@@ -514,8 +514,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -2.5d
+			x: -2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["5712BA82C961D682"]
@@ -535,8 +535,8 @@
 				item: { count: 1, id: "packingtape:tape" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: -2.5d
+			x: -5.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["4A9C17F4DA6E803F"]
@@ -563,8 +563,8 @@
 				item: { count: 1, id: "enderstorage:ender_chest" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 5.0d
+			x: 5.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["72D2C17D1EAA9249"]
@@ -591,8 +591,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 7.5d
+			x: 5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["72D2C17D1EAA9249"]
@@ -618,8 +618,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 5.0d
+			x: 7.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["704048DFB04CB1E3"]
@@ -637,8 +637,8 @@
 				item: { count: 1, id: "tesseract:tesseract" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 5.0d
+			x: 10.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["41FEF918067F5262"]
@@ -665,8 +665,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 5.0d
+			x: 12.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["07C3B1CB5ECF4788"]
@@ -685,7 +685,7 @@
 				item: { count: 1, id: "laserio:logic_chip" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -727,7 +727,7 @@
 					type: "item"
 				}
 			]
-			x: 12.5d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
@@ -758,7 +758,7 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -778,7 +778,7 @@
 				item: { count: 1, id: "fluxnetworks:flux_dust" }
 				type: "item"
 			}]
-			x: 17.5d
+			x: 10.0d
 			y: 0.0d
 		}
 		{
@@ -818,7 +818,7 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
+			x: 12.5d
 			y: 0.0d
 		}
 		{
@@ -860,8 +860,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: -2.5d
+			x: 0.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["2D44939AB81013DB"]
@@ -893,8 +893,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -2.5d
+			x: -2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["2D44939AB81013DB"]
@@ -921,8 +921,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: -5.0d
+			x: 0.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["07C3B1CB5ECF4788"]
@@ -967,8 +967,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 2.5d
+			x: -2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7149CE58EAB4AB5A"]
@@ -994,8 +994,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 2.5d
+			x: -5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["47B83978C7F6D1E5"]
@@ -1023,8 +1023,8 @@
 					type: "item"
 				}
 			]
-			x: 12.5d
-			y: 2.5d
+			x: -7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["150438E5060C73E8"]
@@ -1052,8 +1052,8 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
-			y: 2.5d
+			x: -10.0d
+			y: 0.0d
 		}
 	]
 }

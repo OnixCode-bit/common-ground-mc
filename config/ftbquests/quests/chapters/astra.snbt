@@ -1,0 +1,335 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "astra"
+	group: "6F1E073C46BCCFFD"
+	icon: {
+		id: "ad_astra:tier_1_rocket"
+	}
+	id: "7F58F99693B7EF58"
+	images: [ ]
+	order_index: 27
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "alltheores:steel_ingot"
+			}
+			id: "1994FAA7C8FE7BC8"
+			rewards: [{
+				id: "3E7E6F3ABA534F33"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "699A910D6158E600"
+				item: { count: 1, id: "alltheores:steel_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["1994FAA7C8FE7BC8"]
+			icon: {
+				id: "ad_astra:nasa_workbench"
+			}
+			id: "1B05103014D5A784"
+			rewards: [{
+				id: "6652031AF377C143"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "48DE852BD39E4367"
+				item: { count: 1, id: "ad_astra:nasa_workbench" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["1994FAA7C8FE7BC8"]
+			icon: {
+				id: "ad_astra:fuel_refinery"
+			}
+			id: "509FF8BF7461573C"
+			rewards: [{
+				id: "381AA787D6987359"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "591B5C6B9966A0B9"
+				item: { count: 1, id: "ad_astra:fuel_refinery" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["1994FAA7C8FE7BC8"]
+			icon: {
+				id: "ad_astra:oxygen_gear"
+			}
+			id: "7378618062B35186"
+			rewards: [{
+				id: "04B45EE26E14F1C1"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "1DBE6F4F4DFF8F50"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:oxygen_gear)item(ad_astra:gas_tank))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["7378618062B35186"]
+			icon: {
+				id: "ad_astra:space_suit"
+			}
+			id: "51BB9A56D33F0430"
+			rewards: [{
+				id: "1C697DE36C93BBA9"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "46D2B8AFBCA8C1A8"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:space_suit)item(ad_astra:oxygen_loader))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["1B05103014D5A784"]
+			icon: {
+				id: "ad_astra:tier_1_rocket"
+			}
+			id: "21D6CACA43F215CC"
+			rewards: [
+				{
+					id: "7A4816B66932D3D6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "17AA517BC8BAC798"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6C75962172B438E7"
+				item: { count: 1, id: "ad_astra:tier_1_rocket" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["21D6CACA43F215CC"]
+			icon: {
+				id: "ad_astra:moon_globe"
+			}
+			id: "10D367895F28AAD1"
+			rewards: [{
+				id: "27A1E53318212351"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				dimension: "ad_astra:moon"
+				id: "1A26912332A8353A"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["10D367895F28AAD1"]
+			icon: {
+				id: "ad_astra:raw_desh"
+			}
+			id: "2E16BCB3BAFB31A7"
+			rewards: [{
+				id: "2BA7AAF0CFF09D3B"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "04A50E35F6D79AB5"
+				item: { count: 1, id: "ad_astra:desh_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["2E16BCB3BAFB31A7"]
+			icon: {
+				id: "ad_astra:tier_2_rocket"
+			}
+			id: "64015A49E47AC025"
+			rewards: [
+				{
+					id: "0F8A6B5408E21C18"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "13F9A9A0B0F8F98E"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "718C571D8DA91C08"
+				item: { count: 1, id: "ad_astra:tier_2_rocket" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["64015A49E47AC025"]
+			icon: {
+				id: "ad_astra:mars_globe"
+			}
+			id: "5EABAA726C357259"
+			rewards: [{
+				id: "6F27D5F0126CD802"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				dimension: "ad_astra:mars"
+				id: "77246B19086CBD6C"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5EABAA726C357259"]
+			icon: {
+				id: "ad_astra:raw_ostrum"
+			}
+			id: "5EA93F6BDE3FE349"
+			rewards: [{
+				id: "7C021DCFF3B2B920"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "655FEB170BDF3FDF"
+				item: { count: 1, id: "ad_astra:ostrum_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["21D6CACA43F215CC"]
+			icon: {
+				id: "ad_astra:tier_1_rover"
+			}
+			id: "2FA4E8C80024F403"
+			optional: true
+			rewards: [{
+				id: "75B86BE73367F63A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "50D59C516697C0B3"
+				item: { count: 1, id: "ad_astra:tier_1_rover" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["51BB9A56D33F0430"]
+			icon: {
+				id: "ad_astra:oxygen_distributor"
+			}
+			id: "78A531CB60B7BD1E"
+			optional: true
+			rewards: [{
+				id: "58E1A5B4B556D767"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "39DFFB416585D72D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:oxygen_distributor)item(ad_astra:water_pump))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["78A531CB60B7BD1E"]
+			icon: {
+				id: "ad_astra:solar_panel"
+			}
+			id: "3FD9875F4884E933"
+			optional: true
+			rewards: [{
+				id: "27CA10D1904240BF"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "55F47B8B872DC9AD"
+				item: { count: 1, id: "ad_astra:solar_panel" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["5EA93F6BDE3FE349"]
+			icon: {
+				id: "ad_astra:jet_suit"
+			}
+			id: "108BA7B72B05B99C"
+			rewards: [
+				{
+					id: "2427747B7A19CF68"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "00EB54ADCF58A8AA"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "1A58DB695B6FDD9F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:netherite_space_suit)item(ad_astra:jet_suit))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

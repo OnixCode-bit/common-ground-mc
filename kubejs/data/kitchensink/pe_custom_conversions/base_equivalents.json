@@ -176,30 +176,6 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "culturaldelights:gin"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "cocktailsdelight:gin"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "croptopia:hops_seed"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "cocktailsdelight:hops_seeds"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
               "id": "spider_overhaul:crab_leg"
             }
           ],
@@ -5371,18 +5347,6 @@
           "output": {
             "type": "projecte:item",
             "id": "chemlib:zinc_plate"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "twilightforest:maloberry"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "cocktailsdelight:juniper_berries"
           }
         },
         {

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_refurbished_furniture_trampoline",
+  "name": {
+    "translate": "collapsible_groups.group.ks_refurbished_furniture_trampoline",
+    "fallback": "Trampoline"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "refurbished_furniture:black_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:blue_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:brown_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:cyan_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:gray_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:green_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:light_blue_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:light_gray_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:lime_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:magenta_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:orange_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:pink_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:purple_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:red_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:white_trampoline"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:yellow_trampoline"
+      }
+    ]
+  }
+}

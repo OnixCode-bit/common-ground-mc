@@ -1,0 +1,319 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aura"
+	group: "5EAE308D346065D4"
+	icon: {
+		id: "naturesaura:aura_cache"
+	}
+	id: "5D1DF9861FFAB2C3"
+	images: [ ]
+	order_index: 35
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "naturesaura:nature_altar"
+			}
+			id: "4AAC5789944E9889"
+			rewards: [{
+				id: "559AC9E4125B9C18"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2437E2C8F542F6AA"
+				item: { count: 1, id: "naturesaura:nature_altar" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["4AAC5789944E9889"]
+			icon: {
+				id: "naturesaura:infused_stone"
+			}
+			id: "5611EC148E8920FD"
+			rewards: [{
+				id: "4A35FBA65E507F96"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				count: 4L
+				id: "5E6E408E94CD1CF5"
+				item: { count: 1, id: "naturesaura:infused_stone" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["4AAC5789944E9889"]
+			icon: {
+				id: "naturesaura:infused_iron"
+			}
+			id: "21DB7AC916807F59"
+			rewards: [{
+				id: "1082E72B85298866"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				count: 4L
+				id: "13CFAE6A130209A0"
+				item: { count: 1, id: "naturesaura:infused_iron" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5611EC148E8920FD"]
+			icon: {
+				id: "naturesaura:aura_cache"
+			}
+			id: "3992BC85B4F88C6B"
+			rewards: [{
+				id: "14997929B62C8524"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "6A6B49BAFB4773F8"
+				item: { count: 1, id: "naturesaura:aura_cache" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["5611EC148E8920FD"]
+			icon: {
+				id: "naturesaura:aura_detector"
+			}
+			id: "39CB3B0B575CB694"
+			optional: true
+			rewards: [{
+				id: "76D1BA339C524DB1"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "18E1899CFEDD41A4"
+				item: { count: 1, id: "naturesaura:aura_detector" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["21DB7AC916807F59"]
+			icon: {
+				id: "naturesaura:flower_generator"
+			}
+			id: "5ADA2B66ED2B9406"
+			rewards: [
+				{
+					id: "52803554F29EE7E6"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6DF6B2AD4E6E436F"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "784C90151AA29307"
+				item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:flower_generator)item(naturesaura:animal_generator)item(naturesaura:oak_generator))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["21DB7AC916807F59"]
+			icon: {
+				id: "naturesaura:offering_table"
+			}
+			id: "3382834E20368DDA"
+			rewards: [{
+				id: "5FC945DD7EBE6BE5"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "00BB10E91031317F"
+				item: { count: 1, id: "naturesaura:offering_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3382834E20368DDA"]
+			icon: {
+				id: "naturesaura:spring"
+			}
+			id: "0BD75A9DD3C7A70E"
+			optional: true
+			rewards: [{
+				id: "5D5590197A315E72"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "35839627EA6435E5"
+				item: { count: 1, id: "naturesaura:spring" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3382834E20368DDA"]
+			icon: {
+				id: "naturesaura:sky_ingot"
+			}
+			id: "00CB50EF39822A7D"
+			rewards: [
+				{
+					id: "695D0BD112192B3B"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2CF8A966D066F996"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7C3F435C3019FDAE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:sky_ingot)item(naturesaura:sky_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["00CB50EF39822A7D"]
+			icon: {
+				id: "naturesaura:aura_trove"
+			}
+			id: "767983FAC128D78F"
+			rewards: [{
+				id: "4AD46CA3DA87E779"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3B0BB2DCC7824533"
+				item: { count: 1, id: "naturesaura:aura_trove" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00CB50EF39822A7D"]
+			icon: {
+				id: "naturesaura:rf_converter"
+			}
+			id: "04FB89812B8A8FA5"
+			rewards: [{
+				id: "6F3BCCAB7FB93904"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3B497457E3513025"
+				item: { count: 1, id: "naturesaura:rf_converter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["00CB50EF39822A7D"]
+			icon: {
+				id: "naturesaura:field_creator"
+			}
+			id: "653EBA5472B19E73"
+			optional: true
+			rewards: [{
+				id: "6E33159A84B14E86"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "45FA4E9B7AC7D326"
+				item: { count: 1, id: "naturesaura:field_creator" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["767983FAC128D78F"]
+			icon: {
+				id: "naturesaura:ender_access"
+			}
+			id: "21EE50E4F5F6E686"
+			optional: true
+			rewards: [{
+				id: "5903472E2EF33A33"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "41EDD3616192F368"
+				item: { count: 1, id: "naturesaura:ender_access" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["767983FAC128D78F"]
+			icon: {
+				id: "naturesaura:depth_pickaxe"
+			}
+			id: "5776B89420B8C400"
+			rewards: [
+				{
+					id: "37340BD9BD35F94D"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "2C2E8CE0ED06CDCB"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "51827CBCCCD75F42"
+				item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:depth_pickaxe)item(naturesaura:depth_sword)item(naturesaura:depth_helmet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_occultism_dyenamics_chalk",
+  "name": {
+    "translate": "collapsible_groups.group.ks_occultism_dyenamics_chalk",
+    "fallback": "Occultism Dyenamics Chalk"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_amber"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_aquamarine"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_bubblegum"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_cherenkov"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_conifer"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_fluorescent"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_honey"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_icy_blue"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_lavender"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_maroon"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_mint"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_navy"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_peach"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_persimmon"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_rose"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_spring_green"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_ultramarine"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_wine"
+      }
+    ]
+  }
+}

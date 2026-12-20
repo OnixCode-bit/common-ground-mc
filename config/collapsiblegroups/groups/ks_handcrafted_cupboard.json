@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_handcrafted_cupboard",
+  "name": {
+    "translate": "collapsible_groups.group.ks_handcrafted_cupboard",
+    "fallback": "Cupboard"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "handcrafted:acacia_cupboard"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:bamboo_cupboard"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:birch_cupboard"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:cherry_cupboard"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:crimson_cupboard"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:dark_oak_cupboard"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:jungle_cupboard"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:mangrove_cupboard"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:oak_cupboard"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:spruce_cupboard"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:warped_cupboard"
+      }
+    ]
+  }
+}

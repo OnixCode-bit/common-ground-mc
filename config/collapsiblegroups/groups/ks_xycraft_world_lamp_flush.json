@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_xycraft_world_lamp_flush",
+  "name": {
+    "translate": "collapsible_groups.group.ks_xycraft_world_lamp_flush",
+    "fallback": "Lamp Flush"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_black"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_blue"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_brown"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_cyan"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_gray"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_green"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_lime"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_magenta"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_orange"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_pink"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_purple"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_red"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_white"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_flush_yellow"
+      }
+    ]
+  }
+}

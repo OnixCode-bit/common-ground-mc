@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "cooking_table",
+  "name": {
+    "translate": "collapsible_groups.group.cooking_table",
+    "fallback": "Cooking Table"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "cookingforblockheads:cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:white_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:orange_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:magenta_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:light_blue_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:yellow_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:lime_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:pink_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:gray_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:light_gray_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:cyan_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:purple_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:blue_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:brown_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:green_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:red_cooking_table"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:black_cooking_table"
+      }
+    ]
+  }
+}

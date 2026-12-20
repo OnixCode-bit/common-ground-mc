@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_projectexpansion_matter",
+  "name": {
+    "translate": "collapsible_groups.group.ks_projectexpansion_matter",
+    "fallback": "Matter"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "projectexpansion:blue_matter"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:cyan_matter"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:green_matter"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:lime_matter"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:magenta_matter"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:orange_matter"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:pink_matter"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:purple_matter"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:violet_matter"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:white_matter"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:yellow_matter"
+      }
+    ]
+  }
+}

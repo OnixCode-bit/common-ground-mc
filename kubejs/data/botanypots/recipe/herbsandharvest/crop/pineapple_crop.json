@@ -1,7 +1,0 @@
-{
-  "type": "botanypots:block_derived_crop",
-  "block": "herbsandharvest:pineapple_crop",
-  "input": {
-    "tag": "kitchensink:unify/pineapple_seeds"
-  }
-}

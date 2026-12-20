@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_friendsandfoes_beehive",
+  "name": {
+    "translate": "collapsible_groups.group.ks_friendsandfoes_beehive",
+    "fallback": "Beehive"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendsandfoes:acacia_beehive"
+      },
+      {
+        "type": "item",
+        "id": "friendsandfoes:bamboo_beehive"
+      },
+      {
+        "type": "item",
+        "id": "friendsandfoes:birch_beehive"
+      },
+      {
+        "type": "item",
+        "id": "friendsandfoes:cherry_beehive"
+      },
+      {
+        "type": "item",
+        "id": "friendsandfoes:crimson_beehive"
+      },
+      {
+        "type": "item",
+        "id": "friendsandfoes:dark_oak_beehive"
+      },
+      {
+        "type": "item",
+        "id": "friendsandfoes:jungle_beehive"
+      },
+      {
+        "type": "item",
+        "id": "friendsandfoes:mangrove_beehive"
+      },
+      {
+        "type": "item",
+        "id": "friendsandfoes:spruce_beehive"
+      },
+      {
+        "type": "item",
+        "id": "friendsandfoes:warped_beehive"
+      }
+    ]
+  }
+}

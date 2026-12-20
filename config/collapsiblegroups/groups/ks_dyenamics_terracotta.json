@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamics_terracotta",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamics_terracotta",
+    "fallback": "Terracotta"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamics:amber_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:aquamarine_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:bubblegum_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:cherenkov_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:conifer_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:fluorescent_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:honey_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:icy_blue_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:lavender_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:maroon_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:mint_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:navy_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:peach_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:persimmon_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:rose_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:spring_green_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:ultramarine_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:wine_terracotta"
+      }
+    ]
+  }
+}

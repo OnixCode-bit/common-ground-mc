@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_four_panel_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_four_panel_door",
+    "fallback": "Four Panel Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_four_panel_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_four_panel_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_four_panel_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_four_panel_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_four_panel_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_four_panel_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_four_panel_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_four_panel_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_four_panel_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_four_panel_door"
+      }
+    ]
+  }
+}

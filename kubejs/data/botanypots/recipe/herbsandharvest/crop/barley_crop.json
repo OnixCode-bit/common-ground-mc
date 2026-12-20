@@ -1,7 +1,0 @@
-{
-  "type": "botanypots:block_derived_crop",
-  "block": "herbsandharvest:barley_crop",
-  "input": {
-    "tag": "kitchensink:unify/barley_seeds"
-  }
-}

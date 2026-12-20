@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_bibliocraft_table",
+  "name": {
+    "translate": "collapsible_groups.group.ks_bibliocraft_table",
+    "fallback": "Bibliocraft Table"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "bibliocraft:acacia_table"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:bamboo_table"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:birch_table"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cherry_table"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:crimson_table"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:dark_oak_table"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:jungle_table"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:mangrove_table"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:oak_table"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:spruce_table"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:warped_table"
+      }
+    ]
+  }
+}

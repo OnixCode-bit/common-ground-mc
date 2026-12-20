@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwstairs_loft_stairs",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwstairs_loft_stairs",
+    "fallback": "Loft Stairs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwstairs:acacia_loft_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:birch_loft_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:cherry_loft_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:crimson_loft_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:dark_oak_loft_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:jungle_loft_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:mangrove_loft_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:oak_loft_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:spruce_loft_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:warped_loft_stairs"
+      }
+    ]
+  }
+}

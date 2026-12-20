@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "bench",
+  "name": {
+    "translate": "collapsible_groups.group.bench",
+    "fallback": "Bench"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "handcrafted:acacia_bench"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:bamboo_bench"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:birch_bench"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:cherry_bench"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:crimson_bench"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:dark_oak_bench"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:jungle_bench"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:mangrove_bench"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:oak_bench"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:spruce_bench"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:warped_bench"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:bench"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:frozen_bench"
+      }
+    ]
+  }
+}

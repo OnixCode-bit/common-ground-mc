@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_chair",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_chair",
+    "fallback": "Mcwfurnitures Chair"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:warped_chair"
+      }
+    ]
+  }
+}

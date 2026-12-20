@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_botanypotstiers_ultra_waxed_botany_pot",
+  "name": {
+    "translate": "collapsible_groups.group.ks_botanypotstiers_ultra_waxed_botany_pot",
+    "fallback": "Ultra Waxed Botany Pot"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_black_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_blue_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_brown_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_cyan_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_gray_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_green_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_light_blue_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_light_gray_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_lime_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_magenta_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_orange_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_pink_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_purple_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_red_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_white_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypotstiers:ultra_yellow_terracotta_waxed_botany_pot"
+      }
+    ]
+  }
+}

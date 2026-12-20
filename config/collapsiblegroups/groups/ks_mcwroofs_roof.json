@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwroofs_roof",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwroofs_roof",
+    "fallback": "Roof"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwroofs:acacia_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:bamboo_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:birch_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:black_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:black_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:black_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:blue_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:blue_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:brown_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:brown_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:cherry_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:crimson_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:cyan_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:cyan_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:dark_oak_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:gray_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:gray_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:gray_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:green_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:green_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:jungle_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:light_blue_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:light_blue_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:light_gray_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:light_gray_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:light_gray_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:lime_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:lime_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:magenta_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:magenta_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:mangrove_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:oak_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:orange_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:orange_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:pink_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:pink_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:purple_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:purple_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:red_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:red_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:spruce_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:warped_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:white_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:white_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:white_terracotta_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:yellow_concrete_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:yellow_terracotta_roof"
+      }
+    ]
+  }
+}

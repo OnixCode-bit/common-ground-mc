@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_storagedelight_drawer_with_books",
+  "name": {
+    "translate": "collapsible_groups.group.ks_storagedelight_drawer_with_books",
+    "fallback": "Drawer With Books"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "storagedelight:acacia_drawer_with_books"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:bamboo_drawer_with_books"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:birch_drawer_with_books"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:cherry_drawer_with_books"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:crimson_drawer_with_books"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:dark_oak_drawer_with_books"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:jungle_drawer_with_books"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:mangrove_drawer_with_books"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:oak_drawer_with_books"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:spruce_drawer_with_books"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:warped_drawer_with_books"
+      }
+    ]
+  }
+}

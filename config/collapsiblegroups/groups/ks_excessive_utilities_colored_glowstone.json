@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_excessive_utilities_colored_glowstone",
+  "name": {
+    "translate": "collapsible_groups.group.ks_excessive_utilities_colored_glowstone",
+    "fallback": "Colored Glowstone"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_glowstone_yellow"
+      }
+    ]
+  }
+}

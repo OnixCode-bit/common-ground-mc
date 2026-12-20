@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_bibliocraft_fancy_crafter",
+  "name": {
+    "translate": "collapsible_groups.group.ks_bibliocraft_fancy_crafter",
+    "fallback": "Fancy Crafter"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "bibliocraft:acacia_fancy_crafter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:bamboo_fancy_crafter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:birch_fancy_crafter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cherry_fancy_crafter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:crimson_fancy_crafter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:dark_oak_fancy_crafter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:jungle_fancy_crafter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:mangrove_fancy_crafter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:oak_fancy_crafter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:spruce_fancy_crafter"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:warped_fancy_crafter"
+      }
+    ]
+  }
+}

@@ -29,7 +29,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: -25.0d
 		}
 		{
 			dependencies: ["1CC0B5CB4CB4EB2D"]
@@ -56,8 +56,8 @@
 				item: { count: 1, id: "allthemodium:raw_allthemodium" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 0.0d
+			x: 0.0d
+			y: -22.5d
 		}
 		{
 			dependencies: ["1CC0B5CB4CB4EB2D"]
@@ -78,8 +78,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:glacian_fur)item(dyenamics:amber_wool)item(dyenamics:aquamarine_wool)item(dyenamics:bubblegum_wool)item(dyenamics:cherenkov_wool)item(dyenamics:conifer_wool)item(dyenamics:fluorescent_wool)item(dyenamics:honey_wool)item(dyenamics:icy_blue_wool)item(dyenamics:lavender_wool)item(dyenamics:maroon_wool)item(dyenamics:mint_wool)item(dyenamics:navy_wool)item(dyenamics:peach_wool)item(dyenamics:persimmon_wool)item(dyenamics:rose_wool)item(dyenamics:spring_green_wool)item(dyenamics:ultramarine_wool)item(dyenamics:wine_wool)item(meadow:chambray_wool)item(meadow:jacquard_wool)item(meadow:linen)item(meadow:plaid_wool)item(meadow:rustic_wool)item(meadow:tweed_wool)item(meadow:warped_wool)item(minecraft:black_wool)item(minecraft:blue_wool)item(minecraft:brown_wool)item(minecraft:cyan_wool)item(minecraft:gray_wool)item(minecraft:green_wool)item(minecraft:light_blue_wool)item(minecraft:light_gray_wool)item(minecraft:lime_wool)item(minecraft:magenta_wool)item(minecraft:orange_wool)item(minecraft:pink_wool)item(minecraft:purple_wool)item(minecraft:red_wool)item(minecraft:white_wool)item(minecraft:yellow_wool))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 2.5d
+			x: -2.5d
+			y: -25.0d
 		}
 		{
 			dependencies: ["40E6986C287CA70F"]
@@ -104,8 +104,8 @@
 				item: { count: 1, id: "allthemodium:allthemodium_ingot" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 0.0d
+			x: 0.0d
+			y: -20.0d
 		}
 		{
 			dependencies: ["443FD2531B4354E1"]
@@ -125,8 +125,8 @@
 				item: { count: 1, id: "allthemodium:allthemodium_apple" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: -2.5d
+			x: -2.5d
+			y: -20.0d
 		}
 		{
 			dependencies: ["443FD2531B4354E1"]
@@ -144,8 +144,8 @@
 				item: { count: 1, id: "allthemodium:teleport_pad" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 5.0d
+			x: 2.5d
+			y: -20.0d
 		}
 		{
 			dependencies: ["7261F26F4EA967A0"]
@@ -172,8 +172,8 @@
 				id: "01D53F1C1F9DE149"
 				type: "dimension"
 			}]
-			x: 7.5d
-			y: 5.0d
+			x: 5.0d
+			y: -20.0d
 		}
 		{
 			dependencies: ["5A282C0D6C37C44F"]
@@ -219,8 +219,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 5.0d
+			x: 7.5d
+			y: -20.0d
 		}
 		{
 			dependencies: ["5A282C0D6C37C44F"]
@@ -255,8 +255,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 7.5d
+			x: 5.0d
+			y: -17.5d
 		}
 		{
 			dependencies: ["5A282C0D6C37C44F"]
@@ -284,8 +284,8 @@
 				item: { count: 1, id: "silentgear:raw_azure_silver" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 7.5d
+			x: 5.0d
+			y: -22.5d
 		}
 		{
 			dependencies: ["78B6F77142A7BD5D"]
@@ -312,8 +312,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsbuilder:builder)item(quarryplus:quarry))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 5.0d
+			x: 10.0d
+			y: -20.0d
 		}
 		{
 			dependencies: ["443FD2531B4354E1"]
@@ -338,8 +338,8 @@
 				item: { count: 1, id: "allthemodium:allthemodium_upgrade_smithing_template" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 0.0d
+			y: -17.5d
 		}
 		{
 			dependencies: ["6254C033299F900E"]
@@ -366,8 +366,8 @@
 				item: { count: 1, id: "allthemodium:allthemodium_pickaxe" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: 0.0d
+			y: -15.0d
 		}
 		{
 			dependencies: ["0E04479499907B4E"]
@@ -387,8 +387,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(allthemodium:allthemodium_helmet)item(allthemodium:allthemodium_chestplate)item(allthemodium:allthemodium_leggings)item(allthemodium:allthemodium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 2.5d
+			x: 2.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["0E04479499907B4E"]
@@ -415,8 +415,8 @@
 				item: { count: 1, id: "allthemodium:raw_vibranium" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 0.0d
+			x: 0.0d
+			y: -12.5d
 		}
 		{
 			dependencies: ["11D252776B9D889A"]
@@ -443,8 +443,8 @@
 				id: "7B92613EE0CE4A53"
 				type: "dimension"
 			}]
-			x: 15.0d
-			y: 0.0d
+			x: -2.5d
+			y: -12.5d
 		}
 		{
 			dependencies: ["1A3A358DC117B4EC"]
@@ -465,8 +465,8 @@
 				item: { count: 1, id: "allthemodium:ancient_soulberries" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 0.0d
+			x: -5.0d
+			y: -12.5d
 		}
 		{
 			dependencies: ["1A3A358DC117B4EC"]
@@ -493,8 +493,8 @@
 				item: { count: 1, id: "allthemodium:piglich_heart" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 2.5d
+			x: -2.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["11D252776B9D889A"]
@@ -519,8 +519,8 @@
 				item: { count: 1, id: "allthemodium:vibranium_pickaxe" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: -2.5d
+			x: 0.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["663D0B6A83C16D1E"]
@@ -547,8 +547,8 @@
 				item: { count: 1, id: "allthemodium:raw_unobtainium" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: -2.5d
+			x: 0.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["390F5B6209C54480"]
@@ -587,8 +587,214 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["03A9AC2D7C6E3FB1"]
+			icon: {
+				id: "allthemodium:allthemodium_nugget"
+			}
+			id: "397277DCBE057770"
+			optional: true
+			rewards: [{
+				id: "65E79025253152B6"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "55B20BA64251EE29"
+				item: { components: { "ftbfiltersystem:filter": "or(item(allthemodium:allthemodium_nugget)item(allthemodium:unobtainium_nugget)item(allthemodium:vibranium_clump))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6B06B6EAA6984DF1"]
+			icon: {
+				id: "allthemodium:allthemodium_gear"
+			}
+			id: "0E0E03E28D80D41C"
+			optional: true
+			rewards: [{
+				id: "7143564EE9703B06"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "336CDC9B982EF708"
+				item: { components: { "ftbfiltersystem:filter": "or(item(allthemodium:allthemodium_gear)item(allthemodium:vibranium_gear)item(allthemodium:unobtainium_rod)item(allthemodium:allthemodium_plate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
 			y: -2.5d
+		}
+		{
+			dependencies: ["0E0E03E28D80D41C"]
+			icon: {
+				id: "allthemodium:allthemodium_capacitor"
+			}
+			id: "3459421F762547CD"
+			optional: true
+			rewards: [{
+				id: "12FE9197CB5BAC59"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0437B63DB4329EDE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(allthemodium:allthemodium_capacitor)item(allthemodium:vibranium_capacitor)item(allthemodium:unobtainium_capacitor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["663D0B6A83C16D1E"]
+			icon: {
+				id: "allthemodium:allthemodium_mace"
+			}
+			id: "7D13F3679C53BD6C"
+			optional: true
+			rewards: [{
+				id: "1845A578758443CF"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1549D3403CCDCD1C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(allthemodium:allthemodium_mace)item(allthemodium:vibranium_mace)item(allthemodium:unobtainium_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["390F5B6209C54480"]
+			icon: {
+				id: "allthemodium:allthemodium_shovel"
+			}
+			id: "2380D99817013F02"
+			optional: true
+			rewards: [{
+				id: "40A882CC205BF349"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3369560CE9EA3099"
+				item: { components: { "ftbfiltersystem:filter": "or(item(allthemodium:allthemodium_axe)item(allthemodium:allthemodium_shovel)item(allthemodium:vibranium_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6B06B6EAA6984DF1"]
+			icon: {
+				id: "allthemodium:alloy_pick"
+			}
+			id: "1C27B1404A31A71E"
+			optional: true
+			rewards: [{
+				id: "5EB43A01D8CB11B9"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "43FD0C83B2905D80"
+				item: { components: { "ftbfiltersystem:filter": "or(item(allthemodium:alloy_pick)item(allthemodium:alloy_axe)item(allthemodium:alloy_sword)item(allthemodium:alloy_paxel)item(allthemodium:alloy_trident))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2E2FB62D3DEEA494"]
+			icon: {
+				id: "allthemodium:vibranium_chestplate"
+			}
+			id: "3F869DC1EB5AD0DE"
+			rewards: [{
+				id: "46A5400D9CAD020D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6BF4E1B43F8FAD91"
+				item: { components: { "ftbfiltersystem:filter": "or(item(allthemodium:vibranium_chestplate)item(allthemodium:vibranium_leggings)item(allthemodium:vibranium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["3F869DC1EB5AD0DE"]
+			icon: {
+				id: "allthemodium:unobtainium_chestplate"
+			}
+			id: "639CC460425D70D3"
+			rewards: [{
+				id: "45219223801CE955"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "14B7B9DC561AB6E8"
+				item: { components: { "ftbfiltersystem:filter": "or(item(allthemodium:unobtainium_helmet)item(allthemodium:unobtainium_chestplate)item(allthemodium:unobtainium_leggings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["5E1DDD990DB23326"]
+			icon: {
+				id: "allthemodium:soul_log"
+			}
+			id: "33C03F5B01B8C86C"
+			optional: true
+			rewards: [{
+				id: "15F0AD1AA74421C1"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "60F82CC516DF5715"
+				item: { components: { "ftbfiltersystem:filter": "or(item(allthemodium:ancient_log_0)item(allthemodium:demonic_log)item(allthemodium:soul_log))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["7FDB870BDFF40F0A"]
+			icon: {
+				id: "allthemodium:ancient_stone_bricks"
+			}
+			id: "03EDF94796C337B5"
+			optional: true
+			rewards: [{
+				id: "59D6A7069CFA6264"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0A3316121ABC76DD"
+				item: { components: { "ftbfiltersystem:filter": "or(item(allthemodium:ancient_stone_bricks)item(allthemodium:ancient_polished_stone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -22.5d
 		}
 	]
 }

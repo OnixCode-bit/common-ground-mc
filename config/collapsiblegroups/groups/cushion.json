@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "cushion",
+  "name": {
+    "translate": "collapsible_groups.group.cushion",
+    "fallback": "Cushion"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "handcrafted:black_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:blue_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:brown_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:cyan_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:gray_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:green_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:light_blue_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:light_gray_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:lime_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:magenta_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:orange_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:pink_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:purple_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:red_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:white_cushion"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:yellow_cushion"
+      }
+    ]
+  }
+}

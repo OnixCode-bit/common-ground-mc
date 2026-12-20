@@ -154,7 +154,7 @@ entries = [
 
 [[bundle]]
 name = "Tech"
-key = "key.keyboard.grave.accent:CONTROL"
+key = "key.keyboard.u:CONTROL"
 entries = [
   ["key.draconicevolution.tool_config", "Draconic Evolution", "minecraft:dragon_egg"],
   ["pneumaticcraft.armor.options", "PneumaticCraft", "minecraft:iron_chestplate"],

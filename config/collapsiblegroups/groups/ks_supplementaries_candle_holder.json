@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_supplementaries_candle_holder",
+  "name": {
+    "translate": "collapsible_groups.group.ks_supplementaries_candle_holder",
+    "fallback": "Candle Holder"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_black"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_blue"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_brown"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_cyan"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_gray"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_green"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_lime"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_magenta"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_orange"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_pink"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_purple"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_red"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_white"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:candle_holder_yellow"
+      }
+    ]
+  }
+}

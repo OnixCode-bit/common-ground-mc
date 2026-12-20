@@ -306182,26 +306182,6 @@
             },
             {
               "type": "projecte:item",
-              "id": "theurgy:alchemical_sulfur_hops"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "cocktailsdelight:hops"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "theurgy:mercury_shard"
-            },
-            {
-              "type": "projecte:item",
-              "id": "theurgy:alchemical_salt_plant"
-            },
-            {
-              "type": "projecte:item",
               "id": "theurgy:alchemical_sulfur_kale"
             }
           ],
@@ -312347,18 +312327,6 @@
           "output": {
             "type": "projecte:item",
             "id": "theurgy:alchemical_sulfur_honeydew"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "cocktailsdelight:hops"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "theurgy:alchemical_sulfur_hops"
           }
         },
         {

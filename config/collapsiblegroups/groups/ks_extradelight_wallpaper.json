@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_wallpaper",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_wallpaper",
+    "fallback": "Wallpaper"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_black"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_blue"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_brown"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_cyan"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_gray"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_green"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_lime"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_magenta"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_orange"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_pink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_purple"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_red"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_white"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:wallpaper_yellow"
+      }
+    ]
+  }
+}

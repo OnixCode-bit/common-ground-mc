@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_trapdoor",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_trapdoor",
+    "fallback": "Trapdoor"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:aspen_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:black_cherry_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:brown_amber_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:holly_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:kapok_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:lime_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:mahogany_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:orange_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:peach_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:persimmon_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:red_maple_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:white_willow_trapdoor"
+      }
+    ]
+  }
+}

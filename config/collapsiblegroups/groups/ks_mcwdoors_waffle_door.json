@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_waffle_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_waffle_door",
+    "fallback": "Waffle Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_waffle_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_waffle_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_waffle_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_waffle_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_waffle_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_waffle_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_waffle_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_waffle_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_waffle_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_waffle_door"
+      }
+    ]
+  }
+}

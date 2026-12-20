@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_pneumaticcraft_wall_lamp_inverted",
+  "name": {
+    "translate": "collapsible_groups.group.ks_pneumaticcraft_wall_lamp_inverted",
+    "fallback": "Wall Lamp Inverted"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_black"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_blue"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_brown"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_cyan"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_gray"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_green"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_lime"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_magenta"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_orange"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_pink"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_purple"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_red"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_white"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_inverted_yellow"
+      }
+    ]
+  }
+}

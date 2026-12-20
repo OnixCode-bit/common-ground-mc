@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfences_curved_gate",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfences_curved_gate",
+    "fallback": "Curved Gate"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfences:acacia_curved_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:bamboo_curved_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:birch_curved_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:cherry_curved_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:crimson_curved_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:dark_oak_curved_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:jungle_curved_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:mangrove_curved_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:oak_curved_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:spruce_curved_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:warped_curved_gate"
+      }
+    ]
+  }
+}

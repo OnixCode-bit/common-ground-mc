@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "desk",
+  "name": {
+    "translate": "collapsible_groups.group.desk",
+    "fallback": "Desk"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "handcrafted:acacia_desk"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:bamboo_desk"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:birch_desk"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:cherry_desk"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:crimson_desk"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:dark_oak_desk"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:jungle_desk"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:warped_desk"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:spruce_desk"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:oak_desk"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:mangrove_desk"
+      }
+    ]
+  }
+}

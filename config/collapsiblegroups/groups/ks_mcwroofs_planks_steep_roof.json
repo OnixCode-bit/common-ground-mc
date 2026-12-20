@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwroofs_planks_steep_roof",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwroofs_planks_steep_roof",
+    "fallback": "Planks Steep Roof"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwroofs:acacia_planks_steep_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:bamboo_planks_steep_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:birch_planks_steep_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:cherry_planks_steep_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:crimson_planks_steep_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:dark_oak_planks_steep_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:jungle_planks_steep_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:mangrove_planks_steep_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:oak_planks_steep_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:spruce_planks_steep_roof"
+      },
+      {
+        "type": "item",
+        "id": "mcwroofs:warped_planks_steep_roof"
+      }
+    ]
+  }
+}

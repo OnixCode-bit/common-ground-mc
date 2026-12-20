@@ -92,73 +92,624 @@
       ]
     },
     "liga_criativa": {
-      "comment": "Fragmento Dimensional (componente da Liga Criativa, mesa 7x7 do Extended Crafting): o ExtendedCraftingTableMapper não o valorizou (07/12, sem aviso no log), embora os outros 7 componentes, de mesma estrutura, funcionem. Mesmas entradas da receita (estrela do Ender pela do Actually Additions, mesmo EMC da do Extended Crafting).",
+      "comment": "Componentes da Liga Criativa feitos pelo processo próprio de cada mod (Fusion Crafting, Enchanting Apparatus, Infusion Altar, Sequenced Assembly, Reaction Chamber, ritual do Occultism, Energizing Orb, Pressure Chamber, Dissolution Chamber, Spirit Infusion, Mechanical Crafting): o ProjectE não lê esses tipos de receita. Mesmas entradas da receita, 1 de cada (só o tech_core leva o bloco de Nether Star 2x); dragon_heart e primordial_matter seguem pela mesa 7x7 do Extended Crafting.",
       "conversions": [
         {
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "ad_astra:calorite_engine",
-              "amount": 4
+              "id": "draconicevolution:chaotic_core",
+              "amount": 1
             },
             {
               "type": "projecte:item",
-              "id": "ad_astra:calorite_block",
-              "amount": 4
+              "id": "mekanism:pellet_antimatter",
+              "amount": 1
             },
             {
               "type": "projecte:item",
-              "id": "rftoolsbase:dimensionalshard",
-              "amount": 2
+              "id": "evolvedmekanism:alloy_exoversal",
+              "amount": 1
             },
             {
               "type": "projecte:item",
-              "id": "dimstorage:solid_dim_core",
-              "amount": 4
+              "id": "enderio_endergy:stellar_alloy_block",
+              "amount": 1
             },
             {
               "type": "projecte:item",
-              "id": "deeperdarker:soul_elytra",
-              "amount": 4
+              "id": "powah:nitro_crystal_block",
+              "amount": 1
             },
             {
               "type": "projecte:item",
-              "id": "eternal_starlight:golem_steel_block",
-              "amount": 4
+              "id": "bigreactors:insanite_block",
+              "amount": 1
             },
             {
               "type": "projecte:item",
-              "id": "occultism:mining_dim_core",
-              "amount": 2
+              "id": "industrialforegoing:machine_frame_supreme",
+              "amount": 1
             },
             {
               "type": "projecte:item",
-              "id": "actuallyadditions:ender_star",
-              "amount": 4
+              "id": "oritech:unholy_intelligence",
+              "amount": 1
             },
             {
               "type": "projecte:item",
-              "id": "extendedcrafting:flux_star",
-              "amount": 12
+              "id": "fluxnetworks:gargantuan_flux_storage",
+              "amount": 1
             },
             {
               "type": "projecte:item",
               "id": "allthecompressed:nether_star_block_2x",
-              "amount": 4
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "kitchensink:tech_core"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ars_nouveau:archmage_spell_book",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:activation_crystal_awakened",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "evilcraft:dark_power_gem_block",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "malum:block_of_malignant_pewter",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "occultism:dimensional_matrix",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "irons_spellbooks:legendary_ink",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "astralsorcery:attuned_celestial_crystal",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "forbidden_arcanus:quantum_core",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "apothic_enchanting:infused_breath",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "kitchensink:arcane_essence"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mysticalagradditions:insanium_block",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "mysticalagriculture:awakened_supremium_ingot_block",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "mysticalagriculture:supremium_block",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "justdirethings:time_crystal_block",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "mysticalagradditions:nitro_crystal_crux",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "botanypotstiers:elite_end_stone_bricks_botany_pot",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "productivebees:dragon_egg_hive",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "mysticalagradditions:insanium_essence",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "mysticalagriculture:awakened_supremium_essence",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "kitchensink:creation_seed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "createbigcannons:nethersteel_block",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "create:precision_mechanism",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "createaddition:alternator",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "createaddition:tesla_coil",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "create_sa:vault_component",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "create_sa:hydraulic_engine",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "createdieselgenerators:huge_diesel_engine",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "create_sa:heat_engine",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "create:rotation_speed_controller",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "kitchensink:infinite_gear"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "advanced_ae:quantum_core",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "megacells:cell_component_256m",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "pipez:ultimate_upgrade",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "sfm:manager",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "laserio:overclocker_node",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "megacells:bulk_cell_component",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "ae2wtlib:quantum_bridge_card",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "advanced_ae:quantum_storage_256",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "advanced_ae:quantum_alloy_block",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "kitchensink:network_crystal"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "allthecompressed:unobtainium_block_2x",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:calorite_engine",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:calorite_block",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "rftoolsbase:dimensionalshard",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "allthemodium:piglich_heart_block",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "deeperdarker:soul_elytra",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:golem_steel_block",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "occultism:mining_dim_core",
+              "amount": 1
             },
             {
               "type": "projecte:item",
               "id": "aether:enchanted_gravitite",
-              "amount": 4
-            },
-            {
-              "type": "projecte:item",
-              "id": "allthecompressed:unobtainium_block_2x"
+              "amount": 1
             }
           ],
           "output": {
             "type": "projecte:item",
             "id": "kitchensink:dimensional_shard"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "allthecompressed:unobtainium_block_2x",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "allthemodium:piglich_heart_block",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "allthemodium:vibranium_allthemodium_alloy_block",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "allthemodium:unobtainium_vibranium_alloy_block",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "allthemodium:unobtainium_allthemodium_alloy_block",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "allthemodium:alloy_paxel",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "kitchensink:atm_core"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "draconicevolution:chaotic_energy_core",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "powah:reactor_nitro",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "mekanismgenerators:fusion_reactor_controller",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "bigreactors:reinforced_reactorcontroller",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "enderio_endergy:stellar_capacitor",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "draconicevolution:awakened_core",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "fluxnetworks:gargantuan_flux_storage",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "kitchensink:energy_core"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "industrialforegoing:machine_frame_supreme",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "industrialforegoing:mob_duplicator",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "evolvedmekanism:multiversal_control_circuit",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:block_of_bedrockium",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "mekanism:ultimate_control_circuit",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "justdirethings:time_crystal_block",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "kitchensink:machine_core"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "draconicevolution:chaotic_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "allthemodium:unobtainium_chestplate",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "allthemodium:unobtainium_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "allthearcanistgear:unobtainium_spell_book",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "draconicadditions:chaotic_necklace",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "evolvedmekanism:noctis_rozuli_paxel",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "industrialforegoing:infinity_trident",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "kitchensink:arsenal_core"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "draconicevolution:chaotic_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "allthemodium:alloy_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "mysticalagriculture:awakened_supremium_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "projecte:rm_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "justdirethings:eclipsealloy_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "evolvedmekanism:noctis_rozuli_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "iceandfire:dragonsteel_lightning_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "deeperdarker:warden_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "simplymore:netherite_grandsword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "iceandfire:dragonsteel_fire_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "iceandfire:dragonsteel_ice_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "simplyswords:netherite_claymore",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "wstweaks:immolation_blade",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "gaze:spirit_saber",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "advancednetherite:netherite_diamond_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "twilightforest:fiery_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "draconicevolution:draconic_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "undergarden:forgotten_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:moonring_greatsword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "born_in_chaos_v1:darkwarblade",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "somakespells:hallow_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:netherite_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "aquamirae:shatterblade",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "malum:soul_stained_steel_sword",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "cognition:cognitive_sword",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "kitchensink:blade_nexus"
           }
         }
       ]

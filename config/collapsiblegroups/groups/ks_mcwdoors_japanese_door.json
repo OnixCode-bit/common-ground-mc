@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_japanese_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_japanese_door",
+    "fallback": "Japanese Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_japanese_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_japanese_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_japanese_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_japanese_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_japanese_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_japanese_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_japanese_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_japanese_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_japanese_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_japanese_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_japanese_door"
+      }
+    ]
+  }
+}

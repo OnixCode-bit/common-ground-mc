@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_twigs_silt_shingles",
+  "name": {
+    "translate": "collapsible_groups.group.ks_twigs_silt_shingles",
+    "fallback": "Silt Shingles"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "twigs:black_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:blue_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:brown_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:cyan_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:gray_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:green_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:light_blue_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:light_gray_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:lime_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:magenta_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:orange_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:pink_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:purple_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:red_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:white_silt_shingles"
+      },
+      {
+        "type": "item",
+        "id": "twigs:yellow_silt_shingles"
+      }
+    ]
+  }
+}

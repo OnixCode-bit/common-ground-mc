@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_psi_cad_colorizer",
+  "name": {
+    "translate": "collapsible_groups.group.ks_psi_cad_colorizer",
+    "fallback": "Cad Colorizer"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_black"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_blue"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_brown"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_cyan"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_gray"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_green"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_lime"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_magenta"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_orange"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_pink"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_purple"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_red"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_white"
+      },
+      {
+        "type": "item",
+        "id": "psi:cad_colorizer_yellow"
+      }
+    ]
+  }
+}

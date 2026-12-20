@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_refurbished_furniture_sofa",
+  "name": {
+    "translate": "collapsible_groups.group.ks_refurbished_furniture_sofa",
+    "fallback": "Sofa"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "refurbished_furniture:black_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:blue_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:brown_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:cyan_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:gray_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:green_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:light_blue_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:light_gray_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:lime_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:magenta_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:orange_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:pink_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:purple_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:red_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:white_sofa"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:yellow_sofa"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_stripped_bookshelf_drawer",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_stripped_bookshelf_drawer",
+    "fallback": "Stripped Bookshelf Drawer"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_acacia_bookshelf_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_birch_bookshelf_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_cherry_bookshelf_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_crimson_bookshelf_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_dark_oak_bookshelf_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_jungle_bookshelf_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_mangrove_bookshelf_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_oak_bookshelf_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_spruce_bookshelf_drawer"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_warped_bookshelf_drawer"
+      }
+    ]
+  }
+}

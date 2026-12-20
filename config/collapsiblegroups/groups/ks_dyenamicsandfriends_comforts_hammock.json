@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamicsandfriends_comforts_hammock",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamicsandfriends_comforts_hammock",
+    "fallback": "Dyenamics Comforts Hammock"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_amber_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_aquamarine_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_bubblegum_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_cherenkov_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_conifer_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_fluorescent_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_honey_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_icy_blue_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_lavender_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_maroon_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_mint_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_navy_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_peach_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_persimmon_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_rose_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_spring_green_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_ultramarine_hammock"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:comforts_wine_hammock"
+      }
+    ]
+  }
+}

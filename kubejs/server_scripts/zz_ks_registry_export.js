@@ -16,6 +16,23 @@ ServerEvents.loaded(event => {
 
   try {
     let reg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+    let rx = /(^|\s)[a-z0-9_]+\.[a-z0-9_]+\.[a-z0-9_.\/]+/
+    let bad = {}
+    reg.ITEM.keySet().forEach(k => {
+      let id = String(k)
+      try {
+        let n = String(Item.of(id).getHoverName().getString())
+        if (rx.test(n)) bad[id] = n
+      } catch (e) {}
+    })
+    JsonIO.write('kubejs/exported/ks_names_broken.json', bad)
+    console.info(`ks_registry_export: ${Object.keys(bad).length} itens com nome quebrado -> kubejs/exported/ks_names_broken.json`)
+  } catch (e) {
+    console.warn(`ks_registry_export: nomes: ${e}`)
+  }
+
+  try {
+    let reg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
     let DA = Java.loadClass('net.minecraft.world.entity.ai.attributes.DefaultAttributes')
     let A = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
     let mobs = {}

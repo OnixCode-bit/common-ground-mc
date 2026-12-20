@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_animal_pen_animal_pen",
+  "name": {
+    "translate": "collapsible_groups.group.ks_animal_pen_animal_pen",
+    "fallback": "Animal Pen"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "animal_pen:animal_pen_acacia"
+      },
+      {
+        "type": "item",
+        "id": "animal_pen:animal_pen_bamboo"
+      },
+      {
+        "type": "item",
+        "id": "animal_pen:animal_pen_birch"
+      },
+      {
+        "type": "item",
+        "id": "animal_pen:animal_pen_cherry"
+      },
+      {
+        "type": "item",
+        "id": "animal_pen:animal_pen_crimson"
+      },
+      {
+        "type": "item",
+        "id": "animal_pen:animal_pen_dark_oak"
+      },
+      {
+        "type": "item",
+        "id": "animal_pen:animal_pen_jungle"
+      },
+      {
+        "type": "item",
+        "id": "animal_pen:animal_pen_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "animal_pen:animal_pen_oak"
+      },
+      {
+        "type": "item",
+        "id": "animal_pen:animal_pen_spruce"
+      },
+      {
+        "type": "item",
+        "id": "animal_pen:animal_pen_warped"
+      }
+    ]
+  }
+}

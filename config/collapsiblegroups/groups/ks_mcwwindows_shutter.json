@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwwindows_shutter",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwwindows_shutter",
+    "fallback": "Shutter"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwwindows:acacia_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:bamboo_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:birch_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:cherry_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:crimson_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:dark_oak_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:jungle_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:mangrove_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:oak_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:spruce_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:warped_shutter"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_quark_lootr_chest",
+  "name": {
+    "translate": "collapsible_groups.group.ks_quark_lootr_chest",
+    "fallback": "Lootr Chest"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "quark:lootr_acacia_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:lootr_bamboo_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:lootr_birch_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:lootr_cherry_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:lootr_crimson_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:lootr_dark_oak_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:lootr_jungle_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:lootr_mangrove_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:lootr_oak_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:lootr_spruce_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:lootr_warped_chest"
+      }
+    ]
+  }
+}

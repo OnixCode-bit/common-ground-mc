@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_wardrobe",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_wardrobe",
+    "fallback": "Wardrobe"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:acacia_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:birch_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:cherry_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:crimson_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:dark_oak_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:jungle_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:mangrove_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:oak_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:spruce_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:warped_wardrobe"
+      }
+    ]
+  }
+}

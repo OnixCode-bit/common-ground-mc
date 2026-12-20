@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_expansion_box",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_expansion_box",
+    "fallback": "Productivetrees Expansion Box"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:expansion_box_aspen"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:expansion_box_black_cherry"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:expansion_box_brown_amber"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:expansion_box_holly"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:expansion_box_kapok"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:expansion_box_lime"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:expansion_box_mahogany"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:expansion_box_orange"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:expansion_box_peach"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:expansion_box_persimmon"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:expansion_box_red_maple"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:expansion_box_white_willow"
+      }
+    ]
+  }
+}

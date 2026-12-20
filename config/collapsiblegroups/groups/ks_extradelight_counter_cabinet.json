@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_counter_cabinet",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_counter_cabinet",
+    "fallback": "Counter Cabinet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:acacia_counter_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_counter_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_counter_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_counter_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_counter_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_counter_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_counter_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_counter_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_counter_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_counter_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_counter_cabinet"
+      }
+    ]
+  }
+}

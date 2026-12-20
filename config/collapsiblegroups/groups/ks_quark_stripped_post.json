@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_quark_stripped_post",
+  "name": {
+    "translate": "collapsible_groups.group.ks_quark_stripped_post",
+    "fallback": "Stripped Post"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "quark:stripped_acacia_post"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_bamboo_post"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_birch_post"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_cherry_post"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_crimson_post"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_dark_oak_post"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_jungle_post"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_mangrove_post"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_oak_post"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_spruce_post"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_warped_post"
+      }
+    ]
+  }
+}

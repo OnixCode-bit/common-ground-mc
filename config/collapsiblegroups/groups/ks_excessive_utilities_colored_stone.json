@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_excessive_utilities_colored_stone",
+  "name": {
+    "translate": "collapsible_groups.group.ks_excessive_utilities_colored_stone",
+    "fallback": "Colored Stone"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_yellow"
+      }
+    ]
+  }
+}

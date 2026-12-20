@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_quark_trapped_chest",
+  "name": {
+    "translate": "collapsible_groups.group.ks_quark_trapped_chest",
+    "fallback": "Trapped Chest"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "quark:trapped_acacia_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_bamboo_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_birch_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_cherry_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_crimson_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_dark_oak_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_jungle_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_mangrove_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_oak_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_spruce_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_warped_chest"
+      }
+    ]
+  }
+}

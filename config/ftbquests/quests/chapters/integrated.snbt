@@ -1,0 +1,497 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "integrated"
+	group: "254A37B0E102E41E"
+	icon: {
+		id: "integrateddynamics:logic_programmer"
+	}
+	id: "2F8639F242F59398"
+	images: [ ]
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "integrateddynamics:menril_sapling"
+			}
+			id: "0CDEA083E9FF2453"
+			rewards: [{
+				id: "52096DFBACABB455"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "554102FE2108291A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(integrateddynamics:menril_log)item(integrateddynamics:menril_sapling))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["0CDEA083E9FF2453"]
+			icon: {
+				id: "integrateddynamics:squeezer"
+			}
+			id: "25B274A72D128225"
+			rewards: [{
+				id: "1DABC052B9AE2BEE"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "03C7F671F1BCB13F"
+				item: { count: 1, id: "integrateddynamics:squeezer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["25B274A72D128225"]
+			icon: {
+				id: "integrateddynamics:drying_basin"
+			}
+			id: "01F6AA1DA0505C5A"
+			rewards: [{
+				id: "710366D088092849"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					id: "2310F745C569822F"
+					item: { count: 1, id: "integrateddynamics:drying_basin" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "44887A312281B3C4"
+					item: { count: 1, id: "integrateddynamics:crystalized_menril_chunk" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["01F6AA1DA0505C5A"]
+			icon: {
+				id: "integrateddynamics:cable"
+			}
+			id: "4D93B2CC41342DE4"
+			rewards: [{
+				id: "1127ED7E45102F7F"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				count: 10L
+				id: "28E3F7AE701832DC"
+				item: { count: 1, id: "integrateddynamics:cable" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["4D93B2CC41342DE4"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "77873AFE51257B0B"
+			rewards: [{
+				id: "0DCDC3F22C3E83D0"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "3B04C54530DDD3A9"
+					item: { count: 1, id: "integrateddynamics:variable" }
+					type: "item"
+				}
+				{
+					id: "4F29E4765A3EAD7D"
+					item: { count: 1, id: "integrateddynamics:variable_transformer_input" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["77873AFE51257B0B"]
+			icon: {
+				id: "integrateddynamics:part_block_reader"
+			}
+			id: "47C352796D0B4734"
+			rewards: [{
+				id: "21CD96F148B48365"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "320CCE9EE8DC5D61"
+				item: { components: { "ftbfiltersystem:filter": "or(item(integrateddynamics:part_block_reader)item(integrateddynamics:part_inventory_reader)item(integrateddynamics:part_redstone_reader)item(integrateddynamics:part_entity_reader)item(integrateddynamics:part_network_reader))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["77873AFE51257B0B"]
+			icon: {
+				id: "integrateddynamics:logic_programmer"
+			}
+			id: "3AD02F2FA17472DF"
+			rewards: [
+				{
+					id: "13069DD7958B5180"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "46F135227B88B1C2"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "662E782F0D3B5DE9"
+				item: { count: 1, id: "integrateddynamics:logic_programmer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["47C352796D0B4734"]
+			icon: {
+				id: "integrateddynamics:part_display_panel"
+			}
+			id: "6BA71C00C100BA2C"
+			rewards: [{
+				id: "0A5ECCADB0F8B00A"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "1AEEA8F43F8BEA72"
+				item: { count: 1, id: "integrateddynamics:part_display_panel" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3AD02F2FA17472DF"]
+			icon: {
+				id: "integrateddynamics:part_inventory_writer"
+			}
+			id: "07EDE0D2881C7BC5"
+			rewards: [{
+				id: "7BFA6914A6A0D6D6"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "5401C9B19F590B24"
+				item: { components: { "ftbfiltersystem:filter": "or(item(integrateddynamics:part_inventory_writer)item(integrateddynamics:part_redstone_writer)item(integrateddynamics:part_machine_writer)item(integrateddynamics:part_effect_writer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3AD02F2FA17472DF"]
+			icon: {
+				id: "integrateddynamics:labeller"
+			}
+			id: "14BFDFA2DA036B3C"
+			optional: true
+			rewards: [{
+				id: "0D3BDB5602A55040"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4D540B7C641C8B38"
+				item: { count: 1, id: "integrateddynamics:labeller" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3AD02F2FA17472DF"]
+			icon: {
+				id: "integrateddynamics:variablestore"
+			}
+			id: "291ECD5150FFB375"
+			rewards: [{
+				id: "312975050AFE4E79"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "41C5BE6679A9A49F"
+				item: { count: 1, id: "integrateddynamics:variablestore" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["291ECD5150FFB375"]
+			icon: {
+				id: "integrateddynamics:proxy"
+			}
+			id: "58E972E8C97FB303"
+			optional: true
+			rewards: [{
+				id: "39272CBB847F2C64"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4425421469A51457"
+				item: { components: { "ftbfiltersystem:filter": "or(item(integrateddynamics:proxy)item(integrateddynamics:delay))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4D93B2CC41342DE4"]
+			icon: {
+				id: "integrateddynamics:energy_battery"
+			}
+			id: "256CF4B81CC0A768"
+			rewards: [{
+				id: "485963D632E4EDBD"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "02C5E99AC9ABBB7C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(integrateddynamics:energy_battery)item(integrateddynamics:coal_generator))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["256CF4B81CC0A768"]
+			icon: {
+				id: "integrateddynamics:mechanical_squeezer"
+			}
+			id: "282A6CF0108D80AD"
+			rewards: [
+				{
+					id: "16365D1B4F5E0ECF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "44AEA4D076CE49A4"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "4A624657C62350A2"
+				item: { components: { "ftbfiltersystem:filter": "or(item(integrateddynamics:mechanical_squeezer)item(integrateddynamics:mechanical_drying_basin))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["07EDE0D2881C7BC5"]
+			icon: {
+				id: "integratedtunnels:part_importer_item"
+			}
+			id: "41883508F2E308B0"
+			rewards: [
+				{
+					id: "7B14ADCB0870F2FB"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "249217AB48DAF323"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "68B3DBD032245D1F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(integratedtunnels:part_importer_item)item(integratedtunnels:part_exporter_item))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["41883508F2E308B0"]
+			icon: {
+				id: "integratedtunnels:part_interface_item"
+			}
+			id: "25D8C16B143F448A"
+			optional: true
+			rewards: [{
+				id: "53797DF359FAD052"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "231FA498CD3AC656"
+				item: { components: { "ftbfiltersystem:filter": "or(item(integratedtunnels:part_interface_item)item(integratedtunnels:part_interface_fluid)item(integratedtunnels:part_interface_energy))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["41883508F2E308B0"]
+			icon: {
+				id: "integratedtunnels:part_importer_world_block"
+			}
+			id: "6041C6A752382B22"
+			optional: true
+			rewards: [
+				{
+					id: "4F5AC79C8AF5057A"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "73DAFB770C71F049"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "1E1CA5CC010468EB"
+				item: { components: { "ftbfiltersystem:filter": "or(item(integratedtunnels:part_importer_world_block)item(integratedtunnels:part_exporter_world_block))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6041C6A752382B22"]
+			icon: {
+				id: "integratedtunnels:part_player_simulator"
+			}
+			id: "416334D813FF39C1"
+			rewards: [
+				{
+					id: "488F971E5C2D7805"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "1D9EF14FB8B0C9E0"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "358A6680EC5EF82C"
+				item: { count: 1, id: "integratedtunnels:part_player_simulator" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["41883508F2E308B0"]
+			icon: {
+				id: "integratedterminals:part_terminal_storage"
+			}
+			id: "5A4535F485B759C5"
+			rewards: [
+				{
+					id: "7C59B085227D6274"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "03BFECB230223605"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "61D6336931FB4376"
+				item: { components: { "ftbfiltersystem:filter": "or(item(integratedterminals:part_terminal_storage)item(integratedterminals:terminal_storage_portable))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A4535F485B759C5"]
+			icon: {
+				id: "integratedcrafting:part_interface_crafting"
+			}
+			id: "7DA0573D9D37FC5C"
+			rewards: [{
+				id: "76DA89CFC111FF8D"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "048471A405590F44"
+				item: { components: { "ftbfiltersystem:filter": "or(item(integratedcrafting:part_interface_crafting)item(integratedcrafting:part_crafting_writer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7DA0573D9D37FC5C"]
+			icon: {
+				id: "integratedterminals:part_terminal_crafting_job"
+			}
+			id: "5616C3D4D4803D8A"
+			rewards: [
+				{
+					id: "5B8345846A6FDE12"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "3E14D30EBB5AEEE0"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "77FFDB75E6D4EC13"
+				item: { count: 1, id: "integratedterminals:part_terminal_crafting_job" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

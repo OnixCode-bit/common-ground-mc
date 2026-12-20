@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_bibliocraft_tool_rack",
+  "name": {
+    "translate": "collapsible_groups.group.ks_bibliocraft_tool_rack",
+    "fallback": "Tool Rack"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "bibliocraft:acacia_tool_rack"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:bamboo_tool_rack"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:birch_tool_rack"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cherry_tool_rack"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:crimson_tool_rack"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:dark_oak_tool_rack"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:jungle_tool_rack"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:mangrove_tool_rack"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:oak_tool_rack"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:spruce_tool_rack"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:warped_tool_rack"
+      }
+    ]
+  }
+}

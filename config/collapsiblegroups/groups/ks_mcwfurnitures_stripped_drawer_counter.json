@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_stripped_drawer_counter",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_stripped_drawer_counter",
+    "fallback": "Stripped Drawer Counter"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_acacia_drawer_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_birch_drawer_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_cherry_drawer_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_crimson_drawer_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_dark_oak_drawer_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_jungle_drawer_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_mangrove_drawer_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_oak_drawer_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_spruce_drawer_counter"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_warped_drawer_counter"
+      }
+    ]
+  }
+}

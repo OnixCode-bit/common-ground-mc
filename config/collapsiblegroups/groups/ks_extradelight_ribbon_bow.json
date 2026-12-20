@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_ribbon_bow",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_ribbon_bow",
+    "fallback": "Ribbon Bow"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_black"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_blue"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_brown"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_cyan"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_gray"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_green"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_lime"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_magenta"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_orange"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_pink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_purple"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_red"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_white"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:ribbon_bow_yellow"
+      }
+    ]
+  }
+}

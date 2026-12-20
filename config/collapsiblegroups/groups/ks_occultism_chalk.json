@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "ks_occultism_chalk",
+  "name": {
+    "translate": "collapsible_groups.group.ks_occultism_chalk",
+    "fallback": "Occultism Chalk"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "occultism:chalk_black"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_blue"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_brown"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_cyan"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_gray"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_green"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_lime"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_magenta"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_orange"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_pink"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_purple"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_red"
+      },
+      {
+        "type": "item",
+        "id": "occultism:chalk_white"
+      }
+    ]
+  }
+}

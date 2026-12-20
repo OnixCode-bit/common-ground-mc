@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_merrymaking_mantel",
+  "name": {
+    "translate": "collapsible_groups.group.ks_merrymaking_mantel",
+    "fallback": "Mantel"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "merrymaking:acacia_mantel"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:bamboo_mantel"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:birch_mantel"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:cherry_mantel"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:crimson_mantel"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:dark_oak_mantel"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:jungle_mantel"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:mangrove_mantel"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:oak_mantel"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:pine_mantel"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:spruce_mantel"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:warped_mantel"
+      }
+    ]
+  }
+}

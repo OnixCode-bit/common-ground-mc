@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwholidays_wavy_garland_lights",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwholidays_wavy_garland_lights",
+    "fallback": "Wavy Garland Lights"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwholidays:wavy_garland_blue_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:wavy_garland_green_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:wavy_garland_orange_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:wavy_garland_purple_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:wavy_garland_red_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:wavy_garland_yellow_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:white_wavy_garland_blue_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:white_wavy_garland_green_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:white_wavy_garland_orange_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:white_wavy_garland_purple_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:white_wavy_garland_red_lights"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:white_wavy_garland_yellow_lights"
+      }
+    ]
+  }
+}

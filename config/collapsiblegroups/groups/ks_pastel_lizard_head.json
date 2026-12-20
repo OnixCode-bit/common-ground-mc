@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_pastel_lizard_head",
+  "name": {
+    "translate": "collapsible_groups.group.ks_pastel_lizard_head",
+    "fallback": "Lizard Head"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "pastel:lizard_black_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_blue_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_brown_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_cyan_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_gray_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_green_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_light_blue_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_light_gray_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_lime_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_magenta_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_orange_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_pink_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_purple_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_red_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_white_head"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lizard_yellow_head"
+      }
+    ]
+  }
+}

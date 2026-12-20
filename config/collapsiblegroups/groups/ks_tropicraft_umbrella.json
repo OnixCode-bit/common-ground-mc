@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_tropicraft_umbrella",
+  "name": {
+    "translate": "collapsible_groups.group.ks_tropicraft_umbrella",
+    "fallback": "Umbrella"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "tropicraft:black_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:blue_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:brown_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:cyan_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:gray_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:green_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:light_blue_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:light_gray_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:lime_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:magenta_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:orange_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:pink_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:purple_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:red_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:white_umbrella"
+      },
+      {
+        "type": "item",
+        "id": "tropicraft:yellow_umbrella"
+      }
+    ]
+  }
+}

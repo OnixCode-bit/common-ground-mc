@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamics_candle",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamics_candle",
+    "fallback": "Candle"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamics:amber_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:aquamarine_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:bubblegum_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:cherenkov_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:conifer_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:fluorescent_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:honey_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:icy_blue_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:lavender_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:maroon_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:mint_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:navy_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:peach_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:persimmon_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:rose_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:spring_green_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:ultramarine_candle"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:wine_candle"
+      }
+    ]
+  }
+}

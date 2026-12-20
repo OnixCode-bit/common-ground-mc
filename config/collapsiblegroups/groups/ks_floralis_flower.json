@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_floralis_flower",
+  "name": {
+    "translate": "collapsible_groups.group.ks_floralis_flower",
+    "fallback": "Flower"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "floralis:black_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:blue_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:brown_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:cyan_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:gray_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:green_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:light_blue_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:light_gray_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:lime_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:magenta_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:orange_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:pink_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:purple_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:red_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:white_flower"
+      },
+      {
+        "type": "item",
+        "id": "floralis:yellow_flower"
+      }
+    ]
+  }
+}

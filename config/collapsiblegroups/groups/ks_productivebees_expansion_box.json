@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivebees_expansion_box",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivebees_expansion_box",
+    "fallback": "Productivebees Expansion Box"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivebees:expansion_box_acacia"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:expansion_box_bamboo"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:expansion_box_birch"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:expansion_box_cherry"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:expansion_box_crimson"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:expansion_box_dark_oak"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:expansion_box_jungle"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:expansion_box_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:expansion_box_oak"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:expansion_box_spruce"
+      },
+      {
+        "type": "item",
+        "id": "productivebees:expansion_box_warped"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfences_pyramid_gate",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfences_pyramid_gate",
+    "fallback": "Pyramid Gate"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfences:acacia_pyramid_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:bamboo_pyramid_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:birch_pyramid_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:cherry_pyramid_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:crimson_pyramid_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:dark_oak_pyramid_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:jungle_pyramid_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:mangrove_pyramid_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:oak_pyramid_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:spruce_pyramid_gate"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:warped_pyramid_gate"
+      }
+    ]
+  }
+}

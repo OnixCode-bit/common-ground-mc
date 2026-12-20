@@ -1,0 +1,301 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "evilcraft"
+	group: "5EAE308D346065D4"
+	icon: {
+		id: "evilcraft:dark_gem"
+	}
+	id: "24B373DD26B10695"
+	images: [ ]
+	order_index: 34
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "evilcraft:dark_gem"
+			}
+			id: "4D543D702A884123"
+			rewards: [{
+				id: "18F406C790E7D9A0"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "18C96723FC22CF91"
+				item: { count: 1, id: "evilcraft:dark_gem" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["4D543D702A884123"]
+			icon: {
+				id: "evilcraft:blood_extractor"
+			}
+			id: "759FA4F80E752BC9"
+			rewards: [{
+				id: "6421BE8D1790744D"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "7C9B5997C44DC0FB"
+				item: { count: 1, id: "evilcraft:blood_extractor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["4D543D702A884123"]
+			icon: {
+				id: "evilcraft:dark_tank"
+			}
+			id: "4D9B00DF7172A951"
+			rewards: [{
+				id: "3C33FA8BA1B0F194"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "273D7AB9946C8D3B"
+				item: { count: 1, id: "evilcraft:dark_tank" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["759FA4F80E752BC9"]
+			icon: {
+				id: "evilcraft:blood_infusion_core"
+			}
+			id: "5A659F821C2116A5"
+			rewards: [
+				{
+					id: "5E01868E403682F4"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5EFE87B708B3B37F"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0CB98984E980D433"
+				item: { count: 1, id: "evilcraft:blood_infusion_core" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5A659F821C2116A5"]
+			icon: {
+				id: "evilcraft:blood_infuser"
+			}
+			id: "68F5EF4C23AD1F3B"
+			rewards: [{
+				id: "23CC699C8DF7256E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "5A898F2D2714B1C0"
+				item: { count: 1, id: "evilcraft:blood_infuser" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5A659F821C2116A5"]
+			icon: {
+				id: "evilcraft:blood_chest"
+			}
+			id: "07413D407EC5FF63"
+			optional: true
+			rewards: [{
+				id: "7345DD4E94AEF401"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6B7BF0CF1504431C"
+				item: { count: 1, id: "evilcraft:blood_chest" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["68F5EF4C23AD1F3B"]
+			icon: {
+				id: "evilcraft:purifier"
+			}
+			id: "6B69701CBE838A37"
+			rewards: [{
+				id: "13C11E0522ECCAEB"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "42145EC4D9E0812F"
+				item: { count: 1, id: "evilcraft:purifier" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["68F5EF4C23AD1F3B"]
+			icon: {
+				id: "evilcraft:spirit_furnace"
+			}
+			id: "5217D67661345F2A"
+			optional: true
+			rewards: [{
+				id: "1F204E8CB174E523"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2091108C22507E21"
+				item: { count: 1, id: "evilcraft:spirit_furnace" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["68F5EF4C23AD1F3B"]
+			icon: {
+				id: "evilcraft:spirit_reanimator"
+			}
+			id: "6ACA322472F7B07D"
+			optional: true
+			rewards: [{
+				id: "447F3DDB7FE1D3C4"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "30E06953956A6641"
+				item: { count: 1, id: "evilcraft:spirit_reanimator" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6B69701CBE838A37"]
+			icon: {
+				id: "evilcraft:exalted_crafter"
+			}
+			id: "1D749900D4D937E1"
+			rewards: [
+				{
+					id: "25EE6BA570C31391"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7B4F4DA3FBCB86D5"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2FDDF66781003213"
+				item: { count: 1, id: "evilcraft:exalted_crafter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D749900D4D937E1"]
+			icon: {
+				id: "evilcraft:vengeance_pickaxe"
+			}
+			id: "200237CF64B8BBEA"
+			optional: true
+			rewards: [{
+				id: "0A0C43B2EEA9D57E"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0CC359B16E6329B4"
+				item: { count: 1, id: "evilcraft:vengeance_pickaxe" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D749900D4D937E1"]
+			icon: {
+				id: "evilcraft:kineticator"
+			}
+			id: "504337F550D2893D"
+			optional: true
+			rewards: [{
+				id: "12E7198952B323DE"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "23E80DB531FA091C"
+				item: { count: 1, id: "evilcraft:kineticator" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D749900D4D937E1"]
+			icon: {
+				id: "evilcraft:necromancer_staff"
+			}
+			id: "02746F3486566EFF"
+			rewards: [
+				{
+					id: "4AF08C2D08F652BB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "2F8E6EB3BA99C2FF"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "09FA1941582A5DF0"
+				item: { count: 1, id: "evilcraft:necromancer_staff" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+	]
+}

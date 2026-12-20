@@ -1,0 +1,693 @@
+{
+  "schema_version": 1,
+  "id": "valhelsia_stool",
+  "name": {
+    "translate": "collapsible_groups.group.valhelsia_stool",
+    "fallback": "Valhelsia Stool"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_upholstered_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_upholstered_spruce_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_upholstered_birch_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_upholstered_cherry_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_upholstered_jungle_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_upholstered_dark_oak_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_upholstered_mangrove_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_upholstered_acacia_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_upholstered_crimson_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_upholstered_warped_stool"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_upholstered_warped_stool"
+      }
+    ]
+  }
+}

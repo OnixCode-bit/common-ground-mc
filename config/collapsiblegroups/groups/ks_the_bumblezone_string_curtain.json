@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_the_bumblezone_string_curtain",
+  "name": {
+    "translate": "collapsible_groups.group.ks_the_bumblezone_string_curtain",
+    "fallback": "String Curtain"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_black"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_blue"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_brown"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_cyan"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_gray"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_green"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_lime"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_magenta"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_orange"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_pink"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_purple"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_red"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_white"
+      },
+      {
+        "type": "item",
+        "id": "the_bumblezone:string_curtain_yellow"
+      }
+    ]
+  }
+}

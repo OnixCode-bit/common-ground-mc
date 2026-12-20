@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_pressure_plate",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_pressure_plate",
+    "fallback": "Productivetrees Pressure Plate"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:aspen_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:black_cherry_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:brown_amber_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:holly_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:kapok_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:lime_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:mahogany_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:orange_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:peach_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:persimmon_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:red_maple_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:white_willow_pressure_plate"
+      }
+    ]
+  }
+}

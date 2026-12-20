@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_refurbished_furniture_desk",
+  "name": {
+    "translate": "collapsible_groups.group.ks_refurbished_furniture_desk",
+    "fallback": "Refurbished Furniture Desk"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "refurbished_furniture:acacia_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:birch_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:cherry_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:crimson_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:dark_oak_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:jungle_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:mangrove_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:oak_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:spruce_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:warped_desk"
+      }
+    ]
+  }
+}

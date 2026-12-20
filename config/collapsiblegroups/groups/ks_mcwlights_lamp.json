@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwlights_lamp",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwlights_lamp",
+    "fallback": "Mcwlights Lamp"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwlights:black_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:blue_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:brown_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:cyan_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:gray_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:green_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:light_blue_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:light_gray_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:lime_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:magenta_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:orange_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:pink_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:purple_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:red_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:white_lamp"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:yellow_lamp"
+      }
+    ]
+  }
+}

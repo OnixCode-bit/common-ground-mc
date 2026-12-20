@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_floralis_cactus",
+  "name": {
+    "translate": "collapsible_groups.group.ks_floralis_cactus",
+    "fallback": "Cactus"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "floralis:black_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:blue_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:brown_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:cyan_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:gray_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:green_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:light_blue_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:light_gray_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:lime_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:magenta_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:orange_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:pink_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:purple_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:red_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:white_cactus"
+      },
+      {
+        "type": "item",
+        "id": "floralis:yellow_cactus"
+      }
+    ]
+  }
+}

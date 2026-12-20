@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_refurbished_furniture_chair",
+  "name": {
+    "translate": "collapsible_groups.group.ks_refurbished_furniture_chair",
+    "fallback": "Refurbished Furniture Chair"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "refurbished_furniture:acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:warped_chair"
+      }
+    ]
+  }
+}

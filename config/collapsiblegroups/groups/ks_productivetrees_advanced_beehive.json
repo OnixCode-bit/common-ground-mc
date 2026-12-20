@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_advanced_beehive",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_advanced_beehive",
+    "fallback": "Productivetrees Advanced Beehive"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:advanced_aspen_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:advanced_black_cherry_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:advanced_brown_amber_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:advanced_holly_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:advanced_kapok_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:advanced_lime_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:advanced_mahogany_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:advanced_orange_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:advanced_peach_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:advanced_persimmon_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:advanced_red_maple_beehive"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:advanced_white_willow_beehive"
+      }
+    ]
+  }
+}

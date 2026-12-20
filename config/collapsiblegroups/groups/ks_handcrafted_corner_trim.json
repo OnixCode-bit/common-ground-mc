@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_handcrafted_corner_trim",
+  "name": {
+    "translate": "collapsible_groups.group.ks_handcrafted_corner_trim",
+    "fallback": "Corner Trim"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "handcrafted:acacia_corner_trim"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:bamboo_corner_trim"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:birch_corner_trim"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:cherry_corner_trim"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:crimson_corner_trim"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:dark_oak_corner_trim"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:jungle_corner_trim"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:mangrove_corner_trim"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:oak_corner_trim"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:spruce_corner_trim"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:warped_corner_trim"
+      }
+    ]
+  }
+}

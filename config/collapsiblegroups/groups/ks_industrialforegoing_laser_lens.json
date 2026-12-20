@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_industrialforegoing_laser_lens",
+  "name": {
+    "translate": "collapsible_groups.group.ks_industrialforegoing_laser_lens",
+    "fallback": "Laser Lens"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "industrialforegoing:black_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:blue_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:brown_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:cyan_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:gray_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:green_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:light_blue_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:light_gray_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:lime_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:magenta_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:orange_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:pink_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:purple_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:red_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:white_laser_lens"
+      },
+      {
+        "type": "item",
+        "id": "industrialforegoing:yellow_laser_lens"
+      }
+    ]
+  }
+}

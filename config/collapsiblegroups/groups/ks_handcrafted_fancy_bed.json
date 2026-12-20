@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_handcrafted_fancy_bed",
+  "name": {
+    "translate": "collapsible_groups.group.ks_handcrafted_fancy_bed",
+    "fallback": "Fancy Bed"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "handcrafted:acacia_fancy_bed"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:bamboo_fancy_bed"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:birch_fancy_bed"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:cherry_fancy_bed"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:crimson_fancy_bed"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:dark_oak_fancy_bed"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:jungle_fancy_bed"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:mangrove_fancy_bed"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:oak_fancy_bed"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:spruce_fancy_bed"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:warped_fancy_bed"
+      }
+    ]
+  }
+}

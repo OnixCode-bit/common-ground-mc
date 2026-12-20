@@ -1,54 +1,38 @@
 {
-  "type": "extendedcrafting:shaped_table",
-  "pattern": [
-    "N12321N",
-    "4EFFFE4",
-    "5F6Q6F5",
-    "7FQXQF7",
-    "5F6Q6F5",
-    "4EFFFE4",
-    "N12321N"
-  ],
-  "key": {
-    "1": {
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "reagent": {
+    "item": "ars_nouveau:archmage_spell_book"
+  },
+  "pedestalItems": [
+    {
       "item": "neovitae:activation_crystal_awakened"
     },
-    "2": {
+    {
       "item": "evilcraft:dark_power_gem_block"
     },
-    "3": {
+    {
       "item": "malum:block_of_malignant_pewter"
     },
-    "4": {
+    {
       "item": "occultism:dimensional_matrix"
     },
-    "5": {
+    {
       "item": "irons_spellbooks:legendary_ink"
     },
-    "6": {
+    {
       "item": "astralsorcery:attuned_celestial_crystal"
     },
-    "7": {
+    {
       "item": "forbidden_arcanus:quantum_core"
     },
-    "E": {
-      "tag": "kitchensink:unify/ender_star"
-    },
-    "F": {
-      "item": "extendedcrafting:flux_star"
-    },
-    "N": {
-      "item": "allthecompressed:nether_star_block_2x"
-    },
-    "Q": {
+    {
       "item": "apothic_enchanting:infused_breath"
-    },
-    "X": {
-      "item": "ars_nouveau:archmage_spell_book"
     }
-  },
+  ],
   "result": {
-    "id": "kitchensink:arcane_essence",
-    "count": 1
-  }
+    "count": 1,
+    "id": "kitchensink:arcane_essence"
+  },
+  "sourceCost": 50000
 }

@@ -1,5 +1,14 @@
 {
+  "block.merrymaking.christmas_tree_snowy": "Christmas Tree Snowy",
+  "block.merrymaking.christmas_tree_spruce": "Christmas Tree Spruce",
+  "block.merrymaking.mkeka_with_kinara": "Mkeka with Kinara",
+  "block.merrymaking.small_spruce_bottom": "Small Spruce Bottom",
+  "block.merrymaking.small_spruce_middle": "Small Spruce Middle",
+  "block.merrymaking.small_spruce_top": "Small Spruce Top",
+  "block.merrymaking.topper": "Topper",
   "item.merrymaking.candy_cane": "Classic Candy Cane",
   "item.merrymaking.gingerbread_cookie": "Iced Gingerbread Cookie",
-  "item.merrymaking.hot_cocoa": "Rich Hot Cocoa"
+  "item.merrymaking.hot_cocoa": "Rich Hot Cocoa",
+  "item.merrymaking.mob_in_hat_item": "Mob in Hat",
+  "item.merrymaking.mob_santa_hat": "Mob Santa Hat"
 }

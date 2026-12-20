@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_pastel_spore_blossom",
+  "name": {
+    "translate": "collapsible_groups.group.ks_pastel_spore_blossom",
+    "fallback": "Spore Blossom"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "pastel:black_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:blue_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:brown_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:cyan_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:gray_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:green_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_blue_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_gray_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lime_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:magenta_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:orange_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:pink_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:purple_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:red_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:white_spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "pastel:yellow_spore_blossom"
+      }
+    ]
+  }
+}

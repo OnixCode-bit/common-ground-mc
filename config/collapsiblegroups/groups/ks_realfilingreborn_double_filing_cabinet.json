@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_realfilingreborn_double_filing_cabinet",
+  "name": {
+    "translate": "collapsible_groups.group.ks_realfilingreborn_double_filing_cabinet",
+    "fallback": "Double Filing Cabinet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "realfilingreborn:double_acacia_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:double_birch_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:double_cherry_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:double_crimson_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:double_dark_oak_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:double_jungle_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:double_mangrove_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:double_oak_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:double_spruce_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:double_warped_filing_cabinet"
+      }
+    ]
+  }
+}

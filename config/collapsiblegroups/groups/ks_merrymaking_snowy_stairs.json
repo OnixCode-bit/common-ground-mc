@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_merrymaking_snowy_stairs",
+  "name": {
+    "translate": "collapsible_groups.group.ks_merrymaking_snowy_stairs",
+    "fallback": "Snowy Stairs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "merrymaking:snowy_acacia_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:snowy_bamboo_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:snowy_birch_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:snowy_cherry_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:snowy_crimson_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:snowy_dark_oak_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:snowy_jungle_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:snowy_mangrove_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:snowy_oak_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:snowy_spruce_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:snowy_warped_stairs"
+      }
+    ]
+  }
+}

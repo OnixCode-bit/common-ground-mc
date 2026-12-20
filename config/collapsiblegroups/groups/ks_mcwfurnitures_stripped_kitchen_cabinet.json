@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_stripped_kitchen_cabinet",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_stripped_kitchen_cabinet",
+    "fallback": "Stripped Kitchen Cabinet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_acacia_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_birch_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_cherry_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_crimson_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_dark_oak_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_jungle_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_mangrove_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_oak_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_spruce_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_warped_kitchen_cabinet"
+      }
+    ]
+  }
+}

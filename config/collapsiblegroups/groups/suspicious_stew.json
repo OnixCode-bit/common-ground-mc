@@ -1,0 +1,1755 @@
+{
+  "schema_version": 1,
+  "id": "suspicious_stew",
+  "name": {
+    "translate": "collapsible_groups.group.suspicious_stew",
+    "fallback": "Suspicious Stew"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:saturation",
+                  "duration": 7
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:night_vision",
+                  "duration": 100
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:fire_resistance",
+                  "duration": 80
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:blindness"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:weakness",
+                  "duration": 180
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:strength",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:fire_resistance",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:poison",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:mining_fatigue",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:nausea"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:water_breathing"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:nausea",
+                  "duration": 300
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:speed",
+                  "duration": 100
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:slow_falling",
+                  "duration": 100
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "tombstone:true_sight",
+                  "duration": 80
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:instant_health",
+                  "duration": 20
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:weaving",
+                  "duration": 240
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:fire_resistance",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:night_vision",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:invisibility",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:speed",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "occultism:third_eye",
+                  "duration": 220
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:haste",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:health_boost",
+                  "duration": 2000
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:conduit_power",
+                  "duration": 16000
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:oozing",
+                  "duration": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:saturation",
+                  "duration": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:fire_resistance",
+                  "duration": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:conduit_power",
+                  "duration": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:invisibility",
+                  "duration": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:regeneration",
+                  "duration": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:wind_charged",
+                  "duration": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:absorption",
+                  "duration": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:regeneration",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:absorption",
+                  "duration": 600
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "pastel:frenzy",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:regeneration",
+                  "duration": 100
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "pastel:nourishing"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:jump_boost",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:regeneration"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:poison",
+                  "duration": 240
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:wither"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "pastel:stiffness"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:glowing",
+                  "duration": 100
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "pastel:lightweight",
+                  "duration": 100
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:glowing",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "aether:inebriation",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:speed",
+                  "duration": 2000
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:jump_boost",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:water_breathing",
+                  "duration": 600
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:luck",
+                  "duration": 100
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:slow_falling",
+                  "duration": 80
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:resistance",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:glowing"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:saturation",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:glowing",
+                  "duration": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:jump_boost",
+                  "duration": 1000
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:bad_omen",
+                  "duration": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:luck",
+                  "duration": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:slow_falling",
+                  "duration": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:unluck",
+                  "duration": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "aether:inebriation",
+                  "duration": 240
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:slow_falling",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:absorption",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:glowing",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:wither",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "eternal_starlight:crystal_infection",
+                  "duration": 80
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "eternal_starlight:crystal_infection",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:fire_resistance",
+                  "duration": 1200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:health_boost",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:speed",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:resistance",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:luck",
+                  "duration": 400
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:levitation",
+                  "duration": 280
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:resistance",
+                  "duration": 40
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:haste",
+                  "duration": 100
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:strength",
+                  "duration": 240
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:saturation",
+                  "duration": 140
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:water_breathing",
+                  "duration": 180
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "ars_nouveau:shocked",
+                  "duration": 4000
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:levitation",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:slow_falling",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:oozing",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:absorption",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:hunger",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:nausea",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:slowness",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:mining_fatigue",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:haste",
+                  "duration": 140
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:instant_health",
+                  "duration": 60
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:weakness",
+                  "duration": 60
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:mining_fatigue",
+                  "duration": 80
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:luck",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:glowing",
+                  "duration": 40
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:wither",
+                  "duration": 400
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:speed"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:saturation",
+                  "duration": 80
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:poison",
+                  "duration": 180
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:unluck",
+                  "duration": 240
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:unluck",
+                  "duration": 120
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "buzzier_bees:sunny",
+                  "duration": 240
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:nausea",
+                  "duration": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "minecraft:suspicious_stew",
+            "components": {
+              "minecraft:suspicious_stew_effects": [
+                {
+                  "id": "minecraft:jump_boost",
+                  "duration": 100
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}

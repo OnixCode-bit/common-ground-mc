@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwlights_ceiling_light",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwlights_ceiling_light",
+    "fallback": "Ceiling Light"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwlights:black_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:blue_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:brown_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:cyan_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:gray_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:green_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:light_blue_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:light_gray_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:lime_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:magenta_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:orange_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:pink_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:purple_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:red_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:white_ceiling_light"
+      },
+      {
+        "type": "item",
+        "id": "mcwlights:yellow_ceiling_light"
+      }
+    ]
+  }
+}

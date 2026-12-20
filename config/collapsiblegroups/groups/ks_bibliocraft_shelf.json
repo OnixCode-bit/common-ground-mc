@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_bibliocraft_shelf",
+  "name": {
+    "translate": "collapsible_groups.group.ks_bibliocraft_shelf",
+    "fallback": "Bibliocraft Shelf"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "bibliocraft:acacia_shelf"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:bamboo_shelf"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:birch_shelf"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cherry_shelf"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:crimson_shelf"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:dark_oak_shelf"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:jungle_shelf"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:mangrove_shelf"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:oak_shelf"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:spruce_shelf"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:warped_shelf"
+      }
+    ]
+  }
+}

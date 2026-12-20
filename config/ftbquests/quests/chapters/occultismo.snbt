@@ -1,0 +1,625 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "occultismo"
+	group: "5EAE308D346065D4"
+	icon: {
+		id: "occultism:dictionary_of_spirits"
+	}
+	id: "77F65CFB2ADD9FA1"
+	images: [ ]
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "occultism:dictionary_of_spirits"
+			}
+			id: "0F5B867C8EC5FE3C"
+			rewards: [{
+				id: "116B987C7E653909"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6ACEE198FD0ED241"
+				item: { count: 1, id: "occultism:dictionary_of_spirits" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["0F5B867C8EC5FE3C"]
+			icon: {
+				id: "alltheores:silver_ingot"
+			}
+			id: "12EEBD45CB78810E"
+			rewards: [{
+				id: "214C824745670226"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				count: 4L
+				id: "5034DBFCC41D22DC"
+				item: { count: 1, id: "alltheores:silver_ingot" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["0F5B867C8EC5FE3C"]
+			icon: {
+				id: "occultism:chalk_white"
+			}
+			id: "345EE0AF29A3F51F"
+			rewards: [{
+				id: "0CF1158D83770DC1"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "7E8E3F9CE50F87C8"
+				item: { components: { "ftbfiltersystem:filter": "or(item(occultism:chalk_white)item(occultism:chalk_gold)item(occultism:chalk_purple)item(occultism:chalk_red))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["345EE0AF29A3F51F"]
+			icon: {
+				id: "occultism:golden_sacrificial_bowl"
+			}
+			id: "5619AE9ADDCF0E8E"
+			rewards: [{
+				id: "0B70A544DE2F960C"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					id: "4A1ED0E4BB26222F"
+					item: { count: 1, id: "occultism:golden_sacrificial_bowl" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "48D2A7C9C11D0C81"
+					item: { count: 1, id: "occultism:sacrificial_bowl" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["5619AE9ADDCF0E8E"]
+			icon: {
+				id: "occultism:book_of_binding_empty"
+			}
+			id: "529135B3132749A4"
+			rewards: [
+				{
+					id: "7F3CB121CC947DA7"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "094C8982D9D30D21"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2C95384F948C6533"
+					item: { count: 1, id: "occultism:book_of_binding_empty" }
+					type: "item"
+				}
+				{
+					id: "1E0DE70F3126F90E"
+					item: { components: { "ftbfiltersystem:filter": "or(item(occultism:book_of_binding_foliot)item(occultism:book_of_binding_bound_foliot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["529135B3132749A4"]
+			icon: {
+				id: "occultism:book_of_calling_foliot_lumberjack"
+			}
+			id: "041D98F70E767DE8"
+			rewards: [
+				{
+					id: "0F1310BD0B36C3C1"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "67CE19B35AB9AF97"
+					table_id: 7902219417474989763L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "6886A2747659D7D1"
+				item: { components: { "ftbfiltersystem:filter": "or(item(occultism:book_of_calling_foliot_lumberjack)item(occultism:book_of_calling_foliot_farmer)item(occultism:book_of_calling_foliot_cleaner)item(occultism:book_of_calling_foliot_transport_items))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["529135B3132749A4"]
+			icon: {
+				id: "occultism:ritual_satchel_t1"
+			}
+			id: "284EFB3773796444"
+			optional: true
+			rewards: [{
+				id: "15D4D8E9ACE5A5ED"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4E155596F23A4A7A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(occultism:ritual_satchel_t1)item(occultism:ritual_satchel_t2))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["041D98F70E767DE8"]
+			icon: {
+				id: "occultism:book_of_binding_bound_djinni"
+			}
+			id: "4210E06D3056752F"
+			rewards: [
+				{
+					id: "1D8BE3EF9D989F95"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5AD3FC264D0DC9F0"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2C06302BFE1FB16D"
+				item: { count: 1, id: "occultism:book_of_binding_bound_djinni" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4210E06D3056752F"]
+			icon: {
+				id: "occultism:book_of_binding_bound_marid"
+			}
+			id: "21A023BA3F80262C"
+			rewards: [{
+				id: "734DB5A3C9542ADA"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "72583773DAF9BEBE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(occultism:book_of_binding_bound_afrit)item(occultism:book_of_binding_bound_marid))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4210E06D3056752F"]
+			icon: {
+				id: "occultism:miner_foliot_unspecialized"
+			}
+			id: "5C0D333D38115CCD"
+			rewards: [
+				{
+					id: "6035437D380CF5D7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2BEDF47325C1348A"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "09FA0B5EAA871319"
+				item: { components: { "ftbfiltersystem:filter": "or(item(occultism:miner_foliot_unspecialized)item(occultism:miner_djinni_ores)item(occultism:miner_afrit_deeps)item(occultism:miner_marid_master))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4210E06D3056752F"]
+			icon: {
+				id: "occultism:dimensional_matrix"
+			}
+			id: "6364CD631F87FFD9"
+			rewards: [
+				{
+					id: "5DDEF107E6B49783"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1704823F1DC18753"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "525DFF8B9814DCDB"
+					item: { count: 1, id: "occultism:dimensional_matrix" }
+					type: "item"
+				}
+				{
+					id: "7E1E429130C5549B"
+					item: { components: { "ftbfiltersystem:filter": "or(item(occultism:storage_controller)item(occultism:storage_controller_base))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["21A023BA3F80262C"]
+			icon: {
+				id: "occultism:iesnium_ingot"
+			}
+			id: "221CB8026571321D"
+			rewards: [{
+				id: "0E2F5BFFD1CF3969"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				count: 4L
+				id: "5C8381F0B5A9764E"
+				item: { count: 1, id: "occultism:iesnium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["041D98F70E767DE8"]
+			icon: {
+				id: "occultism:familiar_ring"
+			}
+			id: "40272A5FC8CF8762"
+			optional: true
+			rewards: [{
+				id: "52BC8341FC35E5FB"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0370B5329DD51C81"
+				item: { count: 1, id: "occultism:familiar_ring" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["12EEBD45CB78810E"]
+			icon: {
+				id: "occultism:otherworld_goggles"
+			}
+			id: "614DB2D4AF810853"
+			optional: true
+			rewards: [{
+				id: "6284AE510721C2C6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "781E8A3E1BB53217"
+				item: { count: 1, id: "occultism:otherworld_goggles" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["345EE0AF29A3F51F"]
+			icon: {
+				id: "occultism:divination_rod"
+			}
+			id: "33F3CAE66218B6C7"
+			rewards: [{
+				id: "6DCDEC7083148486"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "39117DA6AF830241"
+				item: { count: 1, id: "occultism:divination_rod" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["221CB8026571321D"]
+			icon: {
+				id: "occultism:infused_pickaxe"
+			}
+			id: "7EC1A32B66CA6F4F"
+			optional: true
+			rewards: [
+				{
+					id: "564E7EF86DC875E8"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "295DDF9E9A77E08D"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "34E817A70F90F843"
+				item: { components: { "ftbfiltersystem:filter": "or(item(occultism:infused_pickaxe)item(occultism:iesnium_pickaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["221CB8026571321D"]
+			icon: {
+				id: "occultism:celestial_chalice"
+			}
+			id: "4116A1462FFD3831"
+			rewards: [
+				{
+					id: "7D8324E057FE970E"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "39782B499FD5636A"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "486D32A5E04CF504"
+				item: { components: { "ftbfiltersystem:filter": "or(item(occultism:celestial_chalice)item(occultism:eldritch_chalice))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12EEBD45CB78810E"]
+			icon: {
+				id: "theurgy:calcination_oven"
+			}
+			id: "19430DAD790ABF64"
+			rewards: [{
+				id: "4AF0BEC3BD84161C"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4CA7E8FB8F9C463F"
+					item: { count: 1, id: "theurgy:calcination_oven" }
+					type: "item"
+				}
+				{
+					id: "013C0E3B896C74DF"
+					item: { components: { "ftbfiltersystem:filter": "or(item(theurgy:alchemical_salt_creature)item(theurgy:alchemical_salt_mineral)item(theurgy:alchemical_salt_plant)item(theurgy:alchemical_salt_strata))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["19430DAD790ABF64"]
+			icon: {
+				id: "theurgy:sal_ammoniac_accumulator"
+			}
+			id: "436D3F9CABCB6950"
+			rewards: [{
+				id: "39F008C541B3CF2A"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "15942CE6F8AA8232"
+				item: { components: { "ftbfiltersystem:filter": "or(item(theurgy:sal_ammoniac_accumulator)item(theurgy:sal_ammoniac_crystal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["19430DAD790ABF64"]
+			icon: {
+				id: "theurgy:liquefaction_cauldron"
+			}
+			id: "50EB1E06422E2680"
+			rewards: [{
+				id: "16514871B96EFAF3"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "244194C8DF4E3E28"
+				item: { count: 1, id: "theurgy:liquefaction_cauldron" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["50EB1E06422E2680"]
+			icon: {
+				id: "theurgy:distiller"
+			}
+			id: "7D65915689E1DF87"
+			rewards: [{
+				id: "4CF8F265FE5A4445"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [
+				{
+					id: "7BE3F436CC515B39"
+					item: { count: 1, id: "theurgy:distiller" }
+					type: "item"
+				}
+				{
+					id: "522DAE8AA4B04A3F"
+					item: { count: 1, id: "theurgy:mercury_shard" }
+					type: "item"
+				}
+			]
+			x: -10.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["7D65915689E1DF87"]
+			icon: {
+				id: "theurgy:incubator"
+			}
+			id: "3D1934E877D85DDB"
+			rewards: [
+				{
+					id: "79D9BAEC57304F4C"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "37FF83984B1CBBD0"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "35B68B8D1141C8E5"
+				item: { count: 1, id: "theurgy:incubator" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["19430DAD790ABF64"]
+			icon: {
+				id: "theurgy:caloric_flux_emitter"
+			}
+			id: "72026B9A3D0E4CF2"
+			optional: true
+			rewards: [{
+				id: "6763FF710973A533"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6D0E1551CBEF1432"
+				item: { components: { "ftbfiltersystem:filter": "or(item(theurgy:caloric_flux_emitter)item(theurgy:mercury_catalyst))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["436D3F9CABCB6950"]
+			icon: {
+				id: "theurgy:amethyst_divination_rod"
+			}
+			id: "5B0453584D8776B2"
+			optional: true
+			rewards: [
+				{
+					id: "4E1E2131BF93CDFF"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "58D863D4653B7E02"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "003C7C170D7CCF1A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(theurgy:amethyst_divination_rod)item(theurgy:divination_rod_t1)item(theurgy:sulfur_attuned_divination_rod_common))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["3D1934E877D85DDB"]
+			icon: {
+				id: "theurgy:digestion_vat"
+			}
+			id: "5125D08B9FDA46D9"
+			optional: true
+			rewards: [
+				{
+					id: "64B0C22382320A09"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "595DC14931F26EF4"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "0FA3FA6FDBC66E84"
+				item: { components: { "ftbfiltersystem:filter": "or(item(theurgy:digestion_vat)item(theurgy:fermentation_vat))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: -17.5d
+		}
+	]
+}

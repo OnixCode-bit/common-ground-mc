@@ -1,0 +1,252 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "utilidades"
+	group: "180CAF1EC895B878"
+	icon: {
+		id: "minecraft:chest"
+	}
+	id: "04506A302FDBCAD3"
+	images: [ ]
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "sophisticatedstorage:limited_barrel_1"
+			}
+			id: "1E1CD25A9C6D1320"
+			optional: true
+			rewards: [{
+				id: "6D8E89A7E3098C42"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7CF147EAC6DB1181"
+				item: { count: 1, id: "sophisticatedstorage:limited_barrel_1" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			icon: {
+				id: "toolbelt:belt"
+			}
+			id: "62BE96EC27DFAA77"
+			optional: true
+			rewards: [{
+				id: "461B64AFF69D683D"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3FAB73C0AD4B64EA"
+				item: { count: 1, id: "toolbelt:belt" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			icon: {
+				id: "enderstorage:ender_chest"
+			}
+			id: "64B2080BD61CCD70"
+			optional: true
+			rewards: [{
+				id: "6992BC23A00AF370"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2D512F7F6DD3950D"
+				item: { count: 1, id: "enderstorage:ender_chest" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			icon: {
+				id: "cookingforblockheads:cooking_table"
+			}
+			id: "5736A8759CD56416"
+			optional: true
+			rewards: [{
+				id: "4108BCB751428D34"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "52C18C7E20AA6D5E"
+				item: { count: 1, id: "cookingforblockheads:cooking_table" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			icon: {
+				id: "torchmaster:megatorch"
+			}
+			id: "7CFE8A731698F3CC"
+			optional: true
+			rewards: [{
+				id: "6AB7206BD2FDB545"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "752E3F32F1F0A323"
+				item: { count: 1, id: "torchmaster:megatorch" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "torchmaster:dreadlamp"
+			}
+			id: "39152E9921CDEDAD"
+			optional: true
+			rewards: [{
+				id: "29E4CAA55633CB44"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "380DFC1F7F76506C"
+				item: { count: 1, id: "torchmaster:dreadlamp" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "easy_villagers:breeder"
+			}
+			id: "5411C0C72048A643"
+			optional: true
+			rewards: [{
+				id: "13B63A7244D9C3A7"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1642A721879369BA"
+				item: { count: 1, id: "easy_villagers:breeder" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "easy_villagers:trader"
+			}
+			id: "3F31C0298575CFE5"
+			optional: true
+			rewards: [{
+				id: "20AC012E41083AD1"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3F11AD65E7F88F4E"
+				item: { count: 1, id: "easy_villagers:trader" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "2D102A562ABFE6E9"
+			optional: true
+			rewards: [{
+				id: "3EB51B64F46B1DB5"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4E462933C19F7B0A"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "simplemagnets:basicmagnet"
+			}
+			id: "724F803F96D86EB9"
+			optional: true
+			rewards: [{
+				id: "1AD213B340F20A06"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "42C2246C95F1BE91"
+				item: { count: 1, id: "simplemagnets:basicmagnet" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "minecraft:note_block"
+			}
+			id: "098107DBBDD740BC"
+			optional: true
+			rewards: [{
+				id: "002DC7617BD8884A"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7A52CBF5BE651F18"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "minecraft:oak_sign"
+			}
+			id: "0E64276845CFCA47"
+			optional: true
+			rewards: [{
+				id: "1D0F480C95B2E99E"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1D8434B4051AE579"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+	]
+}

@@ -1,54 +1,62 @@
 {
-  "type": "extendedcrafting:shaped_table",
-  "pattern": [
-    "N12321N",
-    "4EFFFE4",
-    "5F6Q6F5",
-    "7FQXQF7",
-    "5F6Q6F5",
-    "4EFFFE4",
-    "N12321N"
-  ],
-  "key": {
-    "1": {
-      "item": "megacells:cell_component_256m"
-    },
-    "2": {
-      "item": "pipez:ultimate_upgrade"
-    },
-    "3": {
-      "item": "sfm:manager"
-    },
-    "4": {
-      "item": "laserio:overclocker_node"
-    },
-    "5": {
-      "item": "megacells:bulk_cell_component"
-    },
-    "6": {
-      "item": "ae2wtlib:quantum_bridge_card"
-    },
-    "7": {
-      "item": "advanced_ae:quantum_storage_256"
-    },
-    "E": {
-      "tag": "kitchensink:unify/ender_star"
-    },
-    "F": {
-      "item": "extendedcrafting:flux_star"
-    },
-    "N": {
-      "item": "allthecompressed:nether_star_block_2x"
-    },
-    "Q": {
-      "item": "advanced_ae:quantum_alloy_block"
-    },
-    "X": {
-      "item": "advanced_ae:quantum_core"
+  "type": "advanced_ae:reaction",
+  "input_energy": 400000000,
+  "input_fluid": {
+    "amount": 4000,
+    "ingredient": {
+      "fluid": "advanced_ae:quantum_infusion_source"
     }
   },
-  "result": {
-    "id": "kitchensink:network_crystal",
-    "count": 1
+  "input_items": [
+    {
+      "ingredient": {
+        "item": "advanced_ae:quantum_core"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "megacells:cell_component_256m"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "pipez:ultimate_upgrade"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "sfm:manager"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "laserio:overclocker_node"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "megacells:bulk_cell_component"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "ae2wtlib:quantum_bridge_card"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "advanced_ae:quantum_storage_256"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "advanced_ae:quantum_alloy_block"
+      }
+    }
+  ],
+  "output": {
+    "#": 1,
+    "#t": "ae2:i",
+    "id": "kitchensink:network_crystal"
   }
 }

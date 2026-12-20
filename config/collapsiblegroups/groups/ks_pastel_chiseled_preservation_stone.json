@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_pastel_chiseled_preservation_stone",
+  "name": {
+    "translate": "collapsible_groups.group.ks_pastel_chiseled_preservation_stone",
+    "fallback": "Chiseled Preservation Stone"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "pastel:black_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:blue_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:brown_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:cyan_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:gray_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:green_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_blue_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_gray_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lime_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:magenta_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:orange_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:pink_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:purple_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:red_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:white_chiseled_preservation_stone"
+      },
+      {
+        "type": "item",
+        "id": "pastel:yellow_chiseled_preservation_stone"
+      }
+    ]
+  }
+}

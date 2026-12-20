@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_stripped_log",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_stripped_log",
+    "fallback": "Productivetrees Stripped Log"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:aspen_stripped_log"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:black_cherry_stripped_log"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:brown_amber_stripped_log"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:holly_stripped_log"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:kapok_stripped_log"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:lime_stripped_log"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:mahogany_stripped_log"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:orange_stripped_log"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:peach_stripped_log"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:persimmon_stripped_log"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:red_maple_stripped_log"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:white_willow_stripped_log"
+      }
+    ]
+  }
+}

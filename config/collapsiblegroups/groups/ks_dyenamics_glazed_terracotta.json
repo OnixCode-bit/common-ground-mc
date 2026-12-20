@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamics_glazed_terracotta",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamics_glazed_terracotta",
+    "fallback": "Glazed Terracotta"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamics:amber_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:aquamarine_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:bubblegum_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:cherenkov_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:conifer_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:fluorescent_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:honey_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:icy_blue_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:lavender_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:maroon_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:mint_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:navy_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:peach_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:persimmon_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:rose_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:spring_green_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:ultramarine_glazed_terracotta"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:wine_glazed_terracotta"
+      }
+    ]
+  }
+}

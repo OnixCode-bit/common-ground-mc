@@ -8,7 +8,7 @@
 	}
 	id: "5FF81BDFE8FB0CED"
 	images: [ ]
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -138,7 +138,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 5.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["68262C8AC8410FA7"]
@@ -155,8 +155,8 @@
 				id: "04CC957E9BE8A1AF"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: 5.0d
+			x: -2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["4C5BC821CB2795C6"]
@@ -173,8 +173,8 @@
 				id: "40990440086E5B29"
 				type: "checkmark"
 			}]
-			x: 5.0d
-			y: 5.0d
+			x: -5.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["68262C8AC8410FA7"]
@@ -192,7 +192,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 7.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["1AEA2DCBD17FBF0D"]
@@ -209,8 +209,8 @@
 				id: "56DE5D5272631CC8"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: 7.5d
+			x: -2.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["6977D6555085773A"]
@@ -228,8 +228,8 @@
 				item: { count: 1, id: "akashictome:tome" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -2.5d
+			x: -2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0A092A3B6BF12D72"]
@@ -246,8 +246,8 @@
 				id: "6CA17EBC1CD4D2D6"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: -2.5d
+			x: -5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6360D6168D1E034D"]
@@ -264,8 +264,8 @@
 				id: "5FEAB094D321F41F"
 				type: "checkmark"
 			}]
-			x: 5.0d
-			y: -2.5d
+			x: -7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["283610E1FDDC4FBB"]
@@ -282,8 +282,8 @@
 				id: "4B2661F6C0D3D841"
 				type: "checkmark"
 			}]
-			x: 7.5d
-			y: -2.5d
+			x: -10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["58B720862CEFE2DF"]
@@ -309,8 +309,8 @@
 				id: "39FA62688C350FC7"
 				type: "checkmark"
 			}]
-			x: 10.0d
-			y: -2.5d
+			x: -12.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["636ECC9273BEC139"]
@@ -329,8 +329,8 @@
 				id: "388912CB2D749C00"
 				type: "checkmark"
 			}]
-			x: 12.5d
-			y: -2.5d
+			x: -15.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["35B67365AB8FEDD1"]
@@ -349,6 +349,102 @@
 			}]
 			x: 2.5d
 			y: 2.5d
+		}
+		{
+			dependencies: ["1BE84D71E96D14B2"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "4233ECE63F785801"
+			rewards: [{
+				id: "535EF2726E58A935"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2731C799595E21B8"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2F4D379473030A77"]
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "7548AC2881FE5F2B"
+			rewards: [{
+				id: "7A2546BC325EB861"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "5C70ACABB9F0E6EF"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7548AC2881FE5F2B"]
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "38D7071610FD4551"
+			optional: true
+			rewards: [{
+				id: "2C4657A7AB992BAA"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7E24DE7DEDF690CD"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["58B720862CEFE2DF"]
+			icon: {
+				id: "minecraft:comparator"
+			}
+			id: "3F55F1547170AA66"
+			optional: true
+			rewards: [{
+				id: "28D547C663EE03C8"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6D3BB8663E5BB872"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["108122398276C859"]
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "701A7CCAE0DF57FF"
+			optional: true
+			rewards: [{
+				id: "7C51EDB0F9C830BC"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3C34F7398D0384E1"
+				type: "checkmark"
+			}]
+			x: -17.5d
+			y: 0.0d
 		}
 	]
 }

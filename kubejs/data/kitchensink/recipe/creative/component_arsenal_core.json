@@ -1,0 +1,55 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "count": 1,
+    "item": "draconicevolution:chaotic_sword"
+  },
+  "extraInputs": [
+    {
+      "count": 1,
+      "item": "allthemodium:unobtainium_chestplate"
+    },
+    {
+      "count": 1,
+      "item": "allthemodium:unobtainium_sword"
+    },
+    {
+      "count": 1,
+      "item": "allthearcanistgear:unobtainium_spell_book"
+    },
+    {
+      "count": 1,
+      "item": "draconicadditions:chaotic_necklace"
+    },
+    {
+      "count": 1,
+      "item": "evolvedmekanism:noctis_rozuli_paxel"
+    },
+    {
+      "count": 1,
+      "item": "industrialforegoing:infinity_trident"
+    }
+  ],
+  "spirits": [
+    {
+      "type": "malum:wicked",
+      "count": 24
+    },
+    {
+      "type": "malum:sacred",
+      "count": 24
+    },
+    {
+      "type": "malum:eldritch",
+      "count": 24
+    },
+    {
+      "type": "malum:infernal",
+      "count": 24
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "kitchensink:arsenal_core"
+  }
+}

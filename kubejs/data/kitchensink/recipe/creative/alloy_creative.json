@@ -1,15 +1,15 @@
 {
   "type": "extendedcrafting:shaped_table",
   "pattern": [
-    "ANA1N2ANA",
-    "NAAANAAAN",
-    "A3AANAA4A",
-    "NAANSNAAN",
-    "5NNSXSNN6",
-    "NAANSNAAN",
-    "A7AADAA8A",
-    "NAAANAAAN",
-    "ANANNNANA"
+    "AANA9ANAA",
+    "ANANANANA",
+    "NA1ABACAN",
+    "ANANSNANA",
+    "47ESXS8F5",
+    "ANANSNANA",
+    "NA2A6A3AN",
+    "ANANANANA",
+    "AANADANAA"
   ],
   "key": {
     "1": {
@@ -36,11 +36,26 @@
     "8": {
       "item": "kitchensink:network_crystal"
     },
+    "9": {
+      "item": "kitchensink:atm_core"
+    },
     "A": {
       "item": "allthemodium:unobtainium_allthemodium_alloy_block"
     },
+    "B": {
+      "item": "kitchensink:energy_core"
+    },
+    "C": {
+      "item": "kitchensink:machine_core"
+    },
     "D": {
       "item": "minecraft:dragon_egg"
+    },
+    "E": {
+      "item": "kitchensink:arsenal_core"
+    },
+    "F": {
+      "item": "kitchensink:blade_nexus"
     },
     "N": {
       "item": "allthecompressed:nether_star_block_2x"

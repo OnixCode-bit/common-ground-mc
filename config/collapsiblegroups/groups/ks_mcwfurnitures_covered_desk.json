@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_covered_desk",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_covered_desk",
+    "fallback": "Covered Desk"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:acacia_covered_desk"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:birch_covered_desk"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:cherry_covered_desk"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:crimson_covered_desk"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:dark_oak_covered_desk"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:jungle_covered_desk"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:mangrove_covered_desk"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:oak_covered_desk"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:spruce_covered_desk"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:warped_covered_desk"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamicsandfriends_elevatorid_elevator",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamicsandfriends_elevatorid_elevator",
+    "fallback": "Dyenamics Elevatorid Elevator"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_amber_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_aquamarine_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_bubblegum_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_cherenkov_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_conifer_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_fluorescent_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_honey_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_icy_blue_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_lavender_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_maroon_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_mint_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_navy_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_peach_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_persimmon_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_rose_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_spring_green_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_ultramarine_elevator"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:elevatorid_wine_elevator"
+      }
+    ]
+  }
+}

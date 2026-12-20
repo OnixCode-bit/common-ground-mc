@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_cloudglass_cloud_glass",
+  "name": {
+    "translate": "collapsible_groups.group.ks_cloudglass_cloud_glass",
+    "fallback": "Cloud Glass"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "cloudglass:black_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:blue_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:brown_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:cyan_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:gray_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:green_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:light_blue_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:light_gray_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:lime_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:magenta_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:orange_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:pink_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:purple_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:red_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:white_cloud_glass"
+      },
+      {
+        "type": "item",
+        "id": "cloudglass:yellow_cloud_glass"
+      }
+    ]
+  }
+}

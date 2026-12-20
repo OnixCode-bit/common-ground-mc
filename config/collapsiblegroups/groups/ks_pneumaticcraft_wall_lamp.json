@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_pneumaticcraft_wall_lamp",
+  "name": {
+    "translate": "collapsible_groups.group.ks_pneumaticcraft_wall_lamp",
+    "fallback": "Pneumaticcraft Wall Lamp"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_black"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_blue"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_brown"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_cyan"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_gray"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_green"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_lime"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_magenta"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_orange"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_pink"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_purple"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_red"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_white"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:wall_lamp_yellow"
+      }
+    ]
+  }
+}

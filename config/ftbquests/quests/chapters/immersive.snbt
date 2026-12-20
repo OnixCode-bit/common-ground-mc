@@ -8,7 +8,7 @@
 	}
 	id: "1D6D168994F5F61E"
 	images: [ ]
-	order_index: 6
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{
@@ -37,7 +37,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: -15.0d
 		}
 		{
 			dependencies: ["1AE74EBF67200EA4"]
@@ -55,8 +55,8 @@
 				item: { count: 1, id: "immersiveengineering:manual" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 0.0d
+			x: 0.0d
+			y: -12.5d
 		}
 		{
 			dependencies: ["1AE74EBF67200EA4"]
@@ -82,8 +82,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -2.5d
+			x: 2.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["2F34EC89A2FDE166"]
@@ -102,8 +102,8 @@
 				item: { count: 1, id: "immersiveengineering:cokebrick" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 0.0d
+			x: 0.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["714FC6E6F9F6EDD8"]
@@ -131,8 +131,8 @@
 				item: { count: 1, id: "immersiveengineering:coal_coke" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 0.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["5F50C26F41B8ED51"]
@@ -151,8 +151,8 @@
 				item: { count: 1, id: "immersiveengineering:treated_wood_horizontal" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 2.5d
+			x: -2.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["5F50C26F41B8ED51"]
@@ -171,8 +171,8 @@
 				item: { count: 1, id: "immersiveengineering:blastbrick" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["47D1446B28410A32"]
@@ -200,8 +200,8 @@
 				item: { count: 1, id: "alltheores:steel_ingot" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 0.0d
+			x: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["2F34EC89A2FDE166"]
@@ -235,7 +235,7 @@
 				}
 			]
 			x: 2.5d
-			y: 2.5d
+			y: -12.5d
 		}
 		{
 			dependencies: ["595DA7BE6B500A18"]
@@ -271,8 +271,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -2.5d
+			x: 5.0d
+			y: -15.0d
 		}
 		{
 			dependencies: ["0DB2E867AAED9978"]
@@ -290,8 +290,8 @@
 				item: { count: 1, id: "immersiveengineering:dynamo" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: -2.5d
+			x: 7.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["6D5BE9065D816F13"]
@@ -310,7 +310,7 @@
 				type: "item"
 			}]
 			x: 7.5d
-			y: -2.5d
+			y: -17.5d
 		}
 		{
 			dependencies: ["6D5BE9065D816F13"]
@@ -330,8 +330,8 @@
 				item: { count: 1, id: "immersiveengineering:windmill" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: -5.0d
+			x: 10.0d
+			y: -15.0d
 		}
 		{
 			dependencies: ["6ABAC0C2657495ED"]
@@ -367,7 +367,7 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -393,8 +393,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 2.5d
+			x: -5.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["4CB6289CD3ED0041"]
@@ -413,7 +413,7 @@
 				item: { count: 1, id: "immersiveengineering:heavy_engineering" }
 				type: "item"
 			}]
-			x: 17.5d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -446,8 +446,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -7.5d
+			x: 5.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["48ADBA2FBBE13A51"]
@@ -481,8 +481,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: -7.5d
+			x: 7.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["4CB6289CD3ED0041"]
@@ -518,8 +518,8 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
-			y: -5.0d
+			x: 0.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["4CB6289CD3ED0041"]
@@ -545,8 +545,8 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
-			y: 5.0d
+			x: -2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["31695AE7AC3654E4"]
@@ -573,8 +573,8 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
-			y: -5.0d
+			x: -2.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["42EB0643055AF0D5"]
@@ -592,8 +592,8 @@
 				item: { count: 1, id: "immersiveengineering:capacitor_lv" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 5.0d
+			x: -5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1F490FF2148816BD"]
@@ -610,8 +610,8 @@
 				id: "2B39736F8CBFC9A0"
 				type: "checkmark"
 			}]
-			x: 20.0d
-			y: -5.0d
+			x: -5.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["0AC959AE927F8CCA"]
@@ -647,7 +647,7 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
+			x: 2.5d
 			y: 2.5d
 		}
 		{
@@ -666,8 +666,8 @@
 				item: { count: 1, id: "immersiveengineering:graphite_electrode" }
 				type: "item"
 			}]
-			x: 20.0d
-			y: 5.0d
+			x: -7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6ABAC0C2657495ED"]
@@ -695,8 +695,8 @@
 					type: "item"
 				}
 			]
-			x: 12.5d
-			y: 2.5d
+			x: 2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["5222B3B5CDD51A5E"]
@@ -732,8 +732,8 @@
 					type: "item"
 				}
 			]
-			x: 22.5d
-			y: 5.0d
+			x: -10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0AC959AE927F8CCA"]
@@ -774,7 +774,7 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
+			x: 2.5d
 			y: -2.5d
 		}
 		{
@@ -795,8 +795,8 @@
 				item: { count: 1, id: "immersivepetroleum:projector" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 5.0d
+			x: -2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["0AC959AE927F8CCA"]
@@ -814,7 +814,7 @@
 				item: { count: 1, id: "immersivepetroleum:seismic_survey" }
 				type: "item"
 			}]
-			x: 20.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
@@ -843,7 +843,7 @@
 				item: { count: 1, id: "immersiveengineering:fluid_pipe" }
 				type: "item"
 			}]
-			x: 22.5d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -861,7 +861,7 @@
 				id: "6AA0D44ADD127C92"
 				type: "checkmark"
 			}]
-			x: 25.0d
+			x: 10.0d
 			y: 0.0d
 		}
 		{
@@ -889,7 +889,7 @@
 				item: { count: 1, id: "immersivepetroleum:bitumen" }
 				type: "item"
 			}]
-			x: 27.5d
+			x: 12.5d
 			y: 0.0d
 		}
 		{
@@ -915,7 +915,7 @@
 					type: "item"
 				}
 			]
-			x: 30.0d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
@@ -943,7 +943,7 @@
 					type: "item"
 				}
 			]
-			x: 27.5d
+			x: 12.5d
 			y: 2.5d
 		}
 		{
@@ -965,8 +965,8 @@
 				item: { count: 1, id: "immersiveengineering:concrete_brick" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 7.5d
+			x: -2.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["2FF8AED257A81866"]
@@ -994,8 +994,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 7.5d
+			x: -5.0d
+			y: -15.0d
 		}
 		{
 			dependencies: ["38046FD504D13D89"]
@@ -1016,8 +1016,8 @@
 				item: { count: 1, id: "immersiveengineering:conveyor_basic" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 7.5d
+			x: -7.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["4D1DB8B1F2E4E069"]
@@ -1045,8 +1045,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 7.5d
+			x: -10.0d
+			y: -15.0d
 		}
 		{
 			dependencies: ["0DB2E867AAED9978"]
@@ -1075,8 +1075,386 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
+			x: 5.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["56ABADBECE4C3363"]
+			icon: {
+				id: "immersiveengineering:circuit_board"
+			}
+			id: "41C32C3C897CF097"
+			rewards: [{
+				id: "6FB90B0C4F1692C7"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "6E4BF5C3D1CDEC89"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:circuit_board)item(immersiveengineering:electron_tube)item(immersiveengineering:component_electronic))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["41C32C3C897CF097"]
+			icon: {
+				id: "immersiveengineering:rs_engineering"
+			}
+			id: "294EFEBCE1CCFA0C"
+			optional: true
+			rewards: [{
+				id: "1962D4E426027260"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "071E38ED852CD927"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:rs_engineering)item(immersiveengineering:wirecoil_redstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["56ABADBECE4C3363"]
+			icon: {
+				id: "immersiveengineering:revolver"
+			}
+			id: "1A267693B863326A"
+			optional: true
+			rewards: [{
+				id: "6B3468730B654E9A"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "68085D8A170AFAF7"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:revolver)item(immersiveengineering:speedloader))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
 			y: -5.0d
+		}
+		{
+			dependencies: ["1A267693B863326A"]
+			icon: {
+				id: "immersiveengineering:chemthrower"
+			}
+			id: "688E082902A17BEC"
+			optional: true
+			rewards: [{
+				id: "63350FBC7944F95A"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6AD6A268F817A9DF"
+				item: { count: 1, id: "immersiveengineering:chemthrower" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["56ABADBECE4C3363"]
+			icon: {
+				id: "immersiveengineering:drill"
+			}
+			id: "3632CA90F96DC62E"
+			rewards: [{
+				id: "6058650E1F867139"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "4A11425AAD260B33"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:drill)item(immersiveengineering:buzzsaw))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["3632CA90F96DC62E"]
+			icon: {
+				id: "immersiveengineering:skyhook"
+			}
+			id: "1A29237E4BF15587"
+			optional: true
+			rewards: [{
+				id: "319493040E2A2BB5"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "383986A17FFFDC11"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:skyhook)item(immersiveengineering:shield)item(immersiveengineering:toolbox)item(immersiveengineering:powerpack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["42EB0643055AF0D5"]
+			icon: {
+				id: "immersiveengineering:conveyor_basic"
+			}
+			id: "12330DCED9FB5C74"
+			rewards: [{
+				id: "6C80A95A1C5683E7"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "6FF478EA4FFDEB12"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:conveyor_basic)item(immersiveengineering:conveyor_extract)item(immersiveengineering:conveyor_splitter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["12330DCED9FB5C74"]
+			icon: {
+				id: "immersiveengineering:sorter"
+			}
+			id: "6847A6837928FCA4"
+			optional: true
+			rewards: [{
+				id: "231A09A91C2AB075"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "490FD9D34BF5D09C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:sorter)item(immersiveengineering:fluid_sorter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1F490FF2148816BD"]
+			icon: {
+				id: "immersiveengineering:fluid_pipe"
+			}
+			id: "3B3387D48C62551D"
+			rewards: [{
+				id: "686108EFCCE4518A"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4F5F5FA8E581544B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:fluid_pipe)item(immersiveengineering:fluid_pump))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["41735A6F735F826E"]
+			icon: {
+				id: "immersiveengineering:crate"
+			}
+			id: "2019ED7231C57B59"
+			optional: true
+			rewards: [{
+				id: "505D25BD15120B6A"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "11D00D41EC10E5AF"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:crate)item(immersiveengineering:reinforced_crate)item(immersiveengineering:metal_barrel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["48ADBA2FBBE13A51"]
+			icon: {
+				id: "immersiveengineering:transformer"
+			}
+			id: "096194BFCD85E298"
+			rewards: [{
+				id: "5C3FA0CB93D588C6"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "15B4D1CDCDC9C3E1"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:transformer)item(immersiveengineering:transformer_hv)item(immersiveengineering:breaker_switch))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6D5BE9065D816F13"]
+			icon: {
+				id: "immersiveengineering:voltmeter"
+			}
+			id: "4F569322AC933C94"
+			rewards: [{
+				id: "1E7A502F6101E220"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "6B3D002E2ECDE59F"
+				item: { count: 1, id: "immersiveengineering:voltmeter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["4F569322AC933C94"]
+			icon: {
+				id: "immersiveengineering:floodlight"
+			}
+			id: "73FB8D129DF56D24"
+			optional: true
+			rewards: [{
+				id: "4CF383592B0631F5"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6E5AEA9EB46D54A8"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:floodlight)item(immersiveengineering:electric_lantern)item(immersiveengineering:razor_wire))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["21B96E7DBE94C3A9"]
+			icon: {
+				id: "immersiveengineering:cloche"
+			}
+			id: "13C86C890EC224FB"
+			optional: true
+			rewards: [{
+				id: "5742727C65C7D0BC"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5F34F9BDA48F8E0E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:cloche)item(immersiveengineering:fertilizer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["7A1388B8D8D379FE"]
+			icon: {
+				id: "immersiveengineering:charging_station"
+			}
+			id: "5710E60D8D97057D"
+			rewards: [{
+				id: "49A7516625A6E997"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "5549620BD4994B59"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:charging_station)item(immersiveengineering:capacitor_hv))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["7A1388B8D8D379FE"]
+			icon: {
+				id: "immersiveengineering:tesla_coil"
+			}
+			id: "58B93ADE051C0D1A"
+			optional: true
+			rewards: [{
+				id: "724B15D3C824E46C"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3F5C36E8AE0DA446"
+				item: { count: 1, id: "immersiveengineering:tesla_coil" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["2AC6FE77DC9FCFAC"]
+			icon: {
+				id: "immersiveengineering:conveyor_basic"
+			}
+			id: "7271B6508A787348"
+			rewards: [
+				{
+					id: "40F069AB2C61D5F9"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "259A2C1AB4CB017C"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2B8CB59E45328A3B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:conveyor_basic)item(immersiveengineering:conveyor_extract))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5710E60D8D97057D"]
+			icon: {
+				id: "immersiveengineering:railgun"
+			}
+			id: "0DBC485D7A0F4C43"
+			rewards: [
+				{
+					id: "4F3F541B6BB50478"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3FC08E4E4ECF3F43"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "69D5F15E17ACB5FE"
+				item: { count: 1, id: "immersiveengineering:railgun" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -10.0d
 		}
 	]
 }

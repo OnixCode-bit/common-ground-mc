@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "allthemodium:unobtainium_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "allthemodium:unobtainium_sword"
+  },
+  "addition": {
+    "item": "allthemodium:unobtainium_vibranium_alloy_ingot"
+  },
+  "result": {
+    "id": "allthemodium:alloy_sword",
+    "count": 1
+  }
+}

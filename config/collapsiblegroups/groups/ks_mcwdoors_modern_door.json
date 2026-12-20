@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_modern_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_modern_door",
+    "fallback": "Modern Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_modern_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_modern_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_modern_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_modern_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_modern_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_modern_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_modern_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_modern_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_modern_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_modern_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_modern_door"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwstairs_skyline_stairs",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwstairs_skyline_stairs",
+    "fallback": "Skyline Stairs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwstairs:acacia_skyline_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:birch_skyline_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:cherry_skyline_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:crimson_skyline_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:dark_oak_skyline_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:jungle_skyline_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:mangrove_skyline_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:oak_skyline_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:spruce_skyline_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:warped_skyline_stairs"
+      }
+    ]
+  }
+}

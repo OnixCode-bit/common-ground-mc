@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_excessive_utilities_colored_redstone_lamp",
+  "name": {
+    "translate": "collapsible_groups.group.ks_excessive_utilities_colored_redstone_lamp",
+    "fallback": "Colored Redstone Lamp"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_lamp_yellow"
+      }
+    ]
+  }
+}

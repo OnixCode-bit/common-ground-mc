@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_merrymaking_roof_stairs",
+  "name": {
+    "translate": "collapsible_groups.group.ks_merrymaking_roof_stairs",
+    "fallback": "Roof Stairs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "merrymaking:roof_acacia_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:roof_bamboo_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:roof_birch_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:roof_cherry_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:roof_crimson_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:roof_dark_oak_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:roof_jungle_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:roof_mangrove_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:roof_oak_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:roof_spruce_stairs"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:roof_warped_stairs"
+      }
+    ]
+  }
+}

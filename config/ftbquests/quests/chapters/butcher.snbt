@@ -1,0 +1,232 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "butcher"
+	group: "11126F25DD9ABA67"
+	icon: {
+		id: "butchercraft:skinning_knife"
+	}
+	id: "6EC50D79160E0A2B"
+	images: [ ]
+	order_index: 28
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "butchercraft:skinning_knife"
+			}
+			id: "24293CD11229809F"
+			rewards: [{
+				id: "5FB40BB58390B120"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "09FADA2803C70E74"
+				item: { count: 1, id: "butchercraft:skinning_knife" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["24293CD11229809F"]
+			icon: {
+				id: "butchercraft:meat_hook_item"
+			}
+			id: "08EAE22B0A24ADB3"
+			rewards: [{
+				id: "6718E360AA1EBB6E"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "74B4C25EE219D8A7"
+				item: { count: 1, id: "butchercraft:meat_hook_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["08EAE22B0A24ADB3"]
+			icon: {
+				id: "butchercraft:butcher_block_block_item"
+			}
+			id: "7E0E093128BB0C63"
+			rewards: [{
+				id: "38ED782C7F93879D"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "011E3EECA3C7CCAB"
+				item: { count: 1, id: "butchercraft:butcher_block_block_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["24293CD11229809F"]
+			icon: {
+				id: "butchercraft:apron"
+			}
+			id: "1D135EC95F00F8E5"
+			optional: true
+			rewards: [{
+				id: "4F7A6B5AEC076233"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2ED8351A71813261"
+				item: { components: { "ftbfiltersystem:filter": "or(item(butchercraft:apron)item(butchercraft:gloves))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1D135EC95F00F8E5"]
+			icon: {
+				id: "butchercraft:soap"
+			}
+			id: "0A420EDA59DE932C"
+			optional: true
+			rewards: [{
+				id: "47DF17BB6442F879"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1B3573BCABEFFB7A"
+				item: { count: 1, id: "butchercraft:soap" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["7E0E093128BB0C63"]
+			icon: {
+				id: "butchercraft:ground_pork"
+			}
+			id: "7C558BD1D5F780E0"
+			rewards: [
+				{
+					id: "505814563536934F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "70C974E07D3A8E9F"
+					table_id: 7902219417474989763L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4FBC97BF83FF3B4E"
+				item: { count: 1, id: "butchercraft:ground_pork" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C558BD1D5F780E0"]
+			icon: {
+				id: "butchercraft:sausage"
+			}
+			id: "7DF8A8AB22C57E1C"
+			rewards: [{
+				id: "4BCF77D67A62ACA6"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "178D8692424246EE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(butchercraft:sausage)item(butchercraft:cooked_sausage))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C558BD1D5F780E0"]
+			icon: {
+				id: "butchercraft:blood_sausage"
+			}
+			id: "0B720390C864E2C8"
+			optional: true
+			rewards: [{
+				id: "48453F2964A5E3FE"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "23643B6C991A70A0"
+				item: { count: 1, id: "butchercraft:blood_sausage" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C558BD1D5F780E0"]
+			icon: {
+				id: "butchercraft:leather_cord"
+			}
+			id: "466DA00EAC4C2A31"
+			optional: true
+			rewards: [{
+				id: "54BDA09E3AED213B"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "76E76FE9C1576C63"
+				item: { components: { "ftbfiltersystem:filter": "or(item(butchercraft:leather_cord)item(butchercraft:sinew))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7DF8A8AB22C57E1C"]
+			icon: {
+				id: "butchercraft:cooked_pork_roast"
+			}
+			id: "1B9F4C3640B7B3EB"
+			rewards: [
+				{
+					id: "62DD7C29A8E3C55E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "20A9A7A7ABE14C38"
+					table_id: 7902219417474989763L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "1EA69A0E65A509AD"
+				item: { count: 1, id: "butchercraft:cooked_pork_roast" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+	]
+}

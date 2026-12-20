@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_excessive_utilities_colored_bricks",
+  "name": {
+    "translate": "collapsible_groups.group.ks_excessive_utilities_colored_bricks",
+    "fallback": "Colored Bricks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_yellow"
+      }
+    ]
+  }
+}

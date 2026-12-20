@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "ks_simplylight_edge_light",
+  "name": {
+    "translate": "collapsible_groups.group.ks_simplylight_edge_light",
+    "fallback": "Edge Light"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "simplylight:edge_light_black"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:edge_light_brown"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:edge_light_cyan"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:edge_light_green"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:edge_light_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:edge_light_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:edge_light_lime"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:edge_light_magenta"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:edge_light_orange"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:edge_light_pink"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:edge_light_purple"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:edge_light_red"
+      },
+      {
+        "type": "item",
+        "id": "simplylight:edge_light_yellow"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwholidays_ornament",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwholidays_ornament",
+    "fallback": "Ornament"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwholidays:blue_ornament"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:cyan_ornament"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:gray_ornament"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:green_ornament"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:light_blue_ornament"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:magenta_ornament"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:orange_ornament"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:pink_ornament"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:purple_ornament"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:red_ornament"
+      },
+      {
+        "type": "item",
+        "id": "mcwholidays:yellow_ornament"
+      }
+    ]
+  }
+}

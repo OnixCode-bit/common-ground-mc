@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwwindows_mosaic_glass",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwwindows_mosaic_glass",
+    "fallback": "Mosaic Glass"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwwindows:black_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:blue_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:brown_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:cyan_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:gray_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:green_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:light_blue_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:light_gray_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:lime_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:magenta_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:orange_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:pink_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:purple_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:red_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:white_mosaic_glass"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:yellow_mosaic_glass"
+      }
+    ]
+  }
+}

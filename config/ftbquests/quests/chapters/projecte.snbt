@@ -1,0 +1,341 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "projecte"
+	group: "31F2791D46746604"
+	icon: {
+		id: "projecte:philosophers_stone"
+	}
+	id: "79001E840D8C7B99"
+	images: [ ]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "projecte:philosophers_stone"
+			}
+			id: "56D9920F552DD842"
+			rewards: [{
+				id: "4E4CAF330C12744C"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2449C68C26D67E57"
+				item: { count: 1, id: "projecte:philosophers_stone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["56D9920F552DD842"]
+			icon: {
+				id: "projecte:transmutation_table"
+			}
+			id: "6B09B23FAED39B73"
+			rewards: [
+				{
+					id: "0CBCA673B65BE45F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "19EF31BBE76EA356"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7EB8FDB15FBD96A5"
+				item: { count: 1, id: "projecte:transmutation_table" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["6B09B23FAED39B73"]
+			icon: {
+				id: "projecte:alchemical_chest"
+			}
+			id: "76286E9B32070CC6"
+			rewards: [{
+				id: "1FD03B9C2832E273"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "44C694981A24702E"
+				item: { count: 1, id: "projecte:alchemical_chest" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["6B09B23FAED39B73"]
+			icon: {
+				id: "projecte:klein_star_ein"
+			}
+			id: "40D29EFC073074DD"
+			rewards: [{
+				id: "6EFBF7BB80BEBA2C"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "18BB4BA08D292D6A"
+				item: { count: 1, id: "projecte:klein_star_ein" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["56D9920F552DD842"]
+			icon: {
+				id: "projecte:alchemical_coal"
+			}
+			id: "56823F7983D25D97"
+			rewards: [{
+				id: "1949D61856644DD4"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "57F52EE6B6C95A78"
+				item: { components: { "ftbfiltersystem:filter": "or(item(projecte:alchemical_coal)item(projecte:mobius_fuel)item(projecte:aeternalis_fuel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["56823F7983D25D97"]
+			icon: {
+				id: "projecte:collector_mk1"
+			}
+			id: "212DEDA421AE50D3"
+			rewards: [
+				{
+					id: "080F794E26A2D9E8"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "7FF0B96DF7FEC133"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2BE5519483F019FB"
+				item: { components: { "ftbfiltersystem:filter": "or(item(projecte:collector_mk1)item(projecte:collector_mk2)item(projecte:collector_mk3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["212DEDA421AE50D3"]
+			icon: {
+				id: "projecte:relay_mk1"
+			}
+			id: "11D4408CC1670146"
+			rewards: [{
+				id: "5452819BC1CD4C5A"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "43F917A24E0B817F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(projecte:relay_mk1)item(projecte:relay_mk2)item(projecte:relay_mk3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["11D4408CC1670146"]
+			icon: {
+				id: "projecte:condenser_mk1"
+			}
+			id: "19EAA400E8A6C4D2"
+			rewards: [{
+				id: "319DB4219D997029"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "244847C99A232C70"
+				item: { count: 1, id: "projecte:condenser_mk1" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["19EAA400E8A6C4D2"]
+			icon: {
+				id: "projecte:dark_matter"
+			}
+			id: "2587E867DA670BDF"
+			rewards: [
+				{
+					id: "061A0094B24E5653"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "69CE7FCB7209EEF7"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "228B90F3121D7180"
+				item: { count: 1, id: "projecte:dark_matter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["2587E867DA670BDF"]
+			icon: {
+				id: "projecte:dm_pick"
+			}
+			id: "471FEAB15CF41691"
+			rewards: [
+				{
+					id: "0F1356D5F5CA9F71"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "14A579FE7B91BD2B"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "6367027A9D213190"
+				item: { components: { "ftbfiltersystem:filter": "or(item(projecte:dm_pick)item(projecte:dm_sword)item(projecte:dm_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2587E867DA670BDF"]
+			icon: {
+				id: "projecte:gem_of_eternal_density"
+			}
+			id: "2BCB6556251CE2F6"
+			rewards: [{
+				id: "13818C076BF1F76D"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "605DC882DCEC90B2"
+				item: { components: { "ftbfiltersystem:filter": "or(item(projecte:gem_of_eternal_density)item(projecte:watch_of_flowing_time))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["2587E867DA670BDF"]
+			icon: {
+				id: "projecte:transmutation_tablet"
+			}
+			id: "1996BAA1CFE49DC0"
+			rewards: [
+				{
+					id: "5FDCC661A88CE3F3"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3ECB1D5CF705801D"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "3870BBF23E4A146D"
+				item: { count: 1, id: "projecte:transmutation_tablet" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["471FEAB15CF41691"]
+			icon: {
+				id: "projecte:red_matter"
+			}
+			id: "6929AFB997E3CEBE"
+			rewards: [
+				{
+					id: "7203121D93D71CDE"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3474FB88ABADAB6F"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "63D5DBE1D218500E"
+				item: { count: 1, id: "projecte:red_matter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6929AFB997E3CEBE"]
+			icon: {
+				id: "projecte:rm_pick"
+			}
+			id: "0C1E2A1A78BF917B"
+			rewards: [
+				{
+					id: "7EA5760A14975700"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5520B4BAA1F6BB4A"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "3B345153261BF63E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(projecte:rm_pick)item(projecte:rm_sword)item(projecte:rm_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

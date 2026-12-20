@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfences_horse_fence",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfences_horse_fence",
+    "fallback": "Horse Fence"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfences:acacia_horse_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:bamboo_horse_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:birch_horse_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:cherry_horse_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:crimson_horse_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:dark_oak_horse_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:jungle_horse_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:mangrove_horse_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:oak_horse_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:spruce_horse_fence"
+      },
+      {
+        "type": "item",
+        "id": "mcwfences:warped_horse_fence"
+      }
+    ]
+  }
+}

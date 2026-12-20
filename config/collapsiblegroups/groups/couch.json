@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "couch",
+  "name": {
+    "translate": "collapsible_groups.group.couch",
+    "fallback": "Couch"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "handcrafted:acacia_couch"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:bamboo_couch"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:birch_couch"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:cherry_couch"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:crimson_couch"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:dark_oak_couch"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:jungle_couch"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:mangrove_couch"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:oak_couch"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:spruce_couch"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:warped_couch"
+      }
+    ]
+  }
+}

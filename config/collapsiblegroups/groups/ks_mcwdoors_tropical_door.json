@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_tropical_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_tropical_door",
+    "fallback": "Tropical Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_tropical_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_tropical_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_tropical_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_tropical_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_tropical_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_tropical_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_tropical_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_tropical_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_tropical_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_tropical_door"
+      }
+    ]
+  }
+}

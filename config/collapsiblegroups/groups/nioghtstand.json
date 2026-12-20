@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "nioghtstand",
+  "name": {
+    "translate": "collapsible_groups.group.nioghtstand",
+    "fallback": "Nioghtstand"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "handcrafted:warped_nightstand"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:spruce_nightstand"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:oak_nightstand"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:mangrove_nightstand"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:jungle_nightstand"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:dark_oak_nightstand"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:crimson_nightstand"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:cherry_nightstand"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:birch_nightstand"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:bamboo_nightstand"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:acacia_nightstand"
+      }
+    ]
+  }
+}

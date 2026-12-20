@@ -1,7 +1,0 @@
-{
-  "type": "botanypots:block_derived_crop",
-  "block": "herbsandharvest:peanut_crop",
-  "input": {
-    "tag": "kitchensink:unify/peanut_seeds"
-  }
-}

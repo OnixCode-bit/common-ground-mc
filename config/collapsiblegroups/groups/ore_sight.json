@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ore_sight",
+  "name": {
+    "translate": "collapsible_groups.group.ore_sight",
+    "fallback": "Ore Sight"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "potionsmaster:coal_sight"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "potionsmaster:copper_sight"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "potionsmaster:diamond_sight"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "potionsmaster:emerald_sight"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "potionsmaster:gold_sight"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "potionsmaster:iron_sight"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "potionsmaster:lapis_sight"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "potionsmaster:netherite_sight"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "potionsmaster:quartz_sight"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "potionsmaster:redstone_sight"
+      }
+    ]
+  }
+}

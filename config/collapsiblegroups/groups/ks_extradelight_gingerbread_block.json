@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_gingerbread_block",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_gingerbread_block",
+    "fallback": "Gingerbread Block"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_black"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_blue"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_brown"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_cyan"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_gray"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_green"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_lime"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_magenta"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_orange"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_pink"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_purple"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_red"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_white"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gingerbread_block_yellow"
+      }
+    ]
+  }
+}

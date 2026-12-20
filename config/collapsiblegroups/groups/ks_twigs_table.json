@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_twigs_table",
+  "name": {
+    "translate": "collapsible_groups.group.ks_twigs_table",
+    "fallback": "Twigs Table"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "twigs:acacia_table"
+      },
+      {
+        "type": "item",
+        "id": "twigs:bamboo_table"
+      },
+      {
+        "type": "item",
+        "id": "twigs:birch_table"
+      },
+      {
+        "type": "item",
+        "id": "twigs:cherry_table"
+      },
+      {
+        "type": "item",
+        "id": "twigs:crimson_table"
+      },
+      {
+        "type": "item",
+        "id": "twigs:dark_oak_table"
+      },
+      {
+        "type": "item",
+        "id": "twigs:jungle_table"
+      },
+      {
+        "type": "item",
+        "id": "twigs:mangrove_table"
+      },
+      {
+        "type": "item",
+        "id": "twigs:oak_table"
+      },
+      {
+        "type": "item",
+        "id": "twigs:spruce_table"
+      },
+      {
+        "type": "item",
+        "id": "twigs:warped_table"
+      }
+    ]
+  }
+}

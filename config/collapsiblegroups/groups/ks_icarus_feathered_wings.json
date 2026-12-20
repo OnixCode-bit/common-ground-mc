@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_icarus_feathered_wings",
+  "name": {
+    "translate": "collapsible_groups.group.ks_icarus_feathered_wings",
+    "fallback": "Feathered Wings"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "icarus:black_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:blue_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:brown_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:cyan_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:gray_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:green_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:light_blue_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:light_gray_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:lime_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:magenta_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:orange_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:pink_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:purple_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:red_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:white_feathered_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:yellow_feathered_wings"
+      }
+    ]
+  }
+}

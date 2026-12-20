@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_wood",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_wood",
+    "fallback": "Productivetrees Wood"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:aspen_wood"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:black_cherry_wood"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:brown_amber_wood"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:holly_wood"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:kapok_wood"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:lime_wood"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:mahogany_wood"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:orange_wood"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:peach_wood"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:persimmon_wood"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:red_maple_wood"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:white_willow_wood"
+      }
+    ]
+  }
+}

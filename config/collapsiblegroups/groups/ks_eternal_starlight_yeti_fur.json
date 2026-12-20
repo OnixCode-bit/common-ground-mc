@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_eternal_starlight_yeti_fur",
+  "name": {
+    "translate": "collapsible_groups.group.ks_eternal_starlight_yeti_fur",
+    "fallback": "Yeti Fur"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "eternal_starlight:black_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:blue_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:brown_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:cyan_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:gray_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:green_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:light_blue_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:light_gray_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:lime_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:magenta_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:orange_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:pink_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:purple_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:red_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:white_yeti_fur"
+      },
+      {
+        "type": "item",
+        "id": "eternal_starlight:yellow_yeti_fur"
+      }
+    ]
+  }
+}

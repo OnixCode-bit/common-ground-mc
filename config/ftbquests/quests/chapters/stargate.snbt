@@ -1,0 +1,274 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "stargate"
+	group: "6F1E073C46BCCFFD"
+	icon: {
+		id: "sgjourney:milky_way_dhd"
+	}
+	id: "66C0C10E75C7948C"
+	images: [ ]
+	order_index: 33
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "sgjourney:raw_trinium"
+			}
+			id: "6B8903E5F1ED93D7"
+			rewards: [{
+				id: "24379B47378FF7A7"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "51FF33B65041DFA5"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sgjourney:raw_trinium)item(sgjourney:raw_naquadah))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6B8903E5F1ED93D7"]
+			icon: {
+				id: "sgjourney:naquadah_ingot"
+			}
+			id: "50071AB9006D5B78"
+			rewards: [{
+				id: "3BDAF62AEDDB42CA"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "26B979956D7FCC1F"
+				item: { count: 1, id: "sgjourney:naquadah_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6B8903E5F1ED93D7"]
+			icon: {
+				id: "sgjourney:trinium_pickaxe"
+			}
+			id: "575336574901F4FC"
+			optional: true
+			rewards: [{
+				id: "3AA9762A6E166DA1"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "01AB193DDFBA6938"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sgjourney:trinium_pickaxe)item(sgjourney:trinium_sword)item(sgjourney:trinium_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["50071AB9006D5B78"]
+			icon: {
+				id: "sgjourney:communication_crystal"
+			}
+			id: "5CF16FA770C0F06D"
+			rewards: [{
+				id: "6A27C1DD2FD60AC1"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "69A813E1EBA2786A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sgjourney:communication_crystal)item(sgjourney:control_crystal)item(sgjourney:memory_crystal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CF16FA770C0F06D"]
+			icon: {
+				id: "sgjourney:crystallizer"
+			}
+			id: "07399BE6954943DE"
+			rewards: [{
+				id: "77647149A46D03CF"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "5E6F46F6B8084055"
+				item: { count: 1, id: "sgjourney:crystallizer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CF16FA770C0F06D"]
+			icon: {
+				id: "sgjourney:milky_way_dhd"
+			}
+			id: "2C77BFF85BC024E3"
+			rewards: [
+				{
+					id: "24CD39ADD12E4ADF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "193A35242565D403"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "566872E7ECC8F892"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sgjourney:classic_dhd)item(sgjourney:milky_way_dhd)item(sgjourney:pegasus_dhd)item(sgjourney:universe_dhd))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C77BFF85BC024E3"]
+			icon: {
+				id: "sgjourney:milky_way_stargate"
+			}
+			id: "2D14CF03EA1CB8FC"
+			rewards: [{
+				id: "377233A2507F4140"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7A5FB8B4F2EAA023"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CF16FA770C0F06D"]
+			icon: {
+				id: "sgjourney:goauld_transport_rings"
+			}
+			id: "1402EF29EE61E540"
+			optional: true
+			rewards: [{
+				id: "0D591BAB8F34C5AD"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "44728000B3266D35"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sgjourney:goauld_transport_ring)item(sgjourney:goauld_ring_remote)item(sgjourney:goauld_ring_panel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["50071AB9006D5B78"]
+			icon: {
+				id: "sgjourney:pda"
+			}
+			id: "5BEB4D3025521B27"
+			optional: true
+			rewards: [{
+				id: "24779A2F48E6176F"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2616B2D4B9CF61AA"
+				item: { count: 1, id: "sgjourney:pda" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["50071AB9006D5B78"]
+			icon: {
+				id: "sgjourney:naquadah_pickaxe"
+			}
+			id: "0167A14F7CE76DBA"
+			rewards: [{
+				id: "7A56227E37A3B469"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "68B7C5254F24DBB3"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sgjourney:naquadah_pickaxe)item(sgjourney:naquadah_sword)item(sgjourney:naquadah_axe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["07399BE6954943DE"]
+			icon: {
+				id: "sgjourney:advanced_crystallizer"
+			}
+			id: "3FA6AFB16C30DAD6"
+			rewards: [
+				{
+					id: "4D0BB4BD04017E65"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "74B86A72B335D43D"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "76AB75A0F7E814A7"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sgjourney:advanced_crystallizer)item(sgjourney:advanced_control_crystal)item(sgjourney:advanced_communication_crystal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3FA6AFB16C30DAD6"]
+			icon: {
+				id: "sgjourney:zpm_holder"
+			}
+			id: "6C66CC91D3843D1F"
+			rewards: [
+				{
+					id: "6FF0686A83D71B49"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "0242C712CBAD933C"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "2DA94D56136F4C0F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sgjourney:zpm_holder)item(sgjourney:zpm_hub))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

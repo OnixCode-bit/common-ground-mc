@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_merrymaking_wreath_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_merrymaking_wreath_door",
+    "fallback": "Wreath Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "merrymaking:acacia_wreath_door"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:bamboo_wreath_door"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:birch_wreath_door"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:cherry_wreath_door"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:crimson_wreath_door"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:dark_oak_wreath_door"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:jungle_wreath_door"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:mangrove_wreath_door"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:oak_wreath_door"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:spruce_wreath_door"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:warped_wreath_door"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_stool_chair",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_stool_chair",
+    "fallback": "Stool Chair"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:acacia_stool_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:birch_stool_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:cherry_stool_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:crimson_stool_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:dark_oak_stool_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:jungle_stool_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:mangrove_stool_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:oak_stool_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:spruce_stool_chair"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:warped_stool_chair"
+      }
+    ]
+  }
+}

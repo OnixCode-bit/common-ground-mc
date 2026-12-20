@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_refurbished_furniture_lamp",
+  "name": {
+    "translate": "collapsible_groups.group.ks_refurbished_furniture_lamp",
+    "fallback": "Refurbished Furniture Lamp"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "refurbished_furniture:black_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:blue_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:brown_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:cyan_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:gray_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:green_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:light_blue_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:light_gray_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:lime_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:magenta_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:orange_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:pink_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:purple_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:red_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:white_lamp"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:yellow_lamp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_step_stool",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_step_stool",
+    "fallback": "Step Stool"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:acacia_step_stool"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_step_stool"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_step_stool"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_step_stool"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_step_stool"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_step_stool"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_step_stool"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_step_stool"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_step_stool"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_step_stool"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_step_stool"
+      }
+    ]
+  }
+}

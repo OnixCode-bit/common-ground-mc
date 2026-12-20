@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_stairs",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_stairs",
+    "fallback": "Productivetrees Stairs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:aspen_stairs"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:black_cherry_stairs"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:brown_amber_stairs"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:holly_stairs"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:kapok_stairs"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:lime_stairs"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:mahogany_stairs"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:orange_stairs"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:peach_stairs"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:persimmon_stairs"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:red_maple_stairs"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:white_willow_stairs"
+      }
+    ]
+  }
+}

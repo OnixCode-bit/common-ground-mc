@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_sign",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_sign",
+    "fallback": "Sign"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:aspen_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:black_cherry_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:brown_amber_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:holly_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:kapok_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:lime_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:mahogany_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:orange_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:peach_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:persimmon_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:red_maple_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:white_willow_sign"
+      }
+    ]
+  }
+}

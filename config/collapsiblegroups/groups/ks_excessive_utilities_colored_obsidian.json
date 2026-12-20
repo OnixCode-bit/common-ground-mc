@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_excessive_utilities_colored_obsidian",
+  "name": {
+    "translate": "collapsible_groups.group.ks_excessive_utilities_colored_obsidian",
+    "fallback": "Colored Obsidian"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_obsidian_yellow"
+      }
+    ]
+  }
+}

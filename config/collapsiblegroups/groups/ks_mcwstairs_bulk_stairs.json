@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwstairs_bulk_stairs",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwstairs_bulk_stairs",
+    "fallback": "Bulk Stairs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwstairs:acacia_bulk_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:birch_bulk_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:cherry_bulk_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:crimson_bulk_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:dark_oak_bulk_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:jungle_bulk_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:mangrove_bulk_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:oak_bulk_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:spruce_bulk_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:warped_bulk_stairs"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_bibliocraft_grandfather_clock",
+  "name": {
+    "translate": "collapsible_groups.group.ks_bibliocraft_grandfather_clock",
+    "fallback": "Grandfather Clock"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "bibliocraft:acacia_grandfather_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:bamboo_grandfather_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:birch_grandfather_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cherry_grandfather_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:crimson_grandfather_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:dark_oak_grandfather_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:jungle_grandfather_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:mangrove_grandfather_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:oak_grandfather_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:spruce_grandfather_clock"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:warped_grandfather_clock"
+      }
+    ]
+  }
+}

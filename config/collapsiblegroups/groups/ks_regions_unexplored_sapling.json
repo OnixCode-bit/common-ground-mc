@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_regions_unexplored_sapling",
+  "name": {
+    "translate": "collapsible_groups.group.ks_regions_unexplored_sapling",
+    "fallback": "Regions Unexplored Sapling"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "regions_unexplored:bamboo_sapling"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:baobab_sapling"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:cypress_sapling"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:kapok_sapling"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:maple_sapling"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:orange_maple_sapling"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:palm_sapling"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:pine_sapling"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:red_maple_sapling"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:redwood_sapling"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:willow_sapling"
+      }
+    ]
+  }
+}

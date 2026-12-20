@@ -1,7 +1,0 @@
-{
-  "type": "botanypots:block_derived_crop",
-  "block": "herbsandharvest:strawberry_crop",
-  "input": {
-    "tag": "kitchensink:unify/strawberry_seeds"
-  }
-}

@@ -1,7 +1,0 @@
-{
-  "type": "botanypots:block_derived_crop",
-  "block": "herbsandharvest:cucumber_crop",
-  "input": {
-    "tag": "kitchensink:unify/cucumber_seeds"
-  }
-}

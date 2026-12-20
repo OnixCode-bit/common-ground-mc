@@ -1,0 +1,279 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "psi"
+	group: "5EAE308D346065D4"
+	icon: {
+		id: "psi:cad_assembler"
+	}
+	id: "6A15B49BE1C1FAD2"
+	images: [ ]
+	order_index: 40
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "psi:psidust"
+			}
+			id: "481FCE666B877AC7"
+			rewards: [{
+				id: "5D7F4FA59EEEFF62"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "571509D12A137E5D"
+				item: { count: 1, id: "psi:psidust" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["481FCE666B877AC7"]
+			icon: {
+				id: "psi:cad_assembler"
+			}
+			id: "6AB1BDD7805DFE0B"
+			rewards: [{
+				id: "10318FADDA91AA8D"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "2A2E0BAD11B44CFD"
+				item: { count: 1, id: "psi:cad_assembler" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6AB1BDD7805DFE0B"]
+			icon: {
+				id: "psi:cad_core_basic"
+			}
+			id: "71BD1111B7489F5F"
+			rewards: [{
+				id: "2F4CEA3739617FBA"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4EA8E1F381A42980"
+				item: { components: { "ftbfiltersystem:filter": "or(item(psi:cad_assembly_iron)item(psi:cad_core_basic)item(psi:cad_socket_basic)item(psi:cad_battery_basic))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["481FCE666B877AC7"]
+			icon: {
+				id: "psi:programmer"
+			}
+			id: "32E457B2E5539C14"
+			rewards: [
+				{
+					id: "3B8236759E0E24F1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "58C4A3C89323AA47"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "3B06E13B2ED2488E"
+				item: { count: 1, id: "psi:programmer" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["32E457B2E5539C14"]
+			icon: {
+				id: "psi:spell_bullet"
+			}
+			id: "0091DDB339B7335B"
+			rewards: [{
+				id: "45FAEE6AB7D085DA"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0C2B48AD71CC3DD6"
+				item: { components: { "ftbfiltersystem:filter": "or(item(psi:spell_bullet)item(psi:spell_bullet_grenade)item(psi:spell_bullet_mine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["32E457B2E5539C14"]
+			icon: {
+				id: "psi:spell_drive"
+			}
+			id: "6600EC2994EFCFFB"
+			optional: true
+			rewards: [{
+				id: "3BD740A0CF9B0956"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1D776DF6726B8436"
+				item: { count: 1, id: "psi:spell_drive" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6AB1BDD7805DFE0B"]
+			icon: {
+				id: "psi:psimetal"
+			}
+			id: "730BF43C39A08C15"
+			rewards: [
+				{
+					id: "27B9F98F24F70898"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "6D03273E1F2823C4"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "05418DD5D9BEA7A1"
+				item: { count: 1, id: "psi:psimetal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["730BF43C39A08C15"]
+			icon: {
+				id: "psi:psigem"
+			}
+			id: "20A2869550443FA2"
+			rewards: [{
+				id: "728CCB47150E2C00"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4784DB24E8A6F1B1"
+				item: { count: 1, id: "psi:psigem" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["730BF43C39A08C15"]
+			icon: {
+				id: "psi:psimetal_sword"
+			}
+			id: "3972ABC03F67AA2A"
+			optional: true
+			rewards: [{
+				id: "270B91825C00B19D"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "386F2BD24529616D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(psi:psimetal_sword)item(psi:psimetal_pickaxe)item(psi:psimetal_axe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["20A2869550443FA2"]
+			icon: {
+				id: "psi:psimetal_exosuit_chestplate"
+			}
+			id: "6A7CE8D958FA3A83"
+			rewards: [{
+				id: "4152D0948C353F20"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "2B8851E7168FE3F9"
+				item: { components: { "ftbfiltersystem:filter": "or(item(psi:psimetal_exosuit_chestplate)item(psi:psimetal_exosuit_helmet)item(psi:exosuit_controller))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6A7CE8D958FA3A83"]
+			icon: {
+				id: "psi:exosuit_sensor_light"
+			}
+			id: "1A56B44E3D4FEA94"
+			optional: true
+			rewards: [{
+				id: "59EE122CD7150EDC"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0E1BD23ED2361C2A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(psi:exosuit_sensor_light)item(psi:exosuit_sensor_heat)item(psi:exosuit_sensor_water))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["20A2869550443FA2"]
+			icon: {
+				id: "psi:ebony_psimetal"
+			}
+			id: "3862CCAFE0E5B3D5"
+			rewards: [
+				{
+					id: "0BBFC969280BD0AC"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1A9EB716E7856FB7"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "2AE1680BD73394F0"
+				item: { components: { "ftbfiltersystem:filter": "or(item(psi:ebony_psimetal)item(psi:ivory_psimetal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+	]
+}

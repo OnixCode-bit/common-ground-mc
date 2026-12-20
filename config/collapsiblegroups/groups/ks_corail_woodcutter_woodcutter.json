@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_corail_woodcutter_woodcutter",
+  "name": {
+    "translate": "collapsible_groups.group.ks_corail_woodcutter_woodcutter",
+    "fallback": "Woodcutter"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "corail_woodcutter:acacia_woodcutter"
+      },
+      {
+        "type": "item",
+        "id": "corail_woodcutter:bamboo_woodcutter"
+      },
+      {
+        "type": "item",
+        "id": "corail_woodcutter:birch_woodcutter"
+      },
+      {
+        "type": "item",
+        "id": "corail_woodcutter:cherry_woodcutter"
+      },
+      {
+        "type": "item",
+        "id": "corail_woodcutter:crimson_woodcutter"
+      },
+      {
+        "type": "item",
+        "id": "corail_woodcutter:dark_oak_woodcutter"
+      },
+      {
+        "type": "item",
+        "id": "corail_woodcutter:jungle_woodcutter"
+      },
+      {
+        "type": "item",
+        "id": "corail_woodcutter:mangrove_woodcutter"
+      },
+      {
+        "type": "item",
+        "id": "corail_woodcutter:oak_woodcutter"
+      },
+      {
+        "type": "item",
+        "id": "corail_woodcutter:spruce_woodcutter"
+      },
+      {
+        "type": "item",
+        "id": "corail_woodcutter:warped_woodcutter"
+      }
+    ]
+  }
+}

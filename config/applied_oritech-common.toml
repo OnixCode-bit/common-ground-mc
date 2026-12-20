@@ -1,7 +1,0 @@
-[power]
-	dockIdleDraw = 1.0
-	upgradeIdleDraw = 2.0
-	rfPerTransfer = 20
-
-[behaviour]
-	autoReturnOutputs = true

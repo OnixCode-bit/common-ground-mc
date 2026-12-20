@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_bookshelf",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_bookshelf",
+    "fallback": "Mcwfurnitures Bookshelf"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:acacia_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:birch_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:cherry_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:crimson_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:dark_oak_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:jungle_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:mangrove_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:oak_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:spruce_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:warped_bookshelf"
+      }
+    ]
+  }
+}

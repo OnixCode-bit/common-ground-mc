@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_stripped_wardrobe",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_stripped_wardrobe",
+    "fallback": "Stripped Wardrobe"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_acacia_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_birch_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_cherry_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_crimson_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_dark_oak_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_jungle_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_mangrove_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_oak_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_spruce_wardrobe"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:stripped_warped_wardrobe"
+      }
+    ]
+  }
+}

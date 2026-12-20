@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_xycraft_world_lamp_rgb_glowing",
+  "name": {
+    "translate": "collapsible_groups.group.ks_xycraft_world_lamp_rgb_glowing",
+    "fallback": "Lamp Rgb Glowing"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_black"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_blue"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_brown"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_cyan"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_gray"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_green"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_lime"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_magenta"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_orange"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_pink"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_purple"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_red"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_white"
+      },
+      {
+        "type": "item",
+        "id": "xycraft_world:lamp_rgb_glowing_yellow"
+      }
+    ]
+  }
+}

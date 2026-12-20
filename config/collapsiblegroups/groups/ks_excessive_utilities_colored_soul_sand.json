@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_excessive_utilities_colored_soul_sand",
+  "name": {
+    "translate": "collapsible_groups.group.ks_excessive_utilities_colored_soul_sand",
+    "fallback": "Colored Soul Sand"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_soul_sand_yellow"
+      }
+    ]
+  }
+}

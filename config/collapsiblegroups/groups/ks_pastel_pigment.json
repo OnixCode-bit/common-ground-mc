@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_pastel_pigment",
+  "name": {
+    "translate": "collapsible_groups.group.ks_pastel_pigment",
+    "fallback": "Pigment"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "pastel:black_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:blue_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:brown_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:cyan_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:gray_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:green_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_blue_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:light_gray_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:lime_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:magenta_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:orange_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:pink_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:purple_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:red_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:white_pigment"
+      },
+      {
+        "type": "item",
+        "id": "pastel:yellow_pigment"
+      }
+    ]
+  }
+}

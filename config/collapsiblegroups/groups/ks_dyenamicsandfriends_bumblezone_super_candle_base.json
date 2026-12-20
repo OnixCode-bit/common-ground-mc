@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamicsandfriends_bumblezone_super_candle_base",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamicsandfriends_bumblezone_super_candle_base",
+    "fallback": "Dyenamics Bumblezone Super Candle Base"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_amber_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_aquamarine_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_bubblegum_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_cherenkov_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_conifer_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_fluorescent_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_honey_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_icy_blue_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_lavender_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_maroon_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_mint_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_navy_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_peach_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_persimmon_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_rose_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_spring_green_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_ultramarine_super_candle_base"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:bumblezone_wine_super_candle_base"
+      }
+    ]
+  }
+}

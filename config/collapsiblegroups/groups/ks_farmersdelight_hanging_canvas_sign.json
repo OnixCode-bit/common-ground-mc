@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_farmersdelight_hanging_canvas_sign",
+  "name": {
+    "translate": "collapsible_groups.group.ks_farmersdelight_hanging_canvas_sign",
+    "fallback": "Hanging Canvas Sign"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "farmersdelight:black_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:blue_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:brown_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:cyan_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:gray_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:green_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:light_blue_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:light_gray_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:lime_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:magenta_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:orange_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:pink_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:purple_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:red_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:white_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:yellow_hanging_canvas_sign"
+      }
+    ]
+  }
+}

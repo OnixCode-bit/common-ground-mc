@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_barn_glass_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_barn_glass_door",
+    "fallback": "Barn Glass Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_barn_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_barn_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_barn_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_barn_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_barn_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_barn_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_barn_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_barn_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_barn_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_barn_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_barn_glass_door"
+      }
+    ]
+  }
+}

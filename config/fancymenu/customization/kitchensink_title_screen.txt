@@ -35,10 +35,10 @@ element {
   source = # Common Ground
   source_mode = direct
   markdown_style_headline_1_decoration = none
-  markdown_style_headline_1_scale = 3.0
+  markdown_style_headline_1_scale = 2.5
   x = 20
-  y = 20
-  width = 210
+  y = 22
+  width = 216
   height = 32
   anchor_point = top-left
   stay_on_screen = true
@@ -69,7 +69,7 @@ element {
 element {
   element_type = text_v2
   instance_identifier = ks_footer
-  source = &7Common Ground v0.6.1 · {"placeholder":"loadedmods"} mods%n%&7Minecraft {"placeholder":"mcversion"} · {"placeholder":"loadername"} {"placeholder":"loaderver"}
+  source = &7Common Ground v0.6.2 · {"placeholder":"loadedmods"} mods%n%&7Minecraft {"placeholder":"mcversion"} · {"placeholder":"loadername"} {"placeholder":"loaderver"}
   source_mode = direct
   x = 4
   y = -24

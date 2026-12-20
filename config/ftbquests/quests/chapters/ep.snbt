@@ -1,0 +1,357 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ep"
+	group: "7CB65E0817012991"
+	icon: {
+		id: "energizedpower:energized_copper_cable"
+	}
+	id: "7669A75F81A9AC5D"
+	images: [ ]
+	order_index: 45
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "energizedpower:alloy_furnace"
+			}
+			id: "77703813CD1011F8"
+			rewards: [{
+				id: "5DB71C801F3C407B"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "12ABC9B6FB24C151"
+				item: { count: 1, id: "energizedpower:alloy_furnace" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["77703813CD1011F8"]
+			icon: {
+				id: "energizedpower:basic_machine_frame"
+			}
+			id: "7A674A0F760A3AFB"
+			rewards: [{
+				id: "0A88008F49D86147"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "7A2786DADE624B77"
+				item: { count: 1, id: "energizedpower:basic_machine_frame" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7A674A0F760A3AFB"]
+			icon: {
+				id: "energizedpower:pulverizer"
+			}
+			id: "71F72BDA85251DA4"
+			rewards: [{
+				id: "4CFC7DA723770E36"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "3860DD48B2632604"
+				item: { count: 1, id: "energizedpower:pulverizer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7A674A0F760A3AFB"]
+			icon: {
+				id: "energizedpower:crusher"
+			}
+			id: "722B91DD3BB0C73E"
+			rewards: [{
+				id: "5A151E2DEC6158DE"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "2574181E4BD97B7B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(energizedpower:crusher)item(energizedpower:compressor)item(energizedpower:sawmill))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7A674A0F760A3AFB"]
+			icon: {
+				id: "energizedpower:basic_circuit"
+			}
+			id: "11212D5E2E853116"
+			rewards: [{
+				id: "6986EC67880B783B"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "5E09F332720A4582"
+				item: { components: { "ftbfiltersystem:filter": "or(item(energizedpower:basic_circuit)item(energizedpower:advanced_circuit))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["71F72BDA85251DA4"]
+			icon: {
+				id: "energizedpower:solar_panel_1"
+			}
+			id: "0561D989D46FBE0B"
+			rewards: [
+				{
+					id: "2FDFB85C78AFAC73"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3B05217FE2AD7AFA"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7147F6823477275B"
+				item: { count: 1, id: "energizedpower:solar_panel_1" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0561D989D46FBE0B"]
+			icon: {
+				id: "energizedpower:battery_box"
+			}
+			id: "166E1DA66DFC5D5E"
+			rewards: [{
+				id: "50B988650C1BF1E5"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "3E5B2348E6E6F022"
+				item: { components: { "ftbfiltersystem:filter": "or(item(energizedpower:battery_box)item(energizedpower:energy_analyzer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["166E1DA66DFC5D5E"]
+			icon: {
+				id: "energizedpower:energized_copper_cable"
+			}
+			id: "2418060927D7B20E"
+			rewards: [{
+				id: "6099ABA7208EE9B4"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "5F6A87D5E9A30B40"
+				item: { components: { "ftbfiltersystem:filter": "or(item(energizedpower:energized_copper_cable)item(energizedpower:lv_transformer_1_to_n))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["11212D5E2E853116"]
+			icon: {
+				id: "energizedpower:powered_furnace"
+			}
+			id: "3E656115CEBE8923"
+			rewards: [{
+				id: "061B7AC1FBB66964"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "514A98AF1B1C5510"
+				item: { count: 1, id: "energizedpower:powered_furnace" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11212D5E2E853116"]
+			icon: {
+				id: "energizedpower:auto_crafter"
+			}
+			id: "237763D6C34DCEDA"
+			optional: true
+			rewards: [{
+				id: "550D921209174354"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2EF2FB2EFADF49AA"
+				item: { count: 1, id: "energizedpower:auto_crafter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3E656115CEBE8923"]
+			icon: {
+				id: "energizedpower:advanced_machine_frame"
+			}
+			id: "169FA97814574975"
+			rewards: [
+				{
+					id: "760BA3280B273210"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "602107AC871962B1"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7ECE38EB2A276139"
+				item: { components: { "ftbfiltersystem:filter": "or(item(energizedpower:advanced_machine_frame)item(energizedpower:induction_smelter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E656115CEBE8923"]
+			icon: {
+				id: "energizedpower:plant_growth_chamber"
+			}
+			id: "54DA3967021068E9"
+			optional: true
+			rewards: [{
+				id: "04BEDC5B79072697"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2A128FB0E58CC809"
+				item: { count: 1, id: "energizedpower:plant_growth_chamber" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["54DA3967021068E9"]
+			icon: {
+				id: "energizedpower:stone_solidifier"
+			}
+			id: "2D0C7D149628A53B"
+			optional: true
+			rewards: [{
+				id: "54A71CE3F08813AD"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0A96B93EB7809F25"
+				item: { count: 1, id: "energizedpower:stone_solidifier" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E656115CEBE8923"]
+			icon: {
+				id: "energizedpowerfd:electric_stove"
+			}
+			id: "2B8AFE1397059015"
+			optional: true
+			rewards: [{
+				id: "1DF6EC3D3657DAC9"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "619A1CD1B73DE7A0"
+				item: { components: { "ftbfiltersystem:filter": "or(item(energizedpowerfd:electric_stove)item(energizedpowerfd:induction_stove))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["722B91DD3BB0C73E"]
+			icon: {
+				id: "energizedpowerta:skyroot_hammer"
+			}
+			id: "5BE6B935970C7C19"
+			optional: true
+			rewards: [{
+				id: "2B4924B96289440E"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "30225A0B57693726"
+				item: { components: { "ftbfiltersystem:filter": "or(item(energizedpowerta:skyroot_hammer)item(energizedpowerta:gravitite_hammer)item(energizedpowerta:zanite_hammer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["169FA97814574975"]
+			icon: {
+				id: "energizedpower:energized_crystal_matrix"
+			}
+			id: "25B5A43F8A6AC207"
+			rewards: [
+				{
+					id: "365008EA5075F278"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4F19DC5D7684330B"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "1A8165FF4C0D6A79"
+				item: { count: 1, id: "energizedpower:energized_crystal_matrix" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+	]
+}

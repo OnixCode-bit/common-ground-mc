@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_slab",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_slab",
+    "fallback": "Productivetrees Slab"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:aspen_slab"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:black_cherry_slab"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:brown_amber_slab"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:holly_slab"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:kapok_slab"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:lime_slab"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:mahogany_slab"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:orange_slab"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:peach_slab"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:persimmon_slab"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:red_maple_slab"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:white_willow_slab"
+      }
+    ]
+  }
+}

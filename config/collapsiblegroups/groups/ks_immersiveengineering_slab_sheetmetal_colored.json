@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_immersiveengineering_slab_sheetmetal_colored",
+  "name": {
+    "translate": "collapsible_groups.group.ks_immersiveengineering_slab_sheetmetal_colored",
+    "fallback": "Slab Sheetmetal Colored"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_black"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_blue"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_brown"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_cyan"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_gray"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_green"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_lime"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_magenta"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_orange"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_pink"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_purple"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_red"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_white"
+      },
+      {
+        "type": "item",
+        "id": "immersiveengineering:slab_sheetmetal_colored_yellow"
+      }
+    ]
+  }
+}

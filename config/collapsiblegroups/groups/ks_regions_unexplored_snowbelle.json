@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_regions_unexplored_snowbelle",
+  "name": {
+    "translate": "collapsible_groups.group.ks_regions_unexplored_snowbelle",
+    "fallback": "Snowbelle"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "regions_unexplored:black_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:blue_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:brown_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:cyan_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:gray_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:green_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:light_blue_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:light_gray_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:lime_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:magenta_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:orange_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:pink_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:purple_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:red_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:white_snowbelle"
+      },
+      {
+        "type": "item",
+        "id": "regions_unexplored:yellow_snowbelle"
+      }
+    ]
+  }
+}

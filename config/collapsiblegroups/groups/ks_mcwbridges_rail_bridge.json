@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwbridges_rail_bridge",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwbridges_rail_bridge",
+    "fallback": "Rail Bridge"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwbridges:acacia_rail_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:birch_rail_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:cherry_rail_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:crimson_rail_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:dark_oak_rail_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:jungle_rail_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:mangrove_rail_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:oak_rail_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:spruce_rail_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:warped_rail_bridge"
+      }
+    ]
+  }
+}

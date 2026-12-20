@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_refurbished_furniture_storage_cabinet",
+  "name": {
+    "translate": "collapsible_groups.group.ks_refurbished_furniture_storage_cabinet",
+    "fallback": "Storage Cabinet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "refurbished_furniture:acacia_storage_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:birch_storage_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:cherry_storage_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:crimson_storage_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:dark_oak_storage_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:jungle_storage_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:mangrove_storage_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:oak_storage_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:spruce_storage_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:warped_storage_cabinet"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_kitchen_cabinet",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_kitchen_cabinet",
+    "fallback": "Kitchen Cabinet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:acacia_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:birch_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:cherry_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:crimson_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:dark_oak_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:jungle_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:mangrove_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:oak_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:spruce_kitchen_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:warped_kitchen_cabinet"
+      }
+    ]
+  }
+}

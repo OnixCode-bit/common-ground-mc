@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "fridge",
+  "name": {
+    "translate": "collapsible_groups.group.fridge",
+    "fallback": "Fridge"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "cookingforblockheads:white_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:orange_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:magenta_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:light_blue_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:yellow_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:lime_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:light_gray_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:gray_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:pink_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:cyan_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:purple_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:blue_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:brown_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:red_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:green_fridge"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:black_fridge"
+      }
+    ]
+  }
+}

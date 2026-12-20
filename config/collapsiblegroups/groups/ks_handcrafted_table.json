@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_handcrafted_table",
+  "name": {
+    "translate": "collapsible_groups.group.ks_handcrafted_table",
+    "fallback": "Handcrafted Table"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "handcrafted:acacia_table"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:bamboo_table"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:birch_table"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:cherry_table"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:crimson_table"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:dark_oak_table"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:jungle_table"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:mangrove_table"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:oak_table"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:spruce_table"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:warped_table"
+      }
+    ]
+  }
+}

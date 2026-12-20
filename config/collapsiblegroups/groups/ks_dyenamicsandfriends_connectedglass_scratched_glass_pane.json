@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamicsandfriends_connectedglass_scratched_glass_pane",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamicsandfriends_connectedglass_scratched_glass_pane",
+    "fallback": "Dyenamics Connectedglass Scratched Glass Pane"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_amber_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_aquamarine_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_bubblegum_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_cherenkov_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_conifer_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_fluorescent_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_honey_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_icy_blue_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_lavender_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_maroon_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_mint_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_navy_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_peach_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_persimmon_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_rose_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_spring_green_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_ultramarine_pane"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_wine_pane"
+      }
+    ]
+  }
+}

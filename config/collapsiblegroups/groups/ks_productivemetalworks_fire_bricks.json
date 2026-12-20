@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivemetalworks_fire_bricks",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivemetalworks_fire_bricks",
+    "fallback": "Fire Bricks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivemetalworks:black_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:blue_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:brown_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:cyan_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:gray_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:green_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:light_blue_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:light_gray_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:lime_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:magenta_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:orange_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:pink_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:purple_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:red_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:white_fire_bricks"
+      },
+      {
+        "type": "item",
+        "id": "productivemetalworks:yellow_fire_bricks"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_suppsquared_gold_candle_holder",
+  "name": {
+    "translate": "collapsible_groups.group.ks_suppsquared_gold_candle_holder",
+    "fallback": "Gold Candle Holder"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_black"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_blue"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_brown"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_cyan"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_gray"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_green"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_lime"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_magenta"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_orange"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_pink"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_purple"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_red"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_white"
+      },
+      {
+        "type": "item",
+        "id": "suppsquared:gold_candle_holder_yellow"
+      }
+    ]
+  }
+}

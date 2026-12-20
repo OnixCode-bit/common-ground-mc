@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_projectexpansion_matter_block",
+  "name": {
+    "translate": "collapsible_groups.group.ks_projectexpansion_matter_block",
+    "fallback": "Matter Block"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "projectexpansion:blue_matter_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:cyan_matter_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:green_matter_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:lime_matter_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:magenta_matter_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:orange_matter_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:pink_matter_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:purple_matter_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:violet_matter_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:white_matter_block"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:yellow_matter_block"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwbridges_log_bridge_middle",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwbridges_log_bridge_middle",
+    "fallback": "Log Bridge Middle"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwbridges:acacia_log_bridge_middle"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:birch_log_bridge_middle"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:cherry_log_bridge_middle"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:crimson_log_bridge_middle"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:dark_oak_log_bridge_middle"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:jungle_log_bridge_middle"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:mangrove_log_bridge_middle"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:oak_log_bridge_middle"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:spruce_log_bridge_middle"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:warped_log_bridge_middle"
+      }
+    ]
+  }
+}

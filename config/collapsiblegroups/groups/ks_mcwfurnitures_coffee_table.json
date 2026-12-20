@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwfurnitures_coffee_table",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwfurnitures_coffee_table",
+    "fallback": "Coffee Table"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwfurnitures:acacia_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:birch_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:cherry_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:crimson_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:dark_oak_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:jungle_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:mangrove_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:oak_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:spruce_coffee_table"
+      },
+      {
+        "type": "item",
+        "id": "mcwfurnitures:warped_coffee_table"
+      }
+    ]
+  }
+}

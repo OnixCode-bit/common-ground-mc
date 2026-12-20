@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_occultism_dyenamics_chalk_impure",
+  "name": {
+    "translate": "collapsible_groups.group.ks_occultism_dyenamics_chalk_impure",
+    "fallback": "Occultism Dyenamics Chalk Impure"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_amber_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_aquamarine_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_bubblegum_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_cherenkov_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_conifer_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_fluorescent_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_honey_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_icy_blue_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_lavender_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_maroon_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_mint_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_navy_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_peach_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_persimmon_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_rose_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_spring_green_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_ultramarine_impure"
+      },
+      {
+        "type": "item",
+        "id": "occultism_dyenamics:chalk_wine_impure"
+      }
+    ]
+  }
+}

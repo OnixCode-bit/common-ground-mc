@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwbridges_rope_bridge",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwbridges_rope_bridge",
+    "fallback": "Rope Bridge"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwbridges:rope_acacia_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:rope_birch_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:rope_cherry_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:rope_crimson_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:rope_dark_oak_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:rope_jungle_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:rope_mangrove_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:rope_oak_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:rope_spruce_bridge"
+      },
+      {
+        "type": "item",
+        "id": "mcwbridges:rope_warped_bridge"
+      }
+    ]
+  }
+}

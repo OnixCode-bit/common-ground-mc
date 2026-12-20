@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "ks_productivetrees_hanging_sign",
+  "name": {
+    "translate": "collapsible_groups.group.ks_productivetrees_hanging_sign",
+    "fallback": "Hanging Sign"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "productivetrees:aspen_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:black_cherry_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:brown_amber_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:holly_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:kapok_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:lime_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:mahogany_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:orange_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:peach_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:persimmon_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:red_maple_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "productivetrees:white_willow_hanging_sign"
+      }
+    ]
+  }
+}

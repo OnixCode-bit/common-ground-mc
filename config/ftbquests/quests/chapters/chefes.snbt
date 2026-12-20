@@ -1,0 +1,881 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chefes"
+	group: "6F1E073C46BCCFFD"
+	icon: {
+		id: "cataclysm:the_incinerator"
+	}
+	id: "14960E80B334EC28"
+	images: [ ]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "7D4C0E25745EC86E"
+			rewards: [{
+				id: "30215AB91BF9A2A0"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "60D0301C184D0D6D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D4C0E25745EC86E"]
+			icon: {
+				id: "cataclysm:mech_eye"
+			}
+			id: "1DEE1AFEEAEA99AF"
+			rewards: [
+				{
+					id: "1F9E879D3C3CEBD4"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6D35032ACAB0051C"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "45D08EA2795B9DAC"
+				item: { components: { "ftbfiltersystem:filter": "or(item(cataclysm:mech_eye)item(cataclysm:desert_eye)item(cataclysm:monstrous_eye)item(cataclysm:flame_eye)item(cataclysm:void_eye)item(cataclysm:abyss_eye)item(cataclysm:cursed_eye)item(cataclysm:storm_eye))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1DEE1AFEEAEA99AF"]
+			icon: {
+				id: "cataclysm:witherite_ingot"
+			}
+			id: "5F94F547C282A34B"
+			rewards: [
+				{
+					id: "064F399530030D9E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "26C73D524378FCC8"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "1E32127A7449A4D1"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5F94F547C282A34B"]
+			icon: {
+				id: "cataclysm:mechanical_fusion_anvil"
+			}
+			id: "77893FE5447B1807"
+			optional: true
+			rewards: [{
+				id: "2F418E96BC27DA30"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1540E7D67B353F4E"
+				item: { count: 1, id: "cataclysm:mechanical_fusion_anvil" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5F94F547C282A34B"]
+			icon: {
+				id: "cataclysm:tidal_claws"
+			}
+			id: "4E65B9A4A9132BB4"
+			rewards: [
+				{
+					id: "5BD07CA16B784C24"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "0B6B8F9939665A9B"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0A66326725347369"
+					item: { count: 1, id: "cataclysm:abyssal_sacrifice" }
+					type: "item"
+				}
+				{
+					entity: "cataclysm:the_leviathan"
+					id: "3D783A774B1695E9"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1DEE1AFEEAEA99AF"]
+			icon: {
+				id: "cataclysm:sandstorm_in_a_bottle"
+			}
+			id: "6559412C45798F26"
+			rewards: [
+				{
+					id: "6E6FE8CEE06676EB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "43D8D8DD44B896A0"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				id: "1EAC27E1CB6FA0BC"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6559412C45798F26"]
+			icon: {
+				id: "cataclysm:cursium_ingot"
+			}
+			id: "7804AC47EFE4BAB7"
+			rewards: [
+				{
+					id: "4309A86FBF119EC9"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "5A992A7AD4F52D53"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				id: "012A8F909A0ACE7F"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6559412C45798F26"]
+			icon: {
+				id: "cataclysm:essence_of_the_storm"
+			}
+			id: "42BBB87D9C5B3D76"
+			rewards: [
+				{
+					id: "296824554A819554"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "55AA7497F5E8B25C"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:scylla"
+				id: "7B47A9CB13C5C465"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1DEE1AFEEAEA99AF"]
+			icon: {
+				id: "cataclysm:infernal_forge"
+			}
+			id: "1C2C729BF2AC0F5C"
+			rewards: [
+				{
+					id: "409EBA8734AE3A18"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "68E4724C7F1FDAF9"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "4FF74D5A05AEBC84"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C2C729BF2AC0F5C"]
+			icon: {
+				id: "cataclysm:ignitium_ingot"
+			}
+			id: "5EEC517F53A9A125"
+			rewards: [
+				{
+					id: "6B14491CA17B3161"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1D9FDEEE45432621"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "24818E61776AA91A"
+					item: { count: 1, id: "cataclysm:burning_ashes" }
+					type: "item"
+				}
+				{
+					entity: "cataclysm:ignis"
+					id: "46747741A6A1D642"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5EEC517F53A9A125"]
+			icon: {
+				id: "cataclysm:ignitium_chestplate"
+			}
+			id: "6529ACF6F0C5703C"
+			rewards: [{
+				id: "50ED60F4ED2C7F6B"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "07F9E4B4DE97F729"
+				item: { components: { "ftbfiltersystem:filter": "or(item(cataclysm:ignitium_helmet)item(cataclysm:ignitium_chestplate)item(cataclysm:ignitium_leggings)item(cataclysm:ignitium_boots)item(cataclysm:the_incinerator)item(cataclysm:bulwark_of_the_flame))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5EEC517F53A9A125"]
+			icon: {
+				id: "cataclysm:gauntlet_of_guard"
+			}
+			id: "5E7416C5407C3126"
+			rewards: [
+				{
+					id: "612587C6934F5C64"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "104C32E959D91FBD"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "494224FB58E58F52"
+				type: "kill"
+				value: 1L
+			}]
+			x: -10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E7416C5407C3126"]
+			icon: {
+				id: "cataclysm:void_core"
+			}
+			id: "7482C31BBCBC8572"
+			rewards: [
+				{
+					id: "0AD2D4C0F9C67B22"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5EC0F1B9BBB0EBDF"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "cataclysm:kill_all_bosses"
+				criterion: ""
+				id: "5FB287A97B46A513"
+				type: "advancement"
+			}]
+			x: -12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D4C0E25745EC86E"]
+			icon: {
+				id: "mowzies_cataclysm:wrought_eye"
+			}
+			id: "08AD1F5732F8ABFC"
+			rewards: [{
+				id: "41747AC756DC37E3"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "363F3963AFD7BE91"
+				item: { components: { "ftbfiltersystem:filter": "or(item(mowzies_cataclysm:wrought_eye)item(mowzies_cataclysm:frostmaw_eye)item(mowzies_cataclysm:sun_eye)item(mowzies_cataclysm:tongbi_eye))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["08AD1F5732F8ABFC"]
+			icon: {
+				id: "mowziesmobs:wrought_axe"
+			}
+			id: "6CA2EB329749F846"
+			rewards: [
+				{
+					id: "44C4B337CE225300"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7317A6218C336A4E"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "mowziesmobs:ferrous_wroughtnaut"
+				id: "7C13B79F3C6AD244"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["08AD1F5732F8ABFC"]
+			icon: {
+				id: "mowziesmobs:ice_crystal"
+			}
+			id: "318536985EC39070"
+			rewards: [
+				{
+					id: "5CDBC3BB7B26200F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0CDD25533824D651"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "mowziesmobs:frostmaw"
+				id: "156746145B000446"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["08AD1F5732F8ABFC"]
+			icon: {
+				id: "mowziesmobs:sol_visage"
+			}
+			id: "2F9DAE161A90B006"
+			rewards: [
+				{
+					id: "7C3A28F773F60F1A"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "47892F3DC5FE043B"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "76C7589268878A6E"
+				item: { count: 1, id: "mowziesmobs:sol_visage" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2F9DAE161A90B006"]
+			icon: {
+				id: "mowziesmobs:earthrend_gauntlet"
+			}
+			id: "7DA2F9325C30FAD8"
+			rewards: [
+				{
+					id: "145328F0D79BF2C3"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5FD44929634B91BF"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "46D0EF39F3129477"
+				item: { count: 1, id: "mowziesmobs:earthrend_gauntlet" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7D4C0E25745EC86E"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "5DF020BFB3D8FEBC"
+			rewards: [{
+				id: "2B66999E5B538004"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "7F6A929810643054"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5DF020BFB3D8FEBC"]
+			icon: {
+				id: "bosses_of_mass_destruction:ancient_anima"
+			}
+			id: "2B657A033F8CDF60"
+			rewards: [
+				{
+					id: "29362942184BF188"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "03ECF24B3631E884"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:lich"
+				id: "7DC565799FBDD3F6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B657A033F8CDF60"]
+			icon: {
+				id: "bosses_of_mass_destruction:void_thorn"
+			}
+			id: "75C0AC23DDD30143"
+			rewards: [
+				{
+					id: "0AA6004A39B9DFE2"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "282CA2CAA8596880"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:void_blossom"
+				id: "17E1B187AED17DF9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["75C0AC23DDD30143"]
+			icon: {
+				id: "bosses_of_mass_destruction:blazing_eye"
+			}
+			id: "2C7570DA30AC09A1"
+			rewards: [
+				{
+					id: "40C6ACBB3CA608C9"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "40E0816487FE542B"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				id: "416979DA2ACE559B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C7570DA30AC09A1"]
+			icon: {
+				id: "bosses_of_mass_destruction:obsidian_heart"
+			}
+			id: "3F6B60A9F6BAEAA8"
+			rewards: [
+				{
+					id: "7495F26F264A71C2"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "17FF3EDE3C829B79"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:obsidilith"
+				id: "77FA3B3471B7243F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F6B60A9F6BAEAA8"]
+			icon: {
+				id: "bosses_of_mass_destruction:mob_ward"
+			}
+			id: "38F6C25A35928D0A"
+			optional: true
+			rewards: [{
+				id: "0C4A599C6DA403E8"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7E075F893303CE29"
+				item: { components: { "ftbfiltersystem:filter": "or(item(bosses_of_mass_destruction:mob_ward)item(bosses_of_mass_destruction:levitation_block))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5DF020BFB3D8FEBC"]
+			icon: {
+				id: "block_factorys_bosses:ice_gauntlet"
+			}
+			id: "7E44E14A878FB704"
+			rewards: [
+				{
+					id: "379D5981E6D637F1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "61814D24CB1FD2EE"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "block_factorys_bosses:yeti"
+				id: "7E04404BD6E68C28"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7E44E14A878FB704"]
+			icon: {
+				id: "block_factorys_bosses:sandworm_gauntlet"
+			}
+			id: "36B0D0DF03968168"
+			rewards: [{
+				id: "60D254A30C0F48B5"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "block_factorys_bosses:sandworm"
+				id: "3229AA0A70AE582F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["36B0D0DF03968168"]
+			icon: {
+				id: "block_factorys_bosses:kraken_tooth"
+			}
+			id: "75DF75EE7E12EC9E"
+			rewards: [
+				{
+					id: "279C84E72C0892CA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "22BC0C1CECE88464"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "block_factorys_bosses:kraken"
+				id: "19E5641B194EFE4E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7E44E14A878FB704"]
+			icon: {
+				id: "block_factorys_bosses:knight_sword"
+			}
+			id: "561AD42647252441"
+			rewards: [
+				{
+					id: "00A349117E05FC9E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5B84019616CEA695"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "block_factorys_bosses:underworld_knight"
+				id: "1E136346961F81CD"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["561AD42647252441"]
+			icon: {
+				id: "block_factorys_bosses:dragon_skull"
+			}
+			id: "55F9BE2AFD321CAA"
+			rewards: [
+				{
+					id: "49E4CEBF7E25E45F"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "7582E2166F38EB4D"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "block_factorys_bosses:infernal_dragon"
+				id: "2A6361948C4FB104"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5DF020BFB3D8FEBC"]
+			icon: {
+				id: "iceandfire:dragonbone"
+			}
+			id: "2F38F16254DC3E24"
+			rewards: [
+				{
+					id: "433E2BBBBCC48A4B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "55F70AB0CCA02B5A"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				count: 4L
+				id: "76BCD72467E30D6E"
+				item: { count: 1, id: "iceandfire:dragonbone" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2F38F16254DC3E24"]
+			icon: {
+				id: "iceandfire:dragonscales_red"
+			}
+			id: "47BCB5327EA43E9E"
+			rewards: [{
+				id: "1B168E128CC9A793"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "79A28FEBE69A1CD7"
+				item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonscales_red)item(iceandfire:dragonscales_green)item(iceandfire:dragonscales_bronze)item(iceandfire:dragonscales_gray)item(iceandfire:dragonscales_blue)item(iceandfire:dragonscales_white)item(iceandfire:dragonscales_sapphire)item(iceandfire:dragonscales_silver)item(iceandfire:dragonscales_electric)item(iceandfire:dragonscales_amethyst)item(iceandfire:dragonscales_copper)item(iceandfire:dragonscales_black))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["47BCB5327EA43E9E"]
+			icon: {
+				id: "iceandfire:dragonegg_red"
+			}
+			id: "478FA19F2DE8955D"
+			optional: true
+			rewards: [
+				{
+					id: "4BBA0087BAFEB458"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4C2B87A10DD596E7"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "74B3AD8147BF69FC"
+				item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonegg_red)item(iceandfire:dragonegg_green)item(iceandfire:dragonegg_bronze)item(iceandfire:dragonegg_gray)item(iceandfire:dragonegg_blue)item(iceandfire:dragonegg_white)item(iceandfire:dragonegg_sapphire)item(iceandfire:dragonegg_silver)item(iceandfire:dragonegg_electric)item(iceandfire:dragonegg_amethyst)item(iceandfire:dragonegg_copper)item(iceandfire:dragonegg_black))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+	]
+}

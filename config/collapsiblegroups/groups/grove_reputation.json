@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "grove_reputation",
+  "name": {
+    "translate": "collapsible_groups.group.grove_reputation",
+    "fallback": "Grove Reputation"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveReputation",
+        "id": "roots:unity_reputation"
+      },
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveReputation",
+        "id": "roots:elemental_reputation"
+      },
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveReputation",
+        "id": "roots:animate_reputation"
+      },
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveReputation",
+        "id": "roots:twilight_reputation"
+      },
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveReputation",
+        "id": "roots:cultivation_reputation"
+      },
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveReputation",
+        "id": "roots:fungal_reputation"
+      },
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveReputation",
+        "id": "roots:wild_reputation"
+      }
+    ]
+  }
+}

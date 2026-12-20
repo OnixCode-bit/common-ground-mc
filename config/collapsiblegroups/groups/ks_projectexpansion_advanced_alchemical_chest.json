@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_projectexpansion_advanced_alchemical_chest",
+  "name": {
+    "translate": "collapsible_groups.group.ks_projectexpansion_advanced_alchemical_chest",
+    "fallback": "Advanced Alchemical Chest"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "projectexpansion:black_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:blue_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:brown_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:cyan_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:gray_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:green_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:light_blue_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:light_gray_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:lime_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:magenta_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:orange_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:pink_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:purple_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:red_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:white_advanced_alchemical_chest"
+      },
+      {
+        "type": "item",
+        "id": "projectexpansion:yellow_advanced_alchemical_chest"
+      }
+    ]
+  }
+}

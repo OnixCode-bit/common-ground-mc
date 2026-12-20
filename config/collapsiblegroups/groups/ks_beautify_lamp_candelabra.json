@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_beautify_lamp_candelabra",
+  "name": {
+    "translate": "collapsible_groups.group.ks_beautify_lamp_candelabra",
+    "fallback": "Lamp Candelabra"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_black"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_blue"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_brown"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_cyan"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_gray"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_green"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_lime"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_magenta"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_orange"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_pink"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_purple"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_red"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_white"
+      },
+      {
+        "type": "item",
+        "id": "beautify:lamp_candelabra_yellow"
+      }
+    ]
+  }
+}

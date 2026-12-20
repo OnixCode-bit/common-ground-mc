@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_synergy_drying_rack",
+  "name": {
+    "translate": "collapsible_groups.group.ks_synergy_drying_rack",
+    "fallback": "Synergy Drying Rack"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "synergy:acacia_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "synergy:bamboo_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "synergy:birch_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "synergy:cherry_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "synergy:crimson_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "synergy:dark_oak_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "synergy:jungle_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "synergy:mangrove_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "synergy:oak_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "synergy:spruce_drying_rack"
+      },
+      {
+        "type": "item",
+        "id": "synergy:warped_drying_rack"
+      }
+    ]
+  }
+}

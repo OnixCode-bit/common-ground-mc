@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_excessive_utilities_colored_quartz_block",
+  "name": {
+    "translate": "collapsible_groups.group.ks_excessive_utilities_colored_quartz_block",
+    "fallback": "Colored Quartz Block"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_yellow"
+      }
+    ]
+  }
+}

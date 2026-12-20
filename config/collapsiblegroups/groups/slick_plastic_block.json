@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "slick_plastic_block",
+  "name": {
+    "translate": "collapsible_groups.group.slick_plastic_block",
+    "fallback": "Slick Plastic Block"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanismadditions:black_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:blue_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:green_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:cyan_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:dark_red_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:purple_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:orange_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:light_gray_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:gray_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:light_blue_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:lime_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:aqua_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:red_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:magenta_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:yellow_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:white_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:brown_slick_plastic"
+      },
+      {
+        "type": "item",
+        "id": "mekanismadditions:pink_slick_plastic"
+      }
+    ]
+  }
+}

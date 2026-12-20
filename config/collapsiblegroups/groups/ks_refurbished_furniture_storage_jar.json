@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_refurbished_furniture_storage_jar",
+  "name": {
+    "translate": "collapsible_groups.group.ks_refurbished_furniture_storage_jar",
+    "fallback": "Storage Jar"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "refurbished_furniture:acacia_storage_jar"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:birch_storage_jar"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:cherry_storage_jar"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:crimson_storage_jar"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:dark_oak_storage_jar"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:jungle_storage_jar"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:mangrove_storage_jar"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:oak_storage_jar"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:spruce_storage_jar"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:warped_storage_jar"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "sink",
+  "name": {
+    "translate": "collapsible_groups.group.sink",
+    "fallback": "Sink"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "cookingforblockheads:sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:white_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:orange_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:magenta_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:light_blue_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:yellow_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:lime_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:pink_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:gray_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:light_gray_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:cyan_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:purple_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:blue_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:brown_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:green_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:red_sink"
+      },
+      {
+        "type": "item",
+        "id": "cookingforblockheads:black_sink"
+      }
+    ]
+  }
+}

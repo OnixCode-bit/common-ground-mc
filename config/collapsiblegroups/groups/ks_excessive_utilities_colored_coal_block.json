@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_excessive_utilities_colored_coal_block",
+  "name": {
+    "translate": "collapsible_groups.group.ks_excessive_utilities_colored_coal_block",
+    "fallback": "Colored Coal Block"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_yellow"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "allthemodium:alloy_pick"
+    },
+    {
+      "item": "allthemodium:alloy_axe"
+    },
+    {
+      "item": "allthemodium:alloy_shovel"
+    },
+    {
+      "item": "allthemodium:unobtainium_vibranium_alloy_ingot"
+    }
+  ],
+  "result": {
+    "id": "allthemodium:alloy_paxel",
+    "count": 1
+  }
+}

@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "id": "ks_bibliocraft_display_case",
+  "name": {
+    "translate": "collapsible_groups.group.ks_bibliocraft_display_case",
+    "fallback": "Display Case"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "bibliocraft:black_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:black_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:black_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:black_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:black_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:black_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:black_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:black_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:black_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:black_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:black_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:blue_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:blue_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:blue_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:blue_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:blue_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:blue_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:blue_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:blue_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:blue_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:blue_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:blue_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:brown_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:brown_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:brown_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:brown_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:brown_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:brown_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:brown_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:brown_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:brown_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:brown_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:brown_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cyan_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cyan_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cyan_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cyan_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cyan_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cyan_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cyan_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cyan_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cyan_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cyan_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cyan_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:gray_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:gray_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:gray_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:gray_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:gray_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:gray_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:gray_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:gray_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:gray_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:gray_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:gray_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:green_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:green_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:green_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:green_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:green_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:green_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:green_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:green_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:green_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:green_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:green_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_blue_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_blue_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_blue_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_blue_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_blue_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_blue_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_blue_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_blue_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_blue_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_blue_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_blue_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_gray_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_gray_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_gray_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_gray_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_gray_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_gray_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_gray_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_gray_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_gray_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_gray_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:light_gray_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:lime_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:lime_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:lime_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:lime_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:lime_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:lime_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:lime_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:lime_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:lime_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:lime_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:lime_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:magenta_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:magenta_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:magenta_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:magenta_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:magenta_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:magenta_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:magenta_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:magenta_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:magenta_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:magenta_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:magenta_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:orange_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:orange_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:orange_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:orange_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:orange_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:orange_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:orange_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:orange_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:orange_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:orange_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:orange_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:pink_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:pink_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:pink_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:pink_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:pink_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:pink_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:pink_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:pink_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:pink_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:pink_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:pink_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:purple_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:purple_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:purple_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:purple_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:purple_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:purple_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:purple_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:purple_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:purple_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:purple_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:purple_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:red_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:red_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:red_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:red_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:red_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:red_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:red_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:red_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:red_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:red_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:red_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:white_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:white_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:white_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:white_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:white_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:white_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:white_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:white_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:white_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:white_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:white_warped_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:yellow_acacia_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:yellow_bamboo_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:yellow_birch_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:yellow_cherry_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:yellow_crimson_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:yellow_dark_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:yellow_jungle_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:yellow_mangrove_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:yellow_oak_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:yellow_spruce_display_case"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:yellow_warped_display_case"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "sculk_trasnmitter",
+  "name": {
+    "translate": "collapsible_groups.group.sculk_trasnmitter",
+    "fallback": "Sculk Trasnmitter"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "deeperdarker:sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:white_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:light_gray_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:gray_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:black_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:brown_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:red_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:orange_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:yellow_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:lime_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:green_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:cyan_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:light_blue_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:blue_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:purple_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:magenta_sculk_transmitter"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:pink_sculk_transmitter"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamics_rockwool",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamics_rockwool",
+    "fallback": "Rockwool"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamics:amber_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:aquamarine_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:bubblegum_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:cherenkov_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:conifer_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:fluorescent_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:honey_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:icy_blue_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:lavender_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:maroon_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:mint_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:navy_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:peach_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:persimmon_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:rose_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:spring_green_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:ultramarine_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:wine_rockwool"
+      }
+    ]
+  }
+}

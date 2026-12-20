@@ -1,0 +1,315 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "woot"
+	group: "7CB65E0817012991"
+	icon: {
+		id: "woot_revived:factory_base"
+	}
+	id: "1486004A8B6D90FB"
+	images: [ ]
+	order_index: 50
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "woot_revived:stygian_ingot"
+			}
+			id: "30586BA4542D8052"
+			rewards: [{
+				id: "4AB9262531B5303C"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "42B77CF15E65435C"
+				item: { count: 1, id: "woot_revived:stygian_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["30586BA4542D8052"]
+			icon: {
+				id: "woot_revived:stygian_anvil"
+			}
+			id: "5199B870342D7F5A"
+			rewards: [{
+				id: "0D8F51387E7E46EB"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "4050E20FDB6F1526"
+				item: { components: { "ftbfiltersystem:filter": "or(item(woot_revived:stygian_anvil)item(woot_revived:stygian_hammer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["30586BA4542D8052"]
+			icon: {
+				id: "woot_revived:factory_base"
+			}
+			id: "184A14E30EE5A7C8"
+			rewards: [{
+				id: "1ED70B2C21ECEE28"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "00A897A7D840970B"
+				item: { count: 1, id: "woot_revived:factory_base" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["30586BA4542D8052"]
+			icon: {
+				id: "woot_revived:guide"
+			}
+			id: "6A2BBF767D18DA6A"
+			optional: true
+			rewards: [{
+				id: "72599D9575B109E5"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1CDF386B6B8588F5"
+				item: { count: 1, id: "woot_revived:guide" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5199B870342D7F5A"]
+			icon: {
+				id: "woot_revived:mob_shard"
+			}
+			id: "1CC3E95A98AE1B79"
+			rewards: [{
+				id: "492F6F1206C86852"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "12DB4592940E9A23"
+				item: { components: { "ftbfiltersystem:filter": "or(item(woot_revived:mob_shard)item(woot_revived:shard_mold))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["184A14E30EE5A7C8"]
+			icon: {
+				id: "woot_revived:import"
+			}
+			id: "5B149C65A81375FD"
+			rewards: [{
+				id: "2224309D9BAAA901"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "7277DAC13D432731"
+				item: { components: { "ftbfiltersystem:filter": "or(item(woot_revived:import)item(woot_revived:export))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["184A14E30EE5A7C8"]
+			icon: {
+				id: "woot_revived:heart"
+			}
+			id: "1CF5CE011AA5FB96"
+			rewards: [
+				{
+					id: "7DF998435C170A89"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4C44117B741C85AB"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1ED57D26BA3D5479"
+				item: { count: 1, id: "woot_revived:heart" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["184A14E30EE5A7C8"]
+			icon: {
+				id: "woot_revived:fluid_infuser"
+			}
+			id: "12A08B1C910BA0DF"
+			rewards: [{
+				id: "2F1F1C1E7CB4D717"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "0310FE10327F0AA6"
+				item: { count: 1, id: "woot_revived:fluid_infuser" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1CF5CE011AA5FB96"]
+			icon: {
+				id: "woot_revived:copper_magmator"
+			}
+			id: "2E832F139B007291"
+			rewards: [{
+				id: "50CEB1E3D913BDA7"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "5627A489A0A3642C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(woot_revived:copper_magmator)item(woot_revived:iron_magmator)item(woot_revived:gold_magmator))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["12A08B1C910BA0DF"]
+			icon: {
+				id: "woot_revived:dye_liquifier"
+			}
+			id: "5F30303EAF5A6B6A"
+			optional: true
+			rewards: [{
+				id: "55F23CAC84D96A23"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "381E945694D8E9FA"
+				item: { count: 1, id: "woot_revived:dye_liquifier" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["12A08B1C910BA0DF"]
+			icon: {
+				id: "woot_revived:enchanted_liquifier"
+			}
+			id: "10D69E946443C469"
+			optional: true
+			rewards: [{
+				id: "1D8978F7D2396B74"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3D4DA46B88075F61"
+				item: { count: 1, id: "woot_revived:enchanted_liquifier" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1CF5CE011AA5FB96"]
+			icon: {
+				id: "woot_revived:copper_looting_upgrade"
+			}
+			id: "5E786B62685A061C"
+			rewards: [{
+				id: "189FFC9A6DF7ECF8"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "07E7FC0185A2823E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(woot_revived:copper_looting_upgrade)item(woot_revived:diamond_mass_upgrade)item(woot_revived:gold_xp_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E786B62685A061C"]
+			icon: {
+				id: "woot_revived:nether_dimension_upgrade"
+			}
+			id: "0ABC576F4B80BBFB"
+			optional: true
+			rewards: [
+				{
+					id: "3C26A33D5CD7A87E"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "45CC3E46EA15933A"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "7A9526AD1D54D1A1"
+				item: { count: 1, id: "woot_revived:nether_dimension_upgrade" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E786B62685A061C"]
+			icon: {
+				id: "woot_revived:netherite_mass_upgrade"
+			}
+			id: "7C16811C5A08AFC0"
+			rewards: [
+				{
+					id: "0BC19D94E9A670C9"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "399CC8040CBE2537"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "1EA902736677A9F9"
+				item: { components: { "ftbfiltersystem:filter": "or(item(woot_revived:netherite_mass_upgrade)item(woot_revived:netherite_xp_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+	]
+}

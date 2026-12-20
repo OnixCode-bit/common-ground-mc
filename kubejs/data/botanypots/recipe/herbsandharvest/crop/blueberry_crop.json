@@ -1,7 +1,0 @@
-{
-  "type": "botanypots:block_derived_crop",
-  "block": "herbsandharvest:blueberry_crop",
-  "input": {
-    "tag": "kitchensink:unify/blueberry_seeds"
-  }
-}

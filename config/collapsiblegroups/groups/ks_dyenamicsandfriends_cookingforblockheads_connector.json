@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamicsandfriends_cookingforblockheads_connector",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamicsandfriends_cookingforblockheads_connector",
+    "fallback": "Dyenamics Cookingforblockheads Connector"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_amber_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_aquamarine_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_bubblegum_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_cherenkov_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_conifer_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_fluorescent_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_honey_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_icy_blue_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_lavender_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_maroon_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_mint_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_navy_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_peach_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_persimmon_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_rose_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_spring_green_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_ultramarine_connector"
+      },
+      {
+        "type": "item",
+        "id": "dyenamicsandfriends:cookingforblockheads_wine_connector"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_pastel_stripped_wood",
+  "name": {
+    "translate": "collapsible_groups.group.ks_pastel_stripped_wood",
+    "fallback": "Pastel Stripped Wood"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "pastel:stripped_black_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_blue_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_brown_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_cyan_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_gray_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_green_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_light_blue_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_light_gray_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_lime_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_magenta_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_orange_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_pink_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_purple_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_red_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_white_wood"
+      },
+      {
+        "type": "item",
+        "id": "pastel:stripped_yellow_wood"
+      }
+    ]
+  }
+}

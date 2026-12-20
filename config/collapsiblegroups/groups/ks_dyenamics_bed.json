@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamics_bed",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamics_bed",
+    "fallback": "Bed"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamics:amber_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:aquamarine_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:bubblegum_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:cherenkov_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:conifer_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:fluorescent_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:honey_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:icy_blue_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:lavender_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:maroon_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:mint_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:navy_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:peach_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:persimmon_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:rose_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:spring_green_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:ultramarine_bed"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:wine_bed"
+      }
+    ]
+  }
+}

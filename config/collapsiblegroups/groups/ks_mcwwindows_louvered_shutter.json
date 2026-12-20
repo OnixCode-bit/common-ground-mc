@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwwindows_louvered_shutter",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwwindows_louvered_shutter",
+    "fallback": "Louvered Shutter"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwwindows:acacia_louvered_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:birch_louvered_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:cherry_louvered_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:crimson_louvered_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:dark_oak_louvered_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:jungle_louvered_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:mangrove_louvered_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:oak_louvered_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:spruce_louvered_shutter"
+      },
+      {
+        "type": "item",
+        "id": "mcwwindows:warped_louvered_shutter"
+      }
+    ]
+  }
+}

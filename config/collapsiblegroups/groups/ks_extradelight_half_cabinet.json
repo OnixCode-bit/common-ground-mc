@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_half_cabinet",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_half_cabinet",
+    "fallback": "Half Cabinet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:acacia_half_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_half_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_half_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_half_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_half_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_half_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_half_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_half_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_half_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_half_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_half_cabinet"
+      }
+    ]
+  }
+}

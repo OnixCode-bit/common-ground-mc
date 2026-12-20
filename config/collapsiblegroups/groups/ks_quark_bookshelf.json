@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_quark_bookshelf",
+  "name": {
+    "translate": "collapsible_groups.group.ks_quark_bookshelf",
+    "fallback": "Quark Bookshelf"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "quark:acacia_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:bamboo_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:birch_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:cherry_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:crimson_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:dark_oak_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:jungle_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:mangrove_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:spruce_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:warped_bookshelf"
+      }
+    ]
+  }
+}

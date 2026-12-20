@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "allthemodium:unobtainium_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "minecraft:trident"
+  },
+  "addition": {
+    "item": "allthemodium:unobtainium_vibranium_alloy_block"
+  },
+  "result": {
+    "id": "allthemodium:alloy_trident",
+    "count": 1
+  }
+}

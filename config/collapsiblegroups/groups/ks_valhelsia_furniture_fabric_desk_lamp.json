@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_valhelsia_furniture_fabric_desk_lamp",
+  "name": {
+    "translate": "collapsible_groups.group.ks_valhelsia_furniture_fabric_desk_lamp",
+    "fallback": "Fabric Desk Lamp"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_fabric_desk_lamp"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_fabric_desk_lamp"
+      }
+    ]
+  }
+}

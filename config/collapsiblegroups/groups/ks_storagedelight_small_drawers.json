@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_storagedelight_small_drawers",
+  "name": {
+    "translate": "collapsible_groups.group.ks_storagedelight_small_drawers",
+    "fallback": "Small Drawers"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "storagedelight:small_acacia_drawers"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:small_bamboo_drawers"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:small_birch_drawers"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:small_cherry_drawers"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:small_crimson_drawers"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:small_dark_oak_drawers"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:small_jungle_drawers"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:small_mangrove_drawers"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:small_oak_drawers"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:small_spruce_drawers"
+      },
+      {
+        "type": "item",
+        "id": "storagedelight:small_warped_drawers"
+      }
+    ]
+  }
+}

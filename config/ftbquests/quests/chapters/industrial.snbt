@@ -8,7 +8,7 @@
 	}
 	id: "64704FEDC5681277"
 	images: [ ]
-	order_index: 11
+	order_index: 29
 	quest_links: [ ]
 	quests: [
 		{
@@ -42,7 +42,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: -17.5d
 		}
 		{
 			dependencies: ["5B6B3CC6E6CF2EA2"]
@@ -61,7 +61,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 2.5d
+			y: -20.0d
 		}
 		{
 			dependencies: ["5B6B3CC6E6CF2EA2"]
@@ -79,8 +79,8 @@
 				item: { count: 1, id: "industrialforegoing:fluid_extractor" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 0.0d
+			x: 0.0d
+			y: -15.0d
 		}
 		{
 			dependencies: ["2EA36D62E966125A"]
@@ -98,8 +98,8 @@
 				item: { count: 1, id: "industrialforegoing:latex_processing_unit" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 0.0d
+			x: 0.0d
+			y: -12.5d
 		}
 		{
 			dependencies: ["3E489EAEF98408E4"]
@@ -127,8 +127,8 @@
 				item: { components: { "ftbfiltersystem:filter": "item_tag(c:plastics)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 0.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["6787C493E28A0BDC"]
@@ -146,8 +146,8 @@
 				item: { count: 1, id: "industrialforegoing:dissolution_chamber" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: 0.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["0791DDA13C016918"]
@@ -174,8 +174,8 @@
 				item: { count: 1, id: "industrialforegoing:machine_frame_simple" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 0.0d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["0791DDA13C016918"]
@@ -205,8 +205,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -2.5d
+			x: -2.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["3D3931C4CF98C0C6"]
@@ -226,8 +226,8 @@
 				item: { count: 1, id: "mifa:speed_addon_3" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: -2.5d
+			x: -5.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["6787C493E28A0BDC"]
@@ -252,8 +252,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 2.5d
+			x: -2.5d
+			y: -12.5d
 		}
 		{
 			dependencies: ["7E0EA50A0E52A48F"]
@@ -279,8 +279,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 2.5d
+			x: -5.0d
+			y: -12.5d
 		}
 		{
 			dependencies: ["6787C493E28A0BDC"]
@@ -298,8 +298,8 @@
 				item: { count: 1, id: "industrialforegoing:bioreactor" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -5.0d
+			x: 2.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["16ADB7FEB9D78D22"]
@@ -317,8 +317,8 @@
 				item: { count: 1, id: "industrialforegoing:biofuel_generator" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: -5.0d
+			x: 5.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["0E7587699E05404D"]
@@ -343,8 +343,8 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
-			y: 0.0d
+			x: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["29898F04525F3635"]
@@ -371,7 +371,7 @@
 				item: { count: 1, id: "industrialforegoing:machine_frame_advanced" }
 				type: "item"
 			}]
-			x: 17.5d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -390,7 +390,7 @@
 				item: { count: 1, id: "industrialforegoing:mob_crusher" }
 				type: "item"
 			}]
-			x: 20.0d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -416,7 +416,7 @@
 					type: "item"
 				}
 			]
-			x: 22.5d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
@@ -444,7 +444,7 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -465,7 +465,7 @@
 				item: { count: 1, id: "ifwootaddon:mob_crusher_upgrade" }
 				type: "item"
 			}]
-			x: 20.0d
+			x: 2.5d
 			y: 2.5d
 		}
 		{
@@ -484,8 +484,8 @@
 				item: { count: 1, id: "industrialforegoing:mycelial_furnace" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 2.5d
+			x: 2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["14F8D4ABF4BB191C"]
@@ -515,8 +515,8 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
-			y: -2.5d
+			x: -2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["376BFE00C9DFB73B"]
@@ -541,8 +541,8 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
-			y: -2.5d
+			x: -5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["08C4636D6C5D0B55"]
@@ -569,8 +569,8 @@
 				item: { count: 1, id: "industrialforegoing:machine_frame_supreme" }
 				type: "item"
 			}]
-			x: 22.5d
-			y: -2.5d
+			x: -7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["326CEB786C46209E"]
@@ -590,8 +590,8 @@
 				item: { count: 1, id: "industrialforegoing:mycelial_reactor" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: -2.5d
+			x: -10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["14F8D4ABF4BB191C"]
@@ -616,8 +616,298 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
+			x: 0.0d
 			y: 2.5d
+		}
+		{
+			dependencies: ["242FF27F1CE35D40"]
+			icon: {
+				id: "industrialforegoing:machine_settings_copier"
+			}
+			id: "59FB499723CCBC65"
+			optional: true
+			rewards: [{
+				id: "3355AA73C1246294"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "359DF6EE938B83C0"
+				item: { count: 1, id: "industrialforegoing:machine_settings_copier" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["242FF27F1CE35D40"]
+			icon: {
+				id: "industrialforegoing:resourceful_furnace"
+			}
+			id: "36F8961F31DC4B02"
+			optional: true
+			rewards: [{
+				id: "15F6A90E4EA3A69C"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6F0411F84FE62B13"
+				item: { count: 1, id: "industrialforegoing:resourceful_furnace" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["3D3931C4CF98C0C6"]
+			icon: {
+				id: "industrialforegoing:conveyor"
+			}
+			id: "5D4735738634D6A3"
+			rewards: [{
+				id: "2A27C6B8BD64C216"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "132C4646680C5F64"
+				item: { count: 1, id: "industrialforegoing:conveyor" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2EA36D62E966125A"]
+			icon: {
+				id: "industrialforegoing:water_condensator"
+			}
+			id: "083FDF591CE5EB03"
+			optional: true
+			rewards: [{
+				id: "15A4EF978AE6553A"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3B6732ACCCE7BF42"
+				item: { components: { "ftbfiltersystem:filter": "or(item(industrialforegoing:water_condensator)item(industrialforegoing:sewer)item(industrialforegoing:sewage_composter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["29898F04525F3635"]
+			icon: {
+				id: "industrialforegoing:animal_rancher"
+			}
+			id: "22DC7C975EAB6404"
+			optional: true
+			rewards: [{
+				id: "4168A148BF6C52D2"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1B05EAA76BD5F79F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(industrialforegoing:animal_rancher)item(industrialforegoing:animal_baby_separator))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7E0EA50A0E52A48F"]
+			icon: {
+				id: "industrialforegoing:marine_fisher"
+			}
+			id: "3EFBDE5585303D98"
+			optional: true
+			rewards: [{
+				id: "7BC61CD7AD8050C7"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "76D7F759DAC63BC7"
+				item: { count: 1, id: "industrialforegoing:marine_fisher" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["16ADB7FEB9D78D22"]
+			icon: {
+				id: "industrialforegoing:potion_brewer"
+			}
+			id: "0EE831D2F4D76BCF"
+			optional: true
+			rewards: [{
+				id: "1C5C384FF7FA868D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4F7DAC6B52D68E5C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(industrialforegoing:potion_brewer)item(industrialforegoing:stasis_chamber))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["16ADB7FEB9D78D22"]
+			icon: {
+				id: "industrialforegoing:spores_recreator"
+			}
+			id: "7DE29D28199EB23E"
+			optional: true
+			rewards: [{
+				id: "669D7F91955C9ED4"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4F845C1DAA3C2F6C"
+				item: { count: 1, id: "industrialforegoing:spores_recreator" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["1B6D8EBA07F9B52D"]
+			icon: {
+				id: "industrialforegoing:enchantment_applicator"
+			}
+			id: "20E096057BB3F1D0"
+			optional: true
+			rewards: [{
+				id: "68191B391D192E85"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5C67D7ACAF7257AF"
+				item: { components: { "ftbfiltersystem:filter": "or(item(industrialforegoing:enchantment_applicator)item(industrialforegoing:enchantment_extractor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2EC81D6493801C45"]
+			icon: {
+				id: "industrialforegoing:mycelial_culinary"
+			}
+			id: "062FC66AC548F57A"
+			optional: true
+			rewards: [{
+				id: "6D3DA7D6C20A6790"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "01FAE48AC6EB80BB"
+				item: { components: { "ftbfiltersystem:filter": "or(item(industrialforegoing:mycelial_culinary)item(industrialforegoing:mycelial_explosive)item(industrialforegoing:mycelial_ender))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["376BFE00C9DFB73B"]
+			icon: {
+				id: "industrialforegoing:red_laser_lens"
+			}
+			id: "17921A040D359A23"
+			rewards: [{
+				id: "58D36B66F1BDFD84"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "37F9065A7B49394E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(industrialforegoing:red_laser_lens)item(industrialforegoing:blue_laser_lens)item(industrialforegoing:orange_laser_lens))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["326CEB786C46209E"]
+			icon: {
+				id: "industrialforegoing:wither_builder"
+			}
+			id: "4000ABEC00F9582D"
+			optional: true
+			rewards: [{
+				id: "3FE3C5F471B8EBCF"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2E21BDF33A21F153"
+				item: { count: 1, id: "industrialforegoing:wither_builder" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["20C78DB645FE995C"]
+			icon: {
+				id: "mifa:speed_addon_8"
+			}
+			id: "252856F36D47496D"
+			optional: true
+			rewards: [{
+				id: "5D21C65FF8BCFAA8"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0840167B8FBAB0B2"
+				item: { components: { "ftbfiltersystem:filter": "or(item(mifa:processing_addon_8)item(mifa:speed_addon_8))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0FCBCE50E5D00CF3"]
+			icon: {
+				id: "industrialforegoingsouls:soul_network_pipe"
+			}
+			id: "1E6736FB183A9E9F"
+			optional: true
+			rewards: [{
+				id: "122A1E7E3FA2A1D5"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "39F75976D003F4AD"
+				item: { count: 1, id: "industrialforegoingsouls:soul_network_pipe" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
 		}
 	]
 }

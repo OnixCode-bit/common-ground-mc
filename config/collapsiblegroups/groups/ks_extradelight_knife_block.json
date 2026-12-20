@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_knife_block",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_knife_block",
+    "fallback": "Knife Block"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:acacia_knife_block"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:bamboo_knife_block"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:birch_knife_block"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cherry_knife_block"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:crimson_knife_block"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:dark_oak_knife_block"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:jungle_knife_block"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:mangrove_knife_block"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:oak_knife_block"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:spruce_knife_block"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:warped_knife_block"
+      }
+    ]
+  }
+}

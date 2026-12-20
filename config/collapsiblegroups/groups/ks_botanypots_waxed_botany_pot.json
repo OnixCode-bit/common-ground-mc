@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "ks_botanypots_waxed_botany_pot",
+  "name": {
+    "translate": "collapsible_groups.group.ks_botanypots_waxed_botany_pot",
+    "fallback": "Waxed Botany Pot"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "botanypots:black_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:blue_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:brown_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:cyan_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:gray_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:green_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:light_blue_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:light_gray_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:lime_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:magenta_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:orange_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:pink_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:purple_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:red_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:white_terracotta_waxed_botany_pot"
+      },
+      {
+        "type": "item",
+        "id": "botanypots:yellow_terracotta_waxed_botany_pot"
+      }
+    ]
+  }
+}

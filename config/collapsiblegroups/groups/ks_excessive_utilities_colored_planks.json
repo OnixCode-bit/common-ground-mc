@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_excessive_utilities_colored_planks",
+  "name": {
+    "translate": "collapsible_groups.group.ks_excessive_utilities_colored_planks",
+    "fallback": "Colored Planks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_yellow"
+      }
+    ]
+  }
+}

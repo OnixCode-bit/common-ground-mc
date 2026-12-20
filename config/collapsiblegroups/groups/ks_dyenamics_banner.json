@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ks_dyenamics_banner",
+  "name": {
+    "translate": "collapsible_groups.group.ks_dyenamics_banner",
+    "fallback": "Banner"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "dyenamics:amber_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:aquamarine_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:bubblegum_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:cherenkov_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:conifer_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:fluorescent_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:honey_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:icy_blue_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:lavender_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:maroon_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:mint_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:navy_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:peach_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:persimmon_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:rose_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:spring_green_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:ultramarine_banner"
+      },
+      {
+        "type": "item",
+        "id": "dyenamics:wine_banner"
+      }
+    ]
+  }
+}

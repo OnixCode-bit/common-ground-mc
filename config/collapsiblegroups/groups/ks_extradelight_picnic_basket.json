@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_extradelight_picnic_basket",
+  "name": {
+    "translate": "collapsible_groups.group.ks_extradelight_picnic_basket",
+    "fallback": "Picnic Basket"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "extradelight:black_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:blue_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:brown_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:cyan_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:gray_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:green_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:light_blue_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:light_gray_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:lime_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:magenta_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:orange_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:pink_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:purple_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:red_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:white_picnic_basket"
+      },
+      {
+        "type": "item",
+        "id": "extradelight:yellow_picnic_basket"
+      }
+    ]
+  }
+}

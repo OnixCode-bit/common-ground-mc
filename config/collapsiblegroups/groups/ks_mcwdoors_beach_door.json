@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_beach_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_beach_door",
+    "fallback": "Beach Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_beach_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_beach_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_beach_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_beach_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_beach_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_beach_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_beach_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:oak_beach_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_beach_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_beach_door"
+      }
+    ]
+  }
+}

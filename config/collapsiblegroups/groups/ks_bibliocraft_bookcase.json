@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_bibliocraft_bookcase",
+  "name": {
+    "translate": "collapsible_groups.group.ks_bibliocraft_bookcase",
+    "fallback": "Bookcase"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "bibliocraft:acacia_bookcase"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:bamboo_bookcase"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:birch_bookcase"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:cherry_bookcase"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:crimson_bookcase"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:dark_oak_bookcase"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:jungle_bookcase"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:mangrove_bookcase"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:oak_bookcase"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:spruce_bookcase"
+      },
+      {
+        "type": "item",
+        "id": "bibliocraft:warped_bookcase"
+      }
+    ]
+  }
+}

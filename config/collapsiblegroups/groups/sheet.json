@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "sheet",
+  "name": {
+    "translate": "collapsible_groups.group.sheet",
+    "fallback": "Sheet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "handcrafted:black_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:blue_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:brown_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:cyan_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:gray_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:green_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:light_blue_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:light_gray_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:lime_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:magenta_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:orange_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:pink_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:purple_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:red_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:white_sheet"
+      },
+      {
+        "type": "item",
+        "id": "handcrafted:yellow_sheet"
+      }
+    ]
+  }
+}

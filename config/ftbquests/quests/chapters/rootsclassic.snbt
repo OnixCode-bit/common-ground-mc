@@ -1,0 +1,214 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rootsclassic"
+	group: "5EAE308D346065D4"
+	icon: {
+		id: "rootsclassic:altar"
+	}
+	id: "79D1FFF3A99E68FC"
+	images: [ ]
+	order_index: 43
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "rootsclassic:mortar"
+			}
+			id: "69A5144DD3AB19ED"
+			rewards: [{
+				id: "2642A27313464C53"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "43BF5D93ADDF588C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:mortar)item(rootsclassic:pestle))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["69A5144DD3AB19ED"]
+			icon: {
+				id: "rootsclassic:altar"
+			}
+			id: "10401A5A178B4311"
+			rewards: [{
+				id: "5EA20F0D06D6B223"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1B792F9193A6E138"
+				item: { count: 1, id: "rootsclassic:altar" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10401A5A178B4311"]
+			icon: {
+				id: "rootsclassic:brazier"
+			}
+			id: "06119386760A27F7"
+			rewards: [{
+				id: "6684F42EF49DCAD2"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "2D6196266407CBB4"
+				item: { count: 1, id: "rootsclassic:brazier" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10401A5A178B4311"]
+			icon: {
+				id: "rootsclassic:imbuer"
+			}
+			id: "617F954011075C82"
+			rewards: [{
+				id: "2C8B766D02E021DD"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "4FD9464FBFA789A4"
+				item: { count: 1, id: "rootsclassic:imbuer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["69A5144DD3AB19ED"]
+			icon: {
+				id: "rootsclassic:runic_tablet"
+			}
+			id: "2D7CDDEEB58D2B13"
+			rewards: [{
+				id: "7555B741CC018915"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "5C43D3C3D62381C6"
+				item: { count: 1, id: "rootsclassic:runic_tablet" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["69A5144DD3AB19ED"]
+			icon: {
+				id: "rootsclassic:healing_poultice"
+			}
+			id: "0578267E525FB8CC"
+			optional: true
+			rewards: [{
+				id: "6F51E72EDF925553"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "08C6AA97AE887CDD"
+				item: { count: 1, id: "rootsclassic:healing_poultice" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0578267E525FB8CC"]
+			icon: {
+				id: "rootsclassic:growth_powder"
+			}
+			id: "215F00667C8FCDCD"
+			optional: true
+			rewards: [{
+				id: "7802205815ACFB4B"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1B6B4A1D549E982D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:growth_powder)item(rootsclassic:mutating_powder))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06119386760A27F7"]
+			icon: {
+				id: "rootsclassic:mundane_standing_stone"
+			}
+			id: "3D2359BCBC19EA15"
+			rewards: [{
+				id: "06F4B51EE19E129E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4BE7AD261DC98120"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:mundane_standing_stone)item(rootsclassic:attuned_standing_stone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0578267E525FB8CC"]
+			icon: {
+				id: "rootsclassic:rooty_stew"
+			}
+			id: "25A96C7DF8D92A7E"
+			optional: true
+			rewards: [{
+				id: "797EFED65CE7E61B"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "690B9645869D2806"
+				item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:rooty_stew)item(rootsclassic:fruit_salad))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2D7CDDEEB58D2B13"]
+			icon: {
+				id: "rootsclassic:bark_knife"
+			}
+			id: "1FA3707B0CB0091E"
+			optional: true
+			rewards: [{
+				id: "48A2F6F5775EB3C1"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "69D00CAF7D99AACD"
+				item: { count: 1, id: "rootsclassic:bark_knife" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+	]
+}

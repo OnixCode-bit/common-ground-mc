@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_chalk_chalk",
+  "name": {
+    "translate": "collapsible_groups.group.ks_chalk_chalk",
+    "fallback": "Chalk Chalk"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chalk:black_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:blue_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:brown_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:cyan_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:gray_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:green_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:light_blue_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:light_gray_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:lime_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:magenta_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:orange_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:pink_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:purple_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:red_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:white_chalk"
+      },
+      {
+        "type": "item",
+        "id": "chalk:yellow_chalk"
+      }
+    ]
+  }
+}

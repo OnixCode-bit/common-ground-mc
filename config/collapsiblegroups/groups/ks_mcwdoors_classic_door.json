@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwdoors_classic_door",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwdoors_classic_door",
+    "fallback": "Classic Door"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwdoors:acacia_classic_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:bamboo_classic_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:birch_classic_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:cherry_classic_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:crimson_classic_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:dark_oak_classic_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:jungle_classic_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:mangrove_classic_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:spruce_classic_door"
+      },
+      {
+        "type": "item",
+        "id": "mcwdoors:warped_classic_door"
+      }
+    ]
+  }
+}

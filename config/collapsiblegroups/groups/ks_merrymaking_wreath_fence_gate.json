@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_merrymaking_wreath_fence_gate",
+  "name": {
+    "translate": "collapsible_groups.group.ks_merrymaking_wreath_fence_gate",
+    "fallback": "Wreath Fence Gate"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "merrymaking:acacia_wreath_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:bamboo_wreath_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:birch_wreath_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:cherry_wreath_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:crimson_wreath_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:dark_oak_wreath_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:jungle_wreath_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:mangrove_wreath_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:oak_wreath_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:spruce_wreath_fence_gate"
+      },
+      {
+        "type": "item",
+        "id": "merrymaking:warped_wreath_fence_gate"
+      }
+    ]
+  }
+}

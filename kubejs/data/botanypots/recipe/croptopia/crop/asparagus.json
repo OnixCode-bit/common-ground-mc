@@ -1,0 +1,21 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "croptopia:asparagus_crop"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "croptopia:asparagus_crop",
+  "input": {
+    "item": "croptopia:asparagus_seed"
+  }
+}

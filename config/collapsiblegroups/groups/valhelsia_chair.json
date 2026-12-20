@@ -1,0 +1,733 @@
+{
+  "schema_version": 1,
+  "id": "valhelsia_chair",
+  "name": {
+    "translate": "collapsible_groups.group.valhelsia_chair",
+    "fallback": "Valhelsia Chair"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:hay_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:hay_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:hay_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:hay_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:hay_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:hay_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:hay_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:hay_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:hay_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_birch_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:hay_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_spruce_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_acacia_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_jungle_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_cherry_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_dark_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_mangrove_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_oak_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:black_crimson_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:white_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:orange_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:magenta_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_blue_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:yellow_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:lime_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:pink_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:gray_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:light_gray_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:cyan_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:purple_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:blue_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:brown_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:green_warped_chair"
+      },
+      {
+        "type": "item",
+        "id": "valhelsia_furniture:red_warped_chair"
+      }
+    ]
+  }
+}

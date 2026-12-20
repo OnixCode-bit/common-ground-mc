@@ -8,7 +8,7 @@
 	}
 	id: "7A46ADF0010DA400"
 	images: [ ]
-	order_index: 10
+	order_index: 23
 	quest_links: [ ]
 	quests: [
 		{
@@ -42,7 +42,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: -15.0d
 		}
 		{
 			dependencies: ["5E8CE44DFAEDE3AB"]
@@ -68,8 +68,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 0.0d
+			x: 0.0d
+			y: -12.5d
 		}
 		{
 			dependencies: ["6780D000377E66D7"]
@@ -88,8 +88,8 @@
 				item: { count: 1, id: "enderio:basic_capacitor" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 0.0d
+			x: 0.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["2223AFED9ED6233D"]
@@ -116,8 +116,8 @@
 				item: { count: 1, id: "enderio:alloy_smelter" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 0.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["2223AFED9ED6233D"]
@@ -135,8 +135,8 @@
 				item: { count: 1, id: "enderio:stirling_generator" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 2.5d
+			x: 2.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["5D9CBDEE8EB10B9A"]
@@ -163,8 +163,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 0.0d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["30285C083FECC49A"]
@@ -183,8 +183,8 @@
 				item: { count: 1, id: "enderio:conduit_binder" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 0.0d
+			x: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["34669CF6548C5A05"]
@@ -212,7 +212,7 @@
 				item: { count: 1, id: "enderio:conduit" }
 				type: "item"
 			}]
-			x: 15.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -239,7 +239,7 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -268,7 +268,7 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
@@ -289,8 +289,8 @@
 				item: { count: 1, id: "enderio:basic_item_filter" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: -2.5d
+			x: 0.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["376AD5756717B6EA"]
@@ -318,8 +318,8 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
-			y: 2.5d
+			x: -2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0F88F6E36292CCD1"]
@@ -340,8 +340,8 @@
 				item: { count: 1, id: "enderio_endergy:melodic_alloy_ingot" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 2.5d
+			x: -5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["30285C083FECC49A"]
@@ -375,8 +375,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 2.5d
+			x: 2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["39C1E331112400E1"]
@@ -395,8 +395,8 @@
 				item: { count: 1, id: "enderio:travel_anchor" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 2.5d
+			x: 5.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["5D9CBDEE8EB10B9A"]
@@ -415,8 +415,8 @@
 				item: { count: 1, id: "enderio:dark_steel_ingot" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 5.0d
+			x: -2.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["665F0EED32D72D50"]
@@ -441,8 +441,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 7.5d
+			x: -2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["665F0EED32D72D50"]
@@ -461,8 +461,8 @@
 				item: { count: 1, id: "enderio:soularium_ingot" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 5.0d
+			x: -5.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["5E40D3A5EF20B839"]
@@ -496,8 +496,8 @@
 					type: "item"
 				}
 			]
-			x: 12.5d
-			y: 5.0d
+			x: -7.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["3A7378E2D897AEC1"]
@@ -523,8 +523,8 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
-			y: 5.0d
+			x: -10.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["00BC4B04C714ACEE"]
@@ -542,8 +542,8 @@
 				item: { count: 1, id: "enderio:powered_spawner" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 5.0d
+			x: -10.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["00BC4B04C714ACEE"]
@@ -568,8 +568,8 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
-			y: 7.5d
+			x: -10.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["00BC4B04C714ACEE"]
@@ -587,8 +587,8 @@
 				item: { count: 1, id: "enderio:staff_of_travelling" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 7.5d
+			x: -12.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["5D9CBDEE8EB10B9A"]
@@ -613,8 +613,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: -2.5d
+			x: 2.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["117B935D75CD4F49"]
@@ -641,8 +641,212 @@
 					type: "item"
 				}
 			]
+			x: 5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["27D557CF3E9FD7EA"]
+			icon: {
+				id: "enderio:pulsating_crystal"
+			}
+			id: "0D3B350EC1B9B71D"
+			rewards: [{
+				id: "5FE29DF7C29E04F9"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "11E67B73CAEFC446"
+				item: { count: 1, id: "enderio:pulsating_crystal" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0D3B350EC1B9B71D"]
+			icon: {
+				id: "enderio:vibrant_gear"
+			}
+			id: "11C8D6142048E2AC"
+			rewards: [{
+				id: "0BD39E53F9FBF018"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "45513796D09934A2"
+				item: { count: 1, id: "enderio:vibrant_gear" }
+				type: "item"
+			}]
 			x: 10.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["20472719B5FE577A"]
+			icon: {
+				id: "enderio:photovoltaic_plate"
+			}
+			id: "1AD4D1F3C2CFE892"
+			optional: true
+			rewards: [{
+				id: "77A1DEAE5DC6F5A2"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "41307BE1589ADAC0"
+				item: { count: 1, id: "enderio:photovoltaic_plate" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["39C1E331112400E1"]
+			icon: {
+				id: "enderio:advanced_capacitor_bank"
+			}
+			id: "3AC090291F5E5F18"
+			optional: true
+			rewards: [{
+				id: "401C61DB5C9B1074"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5C1FDBDD5CAC21D1"
+				item: { count: 1, id: "enderio:advanced_capacitor_bank" }
+				type: "item"
+			}]
+			x: 2.5d
 			y: -2.5d
+		}
+		{
+			dependencies: ["6553DA8362E0C0FD"]
+			icon: {
+				id: "enderio:resetting_lever_sixty"
+			}
+			id: "614084C5BAFDFB9E"
+			optional: true
+			rewards: [{
+				id: "7E5A24593227CF76"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "501ECE688C533436"
+				item: { components: { "ftbfiltersystem:filter": "or(item(enderio:resetting_lever_sixty)item(enderio:silent_oak_pressure_plate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D1099BA97947D96"]
+			icon: {
+				id: "enderio:basic_fluid_filter"
+			}
+			id: "61EE6D6EB9276FE0"
+			optional: true
+			rewards: [{
+				id: "7E1FF7CB9C22C215"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1B5F34474465DE91"
+				item: { components: { "ftbfiltersystem:filter": "or(item(enderio:basic_fluid_filter)item(enderio:redstone_not_filter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6553DA8362E0C0FD"]
+			icon: {
+				id: "enderio:clear_glass_yellow"
+			}
+			id: "7C294E19CDF7E11F"
+			optional: true
+			rewards: [{
+				id: "1A2E565537E5A2BE"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "410CDC465EF25F4B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(enderio:clear_glass_yellow)item(enderio:fused_quartz_light_gray))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7F5F335AEF2352FB"]
+			icon: {
+				id: "enderio:impulse_hopper"
+			}
+			id: "37450A1A06BB70FD"
+			optional: true
+			rewards: [{
+				id: "6D116516652DC661"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5D2FA2C75977386D"
+				item: { count: 1, id: "enderio:impulse_hopper" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["50C7829A4E42F88A"]
+			icon: {
+				id: "enderio:glider_wing"
+			}
+			id: "0350DACBFB09FF32"
+			optional: true
+			rewards: [{
+				id: "1B897764E21FEBC7"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "08E92C04CCFED099"
+				item: { count: 1, id: "enderio:glider_wing" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3FB1E078D01D24E6"]
+			icon: {
+				id: "enderio_endergy:stellar_alloy_ingot"
+			}
+			id: "33C8E9592EDDDB58"
+			rewards: [{
+				id: "519B0D6D9C88320F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "744D715F55CB5428"
+				item: { components: { "ftbfiltersystem:filter": "or(item(enderio_endergy:vivid_alloy_ingot)item(enderio_endergy:stellar_alloy_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.0d
 		}
 	]
 }

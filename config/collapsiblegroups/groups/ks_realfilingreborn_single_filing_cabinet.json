@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_realfilingreborn_single_filing_cabinet",
+  "name": {
+    "translate": "collapsible_groups.group.ks_realfilingreborn_single_filing_cabinet",
+    "fallback": "Single Filing Cabinet"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "realfilingreborn:single_acacia_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:single_birch_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:single_cherry_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:single_crimson_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:single_dark_oak_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:single_jungle_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:single_mangrove_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:single_oak_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:single_spruce_filing_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "realfilingreborn:single_warped_filing_cabinet"
+      }
+    ]
+  }
+}

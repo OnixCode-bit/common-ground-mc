@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_snowyspirit_gumdrop",
+  "name": {
+    "translate": "collapsible_groups.group.ks_snowyspirit_gumdrop",
+    "fallback": "Gumdrop"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_black"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_blue"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_brown"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_cyan"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_gray"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_green"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_lime"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_magenta"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_orange"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_pink"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_purple"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_red"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_white"
+      },
+      {
+        "type": "item",
+        "id": "snowyspirit:gumdrop_yellow"
+      }
+    ]
+  }
+}

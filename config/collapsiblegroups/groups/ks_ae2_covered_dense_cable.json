@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "id": "ks_ae2_covered_dense_cable",
+  "name": {
+    "translate": "collapsible_groups.group.ks_ae2_covered_dense_cable",
+    "fallback": "Covered Dense Cable"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:amber_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:aquamarine_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:black_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:blue_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:brown_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:bubblegum_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:cherenkov_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:conifer_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:cyan_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluorescent_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:gray_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:green_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:honey_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:icy_blue_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:lavender_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:light_blue_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:light_gray_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:lime_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:magenta_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:maroon_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:mint_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:navy_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:orange_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:peach_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:persimmon_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:pink_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:purple_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:red_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:rose_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:spring_green_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:ultramarine_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:white_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:wine_covered_dense_cable"
+      },
+      {
+        "type": "item",
+        "id": "ae2:yellow_covered_dense_cable"
+      }
+    ]
+  }
+}

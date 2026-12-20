@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "thaumon"
+	group: "5EAE308D346065D4"
+	icon: {
+		id: "thaumon:research_notes"
+	}
+	id: "65666C3DD6723FA5"
+	images: [ ]
+	order_index: 46
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "thaumon:greatwood_log"
+			}
+			id: "7922B308A5EE8EA9"
+			rewards: [{
+				id: "42E73C3E1BE1FB93"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4BB6432668A202D9"
+				item: { components: { "ftbfiltersystem:filter": "or(item(thaumon:greatwood_log)item(thaumon:greatwood_planks))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7922B308A5EE8EA9"]
+			icon: {
+				id: "thaumon:silverwood_log"
+			}
+			id: "06912B0AA564E420"
+			rewards: [{
+				id: "3E44F89660C19907"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "5641BE041499D715"
+				item: { components: { "ftbfiltersystem:filter": "or(item(thaumon:silverwood_log)item(thaumon:silverwood_planks))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7922B308A5EE8EA9"]
+			icon: {
+				id: "thaumon:research_notes"
+			}
+			id: "360E311EB8D6B3E5"
+			rewards: [{
+				id: "12EA8BA7D35E7CD2"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "6960DD10E107837A"
+				item: { count: 1, id: "thaumon:research_notes" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7922B308A5EE8EA9"]
+			icon: {
+				id: "thaumon:amber"
+			}
+			id: "5AF61B1FB1756A96"
+			rewards: [{
+				id: "35B9E8FBB798DA71"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "1FAC1FA69468AD9F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(thaumon:amber)item(thaumon:amber_bricks)item(thaumon:amberglass))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["360E311EB8D6B3E5"]
+			icon: {
+				id: "thaumon:grimoire"
+			}
+			id: "50C8A932CF4A525F"
+			rewards: [{
+				id: "3E2B8D86880FBB12"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "55E2A7967D7F46C3"
+				item: { components: { "ftbfiltersystem:filter": "or(item(thaumon:grimoire)item(thaumon:grimoire_stack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["360E311EB8D6B3E5"]
+			icon: {
+				id: "thaumon:retort"
+			}
+			id: "367EB17DC0B1AFA2"
+			optional: true
+			rewards: [{
+				id: "75C12CAA2888B459"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "766FE58010830301"
+				item: { components: { "ftbfiltersystem:filter": "or(item(thaumon:retort)item(thaumon:vial_rack)item(thaumon:crystal_stand))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5AF61B1FB1756A96"]
+			icon: {
+				id: "thaumon:arcane_lantern"
+			}
+			id: "154A6B68D1D1F20E"
+			optional: true
+			rewards: [{
+				id: "58D99A4E442DFB60"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7DABFECC2122B55F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(thaumon:arcane_lantern)item(thaumon:ancient_lantern)item(thaumon:eldritch_lantern)item(thaumon:crystal_lamp))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["367EB17DC0B1AFA2"]
+			icon: {
+				id: "thaumon:mutagen"
+			}
+			id: "7975790A2DD07E3F"
+			optional: true
+			rewards: [{
+				id: "3E32ABD1132E31DC"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7C4B732021D4178E"
+				item: { count: 1, id: "thaumon:mutagen" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06912B0AA564E420"]
+			icon: {
+				id: "thaumon:arcane_stone"
+			}
+			id: "257D84D63561F8CB"
+			rewards: [{
+				id: "55D1AC079B22F3AF"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "03FB998CF0CD4268"
+				item: { components: { "ftbfiltersystem:filter": "or(item(thaumon:arcane_stone)item(thaumon:ancient_stone)item(thaumon:eldritch_stone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,967 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dimensoes"
+	group: "6F1E073C46BCCFFD"
+	icon: {
+		id: "twilightforest:twilight_portal_miniature_structure"
+	}
+	id: "4924F275B086490C"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "6FD011ABB85393E5"
+			rewards: [{
+				id: "453FD1D93083367C"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "25B861095E8C0348"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6FD011ABB85393E5"]
+			icon: {
+				id: "twilightforest:twilight_oak_sapling"
+			}
+			id: "7C58617C9965A9B7"
+			rewards: [
+				{
+					id: "6593EBE91FEC64A8"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "79C3A979B83AE8BE"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "twilightforest:twilight_forest"
+				id: "288FDF4FDE433949"
+				type: "dimension"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C58617C9965A9B7"]
+			icon: {
+				id: "twilightforest:magic_map"
+			}
+			id: "37481C0AF34154B1"
+			rewards: [{
+				id: "06B5A610757309AB"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "137B67618E3F0D0D"
+				item: { count: 1, id: "twilightforest:magic_map_focus" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C58617C9965A9B7"]
+			icon: {
+				id: "twilightforest:ironwood_ingot"
+			}
+			id: "5B1C8A9FB0FE5868"
+			optional: true
+			rewards: [{
+				id: "51E9B8D7C8190334"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "785A36B7F77980CA"
+				item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:ironwood_ingot)item(twilightforest:steeleaf_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["37481C0AF34154B1"]
+			icon: {
+				id: "twilightforest:naga_scale"
+			}
+			id: "18C304223279D66D"
+			rewards: [{
+				id: "246692FDC0AA3FF8"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "twilightforest:naga"
+				id: "5DCD0576107C739F"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18C304223279D66D"]
+			icon: {
+				id: "twilightforest:lifedrain_scepter"
+			}
+			id: "3B876B0941DE3631"
+			rewards: [
+				{
+					id: "3ED676FDC313EA1F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "664A1738B4CB2ECC"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "twilightforest:lich"
+				id: "0ACAE343497C564F"
+				type: "kill"
+				value: 1L
+			}]
+			x: -10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B876B0941DE3631"]
+			icon: {
+				id: "twilightforest:meef_stroganoff"
+			}
+			id: "3F3D15CA5D79BDD5"
+			rewards: [{
+				id: "2B5370504BB3DE03"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "twilightforest:minoshroom"
+				id: "5E02A8A2DAA9C6C6"
+				type: "kill"
+				value: 1L
+			}]
+			x: -10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3F3D15CA5D79BDD5"]
+			icon: {
+				id: "twilightforest:fiery_ingot"
+			}
+			id: "7FA467C3532AA85F"
+			rewards: [
+				{
+					id: "296C71ABA44E6F54"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3F0EFA66FC5E3077"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "twilightforest:hydra"
+				id: "637EC7DD1E3FEDC3"
+				type: "kill"
+				value: 1L
+			}]
+			x: -12.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3B876B0941DE3631"]
+			icon: {
+				id: "twilightforest:knightmetal_ingot"
+			}
+			id: "6219A2B952AB1647"
+			rewards: [{
+				id: "2D5922D36B1BFFBA"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "twilightforest:knight_phantom"
+				id: "04943BF8EB2614B5"
+				type: "kill"
+				value: 1L
+			}]
+			x: -10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6219A2B952AB1647"]
+			icon: {
+				id: "twilightforest:fiery_tears"
+			}
+			id: "7334F9610E839A7A"
+			rewards: [
+				{
+					id: "68065A6C9B34A6BF"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5E9DB6E9F6BB6D9D"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "twilightforest:ur_ghast"
+				id: "589CBA2DAF22C116"
+				type: "kill"
+				value: 1L
+			}]
+			x: -12.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3B876B0941DE3631"]
+			icon: {
+				id: "twilightforest:alpha_yeti_fur"
+			}
+			id: "49A0F54D7005CFD8"
+			rewards: [{
+				id: "0D27E63012276FC6"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "twilightforest:alpha_yeti"
+				id: "1E9E43560FDFB6B5"
+				type: "kill"
+				value: 1L
+			}]
+			x: -12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49A0F54D7005CFD8"]
+			icon: {
+				id: "twilightforest:triple_bow"
+			}
+			id: "08A77956DF8D4C32"
+			rewards: [
+				{
+					id: "0BD98C111CE78D94"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "55D02E7426F3CB34"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "twilightforest:snow_queen"
+				id: "2F9C4EE125180028"
+				type: "kill"
+				value: 1L
+			}]
+			x: -15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["08A77956DF8D4C32"]
+			icon: {
+				id: "twilightforest:lamp_of_cinders"
+			}
+			id: "0FC49906F40364D3"
+			rewards: [
+				{
+					id: "359C6E7C4E387DDF"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "731974844C6C234A"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "23F75660E7E886D1"
+				item: { count: 1, id: "twilightforest:lamp_of_cinders" }
+				type: "item"
+			}]
+			x: -17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6FD011ABB85393E5"]
+			icon: {
+				id: "minecraft:glowstone"
+			}
+			id: "3C4005FC3A223589"
+			rewards: [
+				{
+					id: "4FD5151D40DF4F77"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7DA88A575EC7B036"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "aether:the_aether"
+				id: "62C7BB8FE2E4E923"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3C4005FC3A223589"]
+			icon: {
+				id: "aether:zanite_gemstone"
+			}
+			id: "3FC887F133BE100A"
+			rewards: [{
+				id: "09176DE9E8DAC2A9"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				count: 8L
+				id: "7FFCE62C3ACE8CAE"
+				item: { count: 1, id: "aether:zanite_gemstone" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3FC887F133BE100A"]
+			icon: {
+				id: "aether:altar"
+			}
+			id: "6806B38C3CC635F2"
+			rewards: [{
+				id: "038C7655175569D1"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [
+				{
+					id: "4601C6FBD202CF57"
+					item: { count: 1, id: "aether:altar" }
+					type: "item"
+				}
+				{
+					id: "10B0DB65ACEA5CFE"
+					item: { count: 1, id: "aether:enchanted_gravitite" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3FC887F133BE100A"]
+			icon: {
+				id: "aether:blue_moa_egg"
+			}
+			id: "2F4EE19D6A2995D9"
+			optional: true
+			rewards: [{
+				id: "610D07959C10D421"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "736A31869D41351E"
+					item: { count: 1, id: "aether:incubator" }
+					type: "item"
+				}
+				{
+					id: "016F241E09F96B6E"
+					item: { components: { "ftbfiltersystem:filter": "or(item(aether:blue_moa_egg)item(aether:white_moa_egg)item(aether:black_moa_egg))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6806B38C3CC635F2"]
+			icon: {
+				id: "aether:bronze_dungeon_key"
+			}
+			id: "4CE712C06724E942"
+			rewards: [
+				{
+					id: "49C95ECD1689FDE9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6F9E0D23CE05064C"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "aether:slider"
+				id: "4EE99190D2BA0C92"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4CE712C06724E942"]
+			icon: {
+				id: "aether:silver_dungeon_key"
+			}
+			id: "6FA4E0002E3E67CD"
+			rewards: [
+				{
+					id: "654FC817DB9B2DB0"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0995C9FE80E9E9DF"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "aether:valkyrie_queen"
+				id: "3A85A4265578B3E6"
+				type: "kill"
+				value: 1L
+			}]
+			x: -10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6FA4E0002E3E67CD"]
+			icon: {
+				id: "aether:gold_dungeon_key"
+			}
+			id: "7F071B09ADA6842D"
+			rewards: [
+				{
+					id: "1360A40C30B17BEF"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "22BAC9A251B7FC26"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "aether:sun_spirit"
+				id: "36924211CE899424"
+				type: "kill"
+				value: 1L
+			}]
+			x: -12.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6806B38C3CC635F2"]
+			icon: {
+				id: "deep_aether:skyjade"
+			}
+			id: "365C076F8787D112"
+			optional: true
+			rewards: [
+				{
+					id: "4F1E43D510125078"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "05F5E9A364691BD6"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 4L
+				id: "078978164A2E460F"
+				item: { count: 1, id: "deep_aether:skyjade" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6FD011ABB85393E5"]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "3CA074D8D6ABB07B"
+			rewards: [{
+				id: "0713073A2AF0B365"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "59B8C3DB7249344F"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3CA074D8D6ABB07B"]
+			icon: {
+				id: "tropicraft:bamboo_mug"
+			}
+			id: "15BD9EF5B362B488"
+			rewards: [
+				{
+					id: "671508EF317E4476"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "311BC7FBFA8B731A"
+					table_id: 7902219417474989763L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				dimension: "tropicraft:tropics"
+				id: "1A2747929EEC87CF"
+				type: "dimension"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["15BD9EF5B362B488"]
+			icon: {
+				id: "tropicraft:eudialyte_gem"
+			}
+			id: "23AAF92F2581DE5C"
+			optional: true
+			rewards: [{
+				id: "27E71B6B46EE9607"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "39CE2242399C6C00"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tropicraft:azurite_gem)item(tropicraft:eudialyte_gem)item(tropicraft:zircon_gem))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3CA074D8D6ABB07B"]
+			icon: {
+				id: "minecraft:bee_nest"
+			}
+			id: "513BE9A581861F05"
+			rewards: [
+				{
+					id: "6E101699F2B13396"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "3009300ACBE3AED4"
+					table_id: 7902219417474989763L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				dimension: "the_bumblezone:the_bumblezone"
+				id: "7ACD099B6C3DFFC6"
+				type: "dimension"
+			}]
+			x: 2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["513BE9A581861F05"]
+			icon: {
+				id: "the_bumblezone:honey_crystal_shards"
+			}
+			id: "549848B6B89F15F7"
+			optional: true
+			rewards: [{
+				id: "6F6C5AD43703DE9D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				count: 9L
+				id: "6BCE798120ACD912"
+				item: { count: 1, id: "the_bumblezone:honey_crystal_shards" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3CA074D8D6ABB07B"]
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "38B52BC2FFCF46C8"
+			rewards: [{
+				id: "3842025D46D0C614"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "1B0D140942DAD1ED"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["38B52BC2FFCF46C8"]
+			icon: {
+				id: "dimdungeons:block_portal_keyhole"
+			}
+			id: "49651E91AFC0DA70"
+			rewards: [
+				{
+					id: "6B2D59D22CDAFAEB"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "330FFFEB47EE4303"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "6DEDA545EA6E4DB1"
+					item: { count: 1, id: "dimdungeons:block_portal_keyhole" }
+					type: "item"
+				}
+				{
+					dimension: "dimdungeons:dungeon_dimension"
+					id: "1BC6BA61BDD2A429"
+					type: "dimension"
+				}
+			]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["49651E91AFC0DA70"]
+			icon: {
+				id: "dimdungeons:item_blank_build_key"
+			}
+			id: "7865F28DC08F55E9"
+			optional: true
+			rewards: [{
+				id: "346E23D7DD80BBB8"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4F826B859F2AF455"
+				item: { count: 1, id: "dimdungeons:item_blank_build_key" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["38B52BC2FFCF46C8"]
+			icon: {
+				id: "undergarden:catalyst"
+			}
+			id: "2A89A4C68E455AF6"
+			rewards: [
+				{
+					id: "1BE529D7D7103ADE"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0015F6BE94971C65"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "undergarden:undergarden"
+				id: "00BF99965364F402"
+				type: "dimension"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A89A4C68E455AF6"]
+			icon: {
+				id: "undergarden:cloggrum_ingot"
+			}
+			id: "04A363BFDC6DD5C6"
+			rewards: [{
+				id: "585BA9600CA7E1FF"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0B4FE427DE3F0D9D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:cloggrum_ingot)item(undergarden:froststeel_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["04A363BFDC6DD5C6"]
+			icon: {
+				id: "undergarden:forgotten_ingot"
+			}
+			id: "78CA18CAE684A194"
+			rewards: [
+				{
+					id: "47C205D524815605"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0E19D293E95C1943"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "undergarden:forgotten_guardian"
+				id: "54D1B28CF9002CEA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A89A4C68E455AF6"]
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "2A24DE09F9AC5DA2"
+			rewards: [
+				{
+					id: "5D6E523B2034702F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "759A4DCD7607F832"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "392985DEC61D53F4"
+					item: { count: 1, id: "deeperdarker:heart_of_the_deep" }
+					type: "item"
+				}
+				{
+					dimension: "deeperdarker:otherside"
+					id: "043A320E0C7AE0B6"
+					type: "dimension"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2A24DE09F9AC5DA2"]
+			icon: {
+				id: "deeperdarker:warden_chestplate"
+			}
+			id: "2DBE799509103D11"
+			rewards: [
+				{
+					id: "371A8251F6D31E06"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "2787F20C6F7D7E96"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "7CEFEE0D9D3D08C5"
+				item: { components: { "ftbfiltersystem:filter": "or(item(deeperdarker:warden_helmet)item(deeperdarker:warden_chestplate)item(deeperdarker:warden_leggings)item(deeperdarker:warden_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["38B52BC2FFCF46C8"]
+			icon: {
+				id: "eternal_starlight:orb_of_prophecy"
+			}
+			id: "749B898B990A4F59"
+			rewards: [
+				{
+					id: "1A07800FFE4057E5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1059D9EDBFA7BDEF"
+					table_id: 182755708717139279L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "13A585DF52E61D07"
+					item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }
+					type: "item"
+				}
+				{
+					dimension: "eternal_starlight:starlight"
+					id: "30D299EB6069F056"
+					type: "dimension"
+				}
+			]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["749B898B990A4F59"]
+			icon: {
+				id: "eternal_starlight:energy_sword"
+			}
+			id: "59E61C6A660424FE"
+			rewards: [
+				{
+					id: "4C779A74CCECC7F4"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "729B83E6B9E8EA3C"
+					table_id: 3589379009394471334L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "eternal_starlight:starlight_golem"
+				id: "7E6282B6157A083A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["59E61C6A660424FE"]
+			icon: {
+				id: "eternal_starlight:crescent_spear"
+			}
+			id: "45A05E9E248C3F43"
+			rewards: [
+				{
+					id: "600B475F6BBC4B97"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "10BE51DB175AC3E4"
+					table_id: 9024363937803675353L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "eternal_starlight:lunar_monstrosity"
+				id: "27D010857EA60FD8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.0d
+			y: -2.5d
+		}
+	]
+}

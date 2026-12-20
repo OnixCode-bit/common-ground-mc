@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "ks_fishofthieves_fish_plaque",
+  "name": {
+    "translate": "collapsible_groups.group.ks_fishofthieves_fish_plaque",
+    "fallback": "Fish Plaque"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "fishofthieves:acacia_fish_plaque"
+      },
+      {
+        "type": "item",
+        "id": "fishofthieves:bamboo_fish_plaque"
+      },
+      {
+        "type": "item",
+        "id": "fishofthieves:birch_fish_plaque"
+      },
+      {
+        "type": "item",
+        "id": "fishofthieves:cherry_fish_plaque"
+      },
+      {
+        "type": "item",
+        "id": "fishofthieves:crimson_fish_plaque"
+      },
+      {
+        "type": "item",
+        "id": "fishofthieves:dark_oak_fish_plaque"
+      },
+      {
+        "type": "item",
+        "id": "fishofthieves:jungle_fish_plaque"
+      },
+      {
+        "type": "item",
+        "id": "fishofthieves:mangrove_fish_plaque"
+      },
+      {
+        "type": "item",
+        "id": "fishofthieves:oak_fish_plaque"
+      },
+      {
+        "type": "item",
+        "id": "fishofthieves:spruce_fish_plaque"
+      },
+      {
+        "type": "item",
+        "id": "fishofthieves:warped_fish_plaque"
+      }
+    ]
+  }
+}

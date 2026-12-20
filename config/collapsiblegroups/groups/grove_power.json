@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "grove_power",
+  "name": {
+    "translate": "collapsible_groups.group.grove_power",
+    "fallback": "Grove Power"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveGeneratedPower",
+        "id": "roots:unity_power"
+      },
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveGeneratedPower",
+        "id": "roots:elemental_power"
+      },
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveGeneratedPower",
+        "id": "roots:animate_power"
+      },
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveGeneratedPower",
+        "id": "roots:twilight_power"
+      },
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveGeneratedPower",
+        "id": "roots:cultivation_power"
+      },
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveGeneratedPower",
+        "id": "roots:fungal_power"
+      },
+      {
+        "type": "mysticmods.roots.integration.jei.ingredient.grove.GroveGeneratedPower",
+        "id": "roots:wild_power"
+      }
+    ]
+  }
+}

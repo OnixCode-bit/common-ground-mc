@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "ks_icarus_dragon_wings",
+  "name": {
+    "translate": "collapsible_groups.group.ks_icarus_dragon_wings",
+    "fallback": "Dragon Wings"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "icarus:black_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:blue_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:brown_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:cyan_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:gray_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:green_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:light_blue_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:light_gray_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:lime_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:magenta_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:orange_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:pink_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:purple_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:red_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:white_dragon_wings"
+      },
+      {
+        "type": "item",
+        "id": "icarus:yellow_dragon_wings"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "ks_mcwstairs_terrace_stairs",
+  "name": {
+    "translate": "collapsible_groups.group.ks_mcwstairs_terrace_stairs",
+    "fallback": "Terrace Stairs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mcwstairs:acacia_terrace_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:birch_terrace_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:cherry_terrace_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:crimson_terrace_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:dark_oak_terrace_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:jungle_terrace_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:mangrove_terrace_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:oak_terrace_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:spruce_terrace_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mcwstairs:warped_terrace_stairs"
+      }
+    ]
+  }
+}

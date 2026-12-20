@@ -1,0 +1,252 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "botanypots"
+	group: "11126F25DD9ABA67"
+	icon: {
+		id: "botanypots:terracotta_botany_pot"
+	}
+	id: "70F7DBAFE5504244"
+	images: [ ]
+	order_index: 31
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "botanypots:terracotta_botany_pot"
+			}
+			id: "2330BB3F76132D2D"
+			rewards: [{
+				id: "3794CC8AA96BBD68"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "405AA632817CE2A7"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botanypots:terracotta_botany_pot)item(botanypots:bricks_botany_pot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["2330BB3F76132D2D"]
+			icon: {
+				id: "botanypots:terracotta_hopper_botany_pot"
+			}
+			id: "24BE8EA9604D07BB"
+			rewards: [{
+				id: "4EFCF93328B3FD84"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "4346E6BC0258952B"
+				item: { count: 1, id: "botanypots:terracotta_hopper_botany_pot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["2330BB3F76132D2D"]
+			icon: {
+				id: "botanypots:terracotta_waxed_botany_pot"
+			}
+			id: "391D80F6487F7846"
+			optional: true
+			rewards: [{
+				id: "7D2F9391669B2D16"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0002570BAFBC91FA"
+				item: { count: 1, id: "botanypots:terracotta_waxed_botany_pot" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["2330BB3F76132D2D"]
+			icon: {
+				id: "botanypots:stone_bricks_botany_pot"
+			}
+			id: "0E8449BA4A17136F"
+			optional: true
+			rewards: [{
+				id: "7B44F695F7DF7507"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "659BC1FACCB17364"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botanypots:stone_bricks_botany_pot)item(botanypots:quartz_bricks_botany_pot)item(botanypots:prismarine_bricks_botany_pot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["24BE8EA9604D07BB"]
+			icon: {
+				id: "botanypotstiers:elite_upgrade"
+			}
+			id: "34D6D844CCB91AE3"
+			rewards: [{
+				id: "1260BB0CF633F4E5"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0F8F3530E1302C12"
+				item: { count: 1, id: "botanypotstiers:elite_upgrade" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["34D6D844CCB91AE3"]
+			icon: {
+				id: "botanypotstiers:elite_terracotta_botany_pot"
+			}
+			id: "6AB5C669A1C561F0"
+			rewards: [{
+				id: "36923784BC29851C"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "2C12ADFCAD538642"
+				item: { count: 1, id: "botanypotstiers:elite_terracotta_botany_pot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6AB5C669A1C561F0"]
+			icon: {
+				id: "botanypotstiers:mega_upgrade"
+			}
+			id: "14444A4968E8DE60"
+			rewards: [{
+				id: "7B5A03ED6996B028"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "5CF505674B67C566"
+				item: { count: 1, id: "botanypotstiers:mega_upgrade" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["14444A4968E8DE60"]
+			icon: {
+				id: "botanypotstiers:mega_terracotta_botany_pot"
+			}
+			id: "39E471503BE1F8EE"
+			rewards: [{
+				id: "4AD8CE2AE718B7F2"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "7B2C2DA17D8A8E3D"
+				item: { count: 1, id: "botanypotstiers:mega_terracotta_botany_pot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["39E471503BE1F8EE"]
+			icon: {
+				id: "botanypotstiers:ultra_upgrade"
+			}
+			id: "0C59251BCA1E0DEC"
+			rewards: [{
+				id: "7D2449FC3C577226"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "072F2836ABC5651B"
+				item: { count: 1, id: "botanypotstiers:ultra_upgrade" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0C59251BCA1E0DEC"]
+			icon: {
+				id: "botanypotstiers:ultra_terracotta_botany_pot"
+			}
+			id: "0D2CF4A4509D3BB9"
+			rewards: [{
+				id: "7B6244BBB4A6635E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "22E8130400E93618"
+				item: { count: 1, id: "botanypotstiers:ultra_terracotta_botany_pot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0D2CF4A4509D3BB9"]
+			icon: {
+				id: "mysticalagriculture:inferium_essence"
+			}
+			id: "6C400D92E92C60F6"
+			optional: true
+			rewards: [{
+				id: "02CF3975D65024F6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "09410DB22A8BC907"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24BE8EA9604D07BB"]
+			icon: {
+				id: "minecraft:oak_sapling"
+			}
+			id: "2E980FC91BA861B6"
+			optional: true
+			rewards: [{
+				id: "69CCBF5CAEF83CDC"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0FC13384F9118EEC"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -17.5d
+		}
+	]
+}
