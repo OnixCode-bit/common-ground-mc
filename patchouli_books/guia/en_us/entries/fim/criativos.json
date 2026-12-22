@@ -11,7 +11,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "The chain: $(item)singularities$() of many materials, then the $(item)Supreme Singularity$(), then the $(item)Ultimate Ingot$(), then the $(item)Creative Alloy$(). The Creative Alloy needs thirteen components, each made by a process of its own mod: Fusion Crafting (Tech Core), Enchanting Apparatus (Arcane Essence), Infusion Altar (Creation Seed), Sequenced Assembly (Infinite Gear), Reaction Chamber (Network Crystal) an Occultism ritual (Dimensional Shard), the Powah Energizing Orb (Allthemodium Heart), the PneumaticCraft Pressure Chamber (Heart of Pure Energy) and the Industrial Foregoing Dissolution Chamber (Machine Ascendant Core) the Malum Spirit Infusion (Ascended Arsenal Core) and Create Mechanical Crafting (Blade Nexus, 25 final swords); Dragon Heart and Primordial Matter use the Elite Table. Each creative item asks for 2 Creative Alloys (8 for the infinite ones) plus end-game items from its own mod.$(br2)The 8 $(l:fim/componentes)components$(/l) join the mods together along the way."
+      "text": "The chain: $(item)singularities$() of many materials, then the $(item)Supreme Singularity$(), then the $(item)Ultimate Ingot$(), then the $(item)Creative Alloy$().$(br2)The Creative Alloy needs $(l:fim/componentes)13 components$(/l), each made by a process of its own mod. Each creative item asks for 2 Creative Alloys (8 for the infinite ones) plus end-game items from its own mod."
     }
   ]
 }

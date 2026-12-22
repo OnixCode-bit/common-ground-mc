@@ -1058,6 +1058,3839 @@
           }
         }
       ]
+    },
+    "sgjourney": {
+      "comment": "SG Journey (21/12, aprovado): os minérios brutos ficam sem EMC, então as receitas com cru (mistura de ferro e de cobre + naquadah, refinado = bloco de 9 crus) valem o equivalente em lingotes (cru = lingote, fornalha 1:1). Estados oxidados do bloco de naquadah copper: 1:1 com o base (oxidam no mundo, sem receita), como o cobre vanilla.",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "sgjourney:naquadah_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "sgjourney:refined_naquadah"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "sgjourney:naquadah_ingot"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:iron_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "sgjourney:naquadah_iron_alloy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "sgjourney:naquadah_ingot",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "sgjourney:naquadah_copper_alloy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "sgjourney:naquadah_copper_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "sgjourney:exposed_naquadah_copper_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "sgjourney:naquadah_copper_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "sgjourney:weathered_naquadah_copper_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "sgjourney:naquadah_copper_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "sgjourney:oxidized_naquadah_copper_block"
+          }
+        }
+      ]
+    },
+    "productivemetalworks": {
+      "comment": "Capacitor da fundição (21/12, aprovado em modo autônomo): o metal derretido não tem EMC e o `item_melting` não tem handler (ciclo de derreter e moldar), então a conversão gerada pelo `emc-energy` (1.000 mB de redstone derretida + tijolo refratário) fica sem ingrediente. Valor pelo custo da receita: 1.000 mB de redstone derretida = 10 de pó (a receita de derreter pó rende 100 mB por pó, `melting/dusts/redstone`) + o tijolo refratário da cor (18) = 658. Vale para as 16 cores do Productive Metalworks e as 18 do Dyenamics (as receitas de tingir fecham o ciclo sozinhas).",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_amber_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_amber_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_aquamarine_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_aquamarine_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_bubblegum_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_bubblegum_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_cherenkov_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_cherenkov_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_conifer_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_conifer_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_fluorescent_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_fluorescent_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_honey_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_honey_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_icy_blue_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_icy_blue_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_lavender_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_lavender_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_maroon_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_maroon_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_mint_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_mint_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_navy_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_navy_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_peach_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_peach_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_persimmon_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_persimmon_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_rose_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_rose_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_spring_green_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_spring_green_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_ultramarine_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_ultramarine_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "dyenamicsandfriends:productivemetalworks_wine_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "dyenamicsandfriends:productivemetalworks_wine_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:black_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:black_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:blue_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:blue_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:brown_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:brown_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:cyan_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:cyan_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:gray_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:gray_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:green_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:green_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:light_blue_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:light_blue_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:light_gray_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:light_gray_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:lime_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:lime_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:magenta_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:magenta_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:orange_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:orange_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:pink_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:pink_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:purple_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:purple_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:red_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:red_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:white_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:white_foundry_capacitor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "productivemetalworks:yellow_fire_bricks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "productivemetalworks:yellow_foundry_capacitor"
+          }
+        }
+      ]
+    },
+    "blocos_crus": {
+      "comment": "Blocos de minério cru (21/12, aprovado em modo autônomo): o `Raw-Ore-Blacklist` do ProjectE zera `c:raw_materials` por cima de qualquer valor, e o bloco (9 crus) ficava em 0 junto com os blocos comprimidos do AllTheCompressed e tudo que usa o bloco. Cada bloco vale 9 lingotes do mesmo metal (cru = lingote, fornalha 1:1; o lingote usado é o de menor EMC da tag `c:ingots/<metal>`). O cru continua em 0 (a lista negra vence), então o bloco não vira atalho: desfazer o bloco em 9 crus não gera EMC. Mod novo com bloco cru e lingote já valorado: repetir o grupo.",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "allthemodium:allthemodium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "allthemodium:raw_allthemodium_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:aluminum_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:raw_aluminum_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:aluminum_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "immersiveengineering:raw_block_aluminum"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:aluminum_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "xycraft_world:raw_aluminum_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "moremekanismprocessing:calorite_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "ad_astra:raw_calorite_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "undergarden:cloggrum_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "undergarden:raw_cloggrum_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:raw_copper_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:deepsilver_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:raw_deepsilver_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "moremekanismprocessing:desh_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "ad_astra:raw_desh_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "undergarden:froststeel_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "undergarden:raw_froststeel_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:gold_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:raw_gold_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "projectexpansion:ianthium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "projectexpansion:raw_ianthium_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "occultism:iesnium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "occultism:raw_iesnium_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:iridium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:raw_iridium_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:iron_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:raw_iron_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:lead_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:raw_lead_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:lead_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "immersiveengineering:raw_block_lead"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:lead_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "mekanism:block_raw_lead"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:nickel_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:raw_nickel_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:nickel_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "immersiveengineering:raw_block_nickel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:nickel_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "oritech:raw_nickel_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:osmium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:raw_osmium_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:osmium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "mekanism:block_raw_osmium"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "moremekanismprocessing:ostrum_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "ad_astra:raw_ostrum_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "galosphere:palladium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "galosphere:raw_palladium_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:platinum_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:raw_platinum_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:platinum_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "oritech:raw_platinum_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:silver_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:raw_silver_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:silver_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "iceandfire:raw_silver_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:silver_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "immersiveengineering:raw_block_silver"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:silver_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "mekmm:block_raw_silver"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:silver_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "occultism:raw_silver_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:silver_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "roots:raw_silver_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "astralsorcery:starmetal_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "astralsorcery:raw_starmetal_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:tin_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:raw_tin_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:tin_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "energizedpower:raw_tin_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:tin_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "mekanism:block_raw_tin"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "allthemodium:unobtainium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "allthemodium:raw_unobtainium_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:uranium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:raw_uranium_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:uranium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "bigreactors:raw_yellorium_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:uranium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "immersiveengineering:raw_block_uranium"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:uranium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "mekanism:block_raw_uranium"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:uranium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "oritech:raw_uranium_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "allthemodium:vibranium_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "allthemodium:raw_vibranium_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:zinc_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:raw_zinc_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:zinc_ingot",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "create:raw_zinc_block"
+          }
+        }
+      ]
+    },
+    "oxidacao": {
+      "comment": "Estados de oxidação e cera de blocos de mods (21/12, ciclo autônomo): o mapeador de oxidação do ProjectE só conhece os blocos de cobre do vanilla, então as lanternas de cobre coloridas do Additional Lanterns (126), as aviárias do Animal Pen, os botões do Friends & Foes e a argila de xisto do Pastel ficavam em 0 mesmo com o bloco base valorado. Cada estado (exposed, weathered, oxidized) vale 1:1 o base (oxida no mundo, sem receita); o estado encerado soma 1 favo de mel (15), como a receita de cera.",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:black_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:black_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:black_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:black_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:black_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:black_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:black_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:black_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:black_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:black_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:black_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:black_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:black_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:black_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:blue_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:blue_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:blue_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:blue_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:blue_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:blue_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:blue_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:blue_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:blue_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:blue_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:blue_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:blue_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:blue_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:blue_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:brown_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:brown_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:brown_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:brown_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:brown_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:brown_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:brown_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:brown_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:brown_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:brown_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:brown_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:brown_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:brown_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:brown_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:cyan_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:cyan_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:cyan_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:cyan_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:cyan_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:cyan_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:cyan_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:cyan_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:cyan_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:cyan_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:cyan_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:cyan_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:cyan_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:cyan_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_chain"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:exposed_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:gray_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:gray_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:gray_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:gray_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:gray_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:gray_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:gray_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:gray_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:gray_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:gray_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:gray_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:gray_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:gray_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:gray_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:green_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:green_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:green_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:green_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:green_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:green_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:green_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:green_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:green_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:green_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:green_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:green_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:green_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:green_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_blue_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_blue_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_blue_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_blue_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_blue_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_blue_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_blue_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_blue_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_blue_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_blue_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_blue_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_blue_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_blue_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_blue_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_gray_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_gray_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_gray_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_gray_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_gray_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_gray_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_gray_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_gray_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_gray_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_gray_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_gray_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_gray_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:light_gray_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:light_gray_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:lime_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:lime_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:lime_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:lime_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:lime_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:lime_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:lime_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:lime_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:lime_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:lime_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:lime_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:lime_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:lime_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:lime_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:magenta_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:magenta_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:magenta_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:magenta_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:magenta_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:magenta_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:magenta_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:magenta_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:magenta_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:magenta_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:magenta_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:magenta_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:magenta_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:magenta_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:orange_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:orange_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:orange_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:orange_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:orange_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:orange_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:orange_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:orange_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:orange_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:orange_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:orange_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:orange_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:orange_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:orange_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_chain"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:oxidized_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:pink_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:pink_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:pink_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:pink_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:pink_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:pink_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:pink_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:pink_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:pink_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:pink_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:pink_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:pink_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:pink_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:pink_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:purple_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:purple_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:purple_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:purple_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:purple_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:purple_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:purple_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:purple_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:purple_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:purple_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:purple_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:purple_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:purple_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:purple_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:red_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:red_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:red_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:red_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:red_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:red_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:red_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:red_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:red_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:red_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:red_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:red_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:red_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:red_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_chain"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:waxed_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_chain"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:waxed_exposed_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_chain"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:waxed_oxidized_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_chain"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:waxed_weathered_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_chain"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:weathered_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:white_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:white_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:white_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:white_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:white_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:white_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:white_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:white_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:white_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:white_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:white_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:white_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:white_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:white_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:yellow_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:yellow_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:yellow_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:yellow_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:yellow_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:yellow_waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:yellow_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:yellow_waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:yellow_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:yellow_waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:yellow_copper_lantern"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:yellow_waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "additionallanterns:yellow_copper_lantern"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "additionallanterns:yellow_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "animal_pen:copper_aviary"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "animal_pen:exposed_copper_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "animal_pen:copper_aviary"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "animal_pen:oxidized_copper_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "animal_pen:copper_aviary"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "animal_pen:waxed_copper_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "animal_pen:copper_aviary"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "animal_pen:waxed_exposed_copper_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "animal_pen:copper_aviary"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "animal_pen:waxed_oxidized_copper_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "animal_pen:copper_aviary"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "animal_pen:waxed_weathered_copper_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "animal_pen:copper_aviary"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "animal_pen:weathered_copper_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "friendsandfoes:copper_button"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "friendsandfoes:exposed_copper_button"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "friendsandfoes:copper_button"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "friendsandfoes:oxidized_copper_button"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "friendsandfoes:copper_button"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "friendsandfoes:waxed_exposed_copper_button"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "friendsandfoes:copper_button"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "friendsandfoes:waxed_oxidized_copper_button"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "friendsandfoes:copper_button"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "friendsandfoes:waxed_weathered_copper_button"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "friendsandfoes:copper_button"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "friendsandfoes:weathered_copper_button"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_shale_clay"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:exposed_polished_shale_clay"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_shale_clay_slab"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:exposed_polished_shale_clay_slab"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_shale_clay_stairs"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:exposed_polished_shale_clay_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shale_clay_brick_slab"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:exposed_shale_clay_brick_slab"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shale_clay_brick_stairs"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:exposed_shale_clay_brick_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shale_clay_bricks"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:exposed_shale_clay_bricks"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shale_clay_tile_slab"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:exposed_shale_clay_tile_slab"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shale_clay_tile_stairs"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:exposed_shale_clay_tile_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shale_clay_tiles"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:exposed_shale_clay_tiles"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_shale_clay"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:weathered_polished_shale_clay"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_shale_clay_slab"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:weathered_polished_shale_clay_slab"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_shale_clay_stairs"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:weathered_polished_shale_clay_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shale_clay_brick_slab"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:weathered_shale_clay_brick_slab"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shale_clay_brick_stairs"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:weathered_shale_clay_brick_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shale_clay_bricks"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:weathered_shale_clay_bricks"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shale_clay_tile_slab"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:weathered_shale_clay_tile_slab"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shale_clay_tile_stairs"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:weathered_shale_clay_tile_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shale_clay_tiles"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:weathered_shale_clay_tiles"
+          }
+        }
+      ]
+    },
+    "fluidos_extradelight": {
+      "comment": "Extra Delight: balde de fluido = 4 itens engarrafados (receitas *_to_bucket), 1.000 mB. O fluido vale o custo dos itens; sem isso toda receita que usa o fluido nasce inerte (EMC 0).",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:apple_cider",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:apple_cider_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:bbq_jar_item",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:bbq_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:bone_broth",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:broth_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:cactus_juice",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:cactus_juice_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:caramel_sauce",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:caramel_sauce_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:coffee",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:coffee_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:egg_mix",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:egg_mix_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:glow_berry_juice",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:glow_berry_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:grapefruit_juice",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:grapefruit_juice_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:gravy_boat_item",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:gravy_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:hot_cocoa",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:hot_cocoa_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:ketchup_jar_item",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:ketchup_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:lemon_juice",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:lemon_juice_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:lime_juice",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:lime_juice_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:mayo_jar_item",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:mayo_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:melon_juice",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:melon_juice_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:milkshake",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:milkshake_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:cooking_oil",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:oil_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:orange_juice",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:orange_juice_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:strawberry_juice",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:strawberry_juice_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:sweet_berry_juice",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:sweet_berry_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:tea",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:tea_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:tomato_juice",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:tomato_juice_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:vinegar",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:vinegar_fluid"
+          },
+          "count": 1000
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:whipped_cream",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "extradelight:whipped_cream_fluid"
+          },
+          "count": 1000
+        }
+      ]
     }
   }
 }

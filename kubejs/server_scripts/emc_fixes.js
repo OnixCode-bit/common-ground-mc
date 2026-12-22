@@ -9,12 +9,13 @@ const KS_EMC_FIXES = {
   'supplementaries:rope': 24,
   'undergarden:rogdorium_nugget': 512,
   'oritech:small_uranium_dust': 455,
-  'ad_astra:raw_desh': 1024,
-  'ad_astra:raw_ostrum': 2048,
-  'ad_astra:raw_calorite': 4096,
+  'minecraft:gilded_blackstone': 0,
+  'ad_astra:raw_desh': 0,
+  'ad_astra:raw_ostrum': 0,
+  'ad_astra:raw_calorite': 0,
   'eternal_starlight:raw_deepsilver': 512,
   'malum:cthonic_gold': 2048,
-  'galosphere:raw_palladium': 2048,
+  'galosphere:raw_palladium': 0,
 }
 
 const KS_SG_BLUEPRINTS = ['arrow', 'axe', 'binding', 'boots', 'bow', 'bracelet', 'chestplate', 'coating', 'cord',

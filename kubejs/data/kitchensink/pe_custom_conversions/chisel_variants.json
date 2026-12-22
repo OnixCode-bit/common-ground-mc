@@ -18011,13 +18011,13 @@
       ]
     },
     "rechiseled/andesite": {
-      "comment": "grupo de cinzel rechiseled:andesite (base create:andesite_pillar)",
+      "comment": "grupo de cinzel rechiseled:andesite (base minecraft:andesite)",
       "conversions": [
         {
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18029,7 +18029,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18041,7 +18041,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18053,7 +18053,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18065,7 +18065,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18077,7 +18077,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18089,7 +18089,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18101,7 +18101,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18113,7 +18113,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18125,7 +18125,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18137,7 +18137,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18149,7 +18149,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18161,7 +18161,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18173,7 +18173,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18185,7 +18185,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18197,7 +18197,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18209,7 +18209,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18221,7 +18221,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18233,7 +18233,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18245,7 +18245,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18257,7 +18257,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18269,7 +18269,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -18281,7 +18281,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:andesite_pillar"
+              "id": "minecraft:andesite"
             }
           ],
           "output": {
@@ -22387,6 +22387,32 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "minecraft:blackstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:blackstone_slab",
+            "amount": 2
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:polished_blackstone_bricks"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:polished_blackstone_brick_slab",
+            "amount": 2
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "rechiseled:blackstone_brick_pattern"
             }
           ],
@@ -22531,6 +22557,19 @@
           "output": {
             "type": "projecte:item",
             "id": "rechiseled:blackstone_diagonal_bricks_stairs_connecting"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:polished_blackstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:polished_blackstone_slab",
+            "amount": 2
           }
         },
         {
@@ -34236,13 +34275,13 @@
       ]
     },
     "rechiseled/diorite": {
-      "comment": "grupo de cinzel rechiseled:diorite (base create:cut_diorite)",
+      "comment": "grupo de cinzel rechiseled:diorite (base minecraft:diorite)",
       "conversions": [
         {
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34254,7 +34293,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34266,7 +34305,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34278,7 +34317,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34290,7 +34329,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34302,7 +34341,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34314,7 +34353,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34326,7 +34365,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34338,7 +34377,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34350,7 +34389,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34362,7 +34401,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34374,7 +34413,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34386,7 +34425,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34398,7 +34437,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34410,7 +34449,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34422,7 +34461,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34434,7 +34473,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34446,7 +34485,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34458,7 +34497,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34470,7 +34509,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34482,7 +34521,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34494,7 +34533,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -34506,7 +34545,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_diorite"
+              "id": "minecraft:diorite"
             }
           ],
           "output": {
@@ -39607,13 +39646,13 @@
       ]
     },
     "rechiseled/granite": {
-      "comment": "grupo de cinzel rechiseled:granite (base create:cut_granite)",
+      "comment": "grupo de cinzel rechiseled:granite (base minecraft:granite)",
       "conversions": [
         {
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39625,7 +39664,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39637,7 +39676,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39649,7 +39688,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39661,7 +39700,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39673,7 +39712,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39685,7 +39724,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39697,7 +39736,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39709,7 +39748,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39721,7 +39760,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39733,7 +39772,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39745,7 +39784,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39757,7 +39796,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39769,7 +39808,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39781,7 +39820,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39793,7 +39832,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39805,7 +39844,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39817,7 +39856,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39829,7 +39868,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39841,7 +39880,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39853,7 +39892,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39865,7 +39904,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -39877,7 +39916,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_granite"
+              "id": "minecraft:granite"
             }
           ],
           "output": {
@@ -64671,13 +64710,13 @@
       ]
     },
     "rechiseledcreate/calcite": {
-      "comment": "grupo de cinzel rechiseledcreate:calcite (base create:calcite_pillar)",
+      "comment": "grupo de cinzel rechiseledcreate:calcite (base minecraft:calcite)",
       "conversions": [
         {
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:calcite_pillar"
+              "id": "minecraft:calcite"
             }
           ],
           "output": {
@@ -64689,7 +64728,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:calcite_pillar"
+              "id": "minecraft:calcite"
             }
           ],
           "output": {
@@ -65223,13 +65262,13 @@
       ]
     },
     "rechiseledcreate/deepslate": {
-      "comment": "grupo de cinzel rechiseledcreate:deepslate (base create:cut_deepslate)",
+      "comment": "grupo de cinzel rechiseledcreate:deepslate (base minecraft:deepslate)",
       "conversions": [
         {
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_deepslate"
+              "id": "minecraft:deepslate"
             }
           ],
           "output": {
@@ -65241,7 +65280,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_deepslate"
+              "id": "minecraft:deepslate"
             }
           ],
           "output": {
@@ -65302,13 +65341,13 @@
       ]
     },
     "rechiseledcreate/dripstone": {
-      "comment": "grupo de cinzel rechiseledcreate:dripstone (base create:cut_dripstone)",
+      "comment": "grupo de cinzel rechiseledcreate:dripstone (base minecraft:dripstone_block)",
       "conversions": [
         {
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_dripstone"
+              "id": "minecraft:dripstone_block"
             }
           ],
           "output": {
@@ -65320,7 +65359,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_dripstone"
+              "id": "minecraft:dripstone_block"
             }
           ],
           "output": {
@@ -66567,13 +66606,13 @@
       ]
     },
     "rechiseledcreate/tuff": {
-      "comment": "grupo de cinzel rechiseledcreate:tuff (base create:cut_tuff)",
+      "comment": "grupo de cinzel rechiseledcreate:tuff (base minecraft:tuff)",
       "conversions": [
         {
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_tuff"
+              "id": "minecraft:tuff"
             }
           ],
           "output": {
@@ -66585,7 +66624,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:cut_tuff"
+              "id": "minecraft:tuff"
             }
           ],
           "output": {

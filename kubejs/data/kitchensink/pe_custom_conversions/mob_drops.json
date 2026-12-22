@@ -49,6 +49,11 @@
       },
       {
         "type": "projecte:item",
+        "id": "aquamirae:fin",
+        "emc_value": 9
+      },
+      {
+        "type": "projecte:item",
         "id": "aquamirae:frozen_key",
         "emc_value": 92
       },
@@ -449,8 +454,58 @@
       },
       {
         "type": "projecte:item",
+        "id": "dungeonsdelight:bogged_brain",
+        "emc_value": 74
+      },
+      {
+        "type": "projecte:item",
+        "id": "dungeonsdelight:brined_flesh",
+        "emc_value": 313
+      },
+      {
+        "type": "projecte:item",
+        "id": "dungeonsdelight:bug_chops",
+        "emc_value": 56
+      },
+      {
+        "type": "projecte:item",
+        "id": "dungeonsdelight:ghast_tentacle",
+        "emc_value": 46
+      },
+      {
+        "type": "projecte:item",
+        "id": "dungeonsdelight:gritty_flesh",
+        "emc_value": 313
+      },
+      {
+        "type": "projecte:item",
+        "id": "dungeonsdelight:marbled_meat",
+        "emc_value": 37
+      },
+      {
+        "type": "projecte:item",
         "id": "dungeonsdelight:rotbulb",
         "emc_value": 36
+      },
+      {
+        "type": "projecte:item",
+        "id": "dungeonsdelight:silverfish_abdomen",
+        "emc_value": 37
+      },
+      {
+        "type": "projecte:item",
+        "id": "dungeonsdelight:sniffer_shank",
+        "emc_value": 86
+      },
+      {
+        "type": "projecte:item",
+        "id": "dungeonsdelight:spider_meat",
+        "emc_value": 14
+      },
+      {
+        "type": "projecte:item",
+        "id": "dungeonsdelight:volaille",
+        "emc_value": 92
       },
       {
         "type": "projecte:item",

@@ -1,0 +1,252 @@
+{
+  "comment": "EMC dos troncos e blocos descascados que valiam menos que as próprias tábuas (22/12). O tronco vale 32 e o descascado saía a 16 no export de 18:07 (Regions Unexplored, Ad Astra glacian, Allthemodium demonic e soul), mas rende 4 tábuas (32) na bancada; os demais mods estão em #minecraft:logs, fixo em 32. O Powdery descascado saía a 1: a tábua de corte do Farmer's Delight devolve o descascado mais 1 palha (1 EMC) e o ProjectE dá o mesmo valor às duas saídas. Fixa no valor do bloco de origem, como bamboo.json. Editado à mão.",
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "id": "ad_astra:stripped_glacian_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "allthemodium:stripped_demonic_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "allthemodium:stripped_soul_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_bamboo_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_baobab_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_baobab_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_blackwood_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_blackwood_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_blue_bioshroom_hyphae",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_blue_bioshroom_stem",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_brimwood_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_brimwood_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_cobalt_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_cobalt_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_cypress_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_cypress_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_dead_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_dead_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_eucalyptus_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_eucalyptus_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_green_bioshroom_hyphae",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_green_bioshroom_stem",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_joshua_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_joshua_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_kapok_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_kapok_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_larch_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_larch_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_magnolia_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_magnolia_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_maple_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_maple_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_palm_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_palm_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_pine_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_pine_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_pink_bioshroom_hyphae",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_pink_bioshroom_stem",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_redwood_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_redwood_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_socotra_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_socotra_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_willow_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_willow_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_wisteria_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_wisteria_wood",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_yellow_bioshroom_hyphae",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "regions_unexplored:stripped_yellow_bioshroom_stem",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "mynethersdelight:stripped_powdery_block",
+        "emc_value": 288
+      }
+    ]
+  }
+}

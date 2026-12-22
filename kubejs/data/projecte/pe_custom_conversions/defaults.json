@@ -1,6 +1,6 @@
 {
   "replace": true,
-  "comment": "Sobrescrita de data/projecte/pe_custom_conversions/defaults.json do ProjectE 1.1.0 (08/12, decisão do usuário: item com receita vale o custo da receita mais barata). Igual ao original, MENOS o valor fixo de 16 itens que receitas do pack fazem mais barato (exploit: fabricar barato e queimar pelo valor fixo): wild_armor_trim_smithing_template, music_disc_creator, trident, sculk_catalyst, ghast_tear, ender_pearl, prismarine_crystals, gunpowder, spider_eye, obsidian, porkchop, soul_sand, slime_ball, clay_ball, pointed_dripstone, string. Ficam fixos: carvão (âncora de energia, 128) e cogumelos vermelho/marrom (o caminho barato é a tag c:mushrooms, que o ProjectE avalia como ~0 e zeraria o item). Atualizar se o ProjectE mudar o arquivo. | Regressão corrigida: 12 desses itens caíram a 0 porque derreter/moldar fluidos forma ciclos com ganho (ex.: Evolved Mekanism derrete slime_ball em 90 mB, Productive Metalworks em 100 mB e molda 100 mB -> 1 bola), e o ProjectE leva o valor a ~0. Eles voltam a ser fixos, mas ao CUSTO DA RECEITA mais barata (não o valor antigo do ProjectE): gunpowder 20, ender_pearl 32, ghast_tear 49, soul_sand 1, prismarine_crystals 256, spider_eye 8, obsidian 20, porkchop 38, slime_ball 8, clay_ball 14, pointed_dripstone 11, string 3. | 08/12 (custo da receita, ganho > 10 EMC era exploit): magma_block 128 -> 32 (4 cremes de magma). No FIM da lista, entradas de item que vencem a tag de mesmo arquivo (o ProjectE aplica values.before em ordem e o último vence): blaze_rod 394 (osso + 250 mB de sangue, EvilCraft), batata/cenoura 15 e beterraba 29 (silvestres do Farmer's Delight + energia), lã branca 12 (4 linhas), fatias de batata 8, flores de azaleia 1, sementes de trigo 1 (grama na tábua de corte). Sela 192 -> 163 (5 couros + linha), batata venenosa 64 -> 8 (fatias de batata). | 12/12 (decisão do usuário D6.2): #minecraft:planks = 8 saiu dos fixos e VOLTOU no mesmo dia (decisão do usuário): sem o fixo, a reciclagem de madeira (serraria do Energized Power/IE e salvamento do Farmer's Delight transformam portas, cercas, alçapões e ferramentas em tábuas; o Sawmill faz essas peças com desconto) forma ciclo com ganho e o ProjectE zerou 877 das 893 tábuas e ~20 mil derivados (73.930 -> 52.156 itens com EMC). | 12/12 (decisão do usuário D6.1, docs/emc-d61.md): saíram andesito, pedra-negra, obsidiana chorosa, granito, pedregulho e etiqueta, que têm receita legítima mais barata.",
+  "comment": "Sobrescrita de data/projecte/pe_custom_conversions/defaults.json do ProjectE 1.1.0 (08/12, decisão do usuário: item com receita vale o custo da receita mais barata). Igual ao original, MENOS o valor fixo de 16 itens que receitas do pack fazem mais barato (exploit: fabricar barato e queimar pelo valor fixo): wild_armor_trim_smithing_template, music_disc_creator, trident, sculk_catalyst, ghast_tear, ender_pearl, prismarine_crystals, gunpowder, spider_eye, obsidian, porkchop, soul_sand, slime_ball, clay_ball, pointed_dripstone, string. Ficam fixos: carvão (âncora de energia, 128) e cogumelos vermelho/marrom (o caminho barato é a tag c:mushrooms, que o ProjectE avalia como ~0 e zeraria o item). Atualizar se o ProjectE mudar o arquivo. | Regressão corrigida: 12 desses itens caíram a 0 porque derreter/moldar fluidos forma ciclos com ganho (ex.: Evolved Mekanism derrete slime_ball em 90 mB, Productive Metalworks em 100 mB e molda 100 mB -> 1 bola), e o ProjectE leva o valor a ~0. Eles voltam a ser fixos, mas ao CUSTO DA RECEITA mais barata (não o valor antigo do ProjectE): gunpowder 20, ender_pearl 32, ghast_tear 49, soul_sand 1, prismarine_crystals 256, spider_eye 8, obsidian 20, porkchop 38, slime_ball 8, clay_ball 14, pointed_dripstone 11, string 3. | 08/12 (custo da receita, ganho > 10 EMC era exploit): magma_block 128 -> 32 (4 cremes de magma). No FIM da lista, entradas de item que vencem a tag de mesmo arquivo (o ProjectE aplica values.before em ordem e o último vence): blaze_rod 394 (osso + 250 mB de sangue, EvilCraft), batata/cenoura 15 e beterraba 29 (silvestres do Farmer's Delight + energia), lã branca 12 (4 linhas), fatias de batata 8, flores de azaleia 1, sementes de trigo 1 (grama na tábua de corte). Sela 192 -> 163 (5 couros + linha), batata venenosa 64 -> 8 (fatias de batata). | 12/12 (decisão do usuário D6.2): #minecraft:planks = 8 saiu dos fixos e VOLTOU no mesmo dia (decisão do usuário): sem o fixo, a reciclagem de madeira (serraria do Energized Power/IE e salvamento do Farmer's Delight transformam portas, cercas, alçapões e ferramentas em tábuas; o Sawmill faz essas peças com desconto) forma ciclo com ganho e o ProjectE zerou 877 das 893 tábuas e ~20 mil derivados (73.930 -> 52.156 itens com EMC). | 12/12 (decisão do usuário D6.1, docs/emc-d61.md): saíram andesito, pedra-negra, obsidiana chorosa, granito, pedregulho e etiqueta, que têm receita legítima mais barata. | 21/12 (laços de ganho da auditoria): lã tingida (tag minecraft:wool) 48 -> 12 (igual à branca: tingir é 1:1); membrana de fantasma 192 -> 11 (asas de morcego viram membrana 1:1, 4 mods); bola de argila 14 -> 1 (a lama vira argila 1:1 em 5 mods e a lama é terra + garrafa d'água).",
   "groups": {
     "chainmail": {
       "comment": "Propagate iron armor values to chainmail armor as they are close enough that their difficulties balance out.",
@@ -1711,7 +1711,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 192,
+        "emc_value": 11,
         "id": "minecraft:phantom_membrane"
       },
       {
@@ -1931,7 +1931,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 48,
+        "emc_value": 12,
         "tag": "minecraft:wool"
       },
       {
@@ -2096,7 +2096,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 14,
+        "emc_value": 1,
         "id": "minecraft:clay_ball"
       },
       {

@@ -29,12 +29,12 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 16,
+        "emc_value": 8,
         "id": "minecraft:bamboo_door"
       },
       {
         "type": "projecte:item",
-        "emc_value": 13,
+        "emc_value": 8,
         "id": "minecraft:bamboo_fence"
       },
       {
@@ -54,7 +54,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 16,
+        "emc_value": 8,
         "id": "minecraft:bamboo_pressure_plate"
       },
       {
@@ -64,7 +64,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 17,
+        "emc_value": 8,
         "id": "minecraft:bamboo_sign"
       },
       {
@@ -74,12 +74,12 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 12,
+        "emc_value": 8,
         "id": "minecraft:bamboo_stairs"
       },
       {
         "type": "projecte:item",
-        "emc_value": 24,
+        "emc_value": 8,
         "id": "minecraft:bamboo_trapdoor"
       },
       {
@@ -99,7 +99,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 7,
         "id": "minecraft:black_glazed_terracotta"
       },
       {
@@ -109,7 +109,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 5,
         "id": "minecraft:black_terracotta"
       },
       {
@@ -119,22 +119,22 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 16,
+        "emc_value": 1,
         "id": "minecraft:blue_dye"
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 7,
         "id": "minecraft:blue_glazed_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 9,
+        "emc_value": 1,
         "id": "minecraft:blue_ice"
       },
       {
         "type": "projecte:item",
-        "emc_value": 3,
+        "emc_value": 1,
         "id": "minecraft:blue_stained_glass"
       },
       {
@@ -144,7 +144,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 5,
         "id": "minecraft:blue_terracotta"
       },
       {
@@ -184,17 +184,17 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 64,
+        "emc_value": 1,
         "id": "minecraft:brown_dye"
       },
       {
         "type": "projecte:item",
-        "emc_value": 72,
+        "emc_value": 7,
         "id": "minecraft:brown_glazed_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 72,
+        "emc_value": 5,
         "id": "minecraft:brown_terracotta"
       },
       {
@@ -229,7 +229,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 64,
+        "emc_value": 4,
         "id": "minecraft:clay"
       },
       {
@@ -259,17 +259,17 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 65,
+        "emc_value": 7,
         "id": "minecraft:cyan_glazed_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 2,
+        "emc_value": 1,
         "id": "minecraft:cyan_stained_glass"
       },
       {
         "type": "projecte:item",
-        "emc_value": 65,
+        "emc_value": 5,
         "id": "minecraft:cyan_terracotta"
       },
       {
@@ -389,7 +389,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 7,
         "id": "minecraft:gray_glazed_terracotta"
       },
       {
@@ -399,27 +399,27 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 5,
         "id": "minecraft:gray_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 8,
+        "emc_value": 1,
         "id": "minecraft:green_dye"
       },
       {
         "type": "projecte:item",
-        "emc_value": 65,
+        "emc_value": 7,
         "id": "minecraft:green_glazed_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 2,
+        "emc_value": 1,
         "id": "minecraft:green_stained_glass"
       },
       {
         "type": "projecte:item",
-        "emc_value": 65,
+        "emc_value": 5,
         "id": "minecraft:green_terracotta"
       },
       {
@@ -441,6 +441,11 @@
         "type": "projecte:item",
         "emc_value": 2624,
         "id": "minecraft:hopper_minecart"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "minecraft:ice"
       },
       {
         "type": "projecte:item",
@@ -494,7 +499,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 7,
         "id": "minecraft:light_blue_glazed_terracotta"
       },
       {
@@ -504,7 +509,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 5,
         "id": "minecraft:light_blue_terracotta"
       },
       {
@@ -514,7 +519,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 7,
         "id": "minecraft:light_gray_glazed_terracotta"
       },
       {
@@ -524,42 +529,42 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 5,
         "id": "minecraft:light_gray_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 12,
+        "emc_value": 1,
         "id": "minecraft:lime_dye"
       },
       {
         "type": "projecte:item",
-        "emc_value": 65,
+        "emc_value": 7,
         "id": "minecraft:lime_glazed_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 2,
+        "emc_value": 1,
         "id": "minecraft:lime_stained_glass"
       },
       {
         "type": "projecte:item",
-        "emc_value": 65,
+        "emc_value": 5,
         "id": "minecraft:lime_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 65,
+        "emc_value": 7,
         "id": "minecraft:magenta_glazed_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 2,
+        "emc_value": 1,
         "id": "minecraft:magenta_stained_glass"
       },
       {
         "type": "projecte:item",
-        "emc_value": 65,
+        "emc_value": 5,
         "id": "minecraft:magenta_terracotta"
       },
       {
@@ -624,12 +629,12 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 7,
         "id": "minecraft:orange_glazed_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 3,
+        "emc_value": 1,
         "id": "minecraft:orange_stained_glass"
       },
       {
@@ -639,12 +644,12 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 5,
         "id": "minecraft:orange_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 9,
+        "emc_value": 1,
         "id": "minecraft:packed_ice"
       },
       {
@@ -654,12 +659,12 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 4,
+        "emc_value": 1,
         "id": "minecraft:pink_dye"
       },
       {
         "type": "projecte:item",
-        "emc_value": 64,
+        "emc_value": 7,
         "id": "minecraft:pink_glazed_terracotta"
       },
       {
@@ -669,7 +674,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 64,
+        "emc_value": 5,
         "id": "minecraft:pink_terracotta"
       },
       {
@@ -734,12 +739,12 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 7,
         "id": "minecraft:purple_glazed_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 3,
+        "emc_value": 1,
         "id": "minecraft:purple_stained_glass"
       },
       {
@@ -749,17 +754,17 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 5,
         "id": "minecraft:purple_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 7,
         "id": "minecraft:red_glazed_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 3,
+        "emc_value": 1,
         "id": "minecraft:red_stained_glass"
       },
       {
@@ -769,7 +774,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 5,
         "id": "minecraft:red_terracotta"
       },
       {
@@ -849,7 +854,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 64,
+        "emc_value": 5,
         "id": "minecraft:terracotta"
       },
       {
@@ -874,7 +879,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 7,
         "id": "minecraft:white_glazed_terracotta"
       },
       {
@@ -884,22 +889,22 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 5,
         "id": "minecraft:white_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 16,
+        "emc_value": 1,
         "id": "minecraft:yellow_dye"
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 7,
         "id": "minecraft:yellow_glazed_terracotta"
       },
       {
         "type": "projecte:item",
-        "emc_value": 3,
+        "emc_value": 1,
         "id": "minecraft:yellow_stained_glass"
       },
       {
@@ -909,7 +914,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 66,
+        "emc_value": 5,
         "id": "minecraft:yellow_terracotta"
       }
     ]

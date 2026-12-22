@@ -1,5 +1,5 @@
 {
-  "comment": "EMC fixo SÓ de metais sem custo de receita (regra do usuário, 07/12: item com receita vale o custo da receita). Pó dos metais base = lingote (06/12), urânio incluído (lingote = 4096, padrão do ProjectE); irídio 8192 (metal base de minério, sem receita: em 07/12 saiu por engano e ficou sem EMC). Allthemodium, vibranium e unobtainium: lingote e pó (valores de 29/11), bloco/pepita/placa derivam pelas receitas. Ligas (aço, latão, bronze, constantan, electrum, invar, signalum, lumium, enderium) saíram em 07/12: o ProjectE calcula pela receita mais barata (com valor fixo, a receita saía por metade e dava EMC infinito). Gemas, sal e enxofre ficam em server_scripts/emc_ato_materials.js. 08/12: gemas (rubi, safira, peridoto 2048; cinábrio, fluorita 256), enxofre 64 e sal 32 (valores aprovados em 06/12) saíram do setEMC de emc_ato_materials.js para values.before por tag: a sobrescrita de c:raw_materials (kubejs/data/c/tags/item/raw_materials.json) tira as tags de gema/pó que o ATO põe lá, então o Raw-Ore-Blacklist não as zera mais e o valor propaga nas receitas.",
+  "comment": "EMC fixo SÓ de metais sem custo de receita (regra do usuário, 07/12: item com receita vale o custo da receita). Pó dos metais base = lingote (06/12), urânio incluído (lingote = 4096, padrão do ProjectE); irídio 8192 (metal base de minério, sem receita: em 07/12 saiu por engano e ficou sem EMC). Allthemodium, vibranium e unobtainium: lingote e pó (valores de 29/11), bloco/pepita/placa derivam pelas receitas. Ligas (aço, latão, bronze, constantan, electrum, invar, signalum, lumium, enderium) saíram em 07/12: o ProjectE calcula pela receita mais barata (com valor fixo, a receita saía por metade e dava EMC infinito). Gemas, sal e enxofre ficam em server_scripts/emc_ato_materials.js. 08/12: gemas (rubi, safira, peridoto 2048; cinábrio, fluorita 256), enxofre 64 e sal 32 (valores aprovados em 06/12) saíram do setEMC de emc_ato_materials.js para values.before por tag: a sobrescrita de c:raw_materials (kubejs/data/c/tags/item/raw_materials.json) tira as tags de gema/pó que o ATO põe lá, então o Raw-Ore-Blacklist não as zera mais e o valor propaga nas receitas. 21/12: cadeia de processamento do Mekanism/ATO (cristal, estilhaço, torrão e pó sujo, 13 metais) vale o PÓ do metal (c:crystals, c:shards, c:clumps, c:dirty_dusts): cada etapa é 1:1 em itens, e o pó sujo a 68 contra o pó a 256 dava ~188 EMC por ciclo comprando o pó sujo na mesa de transmutação e processando no Mekanism. 21/12 (2): a mesma cadeia (pó sujo, torrão, estilhaço, cristal) para allthemodium, vibranium e unobtainium (o pó sujo valia 158.840 contra 1.048.576 do pó) e para desh, ostrum, calorite e palladium (pó = lingote); os brutos desses sete saíram do EMC (emc_fixes.js e emc_endgame.js): o Mekanism e o martelo rendem 2 pós por bruto, e bruto = lingote dava um lingote de lucro por ciclo. 21/12 (3, REVISTO em 21/12 (4): voltou a 4096 e as duas receitas de redstone -> pó pequeno saíram em recipe_fixes.js; o texto seguinte registra o motivo): URÂNIO 4096 -> 576: Oritech (centrífuga) e Create (lavagem) fazem 1 pó pequeno de urânio de 1 redstone (64) e 9 pós pequenos fazem 1 pó; 9 redstones (576) rendiam 4096 (+3520 por ciclo). Lingote (era 4096 pelo ProjectE), pó e a cadeia valem 576; os derivados caem junto. Voltar a 4096 só se a receita sair do jogo. Pós de gema: esmeralda 16384 (Occultism e Synergy valiam 8192, comprar o pó e prensar dava a gema por metade) e quartzo 256 (Synergy 128). Lingotes de desh, ostrum, calorite e palladium também por tag: o do Mekanism Processing valia 1017/2043/4095/2043 contra 1024/2048/4096/2048 do Ad Astra e do Galosphere.",
   "values": {
     "before": [
       {
@@ -136,6 +136,456 @@
         "type": "projecte:item",
         "tag": "c:dusts/salt",
         "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:dirty_dusts/aluminum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:clumps/aluminum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:shards/aluminum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:crystals/aluminum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:dirty_dusts/copper"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:clumps/copper"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:shards/copper"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:crystals/copper"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:dirty_dusts/gold"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:clumps/gold"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:shards/gold"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:crystals/gold"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "tag": "c:dirty_dusts/iron"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "tag": "c:clumps/iron"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "tag": "c:shards/iron"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "tag": "c:crystals/iron"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:dirty_dusts/lead"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:clumps/lead"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:shards/lead"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:crystals/lead"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "tag": "c:dirty_dusts/nickel"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "tag": "c:clumps/nickel"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "tag": "c:shards/nickel"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "tag": "c:crystals/nickel"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:dirty_dusts/osmium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:clumps/osmium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:shards/osmium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:crystals/osmium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:dirty_dusts/platinum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:clumps/platinum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:shards/platinum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:crystals/platinum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:dirty_dusts/silver"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:clumps/silver"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:shards/silver"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:crystals/silver"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "tag": "c:dirty_dusts/tin"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "tag": "c:clumps/tin"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "tag": "c:shards/tin"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "tag": "c:crystals/tin"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:dirty_dusts/uranium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:clumps/uranium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:shards/uranium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:crystals/uranium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:dirty_dusts/zinc"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:clumps/zinc"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:shards/zinc"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "tag": "c:crystals/zinc"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8192,
+        "tag": "c:dirty_dusts/iridium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8192,
+        "tag": "c:clumps/iridium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8192,
+        "tag": "c:shards/iridium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8192,
+        "tag": "c:crystals/iridium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65536,
+        "tag": "c:dirty_dusts/allthemodium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65536,
+        "tag": "c:clumps/allthemodium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65536,
+        "tag": "c:shards/allthemodium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 65536,
+        "tag": "c:crystals/allthemodium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 262144,
+        "tag": "c:dirty_dusts/vibranium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 262144,
+        "tag": "c:clumps/vibranium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 262144,
+        "tag": "c:shards/vibranium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 262144,
+        "tag": "c:crystals/vibranium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1048576,
+        "tag": "c:dirty_dusts/unobtainium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1048576,
+        "tag": "c:clumps/unobtainium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1048576,
+        "tag": "c:shards/unobtainium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1048576,
+        "tag": "c:crystals/unobtainium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "tag": "c:dusts/desh"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "tag": "c:dirty_dusts/desh"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "tag": "c:clumps/desh"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "tag": "c:shards/desh"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "tag": "c:crystals/desh"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:dusts/ostrum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:dirty_dusts/ostrum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:clumps/ostrum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:shards/ostrum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:crystals/ostrum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:dusts/calorite"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:dirty_dusts/calorite"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:clumps/calorite"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:shards/calorite"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:crystals/calorite"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:dusts/palladium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:dirty_dusts/palladium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:clumps/palladium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:shards/palladium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:crystals/palladium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16384,
+        "tag": "c:dusts/emerald"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "tag": "c:dusts/quartz"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "tag": "c:ingots/desh"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:ingots/ostrum"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "tag": "c:ingots/calorite"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "tag": "c:ingots/palladium"
       }
     ]
   }

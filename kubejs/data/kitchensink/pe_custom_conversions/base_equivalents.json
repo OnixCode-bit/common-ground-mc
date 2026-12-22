@@ -8,6 +8,30 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "utilitarian:tiny_charcoal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "actuallyadditions:tiny_charcoal"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "utilitarian:tiny_coal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "actuallyadditions:tiny_coal"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "spider_overhaul:ice_shard"
             }
           ],
@@ -134,6 +158,30 @@
           "output": {
             "type": "projecte:item",
             "id": "chemlib:cobalt_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "galosphere:palladium_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "chemlib:palladium_ingot"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "galosphere:palladium_nugget"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "chemlib:palladium_nugget"
           }
         },
         {
@@ -848,6 +896,18 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "extradelight:tea"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "croptopia:tea"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "pamhc2foodextended:tortillaitem"
             }
           ],
@@ -1052,6 +1112,30 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "extradelight:miso_paste_item"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "doggytalents:miso_paste"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:natto_item"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "doggytalents:natto"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "culturaldelights:tofu"
             }
           ],
@@ -1208,6 +1292,18 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "oritech:silicon_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "energizedpower:silicon_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "synergy:stone_pebble"
             }
           ],
@@ -1220,7 +1316,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "mahoutsukai:powdered_quartz"
+              "id": "enderio:powdered_quartz"
             }
           ],
           "output": {
@@ -1772,6 +1868,18 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "doggytalents:miso_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:miso_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "croptopia:nougat"
             }
           ],
@@ -2132,6 +2240,18 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "croptopia:burrito"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "herbsandharvest:burrito"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "croptopia:butter"
             }
           ],
@@ -2240,6 +2360,30 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "extradelight:corn_chowder"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "herbsandharvest:corn_chowder"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:corn_kernels"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "herbsandharvest:corn_kernels"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "croptopia:cucumber_seed"
             }
           ],
@@ -2258,6 +2402,30 @@
           "output": {
             "type": "projecte:item",
             "id": "herbsandharvest:eggplant_seeds"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:graham_cracker"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "herbsandharvest:graham_crackers"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "croptopia:greenbean"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "herbsandharvest:green_bean"
           }
         },
         {
@@ -2468,6 +2636,18 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "extradelight:muffin_sweet_berry"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "herbsandharvest:sweet_berry_muffin"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "expandeddelight:sweet_potato"
             }
           ],
@@ -2522,6 +2702,18 @@
           "output": {
             "type": "projecte:item",
             "id": "immersiveengineering:fertilizer"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "immersiveengineering:nugget_netherite"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "inventorypets:nugget_netherite"
           }
         },
         {
@@ -2594,6 +2786,114 @@
           "output": {
             "type": "projecte:item",
             "id": "merrymaking:hot_cocoa"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgear:azure_silver_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:azure_silver_ingot"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgear:azure_silver_nugget"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:azure_silver_nugget"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgear:crimson_iron_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:crimson_iron_ingot"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgear:crimson_iron_nugget"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:crimson_iron_nugget"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgear:azure_silver_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:dust_azure_silver"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgear:crimson_iron_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:dust_crimson_iron"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgear:bort"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:gem_bort"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "galosphere:palladium_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:palladium_ingot"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "galosphere:palladium_nugget"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:palladium_nugget"
           }
         },
         {
@@ -2696,7 +2996,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "mahoutsukai:powdered_emerald"
+              "id": "appflux:emerald_dust"
             }
           ],
           "output": {
@@ -2732,7 +3032,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "mahoutsukai:powdered_quartz"
+              "id": "enderio:powdered_quartz"
             }
           ],
           "output": {
@@ -2768,7 +3068,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "mahoutsukai:powdered_emerald"
+              "id": "appflux:emerald_dust"
             }
           ],
           "output": {
@@ -2900,18 +3200,6 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "croptopia:mustard_seed"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "pamhc2crops:mustardseedsitem"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
               "id": "herbsandharvest:oats_item"
             }
           ],
@@ -2966,6 +3254,18 @@
           "output": {
             "type": "projecte:item",
             "id": "pamhc2crops:sweetpotatoitem"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:muffin_apple"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pamhc2foodcore:applemuffinitem"
           }
         },
         {
@@ -3044,6 +3344,18 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "pamhc2foodcore:carrotjuiceitem"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pamhc2foodextended:carrotjuiceitem"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "croptopia:cashew_chicken"
             }
           ],
@@ -3062,6 +3374,18 @@
           "output": {
             "type": "projecte:item",
             "id": "pamhc2foodextended:chiliitem"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:chocolate_milk"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pamhc2foodextended:chocolatemilkitem"
           }
         },
         {
@@ -3146,18 +3470,6 @@
           "output": {
             "type": "projecte:item",
             "id": "pamhc2foodextended:mixedsaladitem"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "herbsandharvest:pancakes"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "pamhc2foodextended:pancakesitem"
           }
         },
         {
@@ -3536,6 +3848,18 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "tropicraft:passionfruit"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pamhc2trees:passionfruititem"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "productivetrees:peach"
             }
           ],
@@ -3704,7 +4028,31 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:wheat_flour"
+              "id": "utilitarian:tiny_charcoal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pickletweaks:charcoal_piece"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "utilitarian:tiny_coal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pickletweaks:coal_piece"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:flour"
             }
           ],
           "output": {
@@ -3758,6 +4106,18 @@
           "output": {
             "type": "projecte:item",
             "id": "productivetrees:coffee_bean"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mekanism:block_charcoal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "quark:charcoal_block"
           }
         },
         {
@@ -3836,7 +4196,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:wheat_flour"
+              "id": "extradelight:flour"
             }
           ],
           "output": {
@@ -3860,7 +4220,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:wheat_flour"
+              "id": "extradelight:flour"
             }
           ],
           "output": {
@@ -3968,6 +4328,18 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "doggytalents:onigiri"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "sushigocrafting:onigiri"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "actuallyadditions:rice_seeds"
             }
           ],
@@ -4028,7 +4400,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "mahoutsukai:powdered_emerald"
+              "id": "appflux:emerald_dust"
             }
           ],
           "output": {
@@ -4040,7 +4412,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:wheat_flour"
+              "id": "extradelight:flour"
             }
           ],
           "output": {
@@ -4064,7 +4436,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "mahoutsukai:powdered_quartz"
+              "id": "enderio:powdered_quartz"
             }
           ],
           "output": {
@@ -4082,6 +4454,18 @@
           "output": {
             "type": "projecte:item",
             "id": "synergy:uraninite"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "oritech:uranium_pellet"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "synergy:uranium_pellet"
           }
         },
         {
@@ -4256,6 +4640,30 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "snad:red_snad"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "utilitarian:red_snad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "snad:snad"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "utilitarian:snad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "croptopia:apple_juice"
             }
           ],
@@ -4304,7 +4712,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "create:wheat_flour"
+              "id": "extradelight:flour"
             }
           ],
           "output": {
@@ -4537,7 +4945,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:glass"
+              "id": "connectedglass:scratched_glass"
             }
           ],
           "output": {
@@ -5113,6 +5521,18 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "galosphere:palladium_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "chemlib:palladium_metal_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "alltheores:platinum_dust"
             }
           ],
@@ -5353,7 +5773,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "connectedglass:scratched_glass_green"
+              "id": "connectedglass:scratched_glass"
             }
           ],
           "output": {
@@ -5365,7 +5785,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "connectedglass:scratched_glass_green"
+              "id": "connectedglass:scratched_glass"
             }
           ],
           "output": {
@@ -5377,7 +5797,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "connectedglass:scratched_glass_green"
+              "id": "connectedglass:scratched_glass"
             }
           ],
           "output": {
@@ -5395,18 +5815,6 @@
           "output": {
             "type": "projecte:item",
             "id": "connectedglass:tinted_borderless_glass_brown"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "farmersdelight:milk_bottle"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "crabbersdelight:coconut_milk"
           }
         },
         {
@@ -5785,7 +6193,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "expandeddelight:chili_pepper"
+              "id": "extradelight:chili"
             }
           ],
           "output": {
@@ -5797,7 +6205,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -5809,19 +6217,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "twilightforest:maloberry"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "croptopia:cranberry"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -5833,7 +6229,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "culturaldelights:white_eggplant"
             }
           ],
           "output": {
@@ -5845,31 +6241,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "expandeddelight:cinnamon"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "croptopia:nutmeg"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "twilightforest:maloberry"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "croptopia:strawberry"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -5881,7 +6253,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "culturaldelights:whiskey"
+              "id": "culturaldelights:rum"
             }
           ],
           "output": {
@@ -5941,7 +6313,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -5965,7 +6337,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -5977,7 +6349,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -5989,7 +6361,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "culturaldelights:white_eggplant"
             }
           ],
           "output": {
@@ -6013,7 +6385,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "culturaldelights:whiskey"
+              "id": "culturaldelights:rum"
             }
           ],
           "output": {
@@ -6025,7 +6397,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "culturaldelights:whiskey"
+              "id": "culturaldelights:rum"
             }
           ],
           "output": {
@@ -6037,7 +6409,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "culturaldelights:whiskey"
+              "id": "culturaldelights:rum"
             }
           ],
           "output": {
@@ -6061,7 +6433,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -6073,7 +6445,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -6097,7 +6469,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "culturaldelights:whiskey"
+              "id": "culturaldelights:rum"
             }
           ],
           "output": {
@@ -6277,7 +6649,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "ecologics:maple_pie_slice"
+              "id": "frightsdelight:rotten_flesh_syrup_bottle"
             }
           ],
           "output": {
@@ -6313,7 +6685,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6325,7 +6697,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6337,7 +6709,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6349,7 +6721,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6361,7 +6733,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6373,7 +6745,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6385,7 +6757,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6397,7 +6769,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6409,7 +6781,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6421,7 +6793,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6433,7 +6805,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6445,7 +6817,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6457,7 +6829,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6469,7 +6841,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6481,7 +6853,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6493,7 +6865,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6505,7 +6877,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6517,7 +6889,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6529,7 +6901,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6541,7 +6913,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6553,7 +6925,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:clear_glass_da"
+              "id": "enderio:clear_glass_ea"
             }
           ],
           "output": {
@@ -6565,7 +6937,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6577,7 +6949,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6589,7 +6961,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6601,7 +6973,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6613,7 +6985,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6625,7 +6997,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6637,7 +7009,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6649,7 +7021,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6661,7 +7033,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6673,7 +7045,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6685,7 +7057,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6697,7 +7069,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6709,7 +7081,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6721,7 +7093,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6733,7 +7105,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6745,7 +7117,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6757,7 +7129,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6769,7 +7141,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6781,7 +7153,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6793,7 +7165,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -6805,7 +7177,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "enderio:fused_quartz_da"
+              "id": "enderio:fused_quartz_ea"
             }
           ],
           "output": {
@@ -7297,7 +7669,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -8569,7 +8941,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -8617,24 +8989,24 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "born_in_chaos_v1:river_mint"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "extradelight:mint"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
               "id": "farmersdelight:pumpkin_soup"
             }
           ],
           "output": {
             "type": "projecte:item",
             "id": "extradelight:oxtail_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "herbsandharvest:salami"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:salami_item"
           }
         },
         {
@@ -9625,7 +9997,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -9709,7 +10081,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -9721,7 +10093,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -9853,7 +10225,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -9865,19 +10237,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "farmersdelight:pumpkin_soup"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "herbsandharvest:corn_chowder"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -9889,7 +10249,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "culturaldelights:white_eggplant"
             }
           ],
           "output": {
@@ -9937,7 +10297,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -9949,7 +10309,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -9985,19 +10345,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "herbsandharvest:green_bean"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -10081,7 +10429,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -10165,7 +10513,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -10201,7 +10549,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -10297,7 +10645,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -10350,18 +10698,6 @@
           ],
           "output": {
             "type": "projecte:item",
-            "id": "herbsandharvest:sweet_berry_muffin"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "herbsandharvest:plum_pudding_slice"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
             "id": "herbsandharvest:sweet_roll"
           }
         },
@@ -10393,7 +10729,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -10405,7 +10741,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -10429,7 +10765,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -11569,7 +11905,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -11593,7 +11929,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -11701,7 +12037,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -11725,7 +12061,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -11785,7 +12121,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -12817,18 +13153,6 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "twilightforest:maloberry"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "pamhc2crops:candleberryitem"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
               "id": "croptopia:cauliflower"
             }
           ],
@@ -12853,30 +13177,6 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "expandeddelight:chili_pepper"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "pamhc2crops:chilipepperitem"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "twilightforest:maloberry"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "pamhc2crops:cloudberryitem"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
               "id": "extradelight:coffee_beans"
             }
           ],
@@ -12889,7 +13189,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -12901,19 +13201,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "twilightforest:maloberry"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "pamhc2crops:cranberryitem"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -12925,24 +13213,12 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "culturaldelights:white_eggplant"
             }
           ],
           "output": {
             "type": "projecte:item",
             "id": "pamhc2crops:eggplantitem"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "twilightforest:maloberry"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "pamhc2crops:huckleberryitem"
           }
         },
         {
@@ -12985,7 +13261,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "twilightforest:maloberry"
+              "id": "croptopia:strawberry"
             }
           ],
           "output": {
@@ -13009,60 +13285,12 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "twilightforest:maloberry"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "pamhc2crops:wolfberryitem"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
               "id": "croptopia:zucchini"
             }
           ],
           "output": {
             "type": "projecte:item",
             "id": "pamhc2crops:zucchiniitem"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "expandeddelight:cinnamon"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "pamhc2foodextended:groundcinnamonitem"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "expandeddelight:cinnamon"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "pamhc2foodextended:groundnutmegitem"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "twilightforest:maloberry"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "pamhc2trees:gooseberryitem"
           }
         },
         {
@@ -13105,7 +13333,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13417,7 +13645,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13429,7 +13657,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13441,7 +13669,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13453,7 +13681,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13465,7 +13693,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13477,7 +13705,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13489,7 +13717,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13501,7 +13729,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13513,7 +13741,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13525,7 +13753,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13537,7 +13765,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13549,7 +13777,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13561,7 +13789,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13573,7 +13801,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13585,7 +13813,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13597,7 +13825,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13609,7 +13837,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13621,7 +13849,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13777,7 +14005,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -13789,7 +14017,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "undergarden:roasted_underbeans"
+              "id": "expandeddelight:asparagus"
             }
           ],
           "output": {
@@ -14293,7 +14521,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14305,7 +14533,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14317,7 +14545,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14329,7 +14557,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14341,7 +14569,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14353,7 +14581,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14365,7 +14593,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14377,7 +14605,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14389,7 +14617,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14401,7 +14629,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14413,7 +14641,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14425,7 +14653,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14437,7 +14665,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14449,7 +14677,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14461,7 +14689,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14473,7 +14701,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14485,7 +14713,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14497,7 +14725,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14509,7 +14737,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14521,7 +14749,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14533,7 +14761,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14545,7 +14773,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14557,7 +14785,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14569,7 +14797,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14581,7 +14809,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14593,7 +14821,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14605,7 +14833,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14617,7 +14845,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14629,7 +14857,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14641,7 +14869,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14653,7 +14881,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -14665,7 +14893,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "minecraft:gray_stained_glass"
+              "id": "minecraft:light_blue_stained_glass"
             }
           ],
           "output": {
@@ -15090,6 +15318,18 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "minecraft:carrot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "croptopia:nutmeg"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "minecraft:cod"
             }
           ],
@@ -15216,18 +15456,6 @@
           "output": {
             "type": "projecte:item",
             "id": "delighto_flight:crescent_seeds"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "minecraft:carrot"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "delighto_flight:mixing_crescent_silvermelon"
           }
         },
         {
@@ -15971,6 +16199,18 @@
           ],
           "output": {
             "type": "projecte:item",
+            "id": "pamhc2crops:candleberryitem"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:carrot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
             "id": "pamhc2crops:cantaloupeitem"
           }
         },
@@ -16031,7 +16271,43 @@
           ],
           "output": {
             "type": "projecte:item",
+            "id": "pamhc2crops:chilipepperitem"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:carrot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pamhc2crops:cloudberryitem"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:carrot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
             "id": "pamhc2crops:cottonitem"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:carrot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pamhc2crops:cranberryitem"
           }
         },
         {
@@ -16092,6 +16368,18 @@
           "output": {
             "type": "projecte:item",
             "id": "pamhc2crops:greengrapeitem"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:carrot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pamhc2crops:huckleberryitem"
           }
         },
         {
@@ -16511,6 +16799,18 @@
           ],
           "output": {
             "type": "projecte:item",
+            "id": "pamhc2crops:wolfberryitem"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:carrot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
             "id": "pamhc2crops:yuccaitem"
           }
         },
@@ -16571,6 +16871,18 @@
           ],
           "output": {
             "type": "projecte:item",
+            "id": "pamhc2trees:gooseberryitem"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:carrot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
             "id": "pamhc2trees:guavaitem"
           }
         },
@@ -16596,18 +16908,6 @@
           "output": {
             "type": "projecte:item",
             "id": "pamhc2trees:nutmegitem"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "minecraft:carrot"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "pamhc2trees:passionfruititem"
           }
         },
         {

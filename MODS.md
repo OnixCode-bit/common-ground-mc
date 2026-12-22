@@ -9,12 +9,13 @@
 | [\[ESL\] Extra Special LIB](https://www.curseforge.com/minecraft/mc-mods/esl-extra-special-lib) | `extraspeciallib-1.2.0+1.21.1-neoforge.jar` |
 | [\[Let's Do\] Foundation](https://www.curseforge.com/minecraft/mc-mods/lets-do-foundation) | `letsdo-foundation-neoforge-1.1.2.jar` |
 | [\[Let's Do\] HerbalBrews](https://www.curseforge.com/minecraft/mc-mods/lets-do-herbal-brews) | `letsdo-herbalbrews-neoforge-1.1.4.jar` |
-| [\[Let's Do\] Meadow](https://www.curseforge.com/minecraft/mc-mods/lets-do-meadow) | `letsdo-meadow-neoforge-1.4.12.jar` |
-| [\[Let's Do\] Vinery](https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery) | `letsdo-vinery-neoforge-1.5.6.jar` |
+| [\[Let's Do\] Meadow](https://www.curseforge.com/minecraft/mc-mods/lets-do-meadow) | `letsdo-meadow-neoforge-1.4.13.jar` |
+| [\[Let's Do\] Vinery](https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery) | `letsdo-vinery-neoforge-1.5.7.jar` |
 | [\[NoCube's\] Undergarden Delight (A Farmer's Delight Add-on)](https://www.curseforge.com/minecraft/mc-mods/undergarden-delight) | `undergardendelight-2.0.3-neoforge-1.21.1.jar` |
 | [Aaron](https://www.curseforge.com/minecraft/mc-mods/aaron) | `aaron-1.21.1-1.24.1-build.54.jar` |
 | [Abnormals Compat](https://www.curseforge.com/minecraft/mc-mods/abnormals-compat) | `Abnormals Compat 1.0.0.zip` |
 | [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) | `abnormals_delight-1.21.1-6.1.0.jar` |
+| [Accessories](https://www.curseforge.com/minecraft/mc-mods/accessories) | `accessories-neoforge-1.1.0-beta.54+1.21.1.jar` |
 | [Ace's Spell Utils](https://www.curseforge.com/minecraft/mc-mods/aces-spell-utils) | `aces_spell_utils-1.2.7.5-1.21.1.jar` |
 | [Actually Additions](https://www.curseforge.com/minecraft/mc-mods/actually-additions) | `actuallyadditions-1.3.26+mc1.21.1.jar` |
 | [Ad Astra](https://www.curseforge.com/minecraft/mc-mods/ad-astra) | `adastra-1.21.1-1.16.26-neoforge.jar` |
@@ -113,7 +114,7 @@
 | [Auroras](https://www.curseforge.com/minecraft/mc-mods/auroras) | `Auroras-1.21-1.6.2.jar` |
 | [Auto Feeder Helmet \[NEOFORGE/FORGE\]](https://www.curseforge.com/minecraft/mc-mods/auto-feeder-helmet) | `FeederHelmet-210.0.0.jar` |
 | [Autochef's Delight](https://www.curseforge.com/minecraft/mc-mods/autochefs-delight) | `AutochefsDelight-1.21.1-NeoForge-2.0.3.jar` |
-| [AzureLib](https://www.curseforge.com/minecraft/mc-mods/azurelib) | `azurelib-neo-1.21.1-3.2.13.jar` |
+| [AzureLib](https://www.curseforge.com/minecraft/mc-mods/azurelib) | `azurelib-neo-1.21.1-3.2.14.jar` |
 | [Bad Wither No Cookie - Reloaded](https://www.curseforge.com/minecraft/mc-mods/bad-wither-no-cookie-reloaded) | `bwncr-neoforge-1.21.1-3.20.4.jar` |
 | [BadOptimizations](https://www.curseforge.com/minecraft/mc-mods/badoptimizations) | `BadOptimizations-3.0.1-1.20.6-1.21.8.jar` |
 | [BaguetteLib](https://www.curseforge.com/minecraft/mc-mods/baguettelib) | `baguettelib-1.21.1-NeoForge-2.0.9.jar` |
@@ -189,7 +190,7 @@
 | [CodeChicken Lib 1.8.+](https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8) | `CodeChickenLib-1.21.1-4.6.1.529.jar` |
 | [Cognition (Experience Obelisk)](https://www.curseforge.com/minecraft/mc-mods/cognition-mod) | `Cognition-v2.4.13-1.21.1.jar` |
 | [Collapsible Groups (JEI/EMI)](https://www.curseforge.com/minecraft/mc-mods/collapsible-groups) | `collapsible_groups-neoforge-1.21.1-2.1.0.jar` |
-| [Collective](https://www.curseforge.com/minecraft/mc-mods/collective) | `collective-1.21.1-9.5.jar` |
+| [Collective](https://www.curseforge.com/minecraft/mc-mods/collective) | `collective-1.21.1-9.7.jar` |
 | [Colorful Hearts](https://www.curseforge.com/minecraft/mc-mods/colorful-hearts) | `colorfulhearts-neoforge-1.21.1-10.5.9.jar` |
 | [Colorwheel](https://www.curseforge.com/minecraft/mc-mods/colorwheel) | `colorwheel-neoforge-1.3.3-mc1.21.1.jar` |
 | [Colorwheel Patcher](https://www.curseforge.com/minecraft/mc-mods/colorwheel-patcher) | `colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar` |
@@ -201,7 +202,7 @@
 | [Compact Expansion](https://www.curseforge.com/minecraft/mc-mods/compact-expansion) | `compactexpansion-1.21.1_1.4.0.jar` |
 | [Compact Machines](https://www.curseforge.com/minecraft/mc-mods/compact-machines) | `compactmachines-neoforge-7.0.81.jar` |
 | [Compact Machines Preview Fixer](https://www.curseforge.com/minecraft/mc-mods/compact-machines-preview-fixer) | `cmpreviewfixer-21.1-1.1.0.jar` |
-| [Compass to Map: Xaero's Minimap & Explorer's Compass & Nature's Compass Addon](https://www.curseforge.com/minecraft/mc-mods/compass-to-map-xaeros) | `compass-to-map-xaero-0.1.3-neoforge-1.21.1.jar` |
+| [Compass to Map: Xaero's Minimap & Explorer's Compass & Nature's Compass & Structure Compass](https://www.curseforge.com/minecraft/mc-mods/compass-to-map-xaeros) | `compass-to-map-xaero-0.2.0-neoforge-1.21.1.jar` |
 | [Complementary Shaders - Reimagined](https://www.curseforge.com/minecraft/mc-mods/complementary-reimagined) | `ComplementaryReimagined_r5.10.1.zip` |
 | [Complementary Shaders - Unbound](https://www.curseforge.com/minecraft/mc-mods/complementary-unbound) | `ComplementaryUnbound_r5.10.1.zip` |
 | [Config Search](https://www.curseforge.com/minecraft/mc-mods/config-search) | `ConfigSearch-neoforge-1.21.1-1.1.1.jar` |
@@ -267,7 +268,7 @@
 | [Deeper and Darker: Spellbooks](https://www.curseforge.com/minecraft/mc-mods/deeper-and-darker-spellbooks) | `darkermagic-1.3.3-1.21.1-ver.b.jar` |
 | [DeepNull Reforged (Dank Null) \[NeoForge/Fabric\]](https://www.curseforge.com/minecraft/mc-mods/deepnull-reforged) | `deepnull-reforged-4.3.0-neoforge-1.21.1.jar` |
 | [Default Options](https://www.curseforge.com/minecraft/mc-mods/default-options) | `defaultoptions-neoforge-1.21.1-21.1.8.jar` |
-| [Deimos Lib](https://www.curseforge.com/minecraft/mc-mods/deimos-fabric-forge-neoforge) | `deimos-1.21.1-neoforge-2.9.jar` |
+| [Deimos Lib](https://www.curseforge.com/minecraft/mc-mods/deimos-lib) | `deimos-1.21.1-neoforge-2.9.jar` |
 | [Delight o' Flight](https://www.curseforge.com/minecraft/mc-mods/delighto-flight) | `DelightoFlight-1.21.1-1.4.3.jar` |
 | [Diagonal Fences](https://www.curseforge.com/minecraft/mc-mods/diagonal-fences) | `DiagonalFences-v21.1.1-1.21.1-NeoForge.jar` |
 | [Diagonal Walls](https://www.curseforge.com/minecraft/mc-mods/diagonal-walls) | `DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar` |
@@ -279,14 +280,14 @@
 | [Domum Ornamentum](https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum) | `domum-ornamentum-1.0.237-snapshot-main.jar` |
 | [Don't Make Me Turn This Boat Around](https://www.curseforge.com/minecraft/mc-mods/dmmttba) | `DMMTTBA-neoforge-1.21-3.0.0.jar` |
 | [Doomlike Dungeons](https://www.curseforge.com/minecraft/mc-mods/project-74246) | `dldungeonsjbg-2.4.0-MC1.21.1.jar` |
-| [Double Doors](https://www.curseforge.com/minecraft/mc-mods/double-doors) | `doubledoors-1.21.1-7.5.jar` |
+| [Double Doors](https://www.curseforge.com/minecraft/mc-mods/double-doors) | `doubledoors-1.21.1-7.6.jar` |
 | [Draconic Additions](https://www.curseforge.com/minecraft/mc-mods/draconicadditions) | `Draconic-Additions-1.21.1-2.6.0.4.jar` |
 | [Draconic Evolution](https://www.curseforge.com/minecraft/mc-mods/draconic-evolution) | `Draconic-Evolution-1.21.1-3.1.4.633.jar` |
 | [Draconic Evolution Render Patcher](https://www.curseforge.com/minecraft/mc-mods/draconic-evolution-render-patcher) | `derenderpatcher-1.21.1-2.1.0-neoforge.jar` |
 | [Drippy Loading Screen](https://www.curseforge.com/minecraft/mc-mods/drippy-loading-screen) | `drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar` |
 | [Dungeon Crawl](https://www.curseforge.com/minecraft/mc-mods/dungeon-crawl) | `DungeonCrawl-NeoForge-1.21-2.3.17.jar` |
 | [Dungeons Delight](https://www.curseforge.com/minecraft/mc-mods/dungeons-delight) | `neoforge-dungeonsdelight-1.21.1-1.5.2.jar` |
-| [Durability Tooltip](https://www.curseforge.com/minecraft/mc-mods/durability-tooltip) | `durabilitytooltip-1.2.0-neoforge-mc1.21.jar` |
+| [Durability Tooltip](https://www.curseforge.com/minecraft/mc-mods/durability-tooltip) | `durabilitytooltip-1.3.0-neoforge-mc1.21.jar` |
 | [Dyenamics](https://www.curseforge.com/minecraft/mc-mods/dyenamics) | `dyenamics-1.21.1-3.5.0.jar` |
 | [Dyenamics and Friends](https://www.curseforge.com/minecraft/mc-mods/dyenamicsandfriends) | `dyenamicsandfriends-1.21.1-2.2.2.jar` |
 | [Dynamic FPS](https://www.curseforge.com/minecraft/mc-mods/dynamic-fps) | `dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar` |
@@ -336,7 +337,7 @@
 | [EpheroLib](https://www.curseforge.com/minecraft/mc-mods/epherolib) | `EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar` |
 | [Equipment Compare \[Neo/Forge\]](https://www.curseforge.com/minecraft/mc-mods/equipment-compare) | `EquipmentCompare-1.21.1-neoforge-1.3.13.jar` |
 | [Eternal Starlight](https://www.curseforge.com/minecraft/mc-mods/eternal-starlight) | `eternalstarlight-0.9.2-hotfix-1.21.1-neoforge.jar` |
-| [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) | `EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar` |
+| [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) | `EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar` |
 | [EverlastingAbilities](https://www.curseforge.com/minecraft/mc-mods/everlastingabilities) | `everlastingabilities-1.21.1-neoforge-2.5.7.jar` |
 | [Everything is Copper](https://www.curseforge.com/minecraft/mc-mods/everythingcopper) | `everythingcopper-1.21.1-2.4.5.jar` |
 | [EvilCraft](https://www.curseforge.com/minecraft/mc-mods/evilcraft) | `evilcraft-1.21.1-neoforge-1.2.103.jar` |
@@ -356,7 +357,6 @@
 | [Extreme Reactors](https://www.curseforge.com/minecraft/mc-mods/extreme-reactors) | `ExtremeReactors2-1.21.1-2.4.28.jar` |
 | [Extreme sound muffler - (Neo)Forge](https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler) | `ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar` |
 | [Factory Blocks \[Forge/Fabric/NeoForge\]](https://www.curseforge.com/minecraft/mc-mods/factory-blocks) | `factory_blocks-neoforge-1.4.0+mc1.21.1.jar` |
-| [Fancy Tab Sections](https://www.curseforge.com/minecraft/mc-mods/fancy-tab-sections) | `fancytabsections-6.2.1-NEOFORGE-1.21.1.jar` |
 | [FancyMenu](https://www.curseforge.com/minecraft/mc-mods/fancymenu) | `fancymenu_neoforge_3.11.2_MC_1.21.1.jar` |
 | [Fantasy Armor (Medieval Series)](https://www.curseforge.com/minecraft/mc-mods/fantasy-armor) | `fantasy-armor-1.3.1-1.21.1-neoforge.jar` |
 | [Farmer's (Delight) Croptopia](https://www.curseforge.com/minecraft/mc-mods/farmers-croptopia) | `farmers_croptopia-1.21.1-3.2.5.jar` |
@@ -406,7 +406,7 @@
 | [FTB Library (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge) | `ftb-library-neoforge-2101.1.41.jar` |
 | [FTB Quests (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | `ftb-quests-neoforge-2101.1.42.jar` |
 | [FTB Teams (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) | `ftb-teams-neoforge-2101.1.12.jar` |
-| [FTB Ultimine (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine-forge) | `ftb-ultimine-neoforge-2101.1.16.jar` |
+| [FTB Ultimine (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine-forge) | `ftb-ultimine-neoforge-2101.1.17.jar` |
 | [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) | `ftb-xmod-compat-neoforge-21.1.15.jar` |
 | [Fuel Goes Here](https://www.curseforge.com/minecraft/mc-mods/fuelgoeshere) | `fuelgoeshere-1.21.1-1.2.0.jar` |
 | [Functional Chemical](https://www.curseforge.com/minecraft/mc-mods/functional-chemical) | `FunctionalChemical-1.21.1-1.1.jar` |
@@ -435,7 +435,7 @@
 | [Growth Accelerator Tiers](https://www.curseforge.com/minecraft/mc-mods/growth-accelerator-tiers) | `growthacceleratortiers-2.0.1+1.21.1.jar` |
 | [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers) | `guardvillagers-2.4.14-1.21.1.jar` |
 | [GuideME](https://www.curseforge.com/minecraft/mc-mods/guideme) | `guideme-21.1.22.jar` |
-| [GuideMe Recipe Compat](https://www.curseforge.com/minecraft/mc-mods/guideme-recipe-compat) | `gmrecipes-1.21.1-1.1.1.jar` |
+| [GuideMe Recipe Compat](https://www.curseforge.com/minecraft/mc-mods/guideme-recipe-compat) | `gmrecipes-1.21.1-1.2.0.jar` |
 | [Handcrafted](https://www.curseforge.com/minecraft/mc-mods/handcrafted) | `handcrafted-neoforge-1.21.1-4.0.3.jar` |
 | [Hang Glider](https://www.curseforge.com/minecraft/mc-mods/hang-glider) | `HangGlider-v21.1.0-1.21.1-NeoForge.jar` |
 | [Hardened Armadillos](https://www.curseforge.com/minecraft/mc-mods/hardened-armadillos) | `hardenedarmadillos-1.21.1-0.2.0.jar` |
@@ -467,13 +467,13 @@
 | [Integrated API](https://www.curseforge.com/minecraft/mc-mods/integrated-api) | `integrated_api-neoforge-1.21.1-1.10.1.jar` |
 | [Integrated Crafting](https://www.curseforge.com/minecraft/mc-mods/integrated-crafting) | `integratedcrafting-1.21.1-neoforge-1.8.4.jar` |
 | [Integrated Dungeons and Structures](https://www.curseforge.com/minecraft/mc-mods/idas) | `idas-1.14.0-1.21.1-neoforge.jar` |
-| [Integrated Dynamics](https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics) | `integrateddynamics-1.21.1-neoforge-1.40.1.jar` |
-| [Integrated Mekanism](https://www.curseforge.com/minecraft/mc-mods/integrated-mekanism) | `integratedmekanism-1.21.1-neoforge-1.2.0.jar` |
+| [Integrated Dynamics](https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics) | `integrateddynamics-1.21.1-neoforge-1.40.2.jar` |
+| [Integrated Mekanism](https://www.curseforge.com/minecraft/mc-mods/integrated-mekanism) | `integratedmekanism-1.21.1-neoforge-1.3.0.jar` |
 | [Integrated NBT](https://www.curseforge.com/minecraft/mc-mods/integrated-nbt) | `integratednbt-1.21.1-neoforge-1.6.3.jar` |
 | [Integrated Patches](https://www.curseforge.com/minecraft/mc-mods/integrated-patches) | `integrated_patches-v1.3.0-1.21.1.jar` |
 | [Integrated Scripting](https://www.curseforge.com/minecraft/mc-mods/integrated-scripting) | `integratedscripting-1.21.1-neoforge-1.1.1.jar` |
 | [Integrated Stronghold](https://www.curseforge.com/minecraft/mc-mods/integrated-stronghold) | `integrated_stronghold-1.2.0-1.21.1-neoforge.jar` |
-| [Integrated Terminals](https://www.curseforge.com/minecraft/mc-mods/integrated-terminals) | `integratedterminals-1.21.1-neoforge-1.11.4.jar` |
+| [Integrated Terminals](https://www.curseforge.com/minecraft/mc-mods/integrated-terminals) | `integratedterminals-1.21.1-neoforge-1.11.5.jar` |
 | [Integrated Tunnels](https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels) | `integratedtunnels-1.21.1-neoforge-1.13.3.jar` |
 | [Inventory Pets](https://www.curseforge.com/minecraft/mc-mods/inventory-pets) | `inventorypets-2.2.9.jar` |
 | [Iris & Oculus Additions](https://www.curseforge.com/minecraft/mc-mods/iris-additions) | `IrisAdditions-1.5.2-mc1.21.1-neoforge.jar` |
@@ -483,7 +483,7 @@
 | [Iron Furnaces](https://www.curseforge.com/minecraft/mc-mods/iron-furnaces) | `ironfurnaces-neoforge-1.21.1-4.3.2.jar` |
 | [Iron Jetpacks](https://www.curseforge.com/minecraft/mc-mods/iron-jetpacks) | `IronJetpacks-1.21.1-8.0.12.jar` |
 | [Iron's Apothic Invaders](https://www.curseforge.com/minecraft/mc-mods/irons-apothic-invaders) | `irons_apothic_invaders_1.0.0.jar` |
-| [Iron's Gems 'n Jewelry](https://www.curseforge.com/minecraft/mc-mods/irons-jewelry) | `irons_jewelry-1.21.1-2.0.2.jar` |
+| [Iron's Gems 'n Jewelry](https://www.curseforge.com/minecraft/mc-mods/irons-jewelry) | `irons_jewelry-1.21.1-2.0.3.jar` |
 | [Iron's Lib](https://www.curseforge.com/minecraft/mc-mods/irons-lib) | `irons_lib-1.21.1-2.5.0.jar` |
 | [Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) | `irons_spellbooks-1.21.1-3.16.5.jar` |
 | [Iron's Spells 'n Spellbooks Compat](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks-compat) | `Irons_Spellbooks_Compat_1.0.0.zip` |
@@ -509,7 +509,6 @@
 | [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) | `jei-1.21.1-neoforge-19.76.1.484.jar` |
 | [Just Enough Loading](https://www.curseforge.com/minecraft/mc-mods/just-enough-loading) | `just-enough-loading-1.0.2-neoforge-1.21.1.jar` |
 | [Just Enough Mekanism Multiblocks](https://www.curseforge.com/minecraft/mc-mods/just-enough-mekanism-multiblocks) | `JustEnoughMekanismMultiblocks-1.21.1-7.23.jar` |
-| [Just Enough Resources (JER)](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer) | `JustEnoughResources-NeoForge-1.21.1-1.6.0.57.jar` |
 | [Just Zoom](https://www.curseforge.com/minecraft/mc-mods/just-zoom) | `justzoom_neoforge_3.1.0_MC_1.21.1.jar` |
 | [Keybind Atlas](https://www.curseforge.com/minecraft/mc-mods/keybind-atlas) | `KeybindAtlas-v3.0.0-mc1.21.1-neoforge.jar` |
 | [KeyBind Bundles](https://www.curseforge.com/minecraft/mc-mods/keybind-bundles) | `keybindbundles-1.5.0.jar` |
@@ -529,7 +528,7 @@
 | [KubeJS ProjectE](https://www.curseforge.com/minecraft/mc-mods/kubejs-projecte) | `kubejsprojecte-1.3.3.jar` |
 | [KubeJS Tweaks](https://www.curseforge.com/minecraft/mc-mods/kubejs-tweaks) | `kubejstweaks-1.0.7.jar` |
 | [L_Ender 's Cataclysm](https://www.curseforge.com/minecraft/mc-mods/lendercataclysm) | `L_Ender's Cataclysm 1.21.1-3.33.jar` |
-| [Laser Bridges & Doors \[Fabric/Forge/NeoForge\]](https://www.curseforge.com/minecraft/mc-mods/laser-bridges-doors) | `laserbridges-1.21.1-neoforge-6.3.jar` |
+| [Laser Bridges & Doors ](https://www.curseforge.com/minecraft/mc-mods/laser-bridges-doors) | `laserbridges-1.21.1-neoforge-6.3.jar` |
 | [LaserIO](https://www.curseforge.com/minecraft/mc-mods/laserio) | `laserio-1.9.11.jar` |
 | [Legendary Tooltips \[Neo/Forge\]](https://www.curseforge.com/minecraft/mc-mods/legendary-tooltips) | `LegendaryTooltips-1.21.1-neoforge-1.5.5.jar` |
 | [Let Me Despawn](https://www.curseforge.com/minecraft/mc-mods/let-me-despawn) | `letmedespawn-neoforge-1.21.1-1.26.11.1.jar` |
@@ -618,7 +617,7 @@
 | [Mob Flow Utilities](https://www.curseforge.com/minecraft/mc-mods/mob-flow-utilities) | `mobflowutilities-3.1.10.13-mc-1.21.1.jar` |
 | [Mob Grinding Utils](https://www.curseforge.com/minecraft/mc-mods/mob-grinding-utils) | `mob_grinding_utils-1.1.10+mc1.21.1.jar` |
 | [Model Gap Fix](https://www.curseforge.com/minecraft/mc-mods/model-gap-fix) | `modelfix-1.21-1.10.jar` |
-| [ModernFix](https://www.curseforge.com/minecraft/mc-mods/modernfix) | `modernfix-neoforge-5.28.0-mc1.21.1.jar` |
+| [ModernFix](https://www.curseforge.com/minecraft/mc-mods/modernfix) | `modernfix-neoforge-5.29.0-mc1.21.1.jar` |
 | [Modonomicon](https://www.curseforge.com/minecraft/mc-mods/modonomicon) | `modonomicon-1.21.1-neoforge-1.123.4.jar` |
 | [Modular Bees](https://www.curseforge.com/minecraft/mc-mods/modular-bees) | `ModularBees-1.21.1-3.4-neoforge.jar` |
 | [Modular Force Field Systems (MFFS)](https://www.curseforge.com/minecraft/mc-mods/mffs) | `mffs-5.4.44.jar` |
@@ -660,7 +659,7 @@
 | [Naturalist Delight](https://www.curseforge.com/minecraft/mc-mods/naturalist-delight) | `farmerd_naturalist_compat-0.2-1.21.1.jar` |
 | [Nature's Aura](https://www.curseforge.com/minecraft/mc-mods/natures-aura) | `NaturesAura-41.10.jar` |
 | [Nature's Compass](https://www.curseforge.com/minecraft/mc-mods/natures-compass) | `NaturesCompass-1.21.1-3.4.0-neoforge.jar` |
-| [Neo Vitae](https://www.curseforge.com/minecraft/mc-mods/neovitae) | `neovitae-1.21.1-1.1.60.jar` |
+| [Neo Vitae](https://www.curseforge.com/minecraft/mc-mods/neovitae) | `neovitae-1.21.1-1.1.61.jar` |
 | [Neo Vitae: BloodBorn](https://www.curseforge.com/minecraft/mc-mods/neo-vitae-bloodborn) | `Neo Vitae - Bloodborn.zip` |
 | [Neruina - Ticking Entity Fixer](https://www.curseforge.com/minecraft/mc-mods/neruina) | `neruina-3.3.5+1.21.1-neoforge.jar` |
 | [Nether Trials & Chambers](https://www.curseforge.com/minecraft/mc-mods/hellish-trials) | `HellishTrials-neoforge-1.0.5.jar` |
@@ -685,7 +684,7 @@
 | [OPack2Reload](https://www.curseforge.com/minecraft/mc-mods/opack2reload) | `0Pack2Reload-NeoForge-1.21.1-1.0.1.jar` |
 | [OpenBlocks Elevator](https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator) | `elevatorid-neoforge-1.21.1-1.11.4.jar` |
 | [OpenGL Error Suppressor](https://www.curseforge.com/minecraft/mc-mods/opengl-error-suppressor) | `opengl_error_suppressor-neoforge-1.0.1.jar` |
-| [Optimized Block Entities \[OBE\]](https://www.curseforge.com/minecraft/mc-mods/obe) | `obe-1.21.1-neoforge-1.2.16-patch.1.jar` |
+| [Optimized Block Entities \[OBE\]](https://www.curseforge.com/minecraft/mc-mods/obe) | `obe-1.21.1-neoforge-1.3.4.jar` |
 | [Oracle Index](https://www.curseforge.com/minecraft/mc-mods/oracle-index) | `oracle_index-neoforge-1.4.1.jar` |
 | [Oritech](https://www.curseforge.com/minecraft/mc-mods/oritech) | `oritech-neoforge-1.21.1-1.2.14.jar` |
 | [Oritech Things](https://www.curseforge.com/minecraft/mc-mods/oritech-things) | `oritechthings-0.0.48.jar` |
@@ -728,7 +727,7 @@
 | [Potion Bundles](https://www.curseforge.com/minecraft/mc-mods/potion-bundles) | `potionbundles-1.21-1.8.jar` |
 | [Potions Master](https://www.curseforge.com/minecraft/mc-mods/potionsmaster) | `potionsmaster-21.1.113-1.0.1.jar` |
 | [Powah! (Rearchitected)](https://www.curseforge.com/minecraft/mc-mods/powah-rearchitected) | `Powah-6.2.10.jar` |
-| [Pretty Pipes](https://www.curseforge.com/minecraft/mc-mods/pretty-pipes) | `PrettyPipes-1.22.1-all.jar` |
+| [Pretty Pipes](https://www.curseforge.com/minecraft/mc-mods/pretty-pipes) | `PrettyPipes-1211.23.0-all.jar` |
 | [Pretty Pipes: Fluids](https://www.curseforge.com/minecraft/mc-mods/pretty-pipes-fluids) | `ppfluids-1.21.1-3.2.1.jar` |
 | [Pretty X Smart Pipez](https://www.curseforge.com/minecraft/mc-mods/pretty-x-smart-pipez) | `Pretty X Smart Pipez.zip` |
 | [Prickle](https://www.curseforge.com/minecraft/mc-mods/prickle) | `prickle-neoforge-1.21.1-21.1.11.jar` |
@@ -743,7 +742,7 @@
 | [ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte) | `ProjectE-1.21.1-PE1.1.0.jar` |
 | [ProjectE Integration](https://www.curseforge.com/minecraft/mc-mods/projecte-integration) | `ProjectE_Integration-1.21.1-8.4.0.jar` |
 | [Psi](https://www.curseforge.com/minecraft/mc-mods/psi) | `Psi-neoforge-1.21.1-110.jar` |
-| [Put A Plug In it! (PAPI)](https://www.curseforge.com/minecraft/mc-mods/put-a-plug-in-it) | `papi-neoforge-1.21.1-1.4.0.jar` |
+| [Put A Plug In it! (PAPI)](https://www.curseforge.com/minecraft/mc-mods/put-a-plug-in-it) | `papi-neoforge-1.21.1-1.4.2.jar` |
 | [Puzzles Lib](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib) | `puzzleslib-v21.1.66-mc1.21.1+neoforge.jar` |
 | [Pylons](https://www.curseforge.com/minecraft/mc-mods/pylons) | `pylons-1.21.1-5.4.2.jar` |
 | [Quark](https://www.curseforge.com/minecraft/mc-mods/quark) | `Quark-4.1-490.jar` |
@@ -803,7 +802,7 @@
 | [Shrink.](https://www.curseforge.com/minecraft/mc-mods/shrink_) | `shrink-2.0.1.47-neoforge.jar` |
 | [Shulker Box Tooltip \[Fabric/Forge/NeoForge\]](https://www.curseforge.com/minecraft/mc-mods/shulkerboxtooltip) | `shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar` |
 | [Silent Gear](https://www.curseforge.com/minecraft/mc-mods/silent-gear) | `silent-gear-1.21.1-neoforge-4.2.6.jar` |
-| [Silent Gear JEI](https://www.curseforge.com/minecraft/mc-mods/silent-gear-jei) | `silentgearjei-1.2.6.jar` |
+| [Silent Gear JEI](https://www.curseforge.com/minecraft/mc-mods/silent-gear-jei) | `silentgearjei-1.2.7.jar` |
 | [Silent Gear Metalworks](https://www.curseforge.com/minecraft/mc-mods/silent-gear-metalworks) | `sgearmetalworks-1.21.1-1.5.0.jar` |
 | [Silent Lib (silentlib)](https://www.curseforge.com/minecraft/mc-mods/silent-lib) | `silent-lib-1.21.1-neoforge-10.6.0.jar` |
 | [Silent's Gems](https://www.curseforge.com/minecraft/mc-mods/silents-gems) | `silentgems-1.21.1-neoforge-5.1.3.jar` |
@@ -826,6 +825,7 @@
 | [Snowy Spirit](https://www.curseforge.com/minecraft/mc-mods/snowy-spirit) | `snowyspirit-1.21.1-3.2.3-neoforge.jar` |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | `sodium-neoforge-0.8.15-mc1.21.1.jar` |
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | `sodium-extra-neoforge-0.9.7-mc1.21.1.jar` |
+| [Sodium x Accessories render fix](https://www.curseforge.com/minecraft/mc-mods/sodium-x-accessories-render-fix) | `accessories-sodium-fix-1.0.0-1.21.1.jar` |
 | [Somake Spells - Iron's Spells Addon](https://www.curseforge.com/minecraft/mc-mods/somake-spells-irons-spells-addon) | `somakespells-1.1.0-1.21.1.jar` |
 | [Sophisticated ATM Tiers](https://www.curseforge.com/minecraft/mc-mods/sophisticated-atm-tiers) | `sophisticatedatm-1.21.1-0.5.0.jar` |
 | [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | `sophisticatedbackpacks-1.21.1-3.26.27.2292.jar` |
@@ -846,7 +846,7 @@
 | [Spice of Life: Carrot Edition](https://www.curseforge.com/minecraft/mc-mods/spice-of-life-carrot-edition) | `solcarrot-1.21.1-1.16.6.jar` |
 | [Spider Overhaul](https://www.curseforge.com/minecraft/mc-mods/spider-overhaul) | `SpiderOverhaul-0.1.1-NeoForge-v1.21.jar` |
 | [StarbuncleMania](https://www.curseforge.com/minecraft/mc-mods/starbunclemania) | `starbunclemania-1.21.1-1.5.9.jar` |
-| [Stargate Journey](https://www.curseforge.com/minecraft/mc-mods/sgjourney) | `sgjourney-1.21.1-0.6.55.jar` |
+| [Stargate Journey](https://www.curseforge.com/minecraft/mc-mods/sgjourney) | `sgjourney-1.21.1-0.6.56.jar` |
 | [Stick It!](https://www.curseforge.com/minecraft/mc-mods/stick-it) | `stickit-1.21.1-NeoForge-1.1.0.jar` |
 | [Stoneworks](https://www.curseforge.com/minecraft/mc-mods/stoneworks) | `Stoneworks-v21.1.0-1.21.1-NeoForge.jar` |
 | [Storage Delight (Forge & Neoforge)](https://www.curseforge.com/minecraft/mc-mods/storage-delight-forge) | `storagedelight-26.09.17-1.21-neoforge.jar` |
@@ -933,7 +933,7 @@
 | [Whaleborne](https://www.curseforge.com/minecraft/mc-mods/whaleborne) | `whaleborne-1.21.1-1.2.5.jar` |
 | [When Dungeons Arise - Forge!](https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise) | `DungeonsArise-1.21.1-2.1.68-release.jar` |
 | [When Dungeons Arise - Seven Seas](https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise-seven-seas) | `DungeonsAriseSevenSeas-1.21.x-1.0.4-neoforge.jar` |
-| [Wireless Chargers](https://www.curseforge.com/minecraft/mc-mods/wireless-chargers) | `wirelesschargers-1.0.9a-neoforge-mc1.21.jar` |
+| [Wireless Chargers](https://www.curseforge.com/minecraft/mc-mods/wireless-chargers) | `wirelesschargers-1.1.0-neoforge-mc1.21.jar` |
 | [Wither Skeleton Tweaks](https://www.curseforge.com/minecraft/mc-mods/wither-skeleton-tweaks) | `WitherSkeletonTweaks-1.21.1-10.1.1.jar` |
 | [WITS (What Is This Structure?)](https://www.curseforge.com/minecraft/mc-mods/wits) | `wits-neoforge-1.3.1.jar` |
 | [Woot Revived](https://www.curseforge.com/minecraft/mc-mods/woot-revived) | `woot-revived-21.1.1.13-kjs.jar` |

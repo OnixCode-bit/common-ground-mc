@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Common Ground",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "author": "OnixCode-bit",
   "files": [
     {
@@ -28,6 +28,11 @@
     {
       "projectID": 442719,
       "fileID": 10319998,
+      "required": true
+    },
+    {
+      "projectID": 938917,
+      "fileID": 9216447,
       "required": true
     },
     {
@@ -522,7 +527,7 @@
     },
     {
       "projectID": 817423,
-      "fileID": 10476962,
+      "fileID": 10495206,
       "required": true
     },
     {
@@ -902,7 +907,7 @@
     },
     {
       "projectID": 342584,
-      "fileID": 10454113,
+      "fileID": 10507204,
       "required": true
     },
     {
@@ -962,7 +967,7 @@
     },
     {
       "projectID": 1551920,
-      "fileID": 9542587,
+      "fileID": 10503481,
       "required": true
     },
     {
@@ -1332,7 +1337,7 @@
     },
     {
       "projectID": 348831,
-      "fileID": 9255519,
+      "fileID": 10510822,
       "required": true
     },
     {
@@ -1367,7 +1372,7 @@
     },
     {
       "projectID": 511040,
-      "fileID": 8830219,
+      "fileID": 10511156,
       "required": true
     },
     {
@@ -1607,7 +1612,7 @@
     },
     {
       "projectID": 915902,
-      "fileID": 10204692,
+      "fileID": 10505930,
       "required": true
     },
     {
@@ -1708,11 +1713,6 @@
     {
       "projectID": 640001,
       "fileID": 6266334,
-      "required": true
-    },
-    {
-      "projectID": 1537163,
-      "fileID": 8800690,
       "required": true
     },
     {
@@ -1962,7 +1962,7 @@
     },
     {
       "projectID": 386134,
-      "fileID": 10133110,
+      "fileID": 10522236,
       "required": true
     },
     {
@@ -2107,7 +2107,7 @@
     },
     {
       "projectID": 1722328,
-      "fileID": 10059065,
+      "fileID": 10505079,
       "required": true
     },
     {
@@ -2272,12 +2272,12 @@
     },
     {
       "projectID": 236307,
-      "fileID": 10472236,
+      "fileID": 10499080,
       "required": true
     },
     {
       "projectID": 1332544,
-      "fileID": 9239411,
+      "fileID": 10499667,
       "required": true
     },
     {
@@ -2302,7 +2302,7 @@
     },
     {
       "projectID": 295910,
-      "fileID": 10277167,
+      "fileID": 10499165,
       "required": true
     },
     {
@@ -2352,7 +2352,7 @@
     },
     {
       "projectID": 1101111,
-      "fileID": 8365016,
+      "fileID": 10528162,
       "required": true
     },
     {
@@ -2473,11 +2473,6 @@
     {
       "projectID": 898746,
       "fileID": 9068212,
-      "required": true
-    },
-    {
-      "projectID": 240630,
-      "fileID": 9311693,
       "required": true
     },
     {
@@ -2612,12 +2607,12 @@
     },
     {
       "projectID": 821483,
-      "fileID": 10286014,
+      "fileID": 10485441,
       "required": true
     },
     {
       "projectID": 704465,
-      "fileID": 9203990,
+      "fileID": 10520389,
       "required": true
     },
     {
@@ -3042,7 +3037,7 @@
     },
     {
       "projectID": 790626,
-      "fileID": 9861439,
+      "fileID": 10532220,
       "required": true
     },
     {
@@ -3242,7 +3237,7 @@
     },
     {
       "projectID": 1404763,
-      "fileID": 10431878,
+      "fileID": 10480038,
       "required": true
     },
     {
@@ -3297,7 +3292,7 @@
     },
     {
       "projectID": 1575743,
-      "fileID": 10216894,
+      "fileID": 10507805,
       "required": true
     },
     {
@@ -3567,7 +3562,7 @@
     },
     {
       "projectID": 376737,
-      "fileID": 9148539,
+      "fileID": 10534259,
       "required": true
     },
     {
@@ -3672,7 +3667,7 @@
     },
     {
       "projectID": 1461195,
-      "fileID": 10310052,
+      "fileID": 10533980,
       "required": true
     },
     {
@@ -3957,7 +3952,7 @@
     },
     {
       "projectID": 689083,
-      "fileID": 9764352,
+      "fileID": 10525999,
       "required": true
     },
     {
@@ -3987,7 +3982,7 @@
     },
     {
       "projectID": 1463706,
-      "fileID": 10126225,
+      "fileID": 10523050,
       "required": true
     },
     {
@@ -4108,6 +4103,11 @@
     {
       "projectID": 447673,
       "fileID": 10140836,
+      "required": true
+    },
+    {
+      "projectID": 1878053,
+      "fileID": 10341412,
       "required": true
     },
     {
@@ -4657,7 +4657,7 @@
     },
     {
       "projectID": 510656,
-      "fileID": 5551798,
+      "fileID": 10513028,
       "required": true
     },
     {

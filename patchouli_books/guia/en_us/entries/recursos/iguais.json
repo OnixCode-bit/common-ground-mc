@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "In JEI they appear together in a $(thing)group$() with a number; foods are grouped by base food (Cheese, Bread, Stew...).$(br2)Fluids follow the same rule: one mod's honey, milk or blood works in the others' machines. Molten metals are the exception: they belong to All The Ores."
+      "text": "In JEI they appear together in a $(thing)group$(); foods are grouped by base food (Cheese, Bread, Stew...).$(br2)Fluids follow the same rule: one mod's honey, milk or blood works in the others' machines. Molten metals are the exception: they belong to All The Ores."
     }
   ]
 }

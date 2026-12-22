@@ -696,4 +696,6 @@ valhelsia_structures/recipe/bone_pile_from_bone_pile_block.json
 villagertools/recipe/contract.json
 vinery/recipe/dark_cherry_beam.json
 vinery/recipe/grapevine_stem.json
+vinery/recipe/red_grape_bag.json
+vinery/recipe/white_grape_bag.json
 xycraft/recipe/shaped/glass_viewer_rgb.json

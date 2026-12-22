@@ -1,7 +1,7 @@
 const KS_EMC_ENDGAME = {
-  allthemodium: 65536,
-  vibranium: 262144,
-  unobtainium: 1048576,
+  allthemodium: 0,
+  vibranium: 0,
+  unobtainium: 0,
 }
 
 ProjectEEvents.setEMC(event => {

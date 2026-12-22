@@ -149,6 +149,11 @@
       },
       {
         "type": "projecte:item",
+        "id": "additionallanterns:blackstone_chain",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "additionallanterns:cobbled_deepslate_chain",
         "emc_value": 1
       },
@@ -315,11 +320,6 @@
       {
         "type": "projecte:item",
         "id": "bellsandwhistles:station_platform",
-        "emc_value": 1
-      },
-      {
-        "type": "projecte:item",
-        "id": "betterarcheology:cracked_mud_brick_slab",
         "emc_value": 1
       },
       {
@@ -499,12 +499,27 @@
       },
       {
         "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_orange_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "connectedglass:borderless_glass_pane",
         "emc_value": 1
       },
       {
         "type": "projecte:item",
         "id": "connectedglass:borderless_glass_pink_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_purple_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:borderless_glass_red_pane",
         "emc_value": 1
       },
       {
@@ -559,12 +574,27 @@
       },
       {
         "type": "projecte:item",
+        "id": "connectedglass:clear_glass_orange_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "connectedglass:clear_glass_pane",
         "emc_value": 1
       },
       {
         "type": "projecte:item",
         "id": "connectedglass:clear_glass_pink_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_purple_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:clear_glass_red_pane",
         "emc_value": 1
       },
       {
@@ -619,12 +649,27 @@
       },
       {
         "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_orange_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "connectedglass:scratched_glass_pane",
         "emc_value": 1
       },
       {
         "type": "projecte:item",
         "id": "connectedglass:scratched_glass_pink_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_purple_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "connectedglass:scratched_glass_red_pane",
         "emc_value": 1
       },
       {
@@ -749,6 +794,11 @@
       },
       {
         "type": "projecte:item",
+        "id": "dyenamics:amber_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "dyenamics:aquamarine_stained_glass_pane",
         "emc_value": 1
       },
@@ -794,12 +844,22 @@
       },
       {
         "type": "projecte:item",
+        "id": "dyenamics:persimmon_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "dyenamics:rose_stained_glass_pane",
         "emc_value": 1
       },
       {
         "type": "projecte:item",
         "id": "dyenamics:wine_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_borderless_glass_amber_pane",
         "emc_value": 1
       },
       {
@@ -849,12 +909,22 @@
       },
       {
         "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_borderless_glass_persimmon_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "dyenamicsandfriends:connectedglass_borderless_glass_rose_pane",
         "emc_value": 1
       },
       {
         "type": "projecte:item",
         "id": "dyenamicsandfriends:connectedglass_borderless_glass_wine_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_clear_glass_amber_pane",
         "emc_value": 1
       },
       {
@@ -904,12 +974,22 @@
       },
       {
         "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_clear_glass_persimmon_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "dyenamicsandfriends:connectedglass_clear_glass_rose_pane",
         "emc_value": 1
       },
       {
         "type": "projecte:item",
         "id": "dyenamicsandfriends:connectedglass_clear_glass_wine_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_amber_pane",
         "emc_value": 1
       },
       {
@@ -955,6 +1035,11 @@
       {
         "type": "projecte:item",
         "id": "dyenamicsandfriends:connectedglass_scratched_glass_peach_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamicsandfriends:connectedglass_scratched_glass_persimmon_pane",
         "emc_value": 1
       },
       {
@@ -1174,6 +1259,11 @@
       },
       {
         "type": "projecte:item",
+        "id": "extradelight:breadcrumbs",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "extradelight:corn_husk",
         "emc_value": 1
       },
@@ -1230,6 +1320,11 @@
       {
         "type": "projecte:item",
         "id": "glassential:glass_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "handcrafted:blackstone_pillar_trim",
         "emc_value": 1
       },
       {
@@ -1319,6 +1414,16 @@
       },
       {
         "type": "projecte:item",
+        "id": "mcwholidays:orange_oak_leaves_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:red_oak_leaves_carpet",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "mcwholidays:snowy_oak_leaves_carpet",
         "emc_value": 1
       },
@@ -1345,6 +1450,81 @@
       {
         "type": "projecte:item",
         "id": "mcwholidays:white_wavy_garland",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_basket_weave_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_clover_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_crystal_floor_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_crystal_floor_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_diamond_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_dumble_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_flagstone_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_flagstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_honeycomb_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_running_bond_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_running_bond_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_square_paving",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_strewn_rocky_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_windmill_weave_path",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwpaths:blackstone_windmill_weave_slab",
         "emc_value": 1
       },
       {
@@ -1639,6 +1819,21 @@
       },
       {
         "type": "projecte:item",
+        "id": "mcwstairs:blackstone_balcony",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:blackstone_platform",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwstairs:blackstone_railing",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "mcwstairs:cobbled_deepslate_platform",
         "emc_value": 1
       },
@@ -1709,12 +1904,47 @@
       },
       {
         "type": "projecte:item",
+        "id": "mcwwindows:black_mosaic_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwwindows:cyan_mosaic_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwwindows:gray_mosaic_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwwindows:light_blue_mosaic_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwwindows:light_gray_mosaic_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwwindows:magenta_mosaic_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "mcwwindows:one_way_glass_pane",
         "emc_value": 1
       },
       {
         "type": "projecte:item",
         "id": "mcwwindows:pink_mosaic_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwwindows:white_mosaic_glass_pane",
         "emc_value": 1
       },
       {
@@ -1745,6 +1975,16 @@
       {
         "type": "projecte:item",
         "id": "meadow:pine_window_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:blackstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:brown_stained_glass_pane",
         "emc_value": 1
       },
       {
@@ -1790,6 +2030,16 @@
       {
         "type": "projecte:item",
         "id": "minecraft:pink_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:polished_blackstone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:polished_blackstone_slab",
         "emc_value": 1
       },
       {
@@ -2054,6 +2304,21 @@
       },
       {
         "type": "projecte:item",
+        "id": "quark:blackstone_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:blackstone_bricks_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:blackstone_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "quark:blue_blossom_leaf_carpet",
         "emc_value": 1
       },
@@ -2234,6 +2499,16 @@
       },
       {
         "type": "projecte:item",
+        "id": "quark:polished_blackstone_brick_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "quark:polished_blackstone_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "quark:polished_jasper_slab",
         "emc_value": 1
       },
@@ -2374,6 +2649,31 @@
       },
       {
         "type": "projecte:item",
+        "id": "stoneworks:blackstone_paver_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:blackstone_plate_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:blackstone_shingle_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:blackstone_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:cobbled_blackstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "stoneworks:cobbled_end_stone_slab",
         "emc_value": 1
       },
@@ -2400,6 +2700,16 @@
       {
         "type": "projecte:item",
         "id": "stoneworks:end_stone_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:mossy_blackstone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "stoneworks:mossy_cobbled_blackstone_slab",
         "emc_value": 1
       },
       {
@@ -2459,6 +2769,16 @@
       },
       {
         "type": "projecte:item",
+        "id": "supplementaries:blackstone_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "supplementaries:checker_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "supplementaries:stone_tile_slab",
         "emc_value": 1
       },
@@ -2495,6 +2815,11 @@
       {
         "type": "projecte:item",
         "id": "twigs:cobblestone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "twigs:gravel_brick_slab",
         "emc_value": 1
       },
       {
@@ -2539,7 +2864,17 @@
       },
       {
         "type": "projecte:item",
+        "id": "vinery:coarse_dirt_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "vinery:dirt_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "vinery:grass_slab",
         "emc_value": 1
       },
       {

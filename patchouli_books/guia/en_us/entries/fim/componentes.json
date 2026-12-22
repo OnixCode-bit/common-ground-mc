@@ -1,16 +1,20 @@
 {
-  "name": "The 8 Components",
+  "name": "The 13 Components",
   "icon": "kitchensink:tech_core",
   "category": "patchouli:fim",
   "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Each component brings one side of the pack into the endgame:$(li)$(item)Technological Singularity Core$()$(li)$(item)Supreme Arcane Essence$()$(li)$(item)Ancestral Dragon Heart$()$(li)$(item)Primordial Matter$()"
+      "text": "Each component brings one side of the pack into the endgame, and each is made by a process of its own mod:$(li)$(item)Technological Singularity Core$(): Fusion Crafting$(li)$(item)Supreme Arcane Essence$(): Enchanting Apparatus$(li)$(item)Seed of Creation$(): Infusion Altar$(li)$(item)Infinite Gear$(): Sequenced Assembly (Create)$(li)$(item)Infinite Network Crystal$(): Reaction Chamber"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(item)Dimensional Shard$()$(li)$(item)Seed of Creation$()$(li)$(item)Infinite Gear$()$(li)$(item)Infinite Network Crystal$()$(br2)Look each one up in JEI: the recipes mix technology, magic and exploration items."
+      "text": "$(li)$(item)Dimensional Shard$(): Occultism ritual$(li)$(item)Allthemodium Heart$(): Powah Energizing Orb$(li)$(item)Heart of Pure Energy$(): PneumaticCraft Pressure Chamber$(li)$(item)Machine Ascendant Core$(): Industrial Foregoing Dissolution Chamber$(li)$(item)Ascended Arsenal Core$(): Malum Spirit Infusion"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(item)Blade Nexus$(): Create Mechanical Crafting, from 25 of the strongest swords$(li)$(item)Ancestral Dragon Heart$() and $(item)Primordial Matter$(): Elite Table$(br2)Look each one up in JEI for its recipe."
     }
   ]
 }

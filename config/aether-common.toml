@@ -1,5 +1,5 @@
 [Gameplay]
-	"Use default Accessories' menu" = false
+	"Use default Accessories' menu" = true
 	"Gives player Aether Portal Frame item" = false
 	"Gives starting loot on entry" = true
 	"Reposition attack message above hotbar" = false

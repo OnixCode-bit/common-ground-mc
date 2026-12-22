@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Loading screen tips also explain the pack rules. The $(item)Oracle Index$() (Ctrl+N menu) reads mod wikis in game."
+      "text": "Endgame items (Creative, Allthemodium, Vibranium, Unobtainium and Draconic) have a tooltip border in the color of their tier.$(br2)Loading screen tips also explain the pack rules. The $(item)Oracle Index$() (Ctrl+N menu) reads mod wikis in game."
     }
   ]
 }
