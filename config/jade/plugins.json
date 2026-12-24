@@ -28,9 +28,6 @@
   "infuserapothcompat": {
     "infuser_stats": true
   },
-  "mekanismcovers": {
-    "cover_component": true
-  },
   "applieddelight": {
     "me_cooking_pot": true
   },
@@ -208,9 +205,6 @@
     "drying_rack": true,
     "chiseled_bookshelf_spawner": true,
     "quest_ram_wool": true
-  },
-  "ifeu": {
-    "machine_tile": true
   },
   "mysticalagriculture": {
     "infused_farmland": true,
@@ -414,11 +408,5 @@
     "colony.visitor_cost": true,
     "colony.pack": true,
     "domum.materials": true
-  },
-  "packaged_faa": {
-    "hephaestus.log": true,
-    "hephaestus.essences": true,
-    "hephaestus.enhancers": true,
-    "hephaestus.level": true
   }
 }

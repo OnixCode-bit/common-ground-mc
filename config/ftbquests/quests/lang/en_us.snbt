@@ -1224,7 +1224,7 @@
 	quest.1CF51360F87CBD5E.quest_desc: [
 		"Mekanism: Engineering's upgrade of the Digital Miner, which is used up in the recipe. Its radius goes up to 128 blocks."
 		""
-		"It can send energy and items through a frequency, and the Digital Miner Companion moves it to a new zone."
+		"It can send energy and items through a frequency, and the Quantum Digital Companion moves it to a new zone."
 	]
 	quest.1CF51360F87CBD5E.title: "Quantum Digital Miner"
 	quest.1CF5CE011AA5FB96.quest_desc: ["The center of a factory. Put it in a frame of the factory blocks, add a shard and power, and mobs are made for you."]
@@ -5344,7 +5344,7 @@
 	quest.7F9902E4C0CC3FD3.quest_desc: ["Coils are the \"circuits\" of this mod and casings are its machine frames. The advanced coil needs more crystals."]
 	quest.7F9902E4C0CC3FD3.title: "Coils and Casings"
 	quest.7F9E7D79A51F62B6.quest_desc: [
-		"Evolved Mekanism continues the alloy line: Atomic Alloy plus 20 Uranium infuse makes Hypercharged Alloy, then Subatomic, Singular and Exoversal."
+		"Evolved Mekanism continues the alloy line: Atomic Alloy plus 20 Uranium infuse makes Hypercharged Alloy, then Subatomic, Singular and Exoversal. Exoversal needs Plaslitherite: in this pack, make it in the Alloyer from a Netherite Ingot, 3 HDPE Pellets and Lithium Dust."
 		""
 		"The Overclocked circuit is an Ultimate circuit surrounded by 4 Hypercharged Alloys."
 	]

@@ -1,5 +1,4 @@
 {
-  "comment": "EMC dos troncos e blocos descascados que valiam menos que as próprias tábuas (22/12). O tronco vale 32 e o descascado saía a 16 no export de 18:07 (Regions Unexplored, Ad Astra glacian, Allthemodium demonic e soul), mas rende 4 tábuas (32) na bancada; os demais mods estão em #minecraft:logs, fixo em 32. O Powdery descascado saía a 1: a tábua de corte do Farmer's Delight devolve o descascado mais 1 palha (1 EMC) e o ProjectE dá o mesmo valor às duas saídas. Fixa no valor do bloco de origem, como bamboo.json. Editado à mão.",
   "values": {
     "before": [
       {

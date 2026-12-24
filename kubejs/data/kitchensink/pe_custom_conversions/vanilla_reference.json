@@ -1,5 +1,4 @@
 {
-  "comment": "GERADO por `python tools/pack.py emc-vanilla --write` (tools/emc.py). Não edite à mão. Teto no valor de referência do ProjectE (só receitas vanilla) para itens vanilla sem EMC no pack (receita mais barata prevalece); valor fixo só onde a receita mais barata custa menos de 1 EMC.",
   "values": {
     "before": [
       {
@@ -921,7 +920,6 @@
   },
   "groups": {
     "teto": {
-      "comment": "v x ks_unit (1 EMC) -> item: teto no valor de referência",
       "conversions": [
         {
           "ingredients": [

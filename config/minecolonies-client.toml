@@ -4,5 +4,5 @@
 	neighborbuildingrange = 4
 	buildgogglerange = 50
 	colonyteamborders = true
-	holidayfeatures = true
+	holidayfeatures = false
 	showdyetooltips = true

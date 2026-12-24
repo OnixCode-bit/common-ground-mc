@@ -1,0 +1,22 @@
+{
+  "replace": true,
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "id": "minecraft:cod",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:salmon",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:tropical_fish",
+        "emc_value": 64
+      }
+    ]
+  }
+}

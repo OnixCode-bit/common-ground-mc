@@ -1,5 +1,4 @@
 {
-  "comment": "Sobrescrita do EMC for Twilight Forest 0.1.0 (decisão D6.6, 12/12): sem maze_wafer e shika_senbei, que têm receita do Twilight Delight mais barata que o valor fixo (64). Regra: item com receita vale o custo da receita. Os outros fixos do addon ficam. Atualizar se o addon mudar.",
   "replace": true,
   "values": {
     "before": [

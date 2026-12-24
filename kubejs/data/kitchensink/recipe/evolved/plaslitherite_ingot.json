@@ -1,0 +1,19 @@
+{
+  "type": "evolvedmekanism:alloying",
+  "main_input": {
+    "count": 1,
+    "tag": "c:ingots/netherite"
+  },
+  "extra_input": {
+    "count": 3,
+    "item": "mekanism:hdpe_pellet"
+  },
+  "second_extra_input": {
+    "count": 1,
+    "tag": "c:dusts/lithium"
+  },
+  "output": {
+    "count": 1,
+    "id": "evolvedmekanism:ingot_plaslitherite"
+  }
+}

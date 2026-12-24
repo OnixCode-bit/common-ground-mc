@@ -1,6 +1,5 @@
 {
   "replace": true,
-  "comment": "Sobrescrita (replace) de data/appliede/pe_custom_conversions/defaults.json do appliede-1.0.8-beta.jar (08/12): igual ao original, com valores no CUSTO DA RECEITA do pack onde o valor fixo ficava mais de 10 EMC acima de uma receita mais barata (\"EMC Exploit\" no log). Entradas de item no fim vencem a tag do mesmo arquivo (o ProjectE aplica values.before em ordem; o último vence). Pedra celeste 256 -> 1: pó celeste sai de gerador de blocos (água + lava) e funde em pedra celeste. Atualizar se o mod mudar o arquivo. A laje (1 bloco -> 2) vale 1 em fractions.json.",
   "groups": {
     "condenser": {
       "conversions": [

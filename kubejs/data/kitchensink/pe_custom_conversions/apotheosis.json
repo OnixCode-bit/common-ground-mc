@@ -1,5 +1,4 @@
 {
-  "comment": "EMC dos materiais de salvage do Apotheosis (20/12). Eram dados pelo mod EMC for Apotheosis, que exige o Apotheosis exatamente na 8.9.0 e saiu do pack; os mesmos 6 valores ficam aqui. Editado à mão. A godforged_pearl entra na conversão de machine_energy.json.",
   "values": {
     "before": [
       {

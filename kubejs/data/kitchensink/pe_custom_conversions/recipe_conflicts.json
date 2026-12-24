@@ -1,5 +1,4 @@
 {
-  "comment": "Gerado por recipe-conflicts --write. Receita que passou a aceitar só o item do próprio mod e ficaria sem EMC: mantém o custo do ingrediente equivalente que ela aceitava antes.",
   "groups": {
     "recipe_conflicts": {
       "conversions": [

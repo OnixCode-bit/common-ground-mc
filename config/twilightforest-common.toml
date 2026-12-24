@@ -28,8 +28,8 @@ multiplayerFightAdjuster = "NONE"
 	blacklistedUncraftingModIds = []
 	flipIdList = false
 	enableShapelessCrafting = false
-	disableIngredientSwitching = false
-	disableUncrafting = false
+	disableIngredientSwitching = true
+	disableUncrafting = true
 	disableUncraftingTable = false
 
 ["Magic Trees"]

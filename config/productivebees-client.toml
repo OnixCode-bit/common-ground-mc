@@ -3,6 +3,6 @@
 	renderBeesInJars = true
 	mutedBeeNestHelmet = false
 	alwaysChristmas = false
-	neverChristmas = false
-	enableJokes = true
+	neverChristmas = true
+	enableJokes = false
 	renderEntitiesInAmber = true

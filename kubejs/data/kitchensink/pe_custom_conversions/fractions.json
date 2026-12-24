@@ -1,5 +1,4 @@
 {
-  "comment": "GERADO por `python tools/pack.py emc-fraction --write` (tools/emc_fraction.py). Não edite à mão. Itens cuja receita custa < 1 EMC (o ProjectE descarta a fração e os deixa sem EMC) valem 1.",
   "values": {
     "before": [
       {
@@ -214,6 +213,11 @@
       },
       {
         "type": "projecte:item",
+        "id": "aether:aerogel_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "aether:holystone_brick_slab",
         "emc_value": 1
       },
@@ -225,6 +229,11 @@
       {
         "type": "projecte:item",
         "id": "aether:quicksoil_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:aerogel_vertical_slab",
         "emc_value": 1
       },
       {
@@ -295,6 +304,16 @@
       {
         "type": "projecte:item",
         "id": "ascended_quark:holystone_vertical_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:quicksoil_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "ascended_quark:quicksoil_bricks_vertical_slab",
         "emc_value": 1
       },
       {
@@ -679,6 +698,16 @@
       },
       {
         "type": "projecte:item",
+        "id": "create:cut_limestone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:cut_limestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "create:cut_scorchia_brick_slab",
         "emc_value": 1
       },
@@ -709,12 +738,22 @@
       },
       {
         "type": "projecte:item",
+        "id": "create:polished_cut_limestone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "create:polished_cut_scorchia_slab",
         "emc_value": 1
       },
       {
         "type": "projecte:item",
         "id": "create:polished_cut_scoria_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "create:small_limestone_brick_slab",
         "emc_value": 1
       },
       {
@@ -740,6 +779,21 @@
       {
         "type": "projecte:item",
         "id": "croptopia:corn_husk",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "croptopia:tea",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "croptopia:tea_seed",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "croptopia:tortilla",
         "emc_value": 1
       },
       {
@@ -790,6 +844,11 @@
       {
         "type": "projecte:item",
         "id": "deep_aether:polished_clorite_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "delighto_flight:raw_moon_cake_skin",
         "emc_value": 1
       },
       {
@@ -845,6 +904,11 @@
       {
         "type": "projecte:item",
         "id": "dyenamics:persimmon_stained_glass_pane",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "dyenamics:rose_dye",
         "emc_value": 1
       },
       {
@@ -1064,6 +1128,16 @@
       },
       {
         "type": "projecte:item",
+        "id": "enderio:conduit_binder",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "envirocore:lens",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "eternal_starlight:cobbled_grimstone_slab",
         "emc_value": 1
       },
@@ -1095,6 +1169,11 @@
       {
         "type": "projecte:item",
         "id": "eternal_starlight:eternal_ice_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:flowglaze_brick_slab",
         "emc_value": 1
       },
       {
@@ -1259,7 +1338,17 @@
       },
       {
         "type": "projecte:item",
+        "id": "extradelight:bread_slice",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "extradelight:breadcrumbs",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "extradelight:cooked_pasta",
         "emc_value": 1
       },
       {
@@ -1269,7 +1358,57 @@
       },
       {
         "type": "projecte:item",
+        "id": "extradelight:garlic_clove",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "extradelight:grated_garlic",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "extradelight:ice_cubes",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "extradelight:lasagna_noodles",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "extradelight:macaroni",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "extradelight:penne",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "extradelight:roll",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "extradelight:toast",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "farmersdelight:raw_pasta",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "farmersdelight:rope",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "farmersdelight:wheat_dough",
         "emc_value": 1
       },
       {
@@ -1354,11 +1493,6 @@
       },
       {
         "type": "projecte:item",
-        "id": "herbsandharvest:ground_cinnamon",
-        "emc_value": 1
-      },
-      {
-        "type": "projecte:item",
         "id": "herbsandharvest:rye_slice",
         "emc_value": 1
       },
@@ -1369,12 +1503,32 @@
       },
       {
         "type": "projecte:item",
+        "id": "immersiveengineering:concrete_quarter",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "immersiveengineering:concrete_sheet",
         "emc_value": 1
       },
       {
         "type": "projecte:item",
         "id": "immersiveengineering:slab_alloybrick",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "immersiveengineering:slab_concrete",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "immersiveengineering:slab_concrete_brick",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "immersiveengineering:slab_concrete_tile",
         "emc_value": 1
       },
       {
@@ -1410,6 +1564,11 @@
       {
         "type": "projecte:item",
         "id": "mcwholidays:icicle_thick",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mcwholidays:mixed_oak_leaves_carpet",
         "emc_value": 1
       },
       {
@@ -2064,6 +2223,36 @@
       },
       {
         "type": "projecte:item",
+        "id": "mynethersdelight:bread_loaf",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mynethersdelight:ghast_dough",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mynethersdelight:ghast_sourdough",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mynethersdelight:slices_of_bread",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mynethersdelight:toasts",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "mythsandlegends:forsaken_stone_brick_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "naturalist:azure_froglass_pane",
         "emc_value": 1
       },
@@ -2234,6 +2423,16 @@
       },
       {
         "type": "projecte:item",
+        "id": "pamhc2foodcore:pastaitem",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "pamhc2foodcore:toastitem",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "pastel:basal_marble_brick_slab",
         "emc_value": 1
       },
@@ -2245,6 +2444,11 @@
       {
         "type": "projecte:item",
         "id": "pastel:basal_marble_tile_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "pastel:jade_vine_petal_carpet",
         "emc_value": 1
       },
       {
@@ -2614,6 +2818,11 @@
       },
       {
         "type": "projecte:item",
+        "id": "refurbished_furniture:dough",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "regions_unexplored:blue_magnolia_flowers",
         "emc_value": 1
       },
@@ -2804,12 +3013,32 @@
       },
       {
         "type": "projecte:item",
+        "id": "the_bumblezone:ancient_wax_bricks_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "the_bumblezone:ancient_wax_compound_eyes_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "the_bumblezone:ancient_wax_diamond_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "the_bumblezone:dirt_pellet",
         "emc_value": 1
       },
       {
         "type": "projecte:item",
         "id": "theurgy:alchemical_sulfur_ice",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "tropicraft:chunk_slab",
         "emc_value": 1
       },
       {
@@ -2864,6 +3093,96 @@
       },
       {
         "type": "projecte:item",
+        "id": "upgrade_aquatic:acan_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:brain_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:branch_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:bubble_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:chrome_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:dead_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:elder_prismarine_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:finger_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:fire_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:horn_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:moss_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:petal_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:pillow_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:prismarine_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:rock_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:silk_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:star_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "upgrade_aquatic:tube_coralstone_slab",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "vinery:coarse_dirt_slab",
         "emc_value": 1
       },
@@ -2880,6 +3199,11 @@
       {
         "type": "projecte:item",
         "id": "vinery:wine_bottle",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "xtonesreworked:xtone_tile",
         "emc_value": 1
       }
     ]

@@ -1,8 +1,6 @@
 {
-  "comment": "GERADO por `python tools/pack.py emc-chisel --write` (tools/emc.py). Não edite à mão. Variantes de cinzel (Rechiseled/Chipped/Chisel Reborn) valem o membro mais barato do grupo.",
   "groups": {
     "chisel/acacia_planks": {
-      "comment": "grupo de cinzel chisel:acacia_planks (base minecraft:acacia_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -175,7 +173,6 @@
       ]
     },
     "chisel/andesite": {
-      "comment": "grupo de cinzel chisel:andesite (base minecraft:andesite)",
       "conversions": [
         {
           "ingredients": [
@@ -564,7 +561,6 @@
       ]
     },
     "chisel/birch_planks": {
-      "comment": "grupo de cinzel chisel:birch_planks (base minecraft:birch_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -737,7 +733,6 @@
       ]
     },
     "chisel/black_concrete": {
-      "comment": "grupo de cinzel chisel:black_concrete (base minecraft:black_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -1126,7 +1121,6 @@
       ]
     },
     "chisel/black_wool": {
-      "comment": "grupo de cinzel chisel:black_wool (base minecraft:black_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -1155,7 +1149,6 @@
       ]
     },
     "chisel/blackstone": {
-      "comment": "grupo de cinzel chisel:blackstone (base minecraft:blackstone)",
       "conversions": [
         {
           "ingredients": [
@@ -1172,7 +1165,6 @@
       ]
     },
     "chisel/blue_concrete": {
-      "comment": "grupo de cinzel chisel:blue_concrete (base minecraft:blue_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -1561,7 +1553,6 @@
       ]
     },
     "chisel/blue_wool": {
-      "comment": "grupo de cinzel chisel:blue_wool (base minecraft:blue_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -1590,7 +1581,6 @@
       ]
     },
     "chisel/bricks": {
-      "comment": "grupo de cinzel chisel:bricks (base minecraft:bricks)",
       "conversions": [
         {
           "ingredients": [
@@ -1979,7 +1969,6 @@
       ]
     },
     "chisel/brown_concrete": {
-      "comment": "grupo de cinzel chisel:brown_concrete (base minecraft:brown_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -2380,7 +2369,6 @@
       ]
     },
     "chisel/brown_wool": {
-      "comment": "grupo de cinzel chisel:brown_wool (base minecraft:brown_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -2409,7 +2397,6 @@
       ]
     },
     "chisel/coal_block": {
-      "comment": "grupo de cinzel chisel:coal_block (base minecraft:coal_block)",
       "conversions": [
         {
           "ingredients": [
@@ -2810,7 +2797,6 @@
       ]
     },
     "chisel/cobblestone": {
-      "comment": "grupo de cinzel chisel:cobblestone (base minecraft:cobblestone)",
       "conversions": [
         {
           "ingredients": [
@@ -3199,7 +3185,6 @@
       ]
     },
     "chisel/crimson_planks": {
-      "comment": "grupo de cinzel chisel:crimson_planks (base minecraft:crimson_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -3372,7 +3357,6 @@
       ]
     },
     "chisel/cyan_concrete": {
-      "comment": "grupo de cinzel chisel:cyan_concrete (base minecraft:cyan_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -3761,7 +3745,6 @@
       ]
     },
     "chisel/cyan_wool": {
-      "comment": "grupo de cinzel chisel:cyan_wool (base minecraft:cyan_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -3790,7 +3773,6 @@
       ]
     },
     "chisel/dark_oak_planks": {
-      "comment": "grupo de cinzel chisel:dark_oak_planks (base minecraft:dark_oak_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -3963,7 +3945,6 @@
       ]
     },
     "chisel/deepslate": {
-      "comment": "grupo de cinzel chisel:deepslate (base minecraft:deepslate)",
       "conversions": [
         {
           "ingredients": [
@@ -4388,7 +4369,6 @@
       ]
     },
     "chisel/diamond_block": {
-      "comment": "grupo de cinzel chisel:diamond_block (base minecraft:diamond_block)",
       "conversions": [
         {
           "ingredients": [
@@ -4537,7 +4517,6 @@
       ]
     },
     "chisel/diorite": {
-      "comment": "grupo de cinzel chisel:diorite (base minecraft:diorite)",
       "conversions": [
         {
           "ingredients": [
@@ -4926,7 +4905,6 @@
       ]
     },
     "chisel/dirt": {
-      "comment": "grupo de cinzel chisel:dirt (base minecraft:dirt)",
       "conversions": [
         {
           "ingredients": [
@@ -5075,7 +5053,6 @@
       ]
     },
     "chisel/emerald_block": {
-      "comment": "grupo de cinzel chisel:emerald_block (base minecraft:emerald_block)",
       "conversions": [
         {
           "ingredients": [
@@ -5248,7 +5225,6 @@
       ]
     },
     "chisel/end_stone": {
-      "comment": "grupo de cinzel chisel:end_stone (base minecraft:end_stone)",
       "conversions": [
         {
           "ingredients": [
@@ -5637,7 +5613,6 @@
       ]
     },
     "chisel/glass": {
-      "comment": "grupo de cinzel chisel:glass (base minecraft:glass)",
       "conversions": [
         {
           "ingredients": [
@@ -5870,7 +5845,6 @@
       ]
     },
     "chisel/glowstone": {
-      "comment": "grupo de cinzel chisel:glowstone (base minecraft:glowstone)",
       "conversions": [
         {
           "ingredients": [
@@ -6259,7 +6233,6 @@
       ]
     },
     "chisel/gold_block": {
-      "comment": "grupo de cinzel chisel:gold_block (base minecraft:gold_block)",
       "conversions": [
         {
           "ingredients": [
@@ -6432,7 +6405,6 @@
       ]
     },
     "chisel/granite": {
-      "comment": "grupo de cinzel chisel:granite (base minecraft:granite)",
       "conversions": [
         {
           "ingredients": [
@@ -6821,7 +6793,6 @@
       ]
     },
     "chisel/gray_concrete": {
-      "comment": "grupo de cinzel chisel:gray_concrete (base minecraft:gray_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -7210,7 +7181,6 @@
       ]
     },
     "chisel/gray_wool": {
-      "comment": "grupo de cinzel chisel:gray_wool (base minecraft:gray_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -7239,7 +7209,6 @@
       ]
     },
     "chisel/green_concrete": {
-      "comment": "grupo de cinzel chisel:green_concrete (base minecraft:green_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -7628,7 +7597,6 @@
       ]
     },
     "chisel/green_wool": {
-      "comment": "grupo de cinzel chisel:green_wool (base minecraft:green_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -7657,7 +7625,6 @@
       ]
     },
     "chisel/ice": {
-      "comment": "grupo de cinzel chisel:ice (base minecraft:ice)",
       "conversions": [
         {
           "ingredients": [
@@ -8046,7 +8013,6 @@
       ]
     },
     "chisel/iron_block": {
-      "comment": "grupo de cinzel chisel:iron_block (base minecraft:iron_block)",
       "conversions": [
         {
           "ingredients": [
@@ -8231,7 +8197,6 @@
       ]
     },
     "chisel/jungle_planks": {
-      "comment": "grupo de cinzel chisel:jungle_planks (base minecraft:jungle_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -8404,7 +8369,6 @@
       ]
     },
     "chisel/lapis_block": {
-      "comment": "grupo de cinzel chisel:lapis_block (base minecraft:lapis_block)",
       "conversions": [
         {
           "ingredients": [
@@ -8517,7 +8481,6 @@
       ]
     },
     "chisel/light_blue_concrete": {
-      "comment": "grupo de cinzel chisel:light_blue_concrete (base minecraft:light_blue_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -8906,7 +8869,6 @@
       ]
     },
     "chisel/light_blue_wool": {
-      "comment": "grupo de cinzel chisel:light_blue_wool (base minecraft:light_blue_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -8935,7 +8897,6 @@
       ]
     },
     "chisel/light_gray_concrete": {
-      "comment": "grupo de cinzel chisel:light_gray_concrete (base minecraft:light_gray_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -9324,7 +9285,6 @@
       ]
     },
     "chisel/light_gray_wool": {
-      "comment": "grupo de cinzel chisel:light_gray_wool (base minecraft:light_gray_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -9353,7 +9313,6 @@
       ]
     },
     "chisel/lime_concrete": {
-      "comment": "grupo de cinzel chisel:lime_concrete (base minecraft:lime_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -9742,7 +9701,6 @@
       ]
     },
     "chisel/lime_wool": {
-      "comment": "grupo de cinzel chisel:lime_wool (base minecraft:lime_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -9771,7 +9729,6 @@
       ]
     },
     "chisel/magenta_concrete": {
-      "comment": "grupo de cinzel chisel:magenta_concrete (base minecraft:magenta_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -10160,7 +10117,6 @@
       ]
     },
     "chisel/magenta_wool": {
-      "comment": "grupo de cinzel chisel:magenta_wool (base minecraft:magenta_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -10189,7 +10145,6 @@
       ]
     },
     "chisel/nether_brick": {
-      "comment": "grupo de cinzel chisel:nether_brick (base minecraft:nether_bricks)",
       "conversions": [
         {
           "ingredients": [
@@ -10230,7 +10185,6 @@
       ]
     },
     "chisel/oak_planks": {
-      "comment": "grupo de cinzel chisel:oak_planks (base minecraft:oak_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -10403,7 +10357,6 @@
       ]
     },
     "chisel/orange_concrete": {
-      "comment": "grupo de cinzel chisel:orange_concrete (base minecraft:orange_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -10792,7 +10745,6 @@
       ]
     },
     "chisel/orange_wool": {
-      "comment": "grupo de cinzel chisel:orange_wool (base minecraft:orange_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -10821,7 +10773,6 @@
       ]
     },
     "chisel/pink_concrete": {
-      "comment": "grupo de cinzel chisel:pink_concrete (base minecraft:pink_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -11210,7 +11161,6 @@
       ]
     },
     "chisel/pink_wool": {
-      "comment": "grupo de cinzel chisel:pink_wool (base minecraft:pink_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -11239,7 +11189,6 @@
       ]
     },
     "chisel/prismarine": {
-      "comment": "grupo de cinzel chisel:prismarine (base minecraft:prismarine)",
       "conversions": [
         {
           "ingredients": [
@@ -11628,7 +11577,6 @@
       ]
     },
     "chisel/purple_concrete": {
-      "comment": "grupo de cinzel chisel:purple_concrete (base minecraft:purple_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -12017,7 +11965,6 @@
       ]
     },
     "chisel/purple_wool": {
-      "comment": "grupo de cinzel chisel:purple_wool (base minecraft:purple_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -12046,7 +11993,6 @@
       ]
     },
     "chisel/purpur": {
-      "comment": "grupo de cinzel chisel:purpur (base minecraft:purpur_block)",
       "conversions": [
         {
           "ingredients": [
@@ -12435,7 +12381,6 @@
       ]
     },
     "chisel/quartz": {
-      "comment": "grupo de cinzel chisel:quartz (base minecraft:quartz_block)",
       "conversions": [
         {
           "ingredients": [
@@ -12824,7 +12769,6 @@
       ]
     },
     "chisel/red_concrete": {
-      "comment": "grupo de cinzel chisel:red_concrete (base minecraft:red_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -13213,7 +13157,6 @@
       ]
     },
     "chisel/red_sandstone": {
-      "comment": "grupo de cinzel chisel:red_sandstone (base minecraft:red_sandstone)",
       "conversions": [
         {
           "ingredients": [
@@ -13638,7 +13581,6 @@
       ]
     },
     "chisel/red_wool": {
-      "comment": "grupo de cinzel chisel:red_wool (base minecraft:red_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -13667,7 +13609,6 @@
       ]
     },
     "chisel/redstone_block": {
-      "comment": "grupo de cinzel chisel:redstone_block (base minecraft:redstone_block)",
       "conversions": [
         {
           "ingredients": [
@@ -13996,7 +13937,6 @@
       ]
     },
     "chisel/sandstone": {
-      "comment": "grupo de cinzel chisel:sandstone (base minecraft:sandstone)",
       "conversions": [
         {
           "ingredients": [
@@ -14421,7 +14361,6 @@
       ]
     },
     "chisel/spruce_planks": {
-      "comment": "grupo de cinzel chisel:spruce_planks (base minecraft:spruce_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -14594,7 +14533,6 @@
       ]
     },
     "chisel/stone": {
-      "comment": "grupo de cinzel chisel:stone (base minecraft:stone)",
       "conversions": [
         {
           "ingredients": [
@@ -15019,7 +14957,6 @@
       ]
     },
     "chisel/white_concrete": {
-      "comment": "grupo de cinzel chisel:white_concrete (base minecraft:white_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -15408,7 +15345,6 @@
       ]
     },
     "chisel/white_wool": {
-      "comment": "grupo de cinzel chisel:white_wool (base minecraft:white_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -15437,7 +15373,6 @@
       ]
     },
     "chisel/yellow_concrete": {
-      "comment": "grupo de cinzel chisel:yellow_concrete (base minecraft:yellow_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -15826,7 +15761,6 @@
       ]
     },
     "chisel/yellow_wool": {
-      "comment": "grupo de cinzel chisel:yellow_wool (base minecraft:yellow_wool)",
       "conversions": [
         {
           "ingredients": [
@@ -15855,7 +15789,6 @@
       ]
     },
     "rechiseled/acacia_planks": {
-      "comment": "grupo de cinzel rechiseled:acacia_planks (base minecraft:acacia_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -17229,7 +17162,6 @@
       ]
     },
     "rechiseled/amethyst_block": {
-      "comment": "grupo de cinzel rechiseled:amethyst_block (base minecraft:amethyst_block)",
       "conversions": [
         {
           "ingredients": [
@@ -18011,7 +17943,6 @@
       ]
     },
     "rechiseled/andesite": {
-      "comment": "grupo de cinzel rechiseled:andesite (base minecraft:andesite)",
       "conversions": [
         {
           "ingredients": [
@@ -18867,7 +18798,6 @@
       ]
     },
     "rechiseled/bamboo_planks": {
-      "comment": "grupo de cinzel rechiseled:bamboo_planks (base minecraft:bamboo_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -20241,7 +20171,6 @@
       ]
     },
     "rechiseled/basalt": {
-      "comment": "grupo de cinzel rechiseled:basalt (base minecraft:basalt)",
       "conversions": [
         {
           "ingredients": [
@@ -20875,7 +20804,6 @@
       ]
     },
     "rechiseled/birch_planks": {
-      "comment": "grupo de cinzel rechiseled:birch_planks (base minecraft:birch_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -22249,7 +22177,6 @@
       ]
     },
     "rechiseled/blackstone": {
-      "comment": "grupo de cinzel rechiseled:blackstone (base minecraft:blackstone)",
       "conversions": [
         {
           "ingredients": [
@@ -22700,7 +22627,6 @@
       ]
     },
     "rechiseled/blue_ice": {
-      "comment": "grupo de cinzel rechiseled:blue_ice (base minecraft:blue_ice)",
       "conversions": [
         {
           "ingredients": [
@@ -23334,7 +23260,6 @@
       ]
     },
     "rechiseled/bone_block": {
-      "comment": "grupo de cinzel rechiseled:bone_block (base minecraft:bone_block)",
       "conversions": [
         {
           "ingredients": [
@@ -24042,7 +23967,6 @@
       ]
     },
     "rechiseled/cherry_planks": {
-      "comment": "grupo de cinzel rechiseled:cherry_planks (base minecraft:cherry_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -25416,7 +25340,6 @@
       ]
     },
     "rechiseled/coal_block": {
-      "comment": "grupo de cinzel rechiseled:coal_block (base minecraft:coal_block)",
       "conversions": [
         {
           "ingredients": [
@@ -26198,7 +26121,6 @@
       ]
     },
     "rechiseled/cobbled_deepslate": {
-      "comment": "grupo de cinzel rechiseled:cobbled_deepslate (base minecraft:chiseled_deepslate)",
       "conversions": [
         {
           "ingredients": [
@@ -27239,7 +27161,6 @@
       ]
     },
     "rechiseled/cobblestone": {
-      "comment": "grupo de cinzel rechiseled:cobblestone (base minecraft:cobblestone)",
       "conversions": [
         {
           "ingredients": [
@@ -29144,7 +29065,6 @@
       ]
     },
     "rechiseled/copper_block": {
-      "comment": "grupo de cinzel rechiseled:copper_block (base minecraft:copper_block)",
       "conversions": [
         {
           "ingredients": [
@@ -29889,7 +29809,6 @@
       ]
     },
     "rechiseled/crimson_planks": {
-      "comment": "grupo de cinzel rechiseled:crimson_planks (base minecraft:crimson_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -31263,7 +31182,6 @@
       ]
     },
     "rechiseled/dark_oak_planks": {
-      "comment": "grupo de cinzel rechiseled:dark_oak_planks (base minecraft:dark_oak_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -32637,7 +32555,6 @@
       ]
     },
     "rechiseled/dark_prismarine": {
-      "comment": "grupo de cinzel rechiseled:dark_prismarine (base minecraft:dark_prismarine)",
       "conversions": [
         {
           "ingredients": [
@@ -33530,7 +33447,6 @@
       ]
     },
     "rechiseled/diamond_block": {
-      "comment": "grupo de cinzel rechiseled:diamond_block (base minecraft:diamond_block)",
       "conversions": [
         {
           "ingredients": [
@@ -34275,7 +34191,6 @@
       ]
     },
     "rechiseled/diorite": {
-      "comment": "grupo de cinzel rechiseled:diorite (base minecraft:diorite)",
       "conversions": [
         {
           "ingredients": [
@@ -35131,7 +35046,6 @@
       ]
     },
     "rechiseled/dirt": {
-      "comment": "grupo de cinzel rechiseled:dirt (base minecraft:dirt)",
       "conversions": [
         {
           "ingredients": [
@@ -36135,7 +36049,6 @@
       ]
     },
     "rechiseled/emerald_block": {
-      "comment": "grupo de cinzel rechiseled:emerald_block (base minecraft:emerald_block)",
       "conversions": [
         {
           "ingredients": [
@@ -37065,7 +36978,6 @@
       ]
     },
     "rechiseled/end_stone": {
-      "comment": "grupo de cinzel rechiseled:end_stone (base minecraft:end_stone)",
       "conversions": [
         {
           "ingredients": [
@@ -38193,7 +38105,6 @@
       ]
     },
     "rechiseled/glowstone": {
-      "comment": "grupo de cinzel rechiseled:glowstone (base minecraft:glowstone)",
       "conversions": [
         {
           "ingredients": [
@@ -38864,7 +38775,6 @@
       ]
     },
     "rechiseled/gold_block": {
-      "comment": "grupo de cinzel rechiseled:gold_block (base minecraft:gold_block)",
       "conversions": [
         {
           "ingredients": [
@@ -39646,7 +39556,6 @@
       ]
     },
     "rechiseled/granite": {
-      "comment": "grupo de cinzel rechiseled:granite (base minecraft:granite)",
       "conversions": [
         {
           "ingredients": [
@@ -40502,7 +40411,6 @@
       ]
     },
     "rechiseled/iron_block": {
-      "comment": "grupo de cinzel rechiseled:iron_block (base minecraft:iron_block)",
       "conversions": [
         {
           "ingredients": [
@@ -41469,7 +41377,6 @@
       ]
     },
     "rechiseled/jungle_planks": {
-      "comment": "grupo de cinzel rechiseled:jungle_planks (base minecraft:jungle_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -42843,7 +42750,6 @@
       ]
     },
     "rechiseled/lapis_block": {
-      "comment": "grupo de cinzel rechiseled:lapis_block (base minecraft:lapis_block)",
       "conversions": [
         {
           "ingredients": [
@@ -43995,7 +43901,6 @@
       ]
     },
     "rechiseled/mangrove_planks": {
-      "comment": "grupo de cinzel rechiseled:mangrove_planks (base minecraft:mangrove_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -45369,7 +45274,6 @@
       ]
     },
     "rechiseled/nether_bricks": {
-      "comment": "grupo de cinzel rechiseled:nether_bricks (base minecraft:chiseled_nether_bricks)",
       "conversions": [
         {
           "ingredients": [
@@ -46262,7 +46166,6 @@
       ]
     },
     "rechiseled/netherite_block": {
-      "comment": "grupo de cinzel rechiseled:netherite_block (base minecraft:netherite_block)",
       "conversions": [
         {
           "ingredients": [
@@ -47081,7 +46984,6 @@
       ]
     },
     "rechiseled/netherrack": {
-      "comment": "grupo de cinzel rechiseled:netherrack (base minecraft:netherrack)",
       "conversions": [
         {
           "ingredients": [
@@ -47752,7 +47654,6 @@
       ]
     },
     "rechiseled/oak_planks": {
-      "comment": "grupo de cinzel rechiseled:oak_planks (base minecraft:oak_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -49126,7 +49027,6 @@
       ]
     },
     "rechiseled/obsidian": {
-      "comment": "grupo de cinzel rechiseled:obsidian (base minecraft:obsidian)",
       "conversions": [
         {
           "ingredients": [
@@ -50204,7 +50104,6 @@
       ]
     },
     "rechiseled/prismarine_bricks": {
-      "comment": "grupo de cinzel rechiseled:prismarine_bricks (base minecraft:prismarine_bricks)",
       "conversions": [
         {
           "ingredients": [
@@ -51541,7 +51440,6 @@
       ]
     },
     "rechiseled/purpur_block": {
-      "comment": "grupo de cinzel rechiseled:purpur_block (base minecraft:purpur_block)",
       "conversions": [
         {
           "ingredients": [
@@ -52841,7 +52739,6 @@
       ]
     },
     "rechiseled/quartz_block": {
-      "comment": "grupo de cinzel rechiseled:quartz_block (base minecraft:chiseled_quartz_block)",
       "conversions": [
         {
           "ingredients": [
@@ -53882,7 +53779,6 @@
       ]
     },
     "rechiseled/red_nether_bricks": {
-      "comment": "grupo de cinzel rechiseled:red_nether_bricks (base minecraft:red_nether_bricks)",
       "conversions": [
         {
           "ingredients": [
@@ -54775,7 +54671,6 @@
       ]
     },
     "rechiseled/red_sandstone": {
-      "comment": "grupo de cinzel rechiseled:red_sandstone (base minecraft:chiseled_red_sandstone)",
       "conversions": [
         {
           "ingredients": [
@@ -55372,7 +55267,6 @@
       ]
     },
     "rechiseled/redstone_block": {
-      "comment": "grupo de cinzel rechiseled:redstone_block (base minecraft:redstone_block)",
       "conversions": [
         {
           "ingredients": [
@@ -56376,7 +56270,6 @@
       ]
     },
     "rechiseled/sandstone": {
-      "comment": "grupo de cinzel rechiseled:sandstone (base minecraft:chiseled_sandstone)",
       "conversions": [
         {
           "ingredients": [
@@ -56973,7 +56866,6 @@
       ]
     },
     "rechiseled/spruce_planks": {
-      "comment": "grupo de cinzel rechiseled:spruce_planks (base minecraft:spruce_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -58347,7 +58239,6 @@
       ]
     },
     "rechiseled/stone": {
-      "comment": "grupo de cinzel rechiseled:stone (base minecraft:chiseled_stone_bricks)",
       "conversions": [
         {
           "ingredients": [
@@ -59797,7 +59688,6 @@
       ]
     },
     "rechiseled/warped_planks": {
-      "comment": "grupo de cinzel rechiseled:warped_planks (base minecraft:warped_planks)",
       "conversions": [
         {
           "ingredients": [
@@ -61171,7 +61061,6 @@
       ]
     },
     "rechiseled_chipped/brown_concrete": {
-      "comment": "grupo de cinzel rechiseled_chipped:brown_concrete (base chipped:bolted_brown_concrete)",
       "conversions": [
         {
           "ingredients": [
@@ -61188,7 +61077,6 @@
       ]
     },
     "rechiseledae/certus_quartz_block": {
-      "comment": "grupo de cinzel rechiseledae:certus_quartz_block (base ae2:chiseled_quartz_block)",
       "conversions": [
         {
           "ingredients": [
@@ -62451,7 +62339,6 @@
       ]
     },
     "rechiseledae/fluix_block": {
-      "comment": "grupo de cinzel rechiseledae:fluix_block (base ae2:fluix_block)",
       "conversions": [
         {
           "ingredients": [
@@ -63492,7 +63379,6 @@
       ]
     },
     "rechiseledae/sky_stone_block": {
-      "comment": "grupo de cinzel rechiseledae:sky_stone_block (base ae2:sky_stone_brick)",
       "conversions": [
         {
           "ingredients": [
@@ -64237,7 +64123,6 @@
       ]
     },
     "rechiseledcreate/acacia_window": {
-      "comment": "grupo de cinzel rechiseledcreate:acacia_window (base create:acacia_window)",
       "conversions": [
         {
           "ingredients": [
@@ -64434,7 +64319,6 @@
       ]
     },
     "rechiseledcreate/asurine": {
-      "comment": "grupo de cinzel rechiseledcreate:asurine (base create:asurine)",
       "conversions": [
         {
           "ingredients": [
@@ -64513,7 +64397,6 @@
       ]
     },
     "rechiseledcreate/birch_window": {
-      "comment": "grupo de cinzel rechiseledcreate:birch_window (base create:birch_window)",
       "conversions": [
         {
           "ingredients": [
@@ -64710,7 +64593,6 @@
       ]
     },
     "rechiseledcreate/calcite": {
-      "comment": "grupo de cinzel rechiseledcreate:calcite (base minecraft:calcite)",
       "conversions": [
         {
           "ingredients": [
@@ -64789,7 +64671,6 @@
       ]
     },
     "rechiseledcreate/crimsite": {
-      "comment": "grupo de cinzel rechiseledcreate:crimsite (base create:crimsite)",
       "conversions": [
         {
           "ingredients": [
@@ -64868,7 +64749,6 @@
       ]
     },
     "rechiseledcreate/crimson_window": {
-      "comment": "grupo de cinzel rechiseledcreate:crimson_window (base create:crimson_window)",
       "conversions": [
         {
           "ingredients": [
@@ -65065,7 +64945,6 @@
       ]
     },
     "rechiseledcreate/dark_oak_window": {
-      "comment": "grupo de cinzel rechiseledcreate:dark_oak_window (base create:dark_oak_window)",
       "conversions": [
         {
           "ingredients": [
@@ -65262,7 +65141,6 @@
       ]
     },
     "rechiseledcreate/deepslate": {
-      "comment": "grupo de cinzel rechiseledcreate:deepslate (base minecraft:deepslate)",
       "conversions": [
         {
           "ingredients": [
@@ -65341,7 +65219,6 @@
       ]
     },
     "rechiseledcreate/dripstone": {
-      "comment": "grupo de cinzel rechiseledcreate:dripstone (base minecraft:dripstone_block)",
       "conversions": [
         {
           "ingredients": [
@@ -65420,7 +65297,6 @@
       ]
     },
     "rechiseledcreate/jungle_window": {
-      "comment": "grupo de cinzel rechiseledcreate:jungle_window (base create:jungle_window)",
       "conversions": [
         {
           "ingredients": [
@@ -65617,7 +65493,6 @@
       ]
     },
     "rechiseledcreate/mangrove_window": {
-      "comment": "grupo de cinzel rechiseledcreate:mangrove_window (base create:mangrove_window)",
       "conversions": [
         {
           "ingredients": [
@@ -65814,7 +65689,6 @@
       ]
     },
     "rechiseledcreate/oak_window": {
-      "comment": "grupo de cinzel rechiseledcreate:oak_window (base create:oak_window)",
       "conversions": [
         {
           "ingredients": [
@@ -66011,7 +65885,6 @@
       ]
     },
     "rechiseledcreate/ochrum": {
-      "comment": "grupo de cinzel rechiseledcreate:ochrum (base create:cut_ochrum)",
       "conversions": [
         {
           "ingredients": [
@@ -66090,7 +65963,6 @@
       ]
     },
     "rechiseledcreate/polished_rose_quartz": {
-      "comment": "grupo de cinzel rechiseledcreate:polished_rose_quartz (base create:rose_quartz_tiles)",
       "conversions": [
         {
           "ingredients": [
@@ -66227,7 +66099,6 @@
       ]
     },
     "rechiseledcreate/scorchia": {
-      "comment": "grupo de cinzel rechiseledcreate:scorchia (base create:cut_scorchia)",
       "conversions": [
         {
           "ingredients": [
@@ -66306,7 +66177,6 @@
       ]
     },
     "rechiseledcreate/scoria": {
-      "comment": "grupo de cinzel rechiseledcreate:scoria (base create:cut_scoria)",
       "conversions": [
         {
           "ingredients": [
@@ -66385,7 +66255,6 @@
       ]
     },
     "rechiseledcreate/spruce_window": {
-      "comment": "grupo de cinzel rechiseledcreate:spruce_window (base create:spruce_window)",
       "conversions": [
         {
           "ingredients": [
@@ -66606,7 +66475,6 @@
       ]
     },
     "rechiseledcreate/tuff": {
-      "comment": "grupo de cinzel rechiseledcreate:tuff (base minecraft:tuff)",
       "conversions": [
         {
           "ingredients": [
@@ -66685,7 +66553,6 @@
       ]
     },
     "rechiseledcreate/veridium": {
-      "comment": "grupo de cinzel rechiseledcreate:veridium (base create:cut_veridium)",
       "conversions": [
         {
           "ingredients": [
@@ -66764,7 +66631,6 @@
       ]
     },
     "rechiseledcreate/warped_window": {
-      "comment": "grupo de cinzel rechiseledcreate:warped_window (base create:warped_window)",
       "conversions": [
         {
           "ingredients": [

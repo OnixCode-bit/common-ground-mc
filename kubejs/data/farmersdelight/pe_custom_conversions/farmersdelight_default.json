@@ -1,6 +1,5 @@
 {
   "replace": true,
-  "comment": "Sobrescrita (replace) de data/farmersdelight/pe_custom_conversions/farmersdelight_default.json do ProjectE_Integration-1.21.1-8.4.0.jar (08/12): igual ao original, com valores no CUSTO DA RECEITA do pack onde o valor fixo ficava mais de 10 EMC acima de uma receita mais barata (\"EMC Exploit\" no log). Entradas de item no fim vencem a tag do mesmo arquivo (o ProjectE aplica values.before em ordem; o último vence). Cebola 32 -> 15 (cebola silvestre + energia), folha de repolho 32 -> 16 (1 repolho -> 2). Atualizar se o mod mudar o arquivo. Repolho 32 -> 18 (reforma do Theurgy) e folha 16 -> 9. 21/12: colônias de cogumelo 32 -> 160 (cloche do IE e outros rendem 5 cogumelos de 32 por colônia).",
   "values": {
     "before": [
       {
@@ -40,7 +39,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 64,
+        "emc_value": 220,
         "id": "farmersdelight:ham"
       },
       {
@@ -67,6 +66,16 @@
         "type": "projecte:item",
         "emc_value": 18,
         "id": "farmersdelight:cabbage"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 186,
+        "id": "farmersdelight:smoked_ham"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 21,
+        "id": "minecraft:cooked_porkchop"
       }
     ]
   }

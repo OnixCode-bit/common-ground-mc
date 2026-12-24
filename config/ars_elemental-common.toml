@@ -48,5 +48,5 @@ frame_skip_recipe = false
 	pierceLensLimit = 10
 	chainLensLimit = 15
 
-[Mobs-Disabled]
+[Mobs]
 	magesAggro = true

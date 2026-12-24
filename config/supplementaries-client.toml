@@ -75,7 +75,7 @@
 	configs_button_rainbow_outline = true
 	tooltip_hints = true
 	placeable_tooltips = true
-	"I am very boring and I don't want any Easter Egg" = false
+	"I am very boring and I don't want any Easter Egg" = true
 
 	[general.configs_button_position]
 		x = -1

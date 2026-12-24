@@ -28,7 +28,6 @@
 
 ["guard stuff"]
 	"Allow guards to sink temporarily to fight mobs that are under water?" = true
-	"Depth value for guards fighting underwater mobs" = 5
 	"Mobs that guards actively protect when they get targeted" = ["minecraft:villager", "guardvillagers:guard", "minecraft:iron_golem"]
 	"Mobs that guards actively protect when they get hurt" = ["minecraft:villager", "guardvillagers:guard", "minecraft:iron_golem"]
 	"Guard crossbow attack radius" = 8.0

@@ -4,7 +4,7 @@
 	highlight = true
 	skip_respawn_screen = false
 	show_shield_particle = true
-	enable_halloween_ghost = true
+	enable_halloween_ghost = false
 	date_in_mc_time = false
 	display_knowledge_message = true
 	display_alignment_message = true
@@ -23,7 +23,7 @@
 	fog_density = "NORMAL"
 	favorite_grave = "GRAVE_SIMPLE"
 	favorite_grave_marble = "DARK"
-	grave_skin_rule = "DEFAULT"
+	grave_skin_rule = "FORCE_NORMAL"
 	auto_equip_rule = "ALWAYS"
 	marker_type = "WING"
 	font_rule = "FANTASY"

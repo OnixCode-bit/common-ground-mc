@@ -271,6 +271,45 @@ ServerEvents.recipes(event => {
 
   event.remove({ id: 'alchemistry:dissolver/jukebox' })
 
+  event.remove({ id: 'alchemistry:dissolver/bell' })
+  event.remove({ id: 'alchemistry:dissolver/crying_obsidian' })
+  event.remove({ id: 'alchemistry:dissolver/slime_block' })
+
+  event.remove({ id: 'mekanism:sawing/torch' })
+  event.remove({ id: 'mekanism:sawing/pumpkin' })
+  event.remove({ id: 'mekanism:sawing/trapped_chest' })
+  event.remove({ id: 'mekanism:sawing/stairs' })
+
+  event.remove({ id: 'oritech:compat/productivemetalworks/melting/block/bio' })
+
+  event.remove({ id: 'appliedpneumatics:amadron/certus_quartz_crystal_to_emerald' })
+  event.remove({ id: 'appliedpneumatics:amadron/fluix_crystal_to_emerald' })
+  event.remove({ id: 'appliedpneumatics:amadron/singularity_to_emerald' })
+  event.remove({ id: 'appliedpneumatics:amadron/sky_stone_block_to_emerald' })
+  event.remove({ id: 'pneumaticcraft:amadron/diesel_to_emerald' })
+  event.remove({ id: 'pneumaticcraft:amadron/diesel_to_emerald_ks_createdieselgenerators_diesel' })
+  event.remove({ id: 'pneumaticcraft:amadron/diesel_to_emerald_ks_immersivepetroleum_diesel' })
+  event.remove({ id: 'pneumaticcraft:amadron/diesel_to_emerald_ks_oritech_still_diesel' })
+  event.remove({ id: 'pneumaticcraft:amadron/gasoline_to_emerald' })
+  event.remove({ id: 'pneumaticcraft:amadron/gasoline_to_emerald_ks_createdieselgenerators_gasoline' })
+  event.remove({ id: 'pneumaticcraft:amadron/gasoline_to_emerald_ks_immersivepetroleum_gasoline' })
+  event.remove({ id: 'pneumaticcraft:amadron/kerosene_to_emerald' })
+  event.remove({ id: 'pneumaticcraft:amadron/kerosene_to_emerald_ks_immersivepetroleum_kerosene' })
+  event.remove({ id: 'pneumaticcraft:amadron/lpg_to_emerald' })
+  event.remove({ id: 'pneumaticcraft:amadron/lubricant_to_emerald' })
+  event.remove({ id: 'pneumaticcraft:amadron/lubricant_to_emerald_ks_immersivepetroleum_lubricant' })
+  event.remove({ id: 'pneumaticcraft:amadron/oil_to_emerald' })
+  event.remove({ id: 'pneumaticcraft:amadron/oil_to_emerald_ks_ad_astra_oil' })
+  event.remove({ id: 'pneumaticcraft:amadron/oil_to_emerald_ks_createdieselgenerators_crude_oil' })
+  event.remove({ id: 'pneumaticcraft:amadron/oil_to_emerald_ks_immersivepetroleum_crudeoil' })
+  event.remove({ id: 'pneumaticcraft:amadron/oil_to_emerald_ks_oritech_still_oil' })
+
+  event.remove({ id: 'evolvedmekanism:chemixer' })
+  event.remove({ id: 'evolvedmekanism:lunar_neutron_activator' })
+
+  event.remove({ id: 'mekanismengineering:artificial_solar_neutron_activator' })
+  event.remove({ id: 'mekanismengineering:spallation_transmuter' })
+
   event.remove({ id: 'oritech:centrifuge/redstoneuran' })
   event.remove({ id: 'oritech:splashing/compat/create/redstone' })
 
@@ -285,4 +324,40 @@ ServerEvents.recipes(event => {
     ],
     output: { '#': 32, '#t': 'ae2:i', id: 'ae2:certus_quartz_crystal' }
   }).id('kitchensink:advanced_ae/certus_quartz_crystal_32')
+
+  event.remove({ id: 'geore:aluminum_block' })
+  event.remove({ id: 'geore:lead_block' })
+  event.remove({ id: 'geore:nickel_block' })
+  event.remove({ id: 'geore:osmium_block' })
+  event.remove({ id: 'geore:platinum_block' })
+  event.remove({ id: 'geore:ruby_block' })
+  event.remove({ id: 'geore:sapphire_block' })
+  event.remove({ id: 'geore:silver_block' })
+  event.remove({ id: 'geore:tin_block' })
+  event.remove({ id: 'geore:uranium_block' })
+  event.remove({ id: 'geore:zinc_block' })
+
+  event.remove({ id: 'productivebees:pamhc2/milk_pams' })
+
+  event.remove({ id: 'productivemetalworks:melting/geore/aluminum_block' })
+  event.remove({ id: 'productivemetalworks:melting/geore/lead_block' })
+  event.remove({ id: 'productivemetalworks:melting/geore/nickel_block' })
+  event.remove({ id: 'productivemetalworks:melting/geore/osmium_block' })
+  event.remove({ id: 'productivemetalworks:melting/geore/platinum_block' })
+  event.remove({ id: 'productivemetalworks:melting/geore/ruby_block' })
+  event.remove({ id: 'productivemetalworks:melting/geore/sapphire_block' })
+  event.remove({ id: 'productivemetalworks:melting/geore/silver_block' })
+  event.remove({ id: 'productivemetalworks:melting/geore/tin_block' })
+  event.remove({ id: 'productivemetalworks:melting/geore/uranium_block' })
+  event.remove({ id: 'productivemetalworks:melting/geore/zinc_block' })
+
+  event.remove({ id: 'crabbersdelight:oceansdelight_fugu_conversion' })
+
+  event.remove({ id: 'oceansdelight:crabbersdelight_pufferfish_conversion' })
+
+  event.remove({ id: 'herbsandharvest:ground_cinnamon' })
+  event.shapeless('4x herbsandharvest:ground_cinnamon', ['herbsandharvest:cinnamon']).id('kitchensink:herbsandharvest/ground_cinnamon')
+
+  event.remove({ id: 'farmersdelight:paper_from_tree_bark' })
+  event.remove({ id: 'arsdelight:paper_from_barks' })
 })

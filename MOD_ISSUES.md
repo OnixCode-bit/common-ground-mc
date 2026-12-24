@@ -785,6 +785,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Searchables](https://www.curseforge.com/minecraft/mc-mods/searchables) | [issues](https://github.com/jaredlll08/searchables/issues) |
 | [Separated Leaves](https://www.curseforge.com/minecraft/mc-mods/separatedleaves) | [issues](https://github.com/TeamDiopside/SeparatedLeaves/issues) |
 | [Server Performance - Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save) | [issues](https://github.com/someaddons/smoothchunksave/issues/new/choose) |
+| [ServerCore](https://www.curseforge.com/minecraft/mc-mods/servercore) | [issues](https://github.com/Wesley1808/ServerCore/issues) |
 | [ShatterLib \| OctoLib](https://www.curseforge.com/minecraft/mc-mods/shatterbyte-lib) | [issues](https://discord.gg/pHren9yxzW) |
 | [Shiny! Mobs](https://www.curseforge.com/minecraft/mc-mods/shiny) | [issues](https://github.com/JDKDigital/shinymobs/issues) |
 | [Shrink.](https://www.curseforge.com/minecraft/mc-mods/shrink_) | [issues](https://github.com/gigabit101/Shrink/issues) |

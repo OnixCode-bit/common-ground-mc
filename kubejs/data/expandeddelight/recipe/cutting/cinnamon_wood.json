@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "expandeddelight:cinnamon_wood"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 6,
+        "id": "expandeddelight:cinnamon_stick"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "minecraft:axes"
+  }
+}

@@ -1,4 +1,4 @@
 [General]
 	disableFrustumCheck = true
 	renderEntityOutlines = true
-	deckTheHalls = true
+	deckTheHalls = false

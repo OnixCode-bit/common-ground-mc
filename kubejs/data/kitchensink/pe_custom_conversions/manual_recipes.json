@@ -1,8 +1,6 @@
 {
-  "comment": "Receitas que o ProjectE não consegue ler e que não cabem num gerador (07/12). Editado à mão; cada conversão segue o custo da receita.",
   "groups": {
     "bancada": {
-      "comment": "Cristal de lava do Neo Vitae: receita de bancada com o orbe de sangue (ingrediente neovitae:orb_tier, que o ProjectE não entende). O orbe não é gasto; os 3 baldes de lava devolvem os baldes.",
       "conversions": [
         {
           "ingredients": [
@@ -39,7 +37,6 @@
       ]
     },
     "mundo": {
-      "comment": "Receitas feitas no mundo, sem JSON. Pó de fluxo (Flux Networks): redstone jogada sobre obsidiana em cima de bedrock vira pó de fluxo, 1 para 1. Powah (11/12, antes vinham do EMC for Powah): lente do ender = painel fotoelétrico usado num enderman/endermite; cartão de ligação dimensional = cartão de ligação usado num enderman/endermite; pérola aérea de jogador = pérola aérea usada num zumbi/husk. 1 para 1.",
       "conversions": [
         {
           "ingredients": [
@@ -92,7 +89,6 @@
       ]
     },
     "liga_criativa": {
-      "comment": "Componentes da Liga Criativa feitos pelo processo próprio de cada mod (Fusion Crafting, Enchanting Apparatus, Infusion Altar, Sequenced Assembly, Reaction Chamber, ritual do Occultism, Energizing Orb, Pressure Chamber, Dissolution Chamber, Spirit Infusion, Mechanical Crafting): o ProjectE não lê esses tipos de receita. Mesmas entradas da receita, 1 de cada (só o tech_core leva o bloco de Nether Star 2x); dragon_heart e primordial_matter seguem pela mesa 7x7 do Extended Crafting.",
       "conversions": [
         {
           "ingredients": [
@@ -715,7 +711,6 @@
       ]
     },
     "goo_just_dire_things": {
-      "comment": "Gosma do Just Dire Things (justdirethings:goospread): o bloco vira minério, que dropa 3-4 (média 3,5) brutos/itens; o bruto funde 1:1. O ProjectE não lê a gosma, e minério/bruto ficam sem EMC pelo blacklist do ProjectE: a conversão vai direto do bloco ao item final (2 blocos -> 7).",
       "conversions": [
         {
           "ingredients": [
@@ -860,7 +855,6 @@
       ]
     },
     "mesa_extended_crafting": {
-      "comment": "Receitas de mesa do Extended Crafting que o ExtendedCraftingTableMapper não valorizou (07/12). Lingote de cristaltina 8x8: mesmas entradas, cada tag c:gems/* pelo membro mais barato. A causa era o rubi/safira/peridoto/cinábrio/fluorita do ATO zerados durante o mapeamento (tag c:raw_materials; corrigido em 08/12); a conversão fica como garantia. Regerar se a receita mudar.",
       "conversions": [
         {
           "ingredients": [
@@ -1003,7 +997,6 @@
       ]
     },
     "amadron": {
-      "comment": "Itens que só se compram na Amadron (PneumaticCraft), pelo preço em esmeraldas da oferta do mod. O mapeador de trocas da Amadron está desligado (08/12): as trocas de venda (singularidade -> 99 esmeraldas, lubrificante -> esmeralda) davam esmeralda barata.",
       "conversions": [
         {
           "ingredients": [
@@ -1060,7 +1053,6 @@
       ]
     },
     "sgjourney": {
-      "comment": "SG Journey (21/12, aprovado): os minérios brutos ficam sem EMC, então as receitas com cru (mistura de ferro e de cobre + naquadah, refinado = bloco de 9 crus) valem o equivalente em lingotes (cru = lingote, fornalha 1:1). Estados oxidados do bloco de naquadah copper: 1:1 com o base (oxidam no mundo, sem receita), como o cobre vanilla.",
       "conversions": [
         {
           "ingredients": [
@@ -1147,7 +1139,6 @@
       ]
     },
     "productivemetalworks": {
-      "comment": "Capacitor da fundição (21/12, aprovado em modo autônomo): o metal derretido não tem EMC e o `item_melting` não tem handler (ciclo de derreter e moldar), então a conversão gerada pelo `emc-energy` (1.000 mB de redstone derretida + tijolo refratário) fica sem ingrediente. Valor pelo custo da receita: 1.000 mB de redstone derretida = 10 de pó (a receita de derreter pó rende 100 mB por pó, `melting/dusts/redstone`) + o tijolo refratário da cor (18) = 658. Vale para as 16 cores do Productive Metalworks e as 18 do Dyenamics (as receitas de tingir fecham o ciclo sozinhas).",
       "conversions": [
         {
           "ingredients": [
@@ -1730,7 +1721,6 @@
       ]
     },
     "blocos_crus": {
-      "comment": "Blocos de minério cru (21/12, aprovado em modo autônomo): o `Raw-Ore-Blacklist` do ProjectE zera `c:raw_materials` por cima de qualquer valor, e o bloco (9 crus) ficava em 0 junto com os blocos comprimidos do AllTheCompressed e tudo que usa o bloco. Cada bloco vale 9 lingotes do mesmo metal (cru = lingote, fornalha 1:1; o lingote usado é o de menor EMC da tag `c:ingots/<metal>`). O cru continua em 0 (a lista negra vence), então o bloco não vira atalho: desfazer o bloco em 9 crus não gera EMC. Mod novo com bloco cru e lingote já valorado: repetir o grupo.",
       "conversions": [
         {
           "ingredients": [
@@ -2333,7 +2323,6 @@
       ]
     },
     "oxidacao": {
-      "comment": "Estados de oxidação e cera de blocos de mods (21/12, ciclo autônomo): o mapeador de oxidação do ProjectE só conhece os blocos de cobre do vanilla, então as lanternas de cobre coloridas do Additional Lanterns (126), as aviárias do Animal Pen, os botões do Friends & Foes e a argila de xisto do Pastel ficavam em 0 mesmo com o bloco base valorado. Cada estado (exposed, weathered, oxidized) vale 1:1 o base (oxida no mundo, sem receita); o estado encerado soma 1 favo de mel (15), como a receita de cera.",
       "conversions": [
         {
           "ingredients": [
@@ -4534,11 +4523,46 @@
             "type": "projecte:item",
             "id": "pastel:weathered_shale_clay_tiles"
           }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:lightning_rod"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "friendsandfoes:exposed_lightning_rod"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:lightning_rod"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "friendsandfoes:weathered_lightning_rod"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:lightning_rod"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "friendsandfoes:oxidized_lightning_rod"
+          }
         }
       ]
     },
     "fluidos_extradelight": {
-      "comment": "Extra Delight: balde de fluido = 4 itens engarrafados (receitas *_to_bucket), 1.000 mB. O fluido vale o custo dos itens; sem isso toda receita que usa o fluido nasce inerte (EMC 0).",
       "conversions": [
         {
           "ingredients": [
@@ -4889,6 +4913,1640 @@
             "id": "extradelight:whipped_cream_fluid"
           },
           "count": 1000
+        }
+      ]
+    },
+    "hastes_ato": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:bronze_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:bronze_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:constantan_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:constantan_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:enderium_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:enderium_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:invar_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:invar_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:iridium_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:iridium_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:lead_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:lead_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:lumium_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:lumium_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:nickel_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:nickel_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:osmium_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:osmium_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:platinum_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:platinum_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:signalum_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:signalum_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:tin_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:tin_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:uranium_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:uranium_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:zinc_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:zinc_rod"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:diamond"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "alltheores:diamond_rod"
+          },
+          "count": 2
+        }
+      ]
+    },
+    "torrada_de_queijo": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "meadow:cheese_sandwich"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "refurbished_furniture:cheese_toastie"
+          }
+        }
+      ]
+    },
+    "electrotine": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "projectred_core:electrotine_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "moremekanismprocessing:dust_electrotine"
+          }
+        }
+      ]
+    },
+    "ingrediente_mais_barato": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:cod_slice",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:fluid",
+              "id": "extradelight:vinegar_fluid",
+              "amount": 250
+            },
+            {
+              "type": "projecte:item",
+              "id": "croptopia:salt"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glass_bottle"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:pickled_fish_block_item"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:wheat_dough"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honey_bottle"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "farmersdelight:honey_cookie"
+          },
+          "count": 8
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:cinnamon_bark",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:raw_cinnamon"
+          },
+          "count": 11
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pamhc2foodcore:flouritem"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:ground_cinnamon"
+            },
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:milk_bottle"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:cooking_oil"
+            },
+            {
+              "type": "projecte:item",
+              "id": "earthmobsmod:smelly_egg"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:graham_cracker"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:ground_cinnamon"
+            },
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:milk_bottle"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pamhc2foodcore:flouritem"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:butter"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "earthmobsmod:smelly_egg"
+            },
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:pie_crust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:milk_tart_feast"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:cinnamon",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:butter"
+            },
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:pie_crust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "culturaldelights:butterscotch_cinnamon_pie"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:ice_cubes"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:sliced_strawberry"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:sliced_lemon"
+            },
+            {
+              "type": "projecte:fluid",
+              "id": "extradelight:lemon_juice_fluid",
+              "amount": 250
+            },
+            {
+              "type": "projecte:fluid",
+              "id": "extradelight:strawberry_juice_fluid",
+              "amount": 250
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glass_bottle",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:pink_lemonade"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:butter"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:ground_cinnamon"
+            },
+            {
+              "type": "projecte:item",
+              "id": "earthmobsmod:smelly_egg"
+            },
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:milk_bottle"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:bread_slice",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:french_toast"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:melon_chunks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:sliced_tomato"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:sliced_cucumber_item"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:sliced_onion"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:garlic_clove"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:mint"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pamhc2foodcore:saltitem"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:breadcrumbs"
+            },
+            {
+              "type": "projecte:fluid",
+              "id": "extradelight:oil_fluid",
+              "amount": 250
+            },
+            {
+              "type": "projecte:fluid",
+              "id": "extradelight:vinegar_fluid",
+              "amount": 250
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bowl"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:melon_gazpacho"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:sliced_cucumber_item"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:garlic_clove"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:grated_ginger"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pamhc2foodextended:soysauceitem"
+            },
+            {
+              "type": "projecte:fluid",
+              "id": "extradelight:oil_fluid",
+              "amount": 250
+            },
+            {
+              "type": "projecte:fluid",
+              "id": "extradelight:vinegar_fluid",
+              "amount": 250
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bowl"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:cucumber_salad"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "extradelight:sliced_chili"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:garlic_clove"
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:sliced_onion"
+            },
+            {
+              "type": "projecte:fluid",
+              "id": "extradelight:vinegar_fluid",
+              "amount": 250
+            },
+            {
+              "type": "projecte:item",
+              "id": "pamhc2foodcore:saltitem"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glass_bottle",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:hot_sauce_item"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:rice",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "butchercraft:cooked_pork_scraps",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "twilightforest:moss_soup",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:corn_seeds",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "extradelight:square_pan"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "extradelight:hotdish_feast"
+          }
+        }
+      ]
+    },
+    "maquinas_nao_lidas": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:iron_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "createdieselgenerators:sheet_metal_panel"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "delighto_flight:cloud"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:apple"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "delighto_flight:apple_cotton_candy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "delighto_flight:cloud"
+            },
+            {
+              "type": "projecte:item",
+              "id": "delighto_flight:astral_berries"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "delighto_flight:astral_berry_cotton_candy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "delighto_flight:cloud"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:chorus_fruit"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "delighto_flight:chorus_fruit_cotton_candy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "delighto_flight:cloud"
+            },
+            {
+              "type": "projecte:item",
+              "id": "delighto_flight:cloud_berries"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "delighto_flight:cloud_berry_cotton_candy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "delighto_flight:cloud"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:enchanted_golden_apple"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "delighto_flight:enchanted_golden_apple_cotton_candy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "delighto_flight:cloud"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glow_berries"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "delighto_flight:glow_berry_cotton_candy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "delighto_flight:cloud"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:golden_apple"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "delighto_flight:golden_apple_cotton_candy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "delighto_flight:cloud"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:melon_slice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "delighto_flight:melon_cotton_candy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:nether_star"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "delighto_flight:stardrop"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "delighto_flight:cloud"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sweet_berries"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "delighto_flight:sweet_berry_cotton_candy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "delighto_flight:cloud"
+            },
+            {
+              "type": "projecte:item",
+              "id": "delighto_flight:thunder_fruit"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "delighto_flight:thunder_fruit_cotton_candy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "draconicevolution:awakened_draconium_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "draconicevolution:awakened_draconium_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "enigmaticdelicacy:hungry_charm"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "enigmaticdelicacy:forbidden_charm"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "herbsandharvest:chicken_cutlet"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "enigmaticdelicacy:forbidden_meat"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:apple"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "enigmaticlegacyplus:forbidden_fruit"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "envirocore:litherite_interconnect"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:lonsdaleite_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:diamond_block"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:diamond_block"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:null_modifier"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "envirocore:amplification_modifier"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "envirocore:ionite_interconnect"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:lonsdaleite_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:colored_lapis_block_black"
+            },
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:colored_lapis_block_black"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:null_modifier"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "envirocore:bandwidth_modifier"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "envirocore:ionite_interconnect"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:lonsdaleite_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:glacian_fur"
+            },
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:glacian_fur"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:null_modifier"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "envirocore:electrostatic_modifier"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:colored_redstone_block_black"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:litherite_interconnect"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:iron_ingot"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:iron_ingot"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:null_io"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "envirocore:fe_input"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "envirocore:litherite_interconnect"
+            },
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:colored_redstone_block_black"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:iron_ingot"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:iron_ingot"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:null_io"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "envirocore:fe_output"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "envirocore:litherite_interconnect"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:lonsdaleite_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:colored_redstone_block_black"
+            },
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:colored_redstone_block_black"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:null_modifier"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "envirocore:frequency_modifier"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "envirocore:litherite_crystal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "envirocore:litherite_powder"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "envirocore:litherite_interconnect"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:lonsdaleite_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:colored_quartz_block_black"
+            },
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:colored_quartz_block_black"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:null_modifier"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "envirocore:piezo_modifier"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "envirocore:litherite_interconnect"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:lonsdaleite_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:ender_eye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:ender_eye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "envirocore:null_modifier"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "envirocore:radiant_modifier"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:furnace",
+              "amount": 27
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "jumbofurnace:jumbo_furnace"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "justdirethings:celestigem_shovel"
+            },
+            {
+              "type": "projecte:item",
+              "id": "justdirethings:celestigem_axe"
+            },
+            {
+              "type": "projecte:item",
+              "id": "justdirethings:celestigem_pickaxe"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:celestigem_paxel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:ice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "malum:blighted_earth"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "malum:runewood_sapling"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "malum:soulwood_sapling"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "croptopia:milk_bottle"
+            },
+            {
+              "type": "projecte:item",
+              "id": "herbsandharvest:rennet"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "meadow:cheese_wheel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "meadow:reclaimed_pine_planks"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "meadow:reclaimed_pine_door"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "meadow:reclaimed_pine_planks"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "meadow:reclaimed_pine_slab"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "meadow:reclaimed_pine_planks"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "meadow:reclaimed_pine_stairs"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "meadow:reclaimed_pine_planks"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "meadow:reclaimed_pine_trapdoor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "create:acacia_window_pane",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "alltheores:silver_ingot",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "mekanism:hdpe_sheet",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "mekmm:reflector"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aether:healing_stone"
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:healing_stone"
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:healing_stone"
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:healing_stone"
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:healing_stone"
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:healing_stone"
+            },
+            {
+              "type": "projecte:item",
+              "id": "ars_nouveau:conjuration_essence"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "not_enough_glyphs:glyph_feed"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "actuallyadditions:rice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "oritech:biomass"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:amaranth_bushel"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:amaranth_grains"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glass_bottle"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:flowering_azalea"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:nightdew_sprout"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:azalea_tea"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:blue_ice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:frostbite_essence"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:magma_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:incandescent_essence"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:mermaids_gem",
+              "amount": 16
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:mermaids_popcorn"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:torch"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:primordial_torch"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:ash"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:slush"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glow_berries"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "refurbished_furniture:glow_berry_jam"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "reliquary:bullets/blaze_bullet",
+              "amount": 8
+            },
+            {
+              "type": "projecte:item",
+              "id": "reliquary:magazines/empty_magazine"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "reliquary:magazines/blaze_magazine"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "reliquary:bullets/buster_bullet",
+              "amount": 8
+            },
+            {
+              "type": "projecte:item",
+              "id": "reliquary:magazines/empty_magazine"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "reliquary:magazines/buster_magazine"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "reliquary:bullets/concussive_bullet",
+              "amount": 8
+            },
+            {
+              "type": "projecte:item",
+              "id": "reliquary:magazines/empty_magazine"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "reliquary:magazines/concussive_magazine"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "reliquary:bullets/ender_bullet",
+              "amount": 8
+            },
+            {
+              "type": "projecte:item",
+              "id": "reliquary:magazines/empty_magazine"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "reliquary:magazines/ender_magazine"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "reliquary:bullets/exorcism_bullet",
+              "amount": 8
+            },
+            {
+              "type": "projecte:item",
+              "id": "reliquary:magazines/empty_magazine"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "reliquary:magazines/exorcism_magazine"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "reliquary:bullets/neutral_bullet",
+              "amount": 8
+            },
+            {
+              "type": "projecte:item",
+              "id": "reliquary:magazines/empty_magazine"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "reliquary:magazines/neutral_magazine"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "reliquary:bullets/sand_bullet",
+              "amount": 8
+            },
+            {
+              "type": "projecte:item",
+              "id": "reliquary:magazines/empty_magazine"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "reliquary:magazines/sand_magazine"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "reliquary:bullets/seeker_bullet",
+              "amount": 8
+            },
+            {
+              "type": "projecte:item",
+              "id": "reliquary:magazines/empty_magazine"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "reliquary:magazines/seeker_magazine"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "reliquary:bullets/storm_bullet",
+              "amount": 8
+            },
+            {
+              "type": "projecte:item",
+              "id": "reliquary:magazines/empty_magazine"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "reliquary:magazines/storm_magazine"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:shulker_shell"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "silentgear:crushed_shulker_shell"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "supplementaries:gravel_bricks"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "supplementaries:suspicious_gravel_bricks"
+          }
+        }
+      ]
+    },
+    "biocombustivel_oritech": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "oritech:biomass"
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "oritech:still_biofuel"
+          },
+          "count": 100
         }
       ]
     }

@@ -1,0 +1,17 @@
+{
+  "values": {
+    "after": [
+      {
+        "type": "projecte:item",
+        "id": "industrialforegoing:infinity_backpack",
+        "data": {
+          "industrialforegoing:infinity_can_charge": true,
+          "industrialforegoing:infinity_item_power": 0,
+          "industrialforegoing:infinity_item_selected_tier": "poor",
+          "industrialforegoing:infinity_item_special": false
+        },
+        "emc_value": "free"
+      }
+    ]
+  }
+}

@@ -1,8 +1,6 @@
 {
-  "comment": "Colisões de conversão (09/12). O ProjectE considera iguais duas conversões com a mesma saída e os mesmos ingredientes, IGNORANDO a quantidade produzida (MappingCollector.Conversion.equals): fica só a primeira registrada, e a ordem dos mapeadores muda entre carregamentos. Cada conversão aqui repete a receita mais barata com ingredientes que não colidem (item explícito no lugar da tag, ou quantidades dobradas), para o valor não oscilar. Detector: tools/emc_collisions.py (pack.py emc-collisions). 21/12: grupo mahoutsukai_pos saiu (as 7 receitas `_2` do pilão foram removidas em recipe_fixes.js; sobra a do martelo, 1:1, sem colisão).",
   "groups": {
     "fios_ie": {
-      "comment": "Fio do IE: placa + alicate -> 1 (bancada) e placa -> 2 (corte do Create). Placa do ATO explícita no lugar da tag c:plates/*.",
       "conversions": [
         {
           "ingredients": [
@@ -72,7 +70,6 @@
       ]
     },
     "outros": {
-      "comment": "Bloco de ametista -> 4 fragmentos (Utilitarian) x 3 (britagem do Create); cacau -> 2 corantes marrons (moagem do Create) x 1 (bancada). Dobrado para não colidir.",
       "conversions": [
         {
           "ingredients": [
@@ -105,7 +102,6 @@
       ]
     },
     "d65_pendentes": {
-      "comment": "D6.5 (12/12, decisão do usuário): as 3 colisões pendentes, repetindo a receita mais barata com quantidades dobradas. Diesel: refinaria do PneumaticCraft, 10 mB de petróleo -> 4 mB (oil_2), em vez de #c:crude_oil usa o fluido explícito. Farinha de trigo do PneumaticCraft: câmara de pressão, 1 trigo -> 3 (a explosão dá 1). Pasta de musgo do Quark: moedor do Create, 1 bloco de musgo -> 2 (a fornalha dá 1). Tábuas do Ad Astra (aeronos, strophar): apareceram quando #minecraft:planks deixou de ser fixo (D6.2); a serra do Create dá 6 tábuas por chapéu/caule e a bancada 4. Item explícito no lugar da tag (tag como ingrediente não se liga no ProjectE).",
       "conversions": [
         {
           "ingredients": [

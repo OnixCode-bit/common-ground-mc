@@ -415,6 +415,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "35C950E410205A19"
+			item: {
+				count: 1
+				id: "aquamirae:luminescent_bubble"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "3C08E558F74890E6"
 			item: {
 				count: 1
@@ -430,6 +439,15 @@
 				id: "aquamirae:music_disc_forsaken_drownage"
 			}
 			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "742ACF999F057045"
+			item: {
+				count: 1
+				id: "aquamirae:oxyhelium"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -482,6 +500,14 @@
 			weight: 10.0f
 		}
 		{
+			id: "5B549806BD0E7380"
+			item: {
+				count: 1
+				id: "aquamirae:terrible_blade"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "0283CD6310B1964E"
 			item: {
 				count: 1
@@ -491,10 +517,35 @@
 			weight: 10.0f
 		}
 		{
+			id: "7A536CF47439759C"
+			item: {
+				count: 1
+				id: "aquamirae:terrible_cleaver"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "2B765B5E206F35A7"
+			item: {
+				count: 1
+				id: "aquamirae:terrible_fang"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "5909EB27F9FDF2E1"
 			item: {
 				count: 1
 				id: "aquamirae:treasure_pouch"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3BA3BB5D7125B56C"
+			item: {
+				count: 1
+				id: "aquamirae:wisteria_niveis"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -550,7 +601,7 @@
 				count: 1
 				id: "ars_additions:fall_prevention_charm"
 			}
-			random_bonus: 21
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -631,7 +682,7 @@
 				count: 1
 				id: "ars_controle:glyph_filter_or"
 			}
-			random_bonus: 9
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -649,7 +700,7 @@
 				count: 1
 				id: "ars_controle:glyph_filter_xnor"
 			}
-			random_bonus: 8
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -658,7 +709,7 @@
 				count: 1
 				id: "ars_controle:glyph_filter_xor"
 			}
-			random_bonus: 9
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -1253,7 +1304,7 @@
 				count: 1
 				id: "ars_nouveau:glyph_crush"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -1334,7 +1385,7 @@
 				count: 1
 				id: "ars_nouveau:glyph_gust"
 			}
-			random_bonus: 1
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -1637,7 +1688,7 @@
 				count: 1
 				id: "ars_nouveau:item_detector"
 			}
-			random_bonus: 12
+			random_bonus: 30
 			weight: 10.0f
 		}
 		{
@@ -1997,7 +2048,7 @@
 				count: 1
 				id: "ars_nouveau:spell_sensor"
 			}
-			random_bonus: 1
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -2050,7 +2101,7 @@
 				count: 1
 				id: "ars_nouveau:storage_lectern"
 			}
-			random_bonus: 32
+			random_bonus: 29
 			weight: 10.0f
 		}
 		{
@@ -2200,16 +2251,7 @@
 				count: 1
 				id: "arsdelight:bastion_pie"
 			}
-			random_bonus: 15
-			weight: 10.0f
-		}
-		{
-			id: "4CC529B877B95DA1"
-			item: {
-				count: 1
-				id: "arsdelight:blazing_bark"
-			}
-			random_bonus: 63
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -2227,25 +2269,7 @@
 				count: 1
 				id: "arsdelight:bombegrante_pie"
 			}
-			random_bonus: 15
-			weight: 10.0f
-		}
-		{
-			id: "0063685DA285CA4D"
-			item: {
-				count: 1
-				id: "arsdelight:cascading_bark"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "42E9C8B56EA15067"
-			item: {
-				count: 1
-				id: "arsdelight:flashing_bark"
-			}
-			random_bonus: 63
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -2263,16 +2287,7 @@
 				count: 1
 				id: "arsdelight:flashpine_pie"
 			}
-			random_bonus: 15
-			weight: 10.0f
-		}
-		{
-			id: "2E640CD9D4F7B295"
-			item: {
-				count: 1
-				id: "arsdelight:flourishing_bark"
-			}
-			random_bonus: 63
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -2290,7 +2305,7 @@
 				count: 1
 				id: "arsdelight:frostaya_pie"
 			}
-			random_bonus: 15
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -2308,7 +2323,7 @@
 				count: 1
 				id: "arsdelight:mendosteen_pie"
 			}
-			random_bonus: 15
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -2318,15 +2333,6 @@
 				id: "arsdelight:source_berry_crate"
 			}
 			random_bonus: 30
-			weight: 10.0f
-		}
-		{
-			id: "0E6DDEA89E42FFB5"
-			item: {
-				count: 1
-				id: "arsdelight:vexing_bark"
-			}
-			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -2345,6 +2351,15 @@
 				id: "arsdelight:wilden_spike_powder"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3BE818D6103646BC"
+			item: {
+				count: 1
+				id: "astralsorcery:altar_illumination"
+			}
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -2465,7 +2480,7 @@
 				count: 1
 				id: "astralsorcery:focus_relay"
 			}
-			random_bonus: 20
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -2549,7 +2564,7 @@
 				count: 1
 				id: "astralsorcery:lens"
 			}
-			random_bonus: 5
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -2571,20 +2586,11 @@
 			weight: 10.0f
 		}
 		{
-			id: "74B3BB11ECFD0F19"
-			item: {
-				count: 1
-				id: "astralsorcery:lumen_alchemy_array"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "5FDC5855471BA78C"
 			item: {
 				count: 1
 				id: "astralsorcery:lumen_array"
 			}
-			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -2593,7 +2599,7 @@
 				count: 1
 				id: "astralsorcery:lumen_crystallizer"
 			}
-			random_bonus: 2
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -2602,7 +2608,7 @@
 				count: 1
 				id: "astralsorcery:lumen_filament"
 			}
-			random_bonus: 11
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -2665,7 +2671,7 @@
 				count: 1
 				id: "astralsorcery:perk_nullifier"
 			}
-			random_bonus: 19
+			random_bonus: 17
 			weight: 10.0f
 		}
 		{
@@ -2674,7 +2680,7 @@
 				count: 1
 				id: "astralsorcery:perk_seal"
 			}
-			random_bonus: 35
+			random_bonus: 24
 			weight: 10.0f
 		}
 		{
@@ -2683,7 +2689,6 @@
 				count: 1
 				id: "astralsorcery:prism"
 			}
-			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -2844,6 +2849,60 @@
 			weight: 10.0f
 		}
 		{
+			id: "7088D8D359EB2887"
+			item: {
+				count: 1
+				id: "astralsorcery:vivid_powder"
+			}
+			random_bonus: 58
+			weight: 10.0f
+		}
+		{
+			id: "3CACE83E0AF30AC8"
+			item: {
+				count: 1
+				id: "astralsorcery:wand"
+			}
+			random_bonus: 14
+			weight: 10.0f
+		}
+		{
+			id: "371373442250D1A0"
+			item: {
+				count: 1
+				id: "auroral:aurora_bloom_decorative"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "10793D4CCDE97389"
+			item: {
+				count: 1
+				id: "auroral:aurora_shard"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "72EC25356995DFC3"
+			item: {
+				count: 1
+				id: "auroral:cold_brewing_stand"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "72AF694E27B4A7EA"
+			item: {
+				count: 1
+				id: "auroral:frozen_petals"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "77082607983B6251"
 			item: {
 				count: 1
@@ -2853,12 +2912,144 @@
 			weight: 10.0f
 		}
 		{
-			id: "604C09157C9EBFF9"
+			id: "7039DCDE2910BA5A"
 			item: {
 				count: 1
-				id: "auroral:guide"
+				id: "auroral:glow_leek_seeds"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "4E1907A39EDE9C5C"
+			item: {
+				count: 1
+				id: "auroral:shimmer_spear"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "507C95FF399F3064"
+			item: {
+				count: 1
+				id: "auroral:shimmering_ice"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5B2CD81B5D9B0CA7"
+			item: {
+				count: 1
+				id: "auroral:shimmersteel_axe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "7A0EBDB93AE3543E"
+			item: {
+				count: 1
+				id: "auroral:shimmersteel_bow"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "5C2E95BE7878AD2B"
+			item: {
+				count: 1
+				id: "auroral:shimmersteel_hoe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "13DCB5206DB11CF5"
+			item: {
+				count: 1
+				id: "auroral:shimmersteel_ingot"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "4B1328AEDD4DD74F"
+			item: {
+				count: 1
+				id: "auroral:shimmersteel_nautilus_armor"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "3369976840B46460"
+			item: {
+				count: 1
+				id: "auroral:shimmersteel_pickaxe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "17EDCD2F679E797F"
+			item: {
+				count: 1
+				id: "auroral:shimmersteel_shovel"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "291D0AA712E163E1"
+			item: {
+				count: 1
+				id: "auroral:shimmersteel_sword"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "79357B4A5E821247"
+			item: {
+				count: 1
+				id: "auroral:shimmersteel_upgrade_smithing_template"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "64FA69E0046BBB05"
+			item: {
+				count: 1
+				id: "auroral:shimmerweave_fabric"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3BB80AB53EEED7F8"
+			item: {
+				count: 1
+				id: "auroral:shimmerweave_goggles"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "1CB420FD93D0AE85"
+			item: {
+				count: 1
+				id: "auroral:shimmerweave_leggings"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "3D5A5D9B8C3C1FED"
+			item: {
+				count: 1
+				id: "auroral:shimmerweave_skates"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "783AA268E2678AC6"
+			item: {
+				count: 1
+				id: "auroral:shimmerweave_tunic"
+			}
 			weight: 10.0f
 		}
 		{
@@ -2880,6 +3071,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "0D662AA5B7E25BD4"
+			item: {
+				count: 1
+				id: "cataclysm_spellbooks:abyssal_rune"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
 			id: "073D8A42CFA3CC46"
 			item: {
 				count: 1
@@ -2898,6 +3098,14 @@
 			weight: 10.0f
 		}
 		{
+			id: "60BA6AA6F431741B"
+			item: {
+				count: 1
+				id: "cataclysm_spellbooks:technomancy_rune"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "55463992BE1262F7"
 			item: {
 				count: 1
@@ -2911,7 +3119,7 @@
 				count: 1
 				id: "cognition:archivers_bookshelf"
 			}
-			random_bonus: 13
+			random_bonus: 15
 			weight: 10.0f
 		}
 		{
@@ -3214,7 +3422,7 @@
 				count: 1
 				id: "doggytalents:baker_hat"
 			}
-			random_bonus: 12
+			random_bonus: 24
 			weight: 10.0f
 		}
 		{
@@ -3241,7 +3449,16 @@
 				count: 1
 				id: "doggytalents:beastars_uniform_male"
 			}
-			random_bonus: 12
+			random_bonus: 23
+			weight: 10.0f
+		}
+		{
+			id: "4146C01CF2921328"
+			item: {
+				count: 1
+				id: "doggytalents:birthday_hat"
+			}
+			random_bonus: 25
 			weight: 10.0f
 		}
 		{
@@ -3251,6 +3468,24 @@
 				id: "doggytalents:bowtie"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "25EC9924923E395B"
+			item: {
+				count: 1
+				id: "doggytalents:breeding_bone"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "59CAF559954244C8"
+			item: {
+				count: 1
+				id: "doggytalents:bunny_ears"
+			}
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -3281,12 +3516,21 @@
 			weight: 10.0f
 		}
 		{
+			id: "171EBF3A7CF42EA4"
+			item: {
+				count: 1
+				id: "doggytalents:christmas_hat"
+			}
+			random_bonus: 29
+			weight: 10.0f
+		}
+		{
 			id: "10044BBF8AB5D216"
 			item: {
 				count: 1
 				id: "doggytalents:conan_suit"
 			}
-			random_bonus: 11
+			random_bonus: 23
 			weight: 10.0f
 		}
 		{
@@ -3295,7 +3539,7 @@
 				count: 1
 				id: "doggytalents:crow_wings"
 			}
-			random_bonus: 13
+			random_bonus: 25
 			weight: 10.0f
 		}
 		{
@@ -3308,12 +3552,30 @@
 			weight: 10.0f
 		}
 		{
+			id: "444058376DDC6F28"
+			item: {
+				count: 1
+				id: "doggytalents:deer_antlers"
+			}
+			random_bonus: 18
+			weight: 10.0f
+		}
+		{
 			id: "782F6DFA7B5ED0B3"
 			item: {
 				count: 1
 				id: "doggytalents:demon_horns"
 			}
 			random_bonus: 27
+			weight: 10.0f
+		}
+		{
+			id: "563556495B92CD9B"
+			item: {
+				count: 1
+				id: "doggytalents:divine_retribution"
+			}
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -3326,12 +3588,57 @@
 			weight: 10.0f
 		}
 		{
+			id: "723FF20A2DC8CE8E"
+			item: {
+				count: 1
+				id: "doggytalents:dog_christmas_star"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "08050D3930AF4C1E"
+			item: {
+				count: 1
+				id: "doggytalents:dog_christmas_tree"
+			}
+			random_bonus: 29
+			weight: 10.0f
+		}
+		{
 			id: "00893F99A3BC7CB9"
 			item: {
 				count: 1
 				id: "doggytalents:dog_gift_costume"
 			}
 			random_bonus: 38
+			weight: 10.0f
+		}
+		{
+			id: "731ED747421ACBC7"
+			item: {
+				count: 1
+				id: "doggytalents:dog_plushie_toy_item"
+			}
+			random_bonus: 26
+			weight: 10.0f
+		}
+		{
+			id: "32DB8AA88E27A016"
+			item: {
+				count: 1
+				id: "doggytalents:doggy_contacts"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7C80E6C357529D0B"
+			item: {
+				count: 1
+				id: "doggytalents:edamame"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -3353,12 +3660,38 @@
 			weight: 10.0f
 		}
 		{
+			id: "0C665DFFC8F42296"
+			item: {
+				count: 1
+				id: "doggytalents:feathered_mantle"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "006B1BA6843240F4"
+			item: {
+				count: 1
+				id: "doggytalents:fedora"
+			}
+			random_bonus: 16
+			weight: 10.0f
+		}
+		{
+			id: "5819564AABCF554B"
+			item: {
+				count: 1
+				id: "doggytalents:flatcap"
+			}
+			random_bonus: 38
+			weight: 10.0f
+		}
+		{
 			id: "1B8E60313AF5387F"
 			item: {
 				count: 1
 				id: "doggytalents:flying_cape"
 			}
-			random_bonus: 21
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -3394,7 +3727,25 @@
 				count: 1
 				id: "doggytalents:guard_suit"
 			}
-			random_bonus: 23
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "671FD4311B39E32B"
+			item: {
+				count: 1
+				id: "doggytalents:head_band_blank"
+			}
+			random_bonus: 35
+			weight: 10.0f
+		}
+		{
+			id: "367DB2B5FF08A890"
+			item: {
+				count: 1
+				id: "doggytalents:kitsune_mask"
+			}
+			random_bonus: 35
 			weight: 10.0f
 		}
 		{
@@ -3497,6 +3848,23 @@
 			weight: 10.0f
 		}
 		{
+			id: "757EC64E874CFD38"
+			item: {
+				count: 1
+				id: "doggytalents:master_treat"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "579579505B5F2600"
+			item: {
+				count: 1
+				id: "doggytalents:miso_paste"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "7BE926EFC8D76586"
 			item: {
 				count: 1
@@ -3511,7 +3879,16 @@
 				count: 1
 				id: "doggytalents:pianist_suit"
 			}
-			random_bonus: 11
+			random_bonus: 22
+			weight: 10.0f
+		}
+		{
+			id: "2E86A5F456E04EA1"
+			item: {
+				count: 1
+				id: "doggytalents:propeller_hat"
+			}
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -3524,6 +3901,42 @@
 			weight: 10.0f
 		}
 		{
+			id: "12A7C3372BD6A43F"
+			item: {
+				count: 1
+				id: "doggytalents:rice_grains"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "4AB4339FF5FDFBFA"
+			item: {
+				count: 1
+				id: "doggytalents:rice_mill"
+			}
+			random_bonus: 40
+			weight: 10.0f
+		}
+		{
+			id: "13E07EB855509D57"
+			item: {
+				count: 1
+				id: "doggytalents:rice_wheat"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "1CD07EAB5B557A20"
+			item: {
+				count: 1
+				id: "doggytalents:scent_treat"
+			}
+			random_bonus: 32
+			weight: 10.0f
+		}
+		{
 			id: "31896C7BECB475A0"
 			item: {
 				count: 1
@@ -3533,10 +3946,46 @@
 			weight: 10.0f
 		}
 		{
+			id: "6F659B5064FD6A6F"
+			item: {
+				count: 1
+				id: "doggytalents:snorkel"
+			}
+			random_bonus: 12
+			weight: 10.0f
+		}
+		{
+			id: "5FD7D5B4D681CD11"
+			item: {
+				count: 1
+				id: "doggytalents:soul_reflector"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
 			id: "2E4F959A3C8B9720"
 			item: {
 				count: 1
 				id: "doggytalents:soy_beans_dried"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "0A6C5616C63199EA"
+			item: {
+				count: 1
+				id: "doggytalents:soy_pods"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7F34C5B6996FDA69"
+			item: {
+				count: 1
+				id: "doggytalents:soy_pods_dried"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -3569,12 +4018,20 @@
 			weight: 10.0f
 		}
 		{
+			id: "1CACB3601852C390"
+			item: {
+				count: 1
+				id: "doggytalents:super_treat"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "47AB067AD593FD31"
 			item: {
 				count: 1
 				id: "doggytalents:superdog_suit"
 			}
-			random_bonus: 9
+			random_bonus: 10
 			weight: 10.0f
 		}
 		{
@@ -3583,7 +4040,16 @@
 				count: 1
 				id: "doggytalents:tantan_cape"
 			}
-			random_bonus: 17
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "6F5B8DD0F49204A3"
+			item: {
+				count: 1
+				id: "doggytalents:tengu_mask"
+			}
+			random_bonus: 35
 			weight: 10.0f
 		}
 		{
@@ -3605,12 +4071,39 @@
 			weight: 10.0f
 		}
 		{
+			id: "2AD5F9063D0E3477"
+			item: {
+				count: 1
+				id: "doggytalents:training_treat"
+			}
+			random_bonus: 47
+			weight: 10.0f
+		}
+		{
 			id: "663D5EBE2795DAAB"
 			item: {
 				count: 1
 				id: "doggytalents:treat_bag"
 			}
 			random_bonus: 22
+			weight: 10.0f
+		}
+		{
+			id: "020A82412DAB30C2"
+			item: {
+				count: 1
+				id: "doggytalents:uncooked_rice"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "18BEED012C8EB3BA"
+			item: {
+				count: 1
+				id: "doggytalents:uncooked_rice_bowl"
+			}
+			random_bonus: 32
 			weight: 10.0f
 		}
 		{
@@ -3637,7 +4130,7 @@
 				count: 1
 				id: "doggytalents:witch_hat"
 			}
-			random_bonus: 23
+			random_bonus: 48
 			weight: 10.0f
 		}
 		{
@@ -3654,6 +4147,24 @@
 			item: {
 				count: 1
 				id: "doggytalents:wool_collar_thicc"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "062A4F60BEFE4312"
+			item: {
+				count: 1
+				id: "dungeonsdelight:ancient_egg"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "0BF79E0C1F70A4A4"
+			item: {
+				count: 1
+				id: "dungeonsdelight:carved_rotgourd"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -3698,6 +4209,15 @@
 				count: 1
 				id: "dungeonsdelight:gravitite_knife"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "26371A35270C4F86"
+			item: {
+				count: 1
+				id: "dungeonsdelight:guardian_angel_block"
+			}
+			random_bonus: 31
 			weight: 10.0f
 		}
 		{
@@ -3759,10 +4279,55 @@
 			weight: 10.0f
 		}
 		{
+			id: "78648E4F111E9DAE"
+			item: {
+				count: 1
+				id: "dungeonsdelight:monster_cake"
+			}
+			random_bonus: 24
+			weight: 10.0f
+		}
+		{
+			id: "64217385512A1C5A"
+			item: {
+				count: 1
+				id: "dungeonsdelight:monster_mousse_block"
+			}
+			random_bonus: 45
+			weight: 10.0f
+		}
+		{
+			id: "40E49F4CDCDA3077"
+			item: {
+				count: 1
+				id: "dungeonsdelight:ossobuco_block"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
 			id: "481A2F5E66396797"
 			item: {
 				count: 1
 				id: "dungeonsdelight:poisonous_potato_crate"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3E4F939492105087"
+			item: {
+				count: 1
+				id: "dungeonsdelight:polterghast_pizza"
+			}
+			random_bonus: 35
+			weight: 10.0f
+		}
+		{
+			id: "731103F1B773928B"
+			item: {
+				count: 1
+				id: "dungeonsdelight:rancid_reduction"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -3786,6 +4351,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "5EEDBF61F5604AD7"
+			item: {
+				count: 1
+				id: "dungeonsdelight:rotgourd"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "246EE338FB42DC14"
 			item: {
 				count: 1
@@ -3795,12 +4369,57 @@
 			weight: 10.0f
 		}
 		{
+			id: "7C28D79C4ED08FE4"
+			item: {
+				count: 1
+				id: "dungeonsdelight:sculk_mayo_block"
+			}
+			random_bonus: 11
+			weight: 10.0f
+		}
+		{
 			id: "0B1274B0D40FC81E"
 			item: {
 				count: 1
 				id: "dungeonsdelight:sculk_polyp"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "4AB6CA9E65D16E9A"
+			item: {
+				count: 1
+				id: "dungeonsdelight:sculk_tart"
+			}
+			random_bonus: 38
+			weight: 10.0f
+		}
+		{
+			id: "5BC647E48BCC048D"
+			item: {
+				count: 1
+				id: "dungeonsdelight:silverfish_and_chips_block"
+			}
+			random_bonus: 55
+			weight: 10.0f
+		}
+		{
+			id: "1B7873235BD11055"
+			item: {
+				count: 1
+				id: "dungeonsdelight:spider_donut"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7C6C3F6E005853CE"
+			item: {
+				count: 1
+				id: "dungeonsdelight:spider_pie"
+			}
+			random_bonus: 44
 			weight: 10.0f
 		}
 		{
@@ -3817,6 +4436,33 @@
 				count: 1
 				id: "dungeonsdelight:steeleaf_knife"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "356D2CA67547AE40"
+			item: {
+				count: 1
+				id: "dungeonsdelight:wormroot_stalk"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "19CE25A37DA5F565"
+			item: {
+				count: 1
+				id: "dungeonsdelight:wormroot_tendrils"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3D1C39098F6646F2"
+			item: {
+				count: 1
+				id: "dungeonsdelight:wormroots_block"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -3979,6 +4625,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "22B7AAC6C535F51D"
+			item: {
+				count: 1
+				id: "enigmaticdelicacy:chaotic_pie"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "16E093B3AF5E0A40"
 			item: {
 				count: 1
@@ -4012,24 +4667,6 @@
 				id: "enigmaticdelicacy:fading_scroll"
 			}
 			random_bonus: 3
-			weight: 10.0f
-		}
-		{
-			id: "750F408423CE3202"
-			item: {
-				count: 1
-				id: "enigmaticdelicacy:glistening_bark"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "4BFCDB75B3B85EAC"
-			item: {
-				count: 1
-				id: "enigmaticdelicacy:glistening_powder"
-			}
-			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -4072,7 +4709,7 @@
 				count: 1
 				id: "enigmaticlegacyplus:escape_scroll"
 			}
-			random_bonus: 3
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -4222,7 +4859,7 @@
 				count: 1
 				id: "entangled:block"
 			}
-			random_bonus: 24
+			random_bonus: 21
 			weight: 10.0f
 		}
 		{
@@ -4232,6 +4869,224 @@
 				id: "eternal_starlight:accumulator"
 			}
 			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "4487581FD492C802"
+			item: {
+				count: 1
+				id: "eternal_starlight:aethersent_arrow"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "48E9AC2DC34CCCF2"
+			item: {
+				count: 1
+				id: "eternal_starlight:aethersent_boots"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "685B33018F2EBE22"
+			item: {
+				count: 1
+				id: "eternal_starlight:aethersent_bottoms"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "6034257B65D9F90A"
+			item: {
+				count: 1
+				id: "eternal_starlight:aethersent_cape"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "1A6784E2185B7C3A"
+			item: {
+				count: 1
+				id: "eternal_starlight:aethersent_hood"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "0E2475F4B20EC52A"
+			item: {
+				count: 1
+				id: "eternal_starlight:aethersent_ingot"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "6ED004A2BB839E55"
+			item: {
+				count: 1
+				id: "eternal_starlight:aethersent_nugget"
+			}
+			random_bonus: 47
+			weight: 10.0f
+		}
+		{
+			id: "04BE7B4D1D64CA90"
+			item: {
+				count: 1
+				id: "eternal_starlight:aetherstrike_rocket"
+			}
+			random_bonus: 30
+			weight: 10.0f
+		}
+		{
+			id: "7846B9C72AD4F1DE"
+			item: {
+				count: 1
+				id: "eternal_starlight:air_sac_arrow"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "79D4E254434B002B"
+			item: {
+				count: 1
+				id: "eternal_starlight:air_sac_boots"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "1722217F0C94FA83"
+			item: {
+				count: 1
+				id: "eternal_starlight:air_sac_mask"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "17821FCDD5BD3CFB"
+			item: {
+				count: 1
+				id: "eternal_starlight:alchemist_mask"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "73D9F19D3DB67ACF"
+			item: {
+				count: 1
+				id: "eternal_starlight:alchemist_robe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "5A17506235DCB43D"
+			item: {
+				count: 1
+				id: "eternal_starlight:algaleaves"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7A661C93D24A0A8B"
+			item: {
+				count: 1
+				id: "eternal_starlight:amaramber_arrow"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3A0F856010CEBF04"
+			item: {
+				count: 1
+				id: "eternal_starlight:amaramber_axe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "110B8FDE23990028"
+			item: {
+				count: 1
+				id: "eternal_starlight:amaramber_chestplate"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "01C258D2CCB239FF"
+			item: {
+				count: 1
+				id: "eternal_starlight:amaramber_hoe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "3B245069590958F4"
+			item: {
+				count: 1
+				id: "eternal_starlight:amaramber_ingot"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "5625370A9D0F0B6F"
+			item: {
+				count: 1
+				id: "eternal_starlight:amaramber_mask"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "6788DAB10EEE06DE"
+			item: {
+				count: 1
+				id: "eternal_starlight:amaramber_nugget"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "1B5CD35A9E2A80CD"
+			item: {
+				count: 1
+				id: "eternal_starlight:amaramber_pickaxe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "510657F4A55EDBEF"
+			item: {
+				count: 1
+				id: "eternal_starlight:amaramber_shovel"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "5672C38FE4D77969"
+			item: {
+				count: 1
+				id: "eternal_starlight:amaramber_sickle"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "3CCBEADD62490AA6"
+			item: {
+				count: 1
+				id: "eternal_starlight:amaramber_sword"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "6DFCF0053038EE90"
+			item: {
+				count: 1
+				id: "eternal_starlight:ashen_snowball"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -4248,6 +5103,59 @@
 			item: {
 				count: 1
 				id: "eternal_starlight:banyin_chest_boat"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3E4CF53AE294EC82"
+			item: {
+				count: 1
+				id: "eternal_starlight:banyin_roots"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5ED1505A0ED44CDB"
+			item: {
+				count: 1
+				id: "eternal_starlight:blue_crystal_moss_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "15C442F113E91A8F"
+			item: {
+				count: 1
+				id: "eternal_starlight:blue_starlight_crystal_shard"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "08F99ED145DA0B4A"
+			item: {
+				count: 1
+				id: "eternal_starlight:bouldershroom"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "54B81020BB263118"
+			item: {
+				count: 1
+				id: "eternal_starlight:candlash"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "20396D93109E4B75"
+			item: {
+				count: 1
+				id: "eternal_starlight:cave_moss_block"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -4303,6 +5211,31 @@
 				id: "eternal_starlight:crinoa_seeds"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "11BD195768C8E0A7"
+			item: {
+				count: 1
+				id: "eternal_starlight:crystal_crossbow"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "36EA448868BC2858"
+			item: {
+				count: 1
+				id: "eternal_starlight:crystal_greatsword"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "63A9CD69EEA0ABD4"
+			item: {
+				count: 1
+				id: "eternal_starlight:crystalborn_catalyst"
+			}
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -4486,7 +5419,16 @@
 				count: 1
 				id: "eternal_starlight:energy_transmitter"
 			}
-			random_bonus: 14
+			random_bonus: 46
+			weight: 10.0f
+		}
+		{
+			id: "3F3E79A4B74B4175"
+			item: {
+				count: 1
+				id: "eternal_starlight:etheric_eye"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -4503,6 +5445,15 @@
 			item: {
 				count: 1
 				id: "eternal_starlight:forgotten_nocturnal_millet"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "576FA125380CB75D"
+			item: {
+				count: 1
+				id: "eternal_starlight:frozen_bomb"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -4526,6 +5477,130 @@
 			weight: 10.0f
 		}
 		{
+			id: "7971BA3BC52992D3"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "333CE9E7844C4733"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_arrow"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "09D6595B5C4FF81A"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_axe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "17FEF3BDAEBF6C6C"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "1700443449A5B2DB"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_boots"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "2623397A89861F4E"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_chestplate"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "7E73AF0709957A10"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_helmet"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "17B4EBEB45D81AB7"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_hoe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "485AA5F388E11801"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_leggings"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "371B9CBC1516560B"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_pickaxe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "09ADEC5E27851049"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_scythe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "508340125BDEFA46"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_shard"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "626D3B6C14D63FFA"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_shield"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "17A75CC26099374B"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_shovel"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "7A5047AA24F00A17"
+			item: {
+				count: 1
+				id: "eternal_starlight:glacite_sword"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "575ACA4D9D355216"
 			item: {
 				count: 1
@@ -4539,6 +5614,15 @@
 			item: {
 				count: 1
 				id: "eternal_starlight:glowing_mossy_dusted_gravel"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5CD975EF10C9743A"
+			item: {
+				count: 1
+				id: "eternal_starlight:glowing_mushroom"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -4650,6 +5734,65 @@
 			weight: 10.0f
 		}
 		{
+			id: "19164D47DACB32E8"
+			item: {
+				count: 1
+				id: "eternal_starlight:malarite"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "7835686070CF31AC"
+			item: {
+				count: 1
+				id: "eternal_starlight:malarite_arrow"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "45FE6D5A9BC18264"
+			item: {
+				count: 1
+				id: "eternal_starlight:malarite_hoe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "77CBFAD6FEE08500"
+			item: {
+				count: 1
+				id: "eternal_starlight:malarite_shovel"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "385840FAAE70F235"
+			item: {
+				count: 1
+				id: "eternal_starlight:malarite_spear"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "66D610E9E288BD0D"
+			item: {
+				count: 1
+				id: "eternal_starlight:malarite_sword"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "7C76EB40D8A6791C"
+			item: {
+				count: 1
+				id: "eternal_starlight:marimold"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "2666AA7029CE88BB"
 			item: {
 				count: 1
@@ -4662,6 +5805,15 @@
 			item: {
 				count: 1
 				id: "eternal_starlight:mossy_dusted_gravel"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "381397E77AC6CB16"
+			item: {
+				count: 1
+				id: "eternal_starlight:muddy_banyin_roots"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -4682,6 +5834,15 @@
 				id: "eternal_starlight:nightfall_mud"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "6C7815106E941206"
+			item: {
+				count: 1
+				id: "eternal_starlight:nightfall_spider_eye"
+			}
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -4727,6 +5888,15 @@
 				id: "eternal_starlight:northland_chest_boat"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "722C012A0A34343D"
+			item: {
+				count: 1
+				id: "eternal_starlight:orb_of_prophecy"
+			}
+			random_bonus: 32
 			weight: 10.0f
 		}
 		{
@@ -4784,6 +5954,14 @@
 			weight: 10.0f
 		}
 		{
+			id: "6CBDB09DFDE052DE"
+			item: {
+				count: 1
+				id: "eternal_starlight:rage_of_stars"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "749324C8F9E02A09"
 			item: {
 				count: 1
@@ -4797,6 +5975,42 @@
 			item: {
 				count: 1
 				id: "eternal_starlight:raw_flowglaze"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "576A2C913AABD160"
+			item: {
+				count: 1
+				id: "eternal_starlight:red_crystal_moss_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5983014E66FCEA01"
+			item: {
+				count: 1
+				id: "eternal_starlight:red_starlight_crystal_shard"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "2999AE2C745E2582"
+			item: {
+				count: 1
+				id: "eternal_starlight:reinforced_ice"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "518D42832F3541BD"
+			item: {
+				count: 1
+				id: "eternal_starlight:rookfish_air_sac"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -4873,6 +6087,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "1FE9DA5923C0D22D"
+			item: {
+				count: 1
+				id: "eternal_starlight:shining_mushroom"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "0543CECAD73BEBCB"
 			item: {
 				count: 1
@@ -4900,12 +6123,56 @@
 			weight: 10.0f
 		}
 		{
+			id: "189F381E22C3A68B"
+			item: {
+				count: 1
+				id: "eternal_starlight:soulit_spectator"
+			}
+			random_bonus: 17
+			weight: 10.0f
+		}
+		{
+			id: "1F1BFFCB42780D0E"
+			item: {
+				count: 1
+				id: "eternal_starlight:spiral_arrow"
+			}
+			random_bonus: 21
+			weight: 10.0f
+		}
+		{
 			id: "61389C80A421D364"
 			item: {
 				count: 1
 				id: "eternal_starlight:springstone"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "1D8C52F8C720657D"
+			item: {
+				count: 1
+				id: "eternal_starlight:starcore"
+			}
+			random_bonus: 40
+			weight: 10.0f
+		}
+		{
+			id: "24BC942696AA85DE"
+			item: {
+				count: 1
+				id: "eternal_starlight:starcore_block"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "09259F9C3E97AE26"
+			item: {
+				count: 1
+				id: "eternal_starlight:starfall_longbow"
+			}
 			weight: 10.0f
 		}
 		{
@@ -4918,11 +6185,46 @@
 			weight: 10.0f
 		}
 		{
+			id: "6F015A416743236F"
+			item: {
+				count: 1
+				id: "eternal_starlight:tear_bomb"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "158C8EF6C88D332A"
+			item: {
+				count: 1
+				id: "eternal_starlight:tear_bomb_minecart"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "73722A78E2885E61"
 			item: {
 				count: 1
 				id: "eternal_starlight:tentacle_spike"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "6D9BD7F512FD6225"
+			item: {
+				count: 1
+				id: "eternal_starlight:thioquartz_arrow"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "375BB3AC9B065E45"
+			item: {
+				count: 1
+				id: "eternal_starlight:thioquartz_block"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -4932,6 +6234,15 @@
 				id: "eternal_starlight:thioquartz_cluster"
 			}
 			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "79A84E3AFAE3AC78"
+			item: {
+				count: 1
+				id: "eternal_starlight:thioquartz_shard"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -4975,6 +6286,89 @@
 			item: {
 				count: 1
 				id: "eternal_starlight:underminer"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "478C7F31B411FB6C"
+			item: {
+				count: 1
+				id: "eternal_starlight:unrealium_axe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "586DD9C0CC640316"
+			item: {
+				count: 1
+				id: "eternal_starlight:unrealium_bars"
+			}
+			random_bonus: 8
+			weight: 10.0f
+		}
+		{
+			id: "34567BE28E340588"
+			item: {
+				count: 1
+				id: "eternal_starlight:unrealium_crossbow"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "7DED9B6A845B20E3"
+			item: {
+				count: 1
+				id: "eternal_starlight:unrealium_hoe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "54F962DF90BFE997"
+			item: {
+				count: 1
+				id: "eternal_starlight:unrealium_ingot"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "5D199E3C5F441A33"
+			item: {
+				count: 1
+				id: "eternal_starlight:unrealium_nugget"
+			}
+			random_bonus: 29
+			weight: 10.0f
+		}
+		{
+			id: "5FF8098A047630A1"
+			item: {
+				count: 1
+				id: "eternal_starlight:unrealium_pickaxe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "08AF6D8E25ABDD11"
+			item: {
+				count: 1
+				id: "eternal_starlight:unrealium_shovel"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "2453FF02DC630FF6"
+			item: {
+				count: 1
+				id: "eternal_starlight:unrealium_sickle"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "7F90FBCB56024ECC"
+			item: {
+				count: 1
+				id: "eternal_starlight:unrealium_sword"
 			}
 			weight: 10.0f
 		}
@@ -5267,15 +6661,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "4AA5BCFE009B7C3C"
-			item: {
-				count: 1
-				id: "evilcraft:dark_tank"
-			}
-			random_bonus: 7
-			weight: 10.0f
-		}
-		{
 			id: "02F6DB78C2E33297"
 			item: {
 				count: 1
@@ -5509,6 +6894,14 @@
 			weight: 10.0f
 		}
 		{
+			id: "4ADCDE5E51E8BC46"
+			item: {
+				count: 1
+				id: "evilcraft:vein_sword"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "0AAD41B02439963C"
 			item: {
 				count: 1
@@ -5680,6 +7073,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "27EF0BBE2069D718"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:black_quantum_catcher"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
 			id: "290B3E668AC7573C"
 			item: {
 				count: 1
@@ -5689,12 +7091,30 @@
 			weight: 10.0f
 		}
 		{
+			id: "51BB4499443161B0"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:blue_quantum_catcher"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
 			id: "68765ADAA4C649C5"
 			item: {
 				count: 1
 				id: "forbidden_arcanus:boom_arrow"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "48D294D84B0F101E"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:brown_quantum_catcher"
+			}
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -5713,6 +7133,15 @@
 				id: "forbidden_arcanus:corrupt_soul"
 			}
 			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "17086F26A62B0C23"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:cyan_quantum_catcher"
+			}
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -5764,7 +7193,7 @@
 				count: 1
 				id: "forbidden_arcanus:deorum_nugget"
 			}
-			random_bonus: 15
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -5822,6 +7251,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "16E8EB8DE3D9CC13"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:edelwood_stick"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "5153AA99FBB3DF20"
 			item: {
 				count: 1
@@ -5849,12 +7287,56 @@
 			weight: 10.0f
 		}
 		{
+			id: "38B9B5EFB99B7105"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:gray_quantum_catcher"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "00DF189DE7F8ED78"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:green_quantum_catcher"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
 			id: "0C4AD79DAAC7D92A"
 			item: {
 				count: 1
 				id: "forbidden_arcanus:iron_blacksmith_gavel"
 			}
-			random_bonus: 3
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "7641B40793F0B912"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:lime_quantum_catcher"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "33BAF8682F250417"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:magenta_quantum_catcher"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "734EF7AB86A3BAAE"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:magic_wand"
+			}
 			weight: 10.0f
 		}
 		{
@@ -5863,7 +7345,43 @@
 				count: 1
 				id: "forbidden_arcanus:mundabitur_dust"
 			}
-			random_bonus: 33
+			random_bonus: 47
+			weight: 10.0f
+		}
+		{
+			id: "5F99468EF187BD0A"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:orange_quantum_catcher"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "51928EEC11EDFE0F"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:pink_quantum_catcher"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "10CD2683442C2A01"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:purple_quantum_catcher"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "0FE5357FDA207951"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:quantum_catcher"
+			}
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -5872,7 +7390,25 @@
 				count: 1
 				id: "forbidden_arcanus:quantum_core"
 			}
-			random_bonus: 12
+			random_bonus: 13
+			weight: 10.0f
+		}
+		{
+			id: "0E32EE459D3230EF"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:quantum_injector"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "0200629F3C4942D8"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:red_quantum_catcher"
+			}
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -5902,12 +7438,28 @@
 			weight: 10.0f
 		}
 		{
+			id: "1BFA2AFCC410D7E4"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:smelter_prism"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "414DF49F9BDC3D83"
 			item: {
 				count: 1
 				id: "forbidden_arcanus:soul"
 			}
 			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "3B13C47F3D2EDE4E"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:soul_binding_crystal"
+			}
 			weight: 10.0f
 		}
 		{
@@ -5926,6 +7478,15 @@
 				id: "forbidden_arcanus:soulless_sand"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "18C8B650101117E9"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:spawner_scrap"
+			}
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -5956,12 +7517,30 @@
 			weight: 10.0f
 		}
 		{
+			id: "15D4057653BBDC25"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:whirlwind_prism"
+			}
+			random_bonus: 30
+			weight: 10.0f
+		}
+		{
+			id: "4197EEEB7AE0D8C4"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:white_quantum_catcher"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
 			id: "7DCC28C638FB9185"
 			item: {
 				count: 1
 				id: "forbidden_arcanus:wooden_blacksmith_gavel"
 			}
-			random_bonus: 43
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5971,6 +7550,15 @@
 				id: "forbidden_arcanus:xpetrified_orb"
 			}
 			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "796EBEAEBB912743"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:yellow_quantum_catcher"
+			}
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -5987,6 +7575,15 @@
 			item: {
 				count: 1
 				id: "gaze:rune_of_beyond_the_veil"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "566D9B9D2D44F71C"
+			item: {
+				count: 1
+				id: "gaze:rune_of_blighted_presence"
 			}
 			random_bonus: 9
 			weight: 10.0f
@@ -6613,6 +8210,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "5A1A08B32F4BDD35"
+			item: {
+				count: 1
+				id: "iceandfire:ash"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "61C7BC0AAFF54DBE"
 			item: {
 				count: 1
@@ -6646,6 +8252,42 @@
 				id: "iceandfire:chain_sticky"
 			}
 			random_bonus: 10
+			weight: 10.0f
+		}
+		{
+			id: "42B1ACD9FEC6E300"
+			item: {
+				count: 1
+				id: "iceandfire:chared_cobblestone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7632873B09580858"
+			item: {
+				count: 1
+				id: "iceandfire:chared_dirt"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7727D1B0C5AC18CF"
+			item: {
+				count: 1
+				id: "iceandfire:chared_grass"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "63C5B796738FB959"
+			item: {
+				count: 1
+				id: "iceandfire:chared_gravel"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6704,15 +8346,6 @@
 				count: 1
 				id: "iceandfire:copper_sword"
 			}
-			weight: 10.0f
-		}
-		{
-			id: "4A04DA91E3369B9A"
-			item: {
-				count: 1
-				id: "iceandfire:cyclops_eye"
-			}
-			random_bonus: 56
 			weight: 10.0f
 		}
 		{
@@ -6917,6 +8550,24 @@
 				id: "iceandfire:dragon_horn"
 			}
 			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "04FD051A06DF4D39"
+			item: {
+				count: 1
+				id: "iceandfire:dragon_ice"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "1486F1D839557449"
+			item: {
+				count: 1
+				id: "iceandfire:dragon_ice_spikes"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -7317,7 +8968,7 @@
 				count: 1
 				id: "iceandfire:fire_dragon_blood"
 			}
-			random_bonus: 20
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -7400,6 +9051,15 @@
 				count: 1
 				id: "iceandfire:frost_troll_leather_leggings"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "6CA99099690D83A0"
+			item: {
+				count: 1
+				id: "iceandfire:frozen_cobblestone"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -7532,7 +9192,7 @@
 				count: 1
 				id: "iceandfire:ice_dragon_blood"
 			}
-			random_bonus: 20
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -7554,12 +9214,21 @@
 			weight: 10.0f
 		}
 		{
+			id: "13E857EE9537BF4D"
+			item: {
+				count: 1
+				id: "iceandfire:legendary_dragon_seeker"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
 			id: "780B6860A504EA42"
 			item: {
 				count: 1
 				id: "iceandfire:lightning_dragon_blood"
 			}
-			random_bonus: 20
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -7943,23 +9612,6 @@
 				count: 1
 				id: "iceandfire:silver_sword"
 			}
-			weight: 10.0f
-		}
-		{
-			id: "13B423D78DF25D69"
-			item: {
-				count: 1
-				id: "iceandfire:siren_flute"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "09EFD5ED4265C258"
-			item: {
-				count: 1
-				id: "iceandfire:siren_tear"
-			}
-			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -8428,6 +10080,23 @@
 			weight: 10.0f
 		}
 		{
+			id: "41E6BC48051AB08D"
+			item: {
+				count: 1
+				id: "irons_spellbooks:arcane_rune"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "2D61CFA837DA5E69"
+			item: {
+				count: 1
+				id: "irons_spellbooks:blank_rune"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
 			id: "076020286F6AB159"
 			item: {
 				count: 1
@@ -8517,6 +10186,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "67B1C5AFF262AB97"
+			item: {
+				count: 1
+				id: "irons_spellbooks:cooldown_rune"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
 			id: "304C2B25C34F05A1"
 			item: {
 				count: 1
@@ -8560,6 +10238,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "7B433EB7B76A7B9A"
+			item: {
+				count: 1
+				id: "irons_spellbooks:ender_rune"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
 			id: "69E615CBAEDB21EF"
 			item: {
 				count: 1
@@ -8586,6 +10273,14 @@
 			weight: 10.0f
 		}
 		{
+			id: "2187C4633D3DFA0A"
+			item: {
+				count: 1
+				id: "irons_spellbooks:fire_rune"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "3F2A0477113D2243"
 			item: {
 				count: 1
@@ -8603,12 +10298,38 @@
 			weight: 10.0f
 		}
 		{
+			id: "5BEA101DAE848A7B"
+			item: {
+				count: 1
+				id: "irons_spellbooks:frosted_helve"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "7378C4BAA1038304"
 			item: {
 				count: 1
 				id: "irons_spellbooks:frostward_ring"
 			}
 			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "40C70F12984786F4"
+			item: {
+				count: 1
+				id: "irons_spellbooks:frozen_bone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "50A7BCFF9FEE6472"
+			item: {
+				count: 1
+				id: "irons_spellbooks:furled_map_ice_spider_den"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -8639,6 +10360,23 @@
 			weight: 10.0f
 		}
 		{
+			id: "7F0C6F656A8C3725"
+			item: {
+				count: 1
+				id: "irons_spellbooks:ice_rune"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "414CA1ED33FD70CB"
+			item: {
+				count: 1
+				id: "irons_spellbooks:ice_staff"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "4A63C7B4978818E5"
 			item: {
 				count: 1
@@ -8654,6 +10392,24 @@
 				id: "irons_spellbooks:iron_spell_book"
 			}
 			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "6531A47F1EE6F51D"
+			item: {
+				count: 1
+				id: "irons_spellbooks:lightning_bottle"
+			}
+			random_bonus: 48
+			weight: 10.0f
+		}
+		{
+			id: "2760B76450B28728"
+			item: {
+				count: 1
+				id: "irons_spellbooks:lightning_rune"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -8684,6 +10440,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "576F1E3F3AFAC70C"
+			item: {
+				count: 1
+				id: "irons_spellbooks:nature_rune"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
 			id: "2C31291B64FE97F6"
 			item: {
 				count: 1
@@ -8699,6 +10464,24 @@
 				id: "irons_spellbooks:permafrost_shard"
 			}
 			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "4CD4DE00B055C14C"
+			item: {
+				count: 1
+				id: "irons_spellbooks:poisonward_ring"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "4D438D4289665BFC"
+			item: {
+				count: 1
+				id: "irons_spellbooks:protection_rune"
+			}
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -8862,7 +10645,7 @@
 				count: 1
 				id: "mahoutsukai:fog_projector"
 			}
-			random_bonus: 9
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -8884,22 +10667,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "6F8C8C49E032D855"
-			item: {
-				count: 1
-				id: "mahoutsukai:mystic_code"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "0516F29AB2737D5E"
-			item: {
-				count: 1
-				id: "mahoutsukai:powdered_diamond"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "162627757E6E1DD7"
 			item: {
 				count: 1
@@ -8914,7 +10681,7 @@
 				count: 1
 				id: "mahoutsukai:powdered_eye"
 			}
-			random_bonus: 63
+			random_bonus: 40
 			weight: 10.0f
 		}
 		{
@@ -8923,7 +10690,7 @@
 				count: 1
 				id: "mahoutsukai:powdered_gold"
 			}
-			random_bonus: 4
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -8932,7 +10699,7 @@
 				count: 1
 				id: "mahoutsukai:powdered_iron"
 			}
-			random_bonus: 41
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -8941,7 +10708,7 @@
 				count: 1
 				id: "mahoutsukai:powdered_quartz"
 			}
-			random_bonus: 41
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -8977,7 +10744,7 @@
 				count: 1
 				id: "malum:aerial_varnished_terracotta"
 			}
-			random_bonus: 58
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -8995,7 +10762,7 @@
 				count: 1
 				id: "malum:alchemical_calx"
 			}
-			random_bonus: 49
+			random_bonus: 55
 			weight: 10.0f
 		}
 		{
@@ -9031,7 +10798,7 @@
 				count: 1
 				id: "malum:aqueous_varnished_terracotta"
 			}
-			random_bonus: 58
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -9067,7 +10834,7 @@
 				count: 1
 				id: "malum:arcane_varnished_terracotta"
 			}
-			random_bonus: 58
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -9143,12 +10910,30 @@
 			weight: 10.0f
 		}
 		{
+			id: "58DBD179526ED88C"
+			item: {
+				count: 1
+				id: "malum:blighted_earth"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "2B0AB1219E6F616A"
+			item: {
+				count: 1
+				id: "malum:blighted_soulwood"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "75F411541CE3B573"
 			item: {
 				count: 1
 				id: "malum:block_of_alchemical_calx"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -9290,7 +11075,7 @@
 				count: 1
 				id: "malum:earthen_varnished_terracotta"
 			}
-			random_bonus: 58
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -9308,7 +11093,7 @@
 				count: 1
 				id: "malum:eldritch_varnished_terracotta"
 			}
-			random_bonus: 38
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -9485,7 +11270,7 @@
 				count: 1
 				id: "malum:infernal_varnished_terracotta"
 			}
-			random_bonus: 58
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -9671,7 +11456,7 @@
 				count: 1
 				id: "malum:plural_prideweave"
 			}
-			random_bonus: 8
+			random_bonus: 10
 			weight: 10.0f
 		}
 		{
@@ -9680,7 +11465,7 @@
 				count: 1
 				id: "malum:poly_prideweave"
 			}
-			random_bonus: 5
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -10001,7 +11786,7 @@
 				count: 1
 				id: "malum:sacred_varnished_terracotta"
 			}
-			random_bonus: 58
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -10156,6 +11941,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "387C73CB64CF49C2"
+			item: {
+				count: 1
+				id: "malum:soulwood_sapling"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "4494E0DDB60727A2"
 			item: {
 				count: 1
@@ -10170,7 +11964,7 @@
 				count: 1
 				id: "malum:soulwoven_pouch"
 			}
-			random_bonus: 44
+			random_bonus: 51
 			weight: 10.0f
 		}
 		{
@@ -10179,7 +11973,7 @@
 				count: 1
 				id: "malum:soulwoven_silk"
 			}
-			random_bonus: 44
+			random_bonus: 52
 			weight: 10.0f
 		}
 		{
@@ -10401,7 +12195,7 @@
 				count: 1
 				id: "malum:wicked_varnished_terracotta"
 			}
-			random_bonus: 58
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -10410,7 +12204,7 @@
 				count: 1
 				id: "mowzies_cataclysm:frostmaw_eye"
 			}
-			random_bonus: 28
+			random_bonus: 35
 			weight: 10.0f
 		}
 		{
@@ -10616,7 +12410,7 @@
 				count: 1
 				id: "mysticalagriculture:air_essence"
 			}
-			random_bonus: 55
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -10625,7 +12419,7 @@
 				count: 1
 				id: "mysticalagriculture:air_seeds"
 			}
-			random_bonus: 27
+			random_bonus: 37
 			weight: 10.0f
 		}
 		{
@@ -11005,7 +12799,7 @@
 				count: 1
 				id: "mysticalagriculture:dye_essence"
 			}
-			random_bonus: 17
+			random_bonus: 19
 			weight: 10.0f
 		}
 		{
@@ -11014,7 +12808,7 @@
 				count: 1
 				id: "mysticalagriculture:dye_seeds"
 			}
-			random_bonus: 8
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -11032,7 +12826,7 @@
 				count: 1
 				id: "mysticalagriculture:earth_essence"
 			}
-			random_bonus: 55
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -11041,7 +12835,7 @@
 				count: 1
 				id: "mysticalagriculture:earth_seeds"
 			}
-			random_bonus: 27
+			random_bonus: 37
 			weight: 10.0f
 		}
 		{
@@ -11101,7 +12895,7 @@
 				count: 1
 				id: "mysticalagriculture:fire_essence"
 			}
-			random_bonus: 39
+			random_bonus: 49
 			weight: 10.0f
 		}
 		{
@@ -11119,7 +12913,7 @@
 				count: 1
 				id: "mysticalagriculture:fire_seeds"
 			}
-			random_bonus: 19
+			random_bonus: 24
 			weight: 10.0f
 		}
 		{
@@ -11474,6 +13268,24 @@
 				count: 1
 				id: "mysticalagriculture:lead_seeds"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "217BB4A8C01B88E0"
+			item: {
+				count: 1
+				id: "mysticalagriculture:limestone_essence"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "5DBBCB5D9930A337"
+			item: {
+				count: 1
+				id: "mysticalagriculture:limestone_seeds"
+			}
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -11988,6 +13800,7 @@
 				count: 1
 				id: "mysticalagriculture:slow_falling_augment"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -12353,7 +14166,7 @@
 				count: 1
 				id: "mysticalagriculture:water_essence"
 			}
-			random_bonus: 56
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -12362,7 +14175,7 @@
 				count: 1
 				id: "mysticalagriculture:water_seeds"
 			}
-			random_bonus: 27
+			random_bonus: 38
 			weight: 10.0f
 		}
 		{
@@ -12557,7 +14370,7 @@
 				count: 1
 				id: "naturesaura:crushing_catalyst"
 			}
-			random_bonus: 6
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -12602,7 +14415,7 @@
 				count: 1
 				id: "naturesaura:field_creator"
 			}
-			random_bonus: 14
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -12989,78 +14802,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "6350F98B6A6CAC39"
-			item: {
-				count: 1
-				id: "naturesaura:token_anger"
-			}
-			random_bonus: 44
-			weight: 10.0f
-		}
-		{
-			id: "321EB30DF55E7D34"
-			item: {
-				count: 1
-				id: "naturesaura:token_euphoria"
-			}
-			random_bonus: 23
-			weight: 10.0f
-		}
-		{
-			id: "5B2EA9A820C91DF8"
-			item: {
-				count: 1
-				id: "naturesaura:token_fear"
-			}
-			random_bonus: 37
-			weight: 10.0f
-		}
-		{
-			id: "05E386EC9BCF87A5"
-			item: {
-				count: 1
-				id: "naturesaura:token_grief"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "0417681108DF8AFE"
-			item: {
-				count: 1
-				id: "naturesaura:token_joy"
-			}
-			random_bonus: 23
-			weight: 10.0f
-		}
-		{
-			id: "3F7B840E467D1749"
-			item: {
-				count: 1
-				id: "naturesaura:token_rage"
-			}
-			random_bonus: 44
-			weight: 10.0f
-		}
-		{
-			id: "1567E03860FE00CA"
-			item: {
-				count: 1
-				id: "naturesaura:token_sorrow"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "0F35B9CEA1C9BFF3"
-			item: {
-				count: 1
-				id: "naturesaura:token_terror"
-			}
-			random_bonus: 37
-			weight: 10.0f
-		}
-		{
 			id: "50573DFC7DB3CB0F"
 			item: {
 				count: 1
@@ -13085,6 +14826,24 @@
 				id: "neovitae:alchemy_flask"
 			}
 			random_bonus: 12
+			weight: 10.0f
+		}
+		{
+			id: "5636D6A19D127F80"
+			item: {
+				count: 1
+				id: "neovitae:alchemy_flask_lingering"
+			}
+			random_bonus: 19
+			weight: 10.0f
+		}
+		{
+			id: "6D8B0BE4F224513A"
+			item: {
+				count: 1
+				id: "neovitae:alchemy_flask_throwable"
+			}
+			random_bonus: 18
 			weight: 10.0f
 		}
 		{
@@ -13142,6 +14901,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "218149C60739890C"
+			item: {
+				count: 1
+				id: "neovitae:basic_cutting_fluid"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
 			id: "166B95BC5BED9F9C"
 			item: {
 				count: 1
@@ -13192,15 +14960,6 @@
 				id: "neovitae:blood_sweat_and_tears"
 			}
 			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "65A8F541F9C3A4C4"
-			item: {
-				count: 1
-				id: "neovitae:blood_tank"
-			}
-			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -13267,6 +15026,14 @@
 			weight: 10.0f
 		}
 		{
+			id: "6816893AC3C58CAD"
+			item: {
+				count: 1
+				id: "neovitae:calorite_dust"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "691199AEA27D78CF"
 			item: {
 				count: 1
@@ -13317,6 +15084,15 @@
 				id: "neovitae:deforester_charge"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "4BF028E8BBDA8A29"
+			item: {
+				count: 1
+				id: "neovitae:desh_dust"
+			}
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -13640,7 +15416,7 @@
 				count: 1
 				id: "neovitae:ethereal_mimic"
 			}
-			random_bonus: 27
+			random_bonus: 29
 			weight: 10.0f
 		}
 		{
@@ -13695,15 +15471,6 @@
 				id: "neovitae:gore_clotted_fang"
 			}
 			random_bonus: 56
-			weight: 10.0f
-		}
-		{
-			id: "71D5A0BC264F97D1"
-			item: {
-				count: 1
-				id: "neovitae:guide_book"
-			}
-			random_bonus: 17
 			weight: 10.0f
 		}
 		{
@@ -13782,6 +15549,15 @@
 				id: "neovitae:input_routing_node"
 			}
 			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "6457E49D463386F3"
+			item: {
+				count: 1
+				id: "neovitae:intermediate_cutting_fluid"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -13919,12 +15695,30 @@
 			weight: 10.0f
 		}
 		{
+			id: "6FE8069B9E2975B7"
+			item: {
+				count: 1
+				id: "neovitae:ostrum_dust"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
 			id: "0BF4E593547FF8E8"
 			item: {
 				count: 1
 				id: "neovitae:output_routing_node"
 			}
 			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "03EC1A1FC3D4018D"
+			item: {
+				count: 1
+				id: "neovitae:palladium_dust"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -13950,7 +15744,7 @@
 				count: 1
 				id: "neovitae:quartz_dust"
 			}
-			random_bonus: 41
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -14053,6 +15847,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "6299D387D6C223FC"
+			item: {
+				count: 1
+				id: "neovitae:reagent_sight"
+			}
+			random_bonus: 8
+			weight: 10.0f
+		}
+		{
 			id: "25ADE18C4A38E902"
 			item: {
 				count: 1
@@ -14116,12 +15919,175 @@
 			weight: 10.0f
 		}
 		{
+			id: "527E0091CBD17489"
+			item: {
+				count: 1
+				id: "neovitae:sentient_axe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "0C2CD2586CE6D62A"
+			item: {
+				count: 1
+				id: "neovitae:sentient_boots"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "6EB78A8E23570CFA"
+			item: {
+				count: 1
+				id: "neovitae:sentient_helmet"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "3C07AE2176F17B88"
+			item: {
+				count: 1
+				id: "neovitae:sentient_leggings"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "32C0C62820D07DFE"
+			item: {
+				count: 1
+				id: "neovitae:sentient_pickaxe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "7A88B9A0A1E92FD2"
+			item: {
+				count: 1
+				id: "neovitae:sentient_scythe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "627043E6CAC0C764"
+			item: {
+				count: 1
+				id: "neovitae:sentient_shovel"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "0E0B2119601498E6"
+			item: {
+				count: 1
+				id: "neovitae:sentient_sword"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "432258B4247148A6"
 			item: {
 				count: 1
 				id: "neovitae:shaped_charge"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3C55D7E6424902CB"
+			item: {
+				count: 1
+				id: "neovitae:sigil_air"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "249EA8A3FCB0690C"
+			item: {
+				count: 1
+				id: "neovitae:sigil_bound_treasures"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "1BC3E3CD41F87D22"
+			item: {
+				count: 1
+				id: "neovitae:sigil_divination"
+			}
+			random_bonus: 32
+			weight: 10.0f
+		}
+		{
+			id: "0F01B16924FEB89C"
+			item: {
+				count: 1
+				id: "neovitae:sigil_fast_miner"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "012375077FE9AC5E"
+			item: {
+				count: 1
+				id: "neovitae:sigil_frost"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "186D8F9932325DBF"
+			item: {
+				count: 1
+				id: "neovitae:sigil_green_grove"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "202B0ECAEB105E76"
+			item: {
+				count: 1
+				id: "neovitae:sigil_holding"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "6B3792D891195213"
+			item: {
+				count: 1
+				id: "neovitae:sigil_lava"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "699A96AFBF68719E"
+			item: {
+				count: 1
+				id: "neovitae:sigil_seer"
+			}
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "0CE88FC41BF2F528"
+			item: {
+				count: 1
+				id: "neovitae:sigil_void"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "08F76CF33AAB93F8"
+			item: {
+				count: 1
+				id: "neovitae:sigil_water"
+			}
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -14501,7 +16467,7 @@
 				count: 1
 				id: "not_enough_glyphs:glyph_contingency_blink"
 			}
-			random_bonus: 3
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -14510,7 +16476,7 @@
 				count: 1
 				id: "not_enough_glyphs:glyph_contingency_death"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -14528,7 +16494,7 @@
 				count: 1
 				id: "not_enough_glyphs:glyph_contingency_fire"
 			}
-			random_bonus: 3
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -14537,7 +16503,7 @@
 				count: 1
 				id: "not_enough_glyphs:glyph_contingency_heal"
 			}
-			random_bonus: 3
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -14546,7 +16512,16 @@
 				count: 1
 				id: "not_enough_glyphs:glyph_contingency_health"
 			}
-			random_bonus: 2
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "5905CF2EEB6D9A1B"
+			item: {
+				count: 1
+				id: "not_enough_glyphs:glyph_feed"
+			}
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -14681,7 +16656,7 @@
 				count: 1
 				id: "occultengineering:otherworld_detector"
 			}
-			random_bonus: 12
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -14921,7 +16896,7 @@
 				count: 1
 				id: "occultism:chalk_cyan_impure"
 			}
-			random_bonus: 5
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -14930,6 +16905,40 @@
 				count: 1
 				id: "occultism:chalk_gold"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "208AAD18B072C835"
+			item: {
+				count: 1
+				id: "occultism:chalk_gray"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "65F19089C21CD52E"
+			item: {
+				count: 1
+				id: "occultism:chalk_gray_impure"
+			}
+			random_bonus: 54
+			weight: 10.0f
+		}
+		{
+			id: "245E4BC3FD915F85"
+			item: {
+				count: 1
+				id: "occultism:chalk_green"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "05D5F9C0C6B5541B"
+			item: {
+				count: 1
+				id: "occultism:chalk_green_impure"
+			}
+			random_bonus: 31
 			weight: 10.0f
 		}
 		{
@@ -15189,7 +17198,7 @@
 				count: 1
 				id: "occultism:iesnium_dust"
 			}
-			random_bonus: 9
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -15326,24 +17335,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "0ADB56AC7B572569"
-			item: {
-				count: 1
-				id: "occultism:ritual_satchel_t1"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "002BA935BF2906CD"
-			item: {
-				count: 1
-				id: "occultism:ritual_satchel_t2"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
 			id: "77CB743E8D066CCC"
 			item: {
 				count: 1
@@ -15358,7 +17349,7 @@
 				count: 1
 				id: "occultism:satchel"
 			}
-			random_bonus: 8
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -15497,7 +17488,7 @@
 				count: 1
 				id: "occultism_dyenamics:chalk_aquamarine_impure"
 			}
-			random_bonus: 5
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -15531,7 +17522,7 @@
 				count: 1
 				id: "occultism_dyenamics:chalk_cherenkov_impure"
 			}
-			random_bonus: 4
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -15540,6 +17531,23 @@
 				count: 1
 				id: "occultism_dyenamics:chalk_chosen"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "602FB5C1B495B199"
+			item: {
+				count: 1
+				id: "occultism_dyenamics:chalk_conifer"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "159A527F95FDEDB5"
+			item: {
+				count: 1
+				id: "occultism_dyenamics:chalk_conifer_impure"
+			}
+			random_bonus: 31
 			weight: 10.0f
 		}
 		{
@@ -15572,7 +17580,7 @@
 				count: 1
 				id: "occultism_dyenamics:chalk_icy_blue_impure"
 			}
-			random_bonus: 62
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -15610,6 +17618,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "0C56F260A43C2AC2"
+			item: {
+				count: 1
+				id: "pastel:amaranth_grains"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "30D2EDF5026A2F91"
 			item: {
 				count: 1
@@ -15619,10 +17636,100 @@
 			weight: 10.0f
 		}
 		{
+			id: "7E77547D3F02ACC9"
+			item: {
+				count: 1
+				id: "pastel:ash"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "15C21227F2B02EDA"
+			item: {
+				count: 1
+				id: "pastel:ash_flakes"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "305D82449F30F8DF"
+			item: {
+				count: 1
+				id: "pastel:ash_pile"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "35299A9AE706A624"
+			item: {
+				count: 1
+				id: "pastel:bag_of_holding"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "4572007448C9E93F"
+			item: {
+				count: 1
+				id: "pastel:black_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "3C2FB62F1330FE31"
 			item: {
 				count: 1
 				id: "pastel:black_pigment"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "758406FCE4306AB3"
+			item: {
+				count: 1
+				id: "pastel:black_spore_blossom"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "05D072CD6F19A149"
+			item: {
+				count: 1
+				id: "pastel:block_detector"
+			}
+			random_bonus: 8
+			weight: 10.0f
+		}
+		{
+			id: "2FF88E65F31789B2"
+			item: {
+				count: 1
+				id: "pastel:block_flooder"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "22A1E8C596098D71"
+			item: {
+				count: 1
+				id: "pastel:block_placer"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "3C686EA1169D68D9"
+			item: {
+				count: 1
+				id: "pastel:blue_block"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -15637,10 +17744,118 @@
 			weight: 10.0f
 		}
 		{
+			id: "6B6D6F5C4C49CF78"
+			item: {
+				count: 1
+				id: "pastel:blue_spore_blossom"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3891990CF4BF8C62"
+			item: {
+				count: 1
+				id: "pastel:brown_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "4D465A9300F3DFCC"
 			item: {
 				count: 1
 				id: "pastel:brown_pigment"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "44006B218AF069EF"
+			item: {
+				count: 1
+				id: "pastel:brown_spore_blossom"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "134BE208D10FBB03"
+			item: {
+				count: 1
+				id: "pastel:chestnut_noxcap_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "44017605CA54AE8F"
+			item: {
+				count: 1
+				id: "pastel:chestnut_noxwood_amphora"
+			}
+			random_bonus: 16
+			weight: 10.0f
+		}
+		{
+			id: "3E9BB8A1EFA17EF4"
+			item: {
+				count: 1
+				id: "pastel:citrine_powder"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "1A620EE343BDF286"
+			item: {
+				count: 1
+				id: "pastel:citrine_shard"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "06ECE9CA3C0EB7F9"
+			item: {
+				count: 1
+				id: "pastel:color_picker"
+			}
+			random_bonus: 50
+			weight: 10.0f
+		}
+		{
+			id: "45C355A8D2996C82"
+			item: {
+				count: 1
+				id: "pastel:compacting_chest"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "00E74AEE00D07235"
+			item: {
+				count: 1
+				id: "pastel:crafting_tablet"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7D11E1918641A454"
+			item: {
+				count: 1
+				id: "pastel:crystal_apothecary"
+			}
+			random_bonus: 11
+			weight: 10.0f
+		}
+		{
+			id: "7B80C82FE6D81D51"
+			item: {
+				count: 1
+				id: "pastel:cyan_block"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -15655,10 +17870,145 @@
 			weight: 10.0f
 		}
 		{
+			id: "0B6BCD636312AFF6"
+			item: {
+				count: 1
+				id: "pastel:cyan_spore_blossom"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "165559C2FBC314B9"
+			item: {
+				count: 1
+				id: "pastel:ebony_noxcap_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "65C33341B01C7E85"
+			item: {
+				count: 1
+				id: "pastel:ebony_noxwood_amphora"
+			}
+			random_bonus: 8
+			weight: 10.0f
+		}
+		{
+			id: "30C991B10C2ADA49"
+			item: {
+				count: 1
+				id: "pastel:enchantment_canvas"
+			}
+			random_bonus: 37
+			weight: 10.0f
+		}
+		{
+			id: "54E7507A1A4D0398"
+			item: {
+				count: 1
+				id: "pastel:ender_dropper"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "40AF187FA116794D"
+			item: {
+				count: 1
+				id: "pastel:ender_hopper"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "7C6A438D8359232E"
+			item: {
+				count: 1
+				id: "pastel:fanciful_belt"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "1B956AADAF4576D9"
+			item: {
+				count: 1
+				id: "pastel:fanciful_circlet"
+			}
+			random_bonus: 19
+			weight: 10.0f
+		}
+		{
+			id: "3949DDD8D06FAA66"
+			item: {
+				count: 1
+				id: "pastel:fanciful_gloves"
+			}
+			random_bonus: 51
+			weight: 10.0f
+		}
+		{
+			id: "58F75F50512E1B68"
+			item: {
+				count: 1
+				id: "pastel:fanciful_tuff_ring"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "425581FDD89D730D"
+			item: {
+				count: 1
+				id: "pastel:frostbite_essence"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "627981C609201613"
+			item: {
+				count: 1
+				id: "pastel:glow_vision_goggles"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "614DCAD102D4215F"
+			item: {
+				count: 1
+				id: "pastel:gray_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "04F37D56031367EE"
 			item: {
 				count: 1
 				id: "pastel:gray_pigment"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "319675B36FA312EF"
+			item: {
+				count: 1
+				id: "pastel:gray_spore_blossom"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "1BB1E933891C6A74"
+			item: {
+				count: 1
+				id: "pastel:green_block"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -15673,6 +18023,86 @@
 			weight: 10.0f
 		}
 		{
+			id: "34C1E650CA49777F"
+			item: {
+				count: 1
+				id: "pastel:green_spore_blossom"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "763FACF9D5B88D7E"
+			item: {
+				count: 1
+				id: "pastel:heartbound_chest"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "64BECA0988F5BA26"
+			item: {
+				count: 1
+				id: "pastel:humus_bucket"
+			}
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "56D50FC208F85261"
+			item: {
+				count: 1
+				id: "pastel:incandescent_essence"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7FF02B230CFF8514"
+			item: {
+				count: 1
+				id: "pastel:item_detector"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "2F141EFFCBFD0E20"
+			item: {
+				count: 1
+				id: "pastel:ivory_noxcap_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "2DE602F643A4E975"
+			item: {
+				count: 1
+				id: "pastel:ivory_noxwood_amphora"
+			}
+			random_bonus: 8
+			weight: 10.0f
+		}
+		{
+			id: "6354C29852C9BDB3"
+			item: {
+				count: 1
+				id: "pastel:lava_sponge"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "484A39309A1A3082"
+			item: {
+				count: 1
+				id: "pastel:lime_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "782117478580AB9B"
 			item: {
 				count: 1
@@ -15682,10 +18112,37 @@
 			weight: 10.0f
 		}
 		{
+			id: "02450F09B30E9368"
+			item: {
+				count: 1
+				id: "pastel:lime_spore_blossom"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "1F5DDC06C3F6EFB4"
+			item: {
+				count: 1
+				id: "pastel:magenta_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "5C6E772BA8FC2484"
 			item: {
 				count: 1
 				id: "pastel:magenta_pigment"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "28698773A34D37AB"
+			item: {
+				count: 1
+				id: "pastel:magenta_spore_blossom"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -15709,10 +18166,78 @@
 			weight: 10.0f
 		}
 		{
+			id: "51E6B62CCB98F3BD"
+			item: {
+				count: 1
+				id: "pastel:moonstone_powder"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "4D7CA0497B369E24"
+			item: {
+				count: 1
+				id: "pastel:moonstone_shard"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "5EF4EFD4F0C53797"
+			item: {
+				count: 1
+				id: "pastel:natures_staff"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "20C4F22F74C3EACF"
+			item: {
+				count: 1
+				id: "pastel:night_salts"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "76661F1FA030B4DC"
+			item: {
+				count: 1
+				id: "pastel:onyx_powder"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "60AE369773046431"
+			item: {
+				count: 1
+				id: "pastel:onyx_shard"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "227D85E5543C5B1A"
+			item: {
+				count: 1
+				id: "pastel:orange_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "7D6259DC4289F44E"
 			item: {
 				count: 1
 				id: "pastel:orange_pigment"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "61B650AA10AC293E"
+			item: {
+				count: 1
+				id: "pastel:orange_spore_blossom"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -15736,10 +18261,28 @@
 			weight: 10.0f
 		}
 		{
+			id: "23DDD7C9498D0A20"
+			item: {
+				count: 1
+				id: "pastel:pink_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "0CD5ADE80D546D04"
 			item: {
 				count: 1
 				id: "pastel:pink_pigment"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "408882AA45342690"
+			item: {
+				count: 1
+				id: "pastel:pink_spore_blossom"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -15763,10 +18306,127 @@
 			weight: 10.0f
 		}
 		{
+			id: "719392C8DD1DE334"
+			item: {
+				count: 1
+				id: "pastel:primordial_torch"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "57113CA148F0E3CD"
+			item: {
+				count: 1
+				id: "pastel:purple_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "57DA8A79C5937028"
 			item: {
 				count: 1
 				id: "pastel:purple_pigment"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "0B9D9A9F798585EE"
+			item: {
+				count: 1
+				id: "pastel:purple_spore_blossom"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5B3551A5704BC983"
+			item: {
+				count: 1
+				id: "pastel:pyrite_chunk"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "2147F08450CFC025"
+			item: {
+				count: 1
+				id: "pastel:pyrite_paneling"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "798F2828F81E484D"
+			item: {
+				count: 1
+				id: "pastel:pyrite_pile"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "01A6B276F9C9BF67"
+			item: {
+				count: 1
+				id: "pastel:pyrite_plating"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "4C2001896A8C9D20"
+			item: {
+				count: 1
+				id: "pastel:pyrite_relief"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "73EF2CF2CA3E225A"
+			item: {
+				count: 1
+				id: "pastel:pyrite_stack"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "16826A1044A76BB6"
+			item: {
+				count: 1
+				id: "pastel:pyrite_tubing"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "5ED5C8C4631B6295"
+			item: {
+				count: 1
+				id: "pastel:pyrite_vent"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "7D1F73350F62FEC1"
+			item: {
+				count: 1
+				id: "pastel:radiating_ender"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "5F3B16B6E8215E06"
+			item: {
+				count: 1
+				id: "pastel:red_block"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -15781,6 +18441,158 @@
 			weight: 10.0f
 		}
 		{
+			id: "15DD0AF0E8E4FE5D"
+			item: {
+				count: 1
+				id: "pastel:red_spore_blossom"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "4F4136CF81C47F93"
+			item: {
+				count: 1
+				id: "pastel:redstone_calculator"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "4F0B2F6333509F59"
+			item: {
+				count: 1
+				id: "pastel:redstone_sand"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "5DC5488DC016B406"
+			item: {
+				count: 1
+				id: "pastel:redstone_timer"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "08347A9B60E899CA"
+			item: {
+				count: 1
+				id: "pastel:redstone_transceiver"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "74E813A2A0ADFBF1"
+			item: {
+				count: 1
+				id: "pastel:slate_noxcap_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "4FFD2A93AD98B26E"
+			item: {
+				count: 1
+				id: "pastel:slate_noxwood_amphora"
+			}
+			random_bonus: 8
+			weight: 10.0f
+		}
+		{
+			id: "76B362976A036DF2"
+			item: {
+				count: 1
+				id: "pastel:slush"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5DBAB633DF3B5787"
+			item: {
+				count: 1
+				id: "pastel:take_off_belt"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "0827AFE35F582562"
+			item: {
+				count: 1
+				id: "pastel:titration_barrel"
+			}
+			random_bonus: 8
+			weight: 10.0f
+		}
+		{
+			id: "0398C6B8B52002CB"
+			item: {
+				count: 1
+				id: "pastel:topaz_powder"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "4EDAF97EDB0E48E8"
+			item: {
+				count: 1
+				id: "pastel:topaz_shard"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "66F162E4E6E5C045"
+			item: {
+				count: 1
+				id: "pastel:weather_detector"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "3F835C53BFCEF614"
+			item: {
+				count: 1
+				id: "pastel:weeping_gala_amphora"
+			}
+			random_bonus: 8
+			weight: 10.0f
+		}
+		{
+			id: "45CB1588D108130F"
+			item: {
+				count: 1
+				id: "pastel:weeping_gala_barrel"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "2121B6C2FB411B73"
+			item: {
+				count: 1
+				id: "pastel:whispy_circlet"
+			}
+			random_bonus: 14
+			weight: 10.0f
+		}
+		{
+			id: "76B8E18EC888F325"
+			item: {
+				count: 1
+				id: "pastel:white_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "496A6DDEEE51B6DD"
 			item: {
 				count: 1
@@ -15790,10 +18602,37 @@
 			weight: 10.0f
 		}
 		{
+			id: "3E90395452ECFE93"
+			item: {
+				count: 1
+				id: "pastel:white_spore_blossom"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "70C1704D85A021BF"
+			item: {
+				count: 1
+				id: "pastel:yellow_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "07A5BE88A7CC6D03"
 			item: {
 				count: 1
 				id: "pastel:yellow_pigment"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7D8C7A0C301F831B"
+			item: {
+				count: 1
+				id: "pastel:yellow_spore_blossom"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -15921,7 +18760,7 @@
 				count: 1
 				id: "pylons:block_filter"
 			}
-			random_bonus: 33
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -15952,6 +18791,14 @@
 			weight: 10.0f
 		}
 		{
+			id: "08E8899D129FD52D"
+			item: {
+				count: 1
+				id: "reliquary:aphrodite_potion"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "3293739D6A1FCA37"
 			item: {
 				count: 1
@@ -15970,12 +18817,39 @@
 			weight: 10.0f
 		}
 		{
+			id: "1F3F97EC2F3EA55A"
+			item: {
+				count: 1
+				id: "reliquary:bullets/buster_bullet"
+			}
+			random_bonus: 38
+			weight: 10.0f
+		}
+		{
 			id: "38726FD2167BC188"
 			item: {
 				count: 1
 				id: "reliquary:bullets/concussive_bullet"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "14EFD885061C7207"
+			item: {
+				count: 1
+				id: "reliquary:bullets/ender_bullet"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "2609A92AB1539FD5"
+			item: {
+				count: 1
+				id: "reliquary:bullets/exorcism_bullet"
+			}
+			random_bonus: 23
 			weight: 10.0f
 		}
 		{
@@ -16006,12 +18880,73 @@
 			weight: 10.0f
 		}
 		{
+			id: "778839C86C1191E7"
+			item: {
+				count: 1
+				id: "reliquary:bullets/storm_bullet"
+			}
+			random_bonus: 24
+			weight: 10.0f
+		}
+		{
+			id: "311DB3EE9AE726FB"
+			item: {
+				count: 1
+				id: "reliquary:catalyzing_gland"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "0824FFC864CEB806"
+			item: {
+				count: 1
+				id: "reliquary:chelicerae"
+			}
+			random_bonus: 6
+			weight: 10.0f
+		}
+		{
 			id: "2F41CCD0D23CC19A"
 			item: {
 				count: 1
 				id: "reliquary:empty_potion_vial"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "60546547CED0805F"
+			item: {
+				count: 1
+				id: "reliquary:eye_of_the_storm"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "4AC53896665AFC27"
+			item: {
+				count: 1
+				id: "reliquary:fertile_essence"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "1E3EA8B56BD50ECB"
+			item: {
+				count: 1
+				id: "reliquary:fertile_potion"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "4BCBD866181BA1BA"
+			item: {
+				count: 1
+				id: "reliquary:frozen_core"
+			}
+			random_bonus: 13
 			weight: 10.0f
 		}
 		{
@@ -16032,12 +18967,132 @@
 			weight: 10.0f
 		}
 		{
+			id: "255067730348C846"
+			item: {
+				count: 1
+				id: "reliquary:hammer_assembly"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "1F7132E011F34C7E"
+			item: {
+				count: 1
+				id: "reliquary:holy_hand_grenade"
+			}
+			random_bonus: 14
+			weight: 10.0f
+		}
+		{
+			id: "6CEEFEB77BC18650"
+			item: {
+				count: 1
+				id: "reliquary:infernal_claw"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "542AFD50C9913E4D"
+			item: {
+				count: 1
+				id: "reliquary:kraken_shell_fragment"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "463524526C25B47F"
+			item: {
+				count: 1
+				id: "reliquary:magazines/blaze_magazine"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "33D6886B1C791664"
+			item: {
+				count: 1
+				id: "reliquary:magazines/buster_magazine"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "27BAA81D76EE2C1C"
+			item: {
+				count: 1
+				id: "reliquary:magazines/concussive_magazine"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
 			id: "17F1017CDA7B0A66"
 			item: {
 				count: 1
 				id: "reliquary:magazines/empty_magazine"
 			}
 			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "5E11D260C8703625"
+			item: {
+				count: 1
+				id: "reliquary:magazines/exorcism_magazine"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "56FD4FFA1BE94F81"
+			item: {
+				count: 1
+				id: "reliquary:magazines/neutral_magazine"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "54778E1826E21253"
+			item: {
+				count: 1
+				id: "reliquary:magazines/sand_magazine"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "1613168F476453EB"
+			item: {
+				count: 1
+				id: "reliquary:magazines/seeker_magazine"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "231BD8C567BE0284"
+			item: {
+				count: 1
+				id: "reliquary:magazines/storm_magazine"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "118E1913596D43FF"
+			item: {
+				count: 1
+				id: "reliquary:molten_core"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "176C76085F86A061"
+			item: {
+				count: 1
+				id: "reliquary:nebulous_heart"
+			}
 			weight: 10.0f
 		}
 		{
@@ -16169,6 +19224,51 @@
 			weight: 10.0f
 		}
 		{
+			id: "7B56EB33E0B8F5A8"
+			item: {
+				count: 1
+				id: "reliquary:rib_bone"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "6DB7673C356B9BA1"
+			item: {
+				count: 1
+				id: "reliquary:slime_pearl"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "60D75CA4FE4147AF"
+			item: {
+				count: 1
+				id: "reliquary:squid_beak"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "4C3A83FBEED5A073"
+			item: {
+				count: 1
+				id: "reliquary:witch_hat"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "0A86860F43FBE206"
+			item: {
+				count: 1
+				id: "reliquary:zombie_heart"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
 			id: "724867EB1F0D8556"
 			item: {
 				count: 1
@@ -16186,10 +19286,28 @@
 			weight: 10.0f
 		}
 		{
+			id: "7282DE846B7B238B"
+			item: {
+				count: 1
+				id: "roots:assorted_seeds"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "48F70A051A8AC164"
 			item: {
 				count: 1
 				id: "roots:aubergine_seeds"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "750D48539BC73BCB"
+			item: {
+				count: 1
+				id: "roots:bafflecap"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -16231,6 +19349,24 @@
 			item: {
 				count: 1
 				id: "roots:carapace"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7CBBAF8B20C71C1E"
+			item: {
+				count: 1
+				id: "roots:charm_of_alertness"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3660A90FDA571E7C"
+			item: {
+				count: 1
+				id: "roots:cloud_berry"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -16293,6 +19429,33 @@
 			weight: 10.0f
 		}
 		{
+			id: "1F8F917879A48CF6"
+			item: {
+				count: 1
+				id: "roots:decorative_pyre"
+			}
+			random_bonus: 46
+			weight: 10.0f
+		}
+		{
+			id: "1F8192DE874A4915"
+			item: {
+				count: 1
+				id: "roots:decorative_soul_pyre"
+			}
+			random_bonus: 49
+			weight: 10.0f
+		}
+		{
+			id: "3D6937974D126EC6"
+			item: {
+				count: 1
+				id: "roots:dewgonia"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "0CA1AF10A6C71538"
 			item: {
 				count: 1
@@ -16320,6 +19483,33 @@
 			weight: 10.0f
 		}
 		{
+			id: "18CAF07380AAA6AD"
+			item: {
+				count: 1
+				id: "roots:gramary"
+			}
+			random_bonus: 18
+			weight: 10.0f
+		}
+		{
+			id: "0AEBFA9867F752BA"
+			item: {
+				count: 1
+				id: "roots:grove_crafter"
+			}
+			random_bonus: 55
+			weight: 10.0f
+		}
+		{
+			id: "05537188494B1A66"
+			item: {
+				count: 1
+				id: "roots:grove_moss"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "1AA92997F116AA03"
 			item: {
 				count: 1
@@ -16338,11 +19528,38 @@
 			weight: 10.0f
 		}
 		{
+			id: "7948CAFD498F912C"
+			item: {
+				count: 1
+				id: "roots:herb_pouch"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "031FD3AF970A7659"
+			item: {
+				count: 1
+				id: "roots:inferno_bulb"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "17474B6113B65972"
 			item: {
 				count: 1
 				id: "roots:iron_knife"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "0C640673729F9F5D"
+			item: {
+				count: 1
+				id: "roots:moonglow"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -16355,10 +19572,37 @@
 			weight: 10.0f
 		}
 		{
+			id: "271FFDBA80640F73"
+			item: {
+				count: 1
+				id: "roots:mortar"
+			}
+			random_bonus: 59
+			weight: 10.0f
+		}
+		{
+			id: "172C8B054EC14237"
+			item: {
+				count: 1
+				id: "roots:mossy_runestone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "7D6AEE2D2D8675FD"
 			item: {
 				count: 1
 				id: "roots:pelt"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "4FC6DDBD62D96838"
+			item: {
+				count: 1
+				id: "roots:pereskia"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -16382,10 +19626,127 @@
 			weight: 10.0f
 		}
 		{
+			id: "3A030CD56C80B60D"
+			item: {
+				count: 1
+				id: "roots:pyre"
+			}
+			random_bonus: 48
+			weight: 10.0f
+		}
+		{
+			id: "2F3D2E9197820694"
+			item: {
+				count: 1
+				id: "roots:reinforced_decorative_pyre"
+			}
+			random_bonus: 46
+			weight: 10.0f
+		}
+		{
+			id: "1D8DA40E6FDADF25"
+			item: {
+				count: 1
+				id: "roots:reinforced_decorative_soul_pyre"
+			}
+			random_bonus: 49
+			weight: 10.0f
+		}
+		{
+			id: "76724A56B7BF3FEB"
+			item: {
+				count: 1
+				id: "roots:reinforced_pyre"
+			}
+			random_bonus: 48
+			weight: 10.0f
+		}
+		{
+			id: "5143253521700D8D"
+			item: {
+				count: 1
+				id: "roots:reinforced_ritual_pedestal"
+			}
+			random_bonus: 59
+			weight: 10.0f
+		}
+		{
+			id: "44F2D6AD9475D5A6"
+			item: {
+				count: 1
+				id: "roots:reinforced_soul_pyre"
+			}
+			random_bonus: 51
+			weight: 10.0f
+		}
+		{
+			id: "40B373C9EF546B7F"
+			item: {
+				count: 1
+				id: "roots:ritual_pedestal"
+			}
+			random_bonus: 59
+			weight: 10.0f
+		}
+		{
+			id: "5F0A4F862790A44A"
+			item: {
+				count: 1
+				id: "roots:runestone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "61B70E09DC5C34D7"
+			item: {
+				count: 1
+				id: "roots:runestone_ticker"
+			}
+			random_bonus: 31
+			weight: 10.0f
+		}
+		{
+			id: "08A827D7F2DF1DEF"
+			item: {
+				count: 1
+				id: "roots:soul_pyre"
+			}
+			random_bonus: 51
+			weight: 10.0f
+		}
+		{
+			id: "62049044051093A1"
+			item: {
+				count: 1
+				id: "roots:spiritleaf"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "7A4AD8F039321773"
 			item: {
 				count: 1
 				id: "roots:spiritleaf_seeds"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "2E0EE4B579BF01E6"
+			item: {
+				count: 1
+				id: "roots:staff"
+			}
+			random_bonus: 33
+			weight: 10.0f
+		}
+		{
+			id: "1198808CB019360A"
+			item: {
+				count: 1
+				id: "roots:stalicripe"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -16400,10 +19761,37 @@
 			weight: 10.0f
 		}
 		{
+			id: "5FF66C913D172887"
+			item: {
+				count: 1
+				id: "roots:wardstone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5FDCFFEBB0896848"
+			item: {
+				count: 1
+				id: "roots:wildewheet"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "67AD0C736B47841B"
 			item: {
 				count: 1
 				id: "roots:wildewheet_seeds"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "451114DDA8A32F9D"
+			item: {
+				count: 1
+				id: "roots:wildroot"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -16474,6 +19862,24 @@
 			item: {
 				count: 1
 				id: "rootsclassic:pestle"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "6DDF315DD40149B2"
+			item: {
+				count: 1
+				id: "rootsclassic:runic_tablet"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "37B166895C191B6C"
+			item: {
+				count: 1
+				id: "rootsclassic:verdant_sprig"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -17297,6 +20703,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "4238B131699EDE9D"
+			item: {
+				count: 1
+				id: "somakespells:eldritch_rune"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
 			id: "6F63954C8DF10E32"
 			item: {
 				count: 1
@@ -17374,6 +20789,14 @@
 			weight: 10.0f
 		}
 		{
+			id: "6B950D25BE6CD6D5"
+			item: {
+				count: 1
+				id: "somakespells:storm_scriptures_spell_book"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "19784F414A3950C2"
 			item: {
 				count: 1
@@ -17413,7 +20836,7 @@
 				count: 1
 				id: "starbunclemania:drygmy_horns"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -17447,7 +20870,7 @@
 				count: 1
 				id: "starbunclemania:robin_mask"
 			}
-			random_bonus: 3
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -17466,15 +20889,6 @@
 				id: "starbunclemania:star_balloon"
 			}
 			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "3246FDE6F86A8EF1"
-			item: {
-				count: 1
-				id: "starbunclemania:star_battery"
-			}
-			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -17535,7 +20949,7 @@
 				count: 1
 				id: "starbunclemania:starby_ears"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -17544,7 +20958,7 @@
 				count: 1
 				id: "starbunclemania:whirli_prop"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -17655,11 +21069,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "36D6718FF5CAA7CA"
+			id: "0FB1967AB2DCF0A6"
 			item: {
 				count: 1
-				id: "synergy:blue_battery"
+				id: "synergy:blue_cup_pod"
 			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -17769,6 +21184,14 @@
 			weight: 10.0f
 		}
 		{
+			id: "3DED52E4BCF7655B"
+			item: {
+				count: 1
+				id: "synergy:compressor"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "15933E0D2C1E1E37"
 			item: {
 				count: 1
@@ -17814,6 +21237,24 @@
 			weight: 10.0f
 		}
 		{
+			id: "444BA693414A25EF"
+			item: {
+				count: 1
+				id: "synergy:cotton_seed"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "59A7D54CE7A2544F"
+			item: {
+				count: 1
+				id: "synergy:creeper_gall"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
 			id: "1A2ABC6231FF8A20"
 			item: {
 				count: 1
@@ -17849,6 +21290,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "5D1497EF59189076"
+			item: {
+				count: 1
+				id: "synergy:energized_redstone_dust"
+			}
+			random_bonus: 23
+			weight: 10.0f
+		}
+		{
 			id: "6E6D58396C93AE01"
 			item: {
 				count: 1
@@ -17867,12 +21317,20 @@
 			weight: 10.0f
 		}
 		{
+			id: "5CE1E89725A78763"
+			item: {
+				count: 1
+				id: "synergy:entity_watcher"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "28EEF1E1D5EF5F3D"
 			item: {
 				count: 1
 				id: "synergy:evaporation_basin"
 			}
-			random_bonus: 16
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -17890,7 +21348,7 @@
 				count: 1
 				id: "synergy:fireclay_ball"
 			}
-			random_bonus: 63
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -17961,7 +21419,7 @@
 				count: 1
 				id: "synergy:frost_cooler"
 			}
-			random_bonus: 14
+			random_bonus: 15
 			weight: 10.0f
 		}
 		{
@@ -17980,6 +21438,15 @@
 				id: "synergy:gear_mold"
 			}
 			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "5D4D2210A5386B8C"
+			item: {
+				count: 1
+				id: "synergy:ghast_bladder"
+			}
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -18028,19 +21495,19 @@
 			weight: 10.0f
 		}
 		{
-			id: "21D82269C38550D5"
-			item: {
-				count: 1
-				id: "synergy:green_battery"
-			}
-			random_bonus: 15
-			weight: 10.0f
-		}
-		{
 			id: "43355C35F7628BB5"
 			item: {
 				count: 1
 				id: "synergy:honey_solution"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3453D77E16694B47"
+			item: {
+				count: 1
+				id: "synergy:infernal_ember"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -18188,6 +21655,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "75C7B501A94D2991"
+			item: {
+				count: 1
+				id: "synergy:magic_dust"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
 			id: "358D8F9D9E157F81"
 			item: {
 				count: 1
@@ -18292,7 +21768,7 @@
 				count: 1
 				id: "synergy:quartz_dust"
 			}
-			random_bonus: 41
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -18310,7 +21786,16 @@
 				count: 1
 				id: "synergy:raw_silicon"
 			}
-			random_bonus: 63
+			random_bonus: 31
+			weight: 10.0f
+		}
+		{
+			id: "6FD0B2B9CC870BB2"
+			item: {
+				count: 1
+				id: "synergy:recursive_repeater"
+			}
+			random_bonus: 11
 			weight: 10.0f
 		}
 		{
@@ -18455,6 +21940,14 @@
 			weight: 10.0f
 		}
 		{
+			id: "5011173CD0302DE6"
+			item: {
+				count: 1
+				id: "synergy:superconductor"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "058D80495DB7A664"
 			item: {
 				count: 1
@@ -18477,6 +21970,24 @@
 				count: 1
 				id: "synergy:uraninite"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "619C4BD46D24D749"
+			item: {
+				count: 1
+				id: "synergy:urn"
+			}
+			random_bonus: 16
+			weight: 10.0f
+		}
+		{
+			id: "0ADC9D9F148165BE"
+			item: {
+				count: 1
+				id: "synergy:violet_webcap_pod"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -18565,7 +22076,7 @@
 				count: 1
 				id: "theurgy:alchemical_niter_animals_rare"
 			}
-			random_bonus: 56
+			random_bonus: 55
 			weight: 10.0f
 		}
 		{
@@ -18602,15 +22113,6 @@
 				id: "theurgy:alchemical_niter_gems_common"
 			}
 			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "2910EFEDE31D1D87"
-			item: {
-				count: 1
-				id: "theurgy:alchemical_niter_gems_precious"
-			}
-			random_bonus: 14
 			weight: 10.0f
 		}
 		{
@@ -18677,15 +22179,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "4D189D700A91A51B"
-			item: {
-				count: 1
-				id: "theurgy:alchemical_niter_mobs_precious"
-			}
-			random_bonus: 10
-			weight: 10.0f
-		}
-		{
 			id: "004C47C89647F3D4"
 			item: {
 				count: 1
@@ -18713,10 +22206,37 @@
 			weight: 10.0f
 		}
 		{
+			id: "62065B49361CFEB7"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_niter_other_minerals_precious"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "5D9AE435D50B1414"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_niter_other_minerals_rare"
+			}
+			random_bonus: 14
+			weight: 10.0f
+		}
+		{
 			id: "337953715F772C50"
 			item: {
 				count: 1
 				id: "theurgy:alchemical_salt_creature"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "31409017E41CA3C2"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_salt_mineral"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -18839,6 +22359,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "42CABFFF2E50D251"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_azure_silver"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
 			id: "16589318A9EA788F"
 			item: {
 				count: 1
@@ -18866,6 +22395,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "3B8C37DDEF668466"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_basil"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "0160D17B7B8E24F5"
 			item: {
 				count: 1
@@ -18888,6 +22426,15 @@
 			item: {
 				count: 1
 				id: "theurgy:alchemical_sulfur_bellpepper"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5A0A23B085BF8716"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_blackbean"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -19153,6 +22700,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "058175781F39E0B1"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_crimson_iron"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
 			id: "400A9CF8125C7CED"
 			item: {
 				count: 1
@@ -19202,6 +22758,15 @@
 			item: {
 				count: 1
 				id: "theurgy:alchemical_sulfur_cucumber"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "6E1D6579E90C0BAC"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_currant"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -19441,10 +23006,46 @@
 			weight: 10.0f
 		}
 		{
+			id: "7419E771239207EB"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_greenbean"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "23BEEA7DA4E9746C"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_greenonion"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "22B62A505E0EE2FC"
 			item: {
 				count: 1
 				id: "theurgy:alchemical_sulfur_gunpowder"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "6EB8DC8EBE0E0DC4"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_honeydew"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "1C791C54D005B3EC"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_hops"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -19657,6 +23258,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "760EE6528F7774F7"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_mustard"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "3E20D5C36E96455B"
 			item: {
 				count: 1
@@ -19828,6 +23438,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "6275DDB66F4C697C"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_pepper"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "6FB629597FF876CB"
 			item: {
 				count: 1
@@ -19851,7 +23470,7 @@
 				count: 1
 				id: "theurgy:alchemical_sulfur_phantom_membrane"
 			}
-			random_bonus: 27
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -20079,6 +23698,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "7431CEB7BF32B7E6"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_saguaro"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "685F96F93C474114"
 			item: {
 				count: 1
@@ -20232,6 +23860,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "4272B7BD33B427BF"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_tea_leaves"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "67552EEB7123BFBC"
 			item: {
 				count: 1
@@ -20272,6 +23909,15 @@
 			item: {
 				count: 1
 				id: "theurgy:alchemical_sulfur_tropical_fish"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "6D78A9CA1F9A0188"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_turmeric"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -20351,6 +23997,15 @@
 			item: {
 				count: 1
 				id: "theurgy:alchemical_sulfur_white_wool"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "42C761289B798A28"
+			item: {
+				count: 1
+				id: "theurgy:alchemical_sulfur_yam"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -20504,7 +24159,7 @@
 				count: 1
 				id: "theurgy:logistics_connector_node"
 			}
-			random_bonus: 54
+			random_bonus: 62
 			weight: 10.0f
 		}
 		{
@@ -20513,7 +24168,7 @@
 				count: 1
 				id: "theurgy:logistics_fluid_extractor"
 			}
-			random_bonus: 36
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -20522,7 +24177,7 @@
 				count: 1
 				id: "theurgy:logistics_fluid_inserter"
 			}
-			random_bonus: 36
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -20568,6 +24223,15 @@
 				id: "theurgy:mercury_shard"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "6DAF00E9FEF4D645"
+			item: {
+				count: 1
+				id: "theurgy:purified_gold"
+			}
+			random_bonus: 52
 			weight: 10.0f
 		}
 		{

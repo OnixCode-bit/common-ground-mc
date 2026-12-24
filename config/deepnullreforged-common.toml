@@ -1,0 +1,8 @@
+[defaults]
+	defaultTransferLocked = false
+	defaultAutoPickupEnabled = true
+	defaultAutoFeedingEnabled = true
+	defaultAutoSmeltingEnabled = true
+	defaultStoneworksAmount = 1
+	enableCraftingTweaksReturnIntegration = true
+	enableJeiCraftingTransfer = false

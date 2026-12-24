@@ -18,7 +18,7 @@
 	disableAprilFoolHoliday = false
 	yearroundAprilFool = false
 	enableAprilFoolGriefPranks = false
-	showHolidayMessages = true
+	showHolidayMessages = false
 	holidayPetMonth = 12
 	enableBlackHoleAffectsPlayers = false
 	enablePufferfishAffectsPlayers = false

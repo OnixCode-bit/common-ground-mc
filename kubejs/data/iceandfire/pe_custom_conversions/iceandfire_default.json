@@ -1,6 +1,5 @@
 {
   "replace": true,
-  "comment": "Sobrescrita (12/12, decisão do usuário D6.4) do iceandfire_default.json do Ice and Fire CE 2.2.2 e do ProjectE Integration 8.4.0, que usam o mesmo caminho e são juntados pelo ProjectE (o PEI carrega depois e vence). União dos dois na ordem de carga, MENOS pixie_dust e pixie_wings (o PEI os fixava em 1): como drops exclusivos de mob, valem a dificuldade de matar a fada (pack.py emc-mobs). Atualizar se um dos dois mods mudar o arquivo. 20/12 (decisão do usuário): cyclops_eye e siren_tear saíram do arquivo para valerem pela regra do mob (pack.py emc-mobs); o Ice and Fire 2.2.3 deu 40.960 e 25.600 a eles, o resto do jar segue ignorado. 21/12: dragonsteel_*_ingot saíram do fixo (24.576): a receita é lingote de ferro (256) + sangue de dragão (256) e o fixo dava ~24.000 EMC de lucro por ciclo; agora valem a receita. Sangue de dragão (fogo, gelo, raio) também saiu do fixo de 256 (21/12): a forja de dragão faz 1 sangue de 1 escama (512) + 1 garrafa de vidro, então o sangue vale 513 por receita e o lingote de dragonsteel 769 (ferro 256 + sangue 513). A escama é o teto: subir o sangue acima de 513 recria o ciclo escama -> sangue.",
   "values": {
     "before": [
       {
@@ -192,11 +191,6 @@
         "type": "projecte:item",
         "emc_value": 2048,
         "tag": "c:gems/amethyst"
-      },
-      {
-        "type": "projecte:item",
-        "emc_value": 262144,
-        "tag": "c:heart"
       },
       {
         "type": "projecte:item",

@@ -8,7 +8,7 @@
 
 [config_screen]
 	custom_config_screen = true
-	show_all_mod_configs = false
+	show_all_mods_configs = true
 	convert_foreign_configs = "GENERIC_ONLY"
 	config_item_carousel = true
 	favourite_mods = []

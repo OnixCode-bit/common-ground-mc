@@ -1,6 +1,5 @@
 {
   "replace": true,
-  "comment": "Sobrescrita (replace) de data/astralsorcery/pe_custom_conversions/astralsorcery_default.json do ProjectE_Integration-1.21.1-8.4.0.jar (08/12): igual ao original, com valores no CUSTO DA RECEITA do pack onde o valor fixo ficava mais de 10 EMC acima de uma receita mais barata (\"EMC Exploit\" no log). Entradas de item no fim vencem a tag do mesmo arquivo (o ProjectE aplica values.before em ordem; o último vence). Madeira infundida: tábuas 32 -> 8 (1 tronco -> 4), coluna 32 -> 4 (2 tábuas -> 4). Atualizar se o mod mudar o arquivo. Gravada e arco 32 -> 8 (tábuas 1:1).",
   "values": {
     "before": [
       {

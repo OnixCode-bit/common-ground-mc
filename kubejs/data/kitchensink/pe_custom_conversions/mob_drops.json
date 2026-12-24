@@ -1,5 +1,4 @@
 {
-  "comment": "GERADO por `python tools/pack.py emc-mobs --write` (tools/emc_mobs.py). Não edite à mão. Drops exclusivos de mob sem EMC: dificuldade de matar o mob (vida efetiva x taxa) / quantidade por morte. Regra do usuário de 07/12.",
   "values": {
     "before": [
       {

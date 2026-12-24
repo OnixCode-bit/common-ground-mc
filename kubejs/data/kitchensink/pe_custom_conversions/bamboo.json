@@ -1,5 +1,4 @@
 {
-  "comment": "EMC do bloco de bambu descascado (21/12). O export do jogo mostrava minecraft:stripped_bamboo_block = 1 (o bloco de bambu vale 288 e o baú de bambu do Quark ficava em 4). Fixa o custo da receita (bamboo_block 288). Editado à mão; causa da queda a 1 não confirmada, conferir no próximo export (ks_emc_all.json).",
   "values": {
     "before": [
       {

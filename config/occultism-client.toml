@@ -1,7 +1,7 @@
 [visual]
 	showItemTagsInTooltip = false
 	disableDemonsDreamShaders = false
-	disableHolidayTheming = false
+	disableHolidayTheming = true
 	useAlternativeDivinationRodRenderer = false
 	whiteChalkGlyphColor = 16777215
 	lightGrayChalkGlyphColor = 10329495
@@ -21,7 +21,7 @@
 	pinkChalkGlyphColor = 15961002
 
 [misc]
-	syncJeiSearch = false
+	syncJeiSearch = true
 	enableEMISync = true
 	storageRows = 4
 	divinationRodHighlightAllResults = false

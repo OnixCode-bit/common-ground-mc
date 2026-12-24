@@ -1,8 +1,6 @@
 {
-  "comment": "GERADO por `python tools/pack.py emc-base --write` (tools/emc_base.py). Não edite à mão. Itens sem EMC valem o equivalente: membro mais barato do grupo do unify ou da tag c: de material, ou o item vanilla da categoria (matéria-prima sem receita).",
   "groups": {
     "equivalencia_unify": {
-      "comment": "equivalencia_unify",
       "conversions": [
         {
           "ingredients": [
@@ -4759,7 +4757,6 @@
       ]
     },
     "equivalencia_tag": {
-      "comment": "equivalencia_tag",
       "conversions": [
         {
           "ingredients": [
@@ -15036,7 +15033,6 @@
       ]
     },
     "categoria": {
-      "comment": "categoria",
       "conversions": [
         {
           "ingredients": [

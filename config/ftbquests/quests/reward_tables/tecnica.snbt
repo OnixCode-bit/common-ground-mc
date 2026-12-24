@@ -605,6 +605,7 @@
 				count: 1
 				id: "actuallyadditions:leaf_blo_pattern"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -613,6 +614,7 @@
 				count: 1
 				id: "actuallyadditions:leaf_blower"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -805,14 +807,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "7FD4D15EEE6846D3"
-			item: {
-				count: 1
-				id: "actuallyadditions:single_battery"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "55CD94EE2FF6A137"
 			item: {
 				count: 1
@@ -827,7 +821,7 @@
 				count: 1
 				id: "actuallyadditions:travelers_sack"
 			}
-			random_bonus: 28
+			random_bonus: 23
 			weight: 10.0f
 		}
 		{
@@ -863,7 +857,7 @@
 				count: 1
 				id: "actuallyadditions:void_sack"
 			}
-			random_bonus: 16
+			random_bonus: 14
 			weight: 10.0f
 		}
 		{
@@ -906,7 +900,7 @@
 				count: 1
 				id: "ad_astra:black_flag"
 			}
-			random_bonus: 13
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -915,7 +909,7 @@
 				count: 1
 				id: "ad_astra:blue_flag"
 			}
-			random_bonus: 13
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -924,7 +918,7 @@
 				count: 1
 				id: "ad_astra:brown_flag"
 			}
-			random_bonus: 13
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -1003,7 +997,16 @@
 				count: 1
 				id: "ad_astra:compressor"
 			}
-			random_bonus: 1
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "554864BC01310DE0"
+			item: {
+				count: 1
+				id: "ad_astra:conglomerate"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -1012,7 +1015,7 @@
 				count: 1
 				id: "ad_astra:cyan_flag"
 			}
-			random_bonus: 13
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -1183,7 +1186,7 @@
 				count: 1
 				id: "ad_astra:gray_flag"
 			}
-			random_bonus: 13
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -1192,7 +1195,7 @@
 				count: 1
 				id: "ad_astra:green_flag"
 			}
-			random_bonus: 13
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -1255,7 +1258,7 @@
 				count: 1
 				id: "ad_astra:lime_flag"
 			}
-			random_bonus: 13
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -1264,7 +1267,7 @@
 				count: 1
 				id: "ad_astra:magenta_flag"
 			}
-			random_bonus: 13
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -1336,7 +1339,7 @@
 				count: 1
 				id: "ad_astra:orange_flag"
 			}
-			random_bonus: 13
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -1425,7 +1428,7 @@
 				count: 1
 				id: "ad_astra:pink_flag"
 			}
-			random_bonus: 13
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -1434,7 +1437,7 @@
 				count: 1
 				id: "ad_astra:purple_flag"
 			}
-			random_bonus: 13
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -1447,38 +1450,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "650D3B15FCBA550D"
-			item: {
-				count: 1
-				id: "ad_astra:raw_calorite"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "1F4036848B13C160"
-			item: {
-				count: 1
-				id: "ad_astra:raw_desh"
-			}
-			random_bonus: 4
-			weight: 10.0f
-		}
-		{
-			id: "169FE67CC9BCF010"
-			item: {
-				count: 1
-				id: "ad_astra:raw_ostrum"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
 			id: "4CCD8AAD7787B53B"
 			item: {
 				count: 1
 				id: "ad_astra:red_flag"
 			}
-			random_bonus: 13
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -1644,7 +1621,7 @@
 				count: 1
 				id: "ad_astra:wheel"
 			}
-			random_bonus: 16
+			random_bonus: 30
 			weight: 10.0f
 		}
 		{
@@ -1671,7 +1648,7 @@
 				count: 1
 				id: "ad_astra:yellow_flag"
 			}
-			random_bonus: 13
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -1774,7 +1751,7 @@
 				count: 1
 				id: "ad_astra_giselle_addon:rocket_sensor"
 			}
-			random_bonus: 3
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -1898,7 +1875,7 @@
 				count: 1
 				id: "ae2:aquamarine_covered_cable"
 			}
-			random_bonus: 32
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -2006,7 +1983,7 @@
 				count: 1
 				id: "ae2:blue_covered_cable"
 			}
-			random_bonus: 32
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -2060,7 +2037,7 @@
 				count: 1
 				id: "ae2:brown_covered_cable"
 			}
-			random_bonus: 31
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -2096,7 +2073,7 @@
 				count: 1
 				id: "ae2:brown_smart_cable"
 			}
-			random_bonus: 34
+			random_bonus: 35
 			weight: 10.0f
 		}
 		{
@@ -2105,7 +2082,7 @@
 				count: 1
 				id: "ae2:brown_smart_dense_cable"
 			}
-			random_bonus: 16
+			random_bonus: 17
 			weight: 10.0f
 		}
 		{
@@ -2384,7 +2361,7 @@
 				count: 1
 				id: "ae2:conifer_covered_cable"
 			}
-			random_bonus: 32
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -2556,15 +2533,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "659AD02C285B18A3"
-			item: {
-				count: 1
-				id: "ae2:energy_cell"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
 			id: "55B2957176A1645E"
 			item: {
 				count: 1
@@ -2607,14 +2575,6 @@
 				id: "ae2:fluid_cell_housing"
 			}
 			random_bonus: 3
-			weight: 10.0f
-		}
-		{
-			id: "7569226A61691912"
-			item: {
-				count: 1
-				id: "ae2:fluid_storage_cell_1k"
-			}
 			weight: 10.0f
 		}
 		{
@@ -2852,7 +2812,7 @@
 				count: 1
 				id: "ae2:green_covered_cable"
 			}
-			random_bonus: 32
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -2910,15 +2870,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "4AE00645E5511021"
-			item: {
-				count: 1
-				id: "ae2:guide"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
 			id: "030FAA489D6EB1B5"
 			item: {
 				count: 1
@@ -2942,7 +2893,7 @@
 				count: 1
 				id: "ae2:honey_smart_cable"
 			}
-			random_bonus: 34
+			random_bonus: 35
 			weight: 10.0f
 		}
 		{
@@ -3005,7 +2956,7 @@
 				count: 1
 				id: "ae2:inscriber"
 			}
-			random_bonus: 1
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -3032,14 +2983,6 @@
 				id: "ae2:item_cell_housing"
 			}
 			random_bonus: 2
-			weight: 10.0f
-		}
-		{
-			id: "032024635357099C"
-			item: {
-				count: 1
-				id: "ae2:item_storage_cell_1k"
-			}
 			weight: 10.0f
 		}
 		{
@@ -3093,7 +3036,7 @@
 				count: 1
 				id: "ae2:lime_covered_cable"
 			}
-			random_bonus: 32
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -3342,7 +3285,7 @@
 				count: 1
 				id: "ae2:navy_covered_cable"
 			}
-			random_bonus: 32
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -3893,7 +3836,7 @@
 				count: 1
 				id: "ae2:spring_green_covered_cable"
 			}
-			random_bonus: 29
+			random_bonus: 30
 			weight: 10.0f
 		}
 		{
@@ -3911,7 +3854,7 @@
 				count: 1
 				id: "ae2:spring_green_smart_cable"
 			}
-			random_bonus: 31
+			random_bonus: 32
 			weight: 10.0f
 		}
 		{
@@ -3972,7 +3915,7 @@
 				count: 1
 				id: "ae2:ultramarine_covered_cable"
 			}
-			random_bonus: 32
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -4149,7 +4092,7 @@
 				count: 1
 				id: "ae2:yellow_covered_cable"
 			}
-			random_bonus: 32
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -4215,6 +4158,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "684DA30C06AF25C5"
+			item: {
+				count: 1
+				id: "aether:aerogel"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "779C1BE780AD92BA"
 			item: {
 				count: 1
@@ -4274,7 +4226,7 @@
 				count: 1
 				id: "aether:blue_cape"
 			}
-			random_bonus: 18
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -4555,7 +4507,7 @@
 				count: 1
 				id: "aether:red_cape"
 			}
-			random_bonus: 18
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -4676,7 +4628,7 @@
 				count: 1
 				id: "aether:yellow_cape"
 			}
-			random_bonus: 18
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -4794,15 +4746,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "2F1F3F68A4DF0578"
-			item: {
-				count: 1
-				id: "akashictome:tome"
-			}
-			random_bonus: 28
-			weight: 10.0f
-		}
-		{
 			id: "630105F6A5FC5B2B"
 			item: {
 				count: 1
@@ -4816,7 +4759,7 @@
 				count: 1
 				id: "alchemistry:compactor"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -4867,14 +4810,6 @@
 				id: "appex:experience_cell_housing"
 			}
 			random_bonus: 4
-			weight: 10.0f
-		}
-		{
-			id: "0283C24CBAA84EA8"
-			item: {
-				count: 1
-				id: "appex:experience_storage_cell_1k"
-			}
 			weight: 10.0f
 		}
 		{
@@ -4980,14 +4915,6 @@
 				id: "appflux:redstone_crystal"
 			}
 			random_bonus: 18
-			weight: 10.0f
-		}
-		{
-			id: "3EAA26680FF5DC7B"
-			item: {
-				count: 1
-				id: "appliedpneumatics:air_cell_1k"
-			}
 			weight: 10.0f
 		}
 		{
@@ -5174,6 +5101,14 @@
 				id: "bigreactors:basic_reactorcasing"
 			}
 			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "5B52EA510C3A7499"
+			item: {
+				count: 1
+				id: "bigreactors:basic_reactorcontrolrod"
+			}
 			weight: 10.0f
 		}
 		{
@@ -5364,7 +5299,7 @@
 				count: 1
 				id: "botanypots:black_concrete_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5382,7 +5317,7 @@
 				count: 1
 				id: "botanypots:black_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5400,7 +5335,7 @@
 				count: 1
 				id: "botanypots:black_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5409,7 +5344,7 @@
 				count: 1
 				id: "botanypots:black_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5418,7 +5353,7 @@
 				count: 1
 				id: "botanypots:black_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5427,7 +5362,7 @@
 				count: 1
 				id: "botanypots:black_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5445,7 +5380,7 @@
 				count: 1
 				id: "botanypots:blue_concrete_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5463,7 +5398,7 @@
 				count: 1
 				id: "botanypots:blue_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5481,7 +5416,7 @@
 				count: 1
 				id: "botanypots:blue_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5490,7 +5425,7 @@
 				count: 1
 				id: "botanypots:blue_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5499,7 +5434,7 @@
 				count: 1
 				id: "botanypots:blue_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5508,7 +5443,7 @@
 				count: 1
 				id: "botanypots:blue_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5517,7 +5452,7 @@
 				count: 1
 				id: "botanypots:brown_concrete_botany_pot"
 			}
-			random_bonus: 58
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5535,7 +5470,7 @@
 				count: 1
 				id: "botanypots:brown_concrete_waxed_botany_pot"
 			}
-			random_bonus: 50
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5544,7 +5479,7 @@
 				count: 1
 				id: "botanypots:brown_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 12
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5562,7 +5497,7 @@
 				count: 1
 				id: "botanypots:brown_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 12
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5571,7 +5506,7 @@
 				count: 1
 				id: "botanypots:brown_terracotta_botany_pot"
 			}
-			random_bonus: 12
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5580,7 +5515,7 @@
 				count: 1
 				id: "botanypots:brown_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5589,7 +5524,7 @@
 				count: 1
 				id: "botanypots:brown_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 12
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5607,7 +5542,7 @@
 				count: 1
 				id: "botanypots:cyan_concrete_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5625,7 +5560,7 @@
 				count: 1
 				id: "botanypots:cyan_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5643,7 +5578,7 @@
 				count: 1
 				id: "botanypots:cyan_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5652,7 +5587,7 @@
 				count: 1
 				id: "botanypots:cyan_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5661,7 +5596,7 @@
 				count: 1
 				id: "botanypots:cyan_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5670,7 +5605,7 @@
 				count: 1
 				id: "botanypots:cyan_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5688,7 +5623,7 @@
 				count: 1
 				id: "botanypots:gray_concrete_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5706,7 +5641,7 @@
 				count: 1
 				id: "botanypots:gray_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5724,7 +5659,7 @@
 				count: 1
 				id: "botanypots:gray_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5733,7 +5668,7 @@
 				count: 1
 				id: "botanypots:gray_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5742,7 +5677,7 @@
 				count: 1
 				id: "botanypots:gray_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5751,7 +5686,7 @@
 				count: 1
 				id: "botanypots:gray_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5769,7 +5704,7 @@
 				count: 1
 				id: "botanypots:green_concrete_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5787,7 +5722,7 @@
 				count: 1
 				id: "botanypots:green_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5805,7 +5740,7 @@
 				count: 1
 				id: "botanypots:green_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5814,7 +5749,7 @@
 				count: 1
 				id: "botanypots:green_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5823,7 +5758,7 @@
 				count: 1
 				id: "botanypots:green_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5832,7 +5767,7 @@
 				count: 1
 				id: "botanypots:green_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5850,7 +5785,7 @@
 				count: 1
 				id: "botanypots:lime_concrete_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5868,7 +5803,7 @@
 				count: 1
 				id: "botanypots:lime_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5886,7 +5821,7 @@
 				count: 1
 				id: "botanypots:lime_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5895,7 +5830,7 @@
 				count: 1
 				id: "botanypots:lime_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5904,7 +5839,7 @@
 				count: 1
 				id: "botanypots:lime_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5913,7 +5848,7 @@
 				count: 1
 				id: "botanypots:lime_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5931,7 +5866,7 @@
 				count: 1
 				id: "botanypots:magenta_concrete_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5949,7 +5884,7 @@
 				count: 1
 				id: "botanypots:magenta_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5967,7 +5902,7 @@
 				count: 1
 				id: "botanypots:magenta_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5976,7 +5911,7 @@
 				count: 1
 				id: "botanypots:magenta_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -5985,7 +5920,7 @@
 				count: 1
 				id: "botanypots:magenta_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -5994,7 +5929,7 @@
 				count: 1
 				id: "botanypots:magenta_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6012,7 +5947,7 @@
 				count: 1
 				id: "botanypots:orange_concrete_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -6030,7 +5965,7 @@
 				count: 1
 				id: "botanypots:orange_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6048,7 +5983,7 @@
 				count: 1
 				id: "botanypots:orange_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6057,7 +5992,7 @@
 				count: 1
 				id: "botanypots:orange_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6066,7 +6001,7 @@
 				count: 1
 				id: "botanypots:orange_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -6075,7 +6010,7 @@
 				count: 1
 				id: "botanypots:orange_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6093,7 +6028,7 @@
 				count: 1
 				id: "botanypots:pink_concrete_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -6111,7 +6046,7 @@
 				count: 1
 				id: "botanypots:pink_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 14
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6129,7 +6064,7 @@
 				count: 1
 				id: "botanypots:pink_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6138,7 +6073,7 @@
 				count: 1
 				id: "botanypots:pink_terracotta_botany_pot"
 			}
-			random_bonus: 14
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6147,7 +6082,7 @@
 				count: 1
 				id: "botanypots:pink_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -6156,7 +6091,7 @@
 				count: 1
 				id: "botanypots:pink_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6174,7 +6109,7 @@
 				count: 1
 				id: "botanypots:purple_concrete_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -6192,7 +6127,7 @@
 				count: 1
 				id: "botanypots:purple_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6210,7 +6145,7 @@
 				count: 1
 				id: "botanypots:purple_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6219,7 +6154,7 @@
 				count: 1
 				id: "botanypots:purple_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6228,7 +6163,7 @@
 				count: 1
 				id: "botanypots:purple_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -6237,7 +6172,7 @@
 				count: 1
 				id: "botanypots:purple_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6255,7 +6190,7 @@
 				count: 1
 				id: "botanypots:red_concrete_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -6273,7 +6208,7 @@
 				count: 1
 				id: "botanypots:red_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6291,7 +6226,7 @@
 				count: 1
 				id: "botanypots:red_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6300,7 +6235,7 @@
 				count: 1
 				id: "botanypots:red_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6309,7 +6244,7 @@
 				count: 1
 				id: "botanypots:red_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -6318,7 +6253,7 @@
 				count: 1
 				id: "botanypots:red_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6327,7 +6262,7 @@
 				count: 1
 				id: "botanypots:terracotta_botany_pot"
 			}
-			random_bonus: 14
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6336,7 +6271,7 @@
 				count: 1
 				id: "botanypots:terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -6345,7 +6280,7 @@
 				count: 1
 				id: "botanypots:terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6363,7 +6298,7 @@
 				count: 1
 				id: "botanypots:white_concrete_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -6381,7 +6316,7 @@
 				count: 1
 				id: "botanypots:white_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6399,7 +6334,7 @@
 				count: 1
 				id: "botanypots:white_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6408,7 +6343,7 @@
 				count: 1
 				id: "botanypots:white_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6417,7 +6352,7 @@
 				count: 1
 				id: "botanypots:white_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -6426,7 +6361,7 @@
 				count: 1
 				id: "botanypots:white_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6444,7 +6379,7 @@
 				count: 1
 				id: "botanypots:yellow_concrete_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -6462,7 +6397,7 @@
 				count: 1
 				id: "botanypots:yellow_glazed_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6480,7 +6415,7 @@
 				count: 1
 				id: "botanypots:yellow_glazed_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6489,7 +6424,7 @@
 				count: 1
 				id: "botanypots:yellow_terracotta_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -6498,7 +6433,7 @@
 				count: 1
 				id: "botanypots:yellow_terracotta_hopper_botany_pot"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -6507,7 +6442,7 @@
 				count: 1
 				id: "botanypots:yellow_terracotta_waxed_botany_pot"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -7438,6 +7373,33 @@
 			weight: 10.0f
 		}
 		{
+			id: "66C403736B267EC6"
+			item: {
+				count: 1
+				id: "chemlib:palladium_dust"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "09CC999D38DA011A"
+			item: {
+				count: 1
+				id: "chemlib:palladium_ingot"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "2B570689E5332DB4"
+			item: {
+				count: 1
+				id: "chemlib:palladium_nugget"
+			}
+			random_bonus: 23
+			weight: 10.0f
+		}
+		{
 			id: "489B644CEE777B7B"
 			item: {
 				count: 1
@@ -7681,7 +7643,7 @@
 				count: 1
 				id: "cookingforblockheads:black_connector"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -7690,7 +7652,7 @@
 				count: 1
 				id: "cookingforblockheads:black_fridge"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -7717,7 +7679,7 @@
 				count: 1
 				id: "cookingforblockheads:black_sink"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -7726,7 +7688,7 @@
 				count: 1
 				id: "cookingforblockheads:blue_connector"
 			}
-			random_bonus: 12
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -7735,7 +7697,7 @@
 				count: 1
 				id: "cookingforblockheads:blue_fridge"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -7762,7 +7724,7 @@
 				count: 1
 				id: "cookingforblockheads:blue_sink"
 			}
-			random_bonus: 3
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -7771,7 +7733,7 @@
 				count: 1
 				id: "cookingforblockheads:brown_connector"
 			}
-			random_bonus: 11
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -7807,7 +7769,7 @@
 				count: 1
 				id: "cookingforblockheads:brown_sink"
 			}
-			random_bonus: 3
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -7816,7 +7778,7 @@
 				count: 1
 				id: "cookingforblockheads:connector"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -7834,7 +7796,7 @@
 				count: 1
 				id: "cookingforblockheads:cyan_connector"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -7843,7 +7805,7 @@
 				count: 1
 				id: "cookingforblockheads:cyan_fridge"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -7870,7 +7832,7 @@
 				count: 1
 				id: "cookingforblockheads:cyan_sink"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -7888,7 +7850,7 @@
 				count: 1
 				id: "cookingforblockheads:gray_connector"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -7897,7 +7859,7 @@
 				count: 1
 				id: "cookingforblockheads:gray_fridge"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -7924,7 +7886,7 @@
 				count: 1
 				id: "cookingforblockheads:gray_sink"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -7933,7 +7895,7 @@
 				count: 1
 				id: "cookingforblockheads:green_connector"
 			}
-			random_bonus: 12
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -7942,7 +7904,7 @@
 				count: 1
 				id: "cookingforblockheads:green_fridge"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -7969,7 +7931,7 @@
 				count: 1
 				id: "cookingforblockheads:green_sink"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -7978,7 +7940,7 @@
 				count: 1
 				id: "cookingforblockheads:heating_unit"
 			}
-			random_bonus: 4
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -7987,7 +7949,7 @@
 				count: 1
 				id: "cookingforblockheads:ice_unit"
 			}
-			random_bonus: 4
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -7996,7 +7958,7 @@
 				count: 1
 				id: "cookingforblockheads:lime_connector"
 			}
-			random_bonus: 12
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -8005,7 +7967,7 @@
 				count: 1
 				id: "cookingforblockheads:lime_fridge"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -8032,7 +7994,7 @@
 				count: 1
 				id: "cookingforblockheads:lime_sink"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -8041,7 +8003,7 @@
 				count: 1
 				id: "cookingforblockheads:magenta_connector"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -8050,7 +8012,7 @@
 				count: 1
 				id: "cookingforblockheads:magenta_fridge"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -8077,7 +8039,7 @@
 				count: 1
 				id: "cookingforblockheads:magenta_sink"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -8104,7 +8066,7 @@
 				count: 1
 				id: "cookingforblockheads:orange_connector"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -8113,7 +8075,7 @@
 				count: 1
 				id: "cookingforblockheads:orange_fridge"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -8140,7 +8102,7 @@
 				count: 1
 				id: "cookingforblockheads:orange_sink"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -8149,7 +8111,7 @@
 				count: 1
 				id: "cookingforblockheads:pink_connector"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -8158,7 +8120,7 @@
 				count: 1
 				id: "cookingforblockheads:pink_fridge"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -8185,7 +8147,7 @@
 				count: 1
 				id: "cookingforblockheads:pink_sink"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -8194,7 +8156,7 @@
 				count: 1
 				id: "cookingforblockheads:preservation_chamber"
 			}
-			random_bonus: 3
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -8203,7 +8165,7 @@
 				count: 1
 				id: "cookingforblockheads:purple_connector"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -8212,7 +8174,7 @@
 				count: 1
 				id: "cookingforblockheads:purple_fridge"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -8239,7 +8201,7 @@
 				count: 1
 				id: "cookingforblockheads:purple_sink"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -8257,7 +8219,7 @@
 				count: 1
 				id: "cookingforblockheads:red_connector"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -8266,7 +8228,7 @@
 				count: 1
 				id: "cookingforblockheads:red_fridge"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -8293,7 +8255,7 @@
 				count: 1
 				id: "cookingforblockheads:red_sink"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -8302,7 +8264,7 @@
 				count: 1
 				id: "cookingforblockheads:sink"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -8320,7 +8282,7 @@
 				count: 1
 				id: "cookingforblockheads:white_connector"
 			}
-			random_bonus: 13
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -8329,7 +8291,7 @@
 				count: 1
 				id: "cookingforblockheads:white_fridge"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -8356,7 +8318,7 @@
 				count: 1
 				id: "cookingforblockheads:white_sink"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -8365,7 +8327,7 @@
 				count: 1
 				id: "cookingforblockheads:yellow_connector"
 			}
-			random_bonus: 12
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -8374,7 +8336,7 @@
 				count: 1
 				id: "cookingforblockheads:yellow_fridge"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -8401,7 +8363,7 @@
 				count: 1
 				id: "cookingforblockheads:yellow_sink"
 			}
-			random_bonus: 3
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -8617,7 +8579,7 @@
 				count: 1
 				id: "create:adjustable_chain_gearshift"
 			}
-			random_bonus: 10
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -8815,7 +8777,7 @@
 				count: 1
 				id: "create:brass_casing"
 			}
-			random_bonus: 63
+			random_bonus: 56
 			weight: 10.0f
 		}
 		{
@@ -8869,7 +8831,7 @@
 				count: 1
 				id: "create:brown_postbox"
 			}
-			random_bonus: 44
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -8886,7 +8848,7 @@
 				count: 1
 				id: "create:brown_valve_handle"
 			}
-			random_bonus: 10
+			random_bonus: 12
 			weight: 10.0f
 		}
 		{
@@ -8963,7 +8925,7 @@
 				count: 1
 				id: "create:chain_conveyor"
 			}
-			random_bonus: 63
+			random_bonus: 46
 			weight: 10.0f
 		}
 		{
@@ -8999,7 +8961,7 @@
 				count: 1
 				id: "create:clockwork_bearing"
 			}
-			random_bonus: 10
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -9008,7 +8970,7 @@
 				count: 1
 				id: "create:clutch"
 			}
-			random_bonus: 60
+			random_bonus: 44
 			weight: 10.0f
 		}
 		{
@@ -9026,7 +8988,7 @@
 				count: 1
 				id: "create:content_observer"
 			}
-			random_bonus: 5
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -9035,7 +8997,7 @@
 				count: 1
 				id: "create:contraption_controls"
 			}
-			random_bonus: 11
+			random_bonus: 10
 			weight: 10.0f
 		}
 		{
@@ -9079,7 +9041,7 @@
 				count: 1
 				id: "create:copper_casing"
 			}
-			random_bonus: 41
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -9162,6 +9124,112 @@
 			weight: 10.0f
 		}
 		{
+			id: "364B013CED106E41"
+			item: {
+				count: 1
+				id: "create:crushed_raw_aluminum"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "6D8D90A05160B17F"
+			item: {
+				count: 1
+				id: "create:crushed_raw_copper"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "797D200DBE475E1C"
+			item: {
+				count: 1
+				id: "create:crushed_raw_gold"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "7A0E3D452E6AFE92"
+			item: {
+				count: 1
+				id: "create:crushed_raw_iron"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "03D3834908640AD2"
+			item: {
+				count: 1
+				id: "create:crushed_raw_lead"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "5393F4BAF465570A"
+			item: {
+				count: 1
+				id: "create:crushed_raw_nickel"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "47BB5E2670D5F454"
+			item: {
+				count: 1
+				id: "create:crushed_raw_osmium"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "5E69D7D7AD684590"
+			item: {
+				count: 1
+				id: "create:crushed_raw_platinum"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "304C24513380D4BB"
+			item: {
+				count: 1
+				id: "create:crushed_raw_silver"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "1F3AF67188D0800A"
+			item: {
+				count: 1
+				id: "create:crushed_raw_tin"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "3533011A3BF276CA"
+			item: {
+				count: 1
+				id: "create:crushed_raw_uranium"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "7E820A7B93697821"
+			item: {
+				count: 1
+				id: "create:crushed_raw_zinc"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
 			id: "1200F2332F69773C"
 			item: {
 				count: 1
@@ -9221,7 +9289,7 @@
 				count: 1
 				id: "create:display_link"
 			}
-			random_bonus: 5
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -9248,7 +9316,7 @@
 				count: 1
 				id: "create:elevator_pulley"
 			}
-			random_bonus: 33
+			random_bonus: 28
 			weight: 10.0f
 		}
 		{
@@ -9275,7 +9343,7 @@
 				count: 1
 				id: "create:encased_chain_drive"
 			}
-			random_bonus: 63
+			random_bonus: 56
 			weight: 10.0f
 		}
 		{
@@ -9284,7 +9352,7 @@
 				count: 1
 				id: "create:encased_fan"
 			}
-			random_bonus: 13
+			random_bonus: 12
 			weight: 10.0f
 		}
 		{
@@ -9391,7 +9459,7 @@
 				count: 1
 				id: "create:gearbox"
 			}
-			random_bonus: 63
+			random_bonus: 55
 			weight: 10.0f
 		}
 		{
@@ -9400,7 +9468,7 @@
 				count: 1
 				id: "create:gearshift"
 			}
-			random_bonus: 55
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -9472,7 +9540,7 @@
 				count: 1
 				id: "create:hose_pulley"
 			}
-			random_bonus: 19
+			random_bonus: 17
 			weight: 10.0f
 		}
 		{
@@ -9490,7 +9558,7 @@
 				count: 1
 				id: "create:item_drain"
 			}
-			random_bonus: 23
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -9602,6 +9670,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "3078A27A23F41F11"
+			item: {
+				count: 1
+				id: "create:layered_limestone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "4977163C891B11C3"
 			item: {
 				count: 1
@@ -9665,6 +9742,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "5EC08A2D2067E3F6"
+			item: {
+				count: 1
+				id: "create:limestone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "1C5D1E32264DA9EA"
 			item: {
 				count: 1
@@ -9679,7 +9765,7 @@
 				count: 1
 				id: "create:linked_controller"
 			}
-			random_bonus: 11
+			random_bonus: 10
 			weight: 10.0f
 		}
 		{
@@ -9724,7 +9810,7 @@
 				count: 1
 				id: "create:mechanical_crafter"
 			}
-			random_bonus: 30
+			random_bonus: 29
 			weight: 10.0f
 		}
 		{
@@ -9733,7 +9819,7 @@
 				count: 1
 				id: "create:mechanical_drill"
 			}
-			random_bonus: 14
+			random_bonus: 13
 			weight: 10.0f
 		}
 		{
@@ -9742,7 +9828,7 @@
 				count: 1
 				id: "create:mechanical_harvester"
 			}
-			random_bonus: 18
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -9769,7 +9855,7 @@
 				count: 1
 				id: "create:mechanical_plough"
 			}
-			random_bonus: 14
+			random_bonus: 13
 			weight: 10.0f
 		}
 		{
@@ -9805,7 +9891,7 @@
 				count: 1
 				id: "create:mechanical_saw"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -9967,7 +10053,7 @@
 				count: 1
 				id: "create:portable_fluid_interface"
 			}
-			random_bonus: 22
+			random_bonus: 19
 			weight: 10.0f
 		}
 		{
@@ -9976,7 +10062,7 @@
 				count: 1
 				id: "create:portable_storage_interface"
 			}
-			random_bonus: 41
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -10101,7 +10187,7 @@
 				count: 1
 				id: "create:railway_casing"
 			}
-			random_bonus: 63
+			random_bonus: 52
 			weight: 10.0f
 		}
 		{
@@ -10172,7 +10258,7 @@
 				count: 1
 				id: "create:rope_pulley"
 			}
-			random_bonus: 44
+			random_bonus: 35
 			weight: 10.0f
 		}
 		{
@@ -10269,7 +10355,7 @@
 				count: 1
 				id: "create:sequenced_gearshift"
 			}
-			random_bonus: 10
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -10314,7 +10400,7 @@
 				count: 1
 				id: "create:spout"
 			}
-			random_bonus: 41
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -10375,7 +10461,7 @@
 				count: 1
 				id: "create:stockpile_switch"
 			}
-			random_bonus: 4
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -10428,7 +10514,7 @@
 				count: 1
 				id: "create:track_signal"
 			}
-			random_bonus: 43
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -10482,7 +10568,7 @@
 				count: 1
 				id: "create:vertical_gearbox"
 			}
-			random_bonus: 63
+			random_bonus: 55
 			weight: 10.0f
 		}
 		{
@@ -10603,6 +10689,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "1231AE2CF780D70C"
+			item: {
+				count: 1
+				id: "create_aquatic_ambitions:calcium_rich_powder"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "025323C5F573DEAB"
 			item: {
 				count: 1
@@ -10626,7 +10721,7 @@
 				count: 1
 				id: "create_connected:brake"
 			}
-			random_bonus: 49
+			random_bonus: 38
 			weight: 10.0f
 		}
 		{
@@ -10679,7 +10774,7 @@
 				count: 1
 				id: "create_connected:cross_connector"
 			}
-			random_bonus: 63
+			random_bonus: 49
 			weight: 10.0f
 		}
 		{
@@ -10688,7 +10783,7 @@
 				count: 1
 				id: "create_connected:dashboard"
 			}
-			random_bonus: 17
+			random_bonus: 15
 			weight: 10.0f
 		}
 		{
@@ -10706,7 +10801,7 @@
 				count: 1
 				id: "create_connected:encased_chain_cogwheel"
 			}
-			random_bonus: 63
+			random_bonus: 50
 			weight: 10.0f
 		}
 		{
@@ -10716,15 +10811,6 @@
 				id: "create_connected:fan_blasting_catalyst"
 			}
 			random_bonus: 7
-			weight: 10.0f
-		}
-		{
-			id: "167D37FAF4A325BA"
-			item: {
-				count: 1
-				id: "create_connected:fan_chocolate_coating_catalyst"
-			}
-			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -10743,15 +10829,6 @@
 				id: "create_connected:fan_haunting_catalyst"
 			}
 			random_bonus: 7
-			weight: 10.0f
-		}
-		{
-			id: "215F54C9369970A5"
-			item: {
-				count: 1
-				id: "create_connected:fan_honey_coating_catalyst"
-			}
-			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -10796,7 +10873,7 @@
 				count: 1
 				id: "create_connected:freewheel_clutch"
 			}
-			random_bonus: 44
+			random_bonus: 34
 			weight: 10.0f
 		}
 		{
@@ -10805,7 +10882,7 @@
 				count: 1
 				id: "create_connected:inventory_access_port"
 			}
-			random_bonus: 17
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -10814,7 +10891,7 @@
 				count: 1
 				id: "create_connected:inverted_clutch"
 			}
-			random_bonus: 60
+			random_bonus: 44
 			weight: 10.0f
 		}
 		{
@@ -10823,7 +10900,7 @@
 				count: 1
 				id: "create_connected:inverted_gearshift"
 			}
-			random_bonus: 55
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -10886,7 +10963,7 @@
 				count: 1
 				id: "create_connected:overstress_clutch"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -10895,7 +10972,7 @@
 				count: 1
 				id: "create_connected:parallel_gearbox"
 			}
-			random_bonus: 62
+			random_bonus: 46
 			weight: 10.0f
 		}
 		{
@@ -10930,7 +11007,7 @@
 				count: 1
 				id: "create_connected:six_way_gearbox"
 			}
-			random_bonus: 51
+			random_bonus: 39
 			weight: 10.0f
 		}
 		{
@@ -10948,7 +11025,7 @@
 				count: 1
 				id: "create_connected:vertical_parallel_gearbox"
 			}
-			random_bonus: 62
+			random_bonus: 46
 			weight: 10.0f
 		}
 		{
@@ -10957,7 +11034,7 @@
 				count: 1
 				id: "create_connected:vertical_six_way_gearbox"
 			}
-			random_bonus: 51
+			random_bonus: 39
 			weight: 10.0f
 		}
 		{
@@ -10966,7 +11043,7 @@
 				count: 1
 				id: "create_dragons_plus:fluid_hatch"
 			}
-			random_bonus: 14
+			random_bonus: 13
 			weight: 10.0f
 		}
 		{
@@ -11001,7 +11078,7 @@
 				count: 1
 				id: "create_enchantment_industry:experience_hatch"
 			}
-			random_bonus: 14
+			random_bonus: 12
 			weight: 10.0f
 		}
 		{
@@ -11082,7 +11159,7 @@
 				count: 1
 				id: "create_hypertube:redstone_detector_tube_attachment"
 			}
-			random_bonus: 5
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -11091,7 +11168,7 @@
 				count: 1
 				id: "create_hypertube:tube_scanner_attachment"
 			}
-			random_bonus: 3
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -11663,6 +11740,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "2E7CF7BC7E3C8DA7"
+			item: {
+				count: 1
+				id: "createaddition:biomass"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "0E6A34B3D58A8371"
 			item: {
 				count: 1
@@ -11678,15 +11764,6 @@
 				id: "createaddition:cake_base_baked"
 			}
 			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "017391B14B72F4A1"
-			item: {
-				count: 1
-				id: "createaddition:capacitor"
-			}
-			random_bonus: 15
 			weight: 10.0f
 		}
 		{
@@ -11713,7 +11790,7 @@
 				count: 1
 				id: "createaddition:copper_spool"
 			}
-			random_bonus: 19
+			random_bonus: 26
 			weight: 10.0f
 		}
 		{
@@ -11731,7 +11808,7 @@
 				count: 1
 				id: "createaddition:electric_motor"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -11740,7 +11817,7 @@
 				count: 1
 				id: "createaddition:electric_pump"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -11767,7 +11844,7 @@
 				count: 1
 				id: "createaddition:festive_spool"
 			}
-			random_bonus: 15
+			random_bonus: 19
 			weight: 10.0f
 		}
 		{
@@ -11829,7 +11906,7 @@
 				count: 1
 				id: "createaddition:portable_energy_interface"
 			}
-			random_bonus: 11
+			random_bonus: 12
 			weight: 10.0f
 		}
 		{
@@ -11847,7 +11924,7 @@
 				count: 1
 				id: "createaddition:rolling_mill"
 			}
-			random_bonus: 18
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -12018,7 +12095,7 @@
 				count: 1
 				id: "createbigcannons:cannon_builder"
 			}
-			random_bonus: 31
+			random_bonus: 26
 			weight: 10.0f
 		}
 		{
@@ -12036,7 +12113,7 @@
 				count: 1
 				id: "createbigcannons:cannon_drill"
 			}
-			random_bonus: 10
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -12063,7 +12140,7 @@
 				count: 1
 				id: "createbigcannons:cannon_mount"
 			}
-			random_bonus: 21
+			random_bonus: 18
 			weight: 10.0f
 		}
 		{
@@ -12072,7 +12149,7 @@
 				count: 1
 				id: "createbigcannons:cannon_mount_extension"
 			}
-			random_bonus: 63
+			random_bonus: 54
 			weight: 10.0f
 		}
 		{
@@ -12207,7 +12284,7 @@
 				count: 1
 				id: "createbigcannons:fixed_cannon_mount"
 			}
-			random_bonus: 36
+			random_bonus: 29
 			weight: 10.0f
 		}
 		{
@@ -12854,23 +12931,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "61180263C927D89D"
-			item: {
-				count: 1
-				id: "dankstorage:dank_1"
-			}
-			random_bonus: 55
-			weight: 10.0f
-		}
-		{
-			id: "040D009D3FC6C569"
-			item: {
-				count: 1
-				id: "dankstorage:dank_2"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "42552ACD892BBE5B"
 			item: {
 				count: 1
@@ -12907,12 +12967,30 @@
 			weight: 10.0f
 		}
 		{
+			id: "5883CF71DD9A4C77"
+			item: {
+				count: 1
+				id: "deep_aether:aether_moss_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "627ECA1104721D66"
 			item: {
 				count: 1
 				id: "deep_aether:aether_mud"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7073537BCED1D3B0"
+			item: {
+				count: 1
+				id: "deep_aether:ambrosium_tiki_torch"
+			}
+			random_bonus: 31
 			weight: 10.0f
 		}
 		{
@@ -12974,6 +13052,15 @@
 			item: {
 				count: 1
 				id: "deep_aether:clorite"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "08F2D7423B5E0640"
+			item: {
+				count: 1
+				id: "deep_aether:cloudbloom_bouquet"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -13055,6 +13142,24 @@
 			item: {
 				count: 1
 				id: "deep_aether:green_squash"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "45C81D4A6376B9AC"
+			item: {
+				count: 1
+				id: "deep_aether:lightcap_mushrooms"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "715051F1806B191F"
+			item: {
+				count: 1
+				id: "deep_aether:muddy_yagroot_roots"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -13309,6 +13414,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "6D216AE00A65FDCE"
+			item: {
+				count: 1
+				id: "deep_aether:yagroot_roots"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "7F61B57646AE1750"
 			item: {
 				count: 1
@@ -13394,7 +13508,7 @@
 				count: 1
 				id: "deeperdarker:brown_sculk_transmitter"
 			}
-			random_bonus: 8
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -13932,10 +14046,28 @@
 			weight: 10.0f
 		}
 		{
+			id: "7E8019739A695017"
+			item: {
+				count: 1
+				id: "deepresonance:dense_obsidian"
+			}
+			random_bonus: 51
+			weight: 10.0f
+		}
+		{
 			id: "6EAB49A091FD556F"
 			item: {
 				count: 1
 				id: "deepresonance:filter_material"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3143C971A25DB299"
+			item: {
+				count: 1
+				id: "deepresonance:spent_filter_material"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -13959,6 +14091,33 @@
 			weight: 10.0f
 		}
 		{
+			id: "3BB847F82C1E3B0E"
+			item: {
+				count: 1
+				id: "delighto_flight:celestial_pudding"
+			}
+			random_bonus: 36
+			weight: 10.0f
+		}
+		{
+			id: "50A9ED81F5E046C2"
+			item: {
+				count: 1
+				id: "delighto_flight:clear_cloudshroom"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "6E0B2A50FE867E1E"
+			item: {
+				count: 1
+				id: "delighto_flight:cloud"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "5D7D702590427F8A"
 			item: {
 				count: 1
@@ -13973,7 +14132,25 @@
 				count: 1
 				id: "delighto_flight:cloud_berry_pancake_tower"
 			}
-			random_bonus: 44
+			random_bonus: 43
+			weight: 10.0f
+		}
+		{
+			id: "0D96F21E5D53B83F"
+			item: {
+				count: 1
+				id: "delighto_flight:cloud_silk"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "0EAF517B548FB028"
+			item: {
+				count: 1
+				id: "delighto_flight:cloud_silk_block"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -13994,6 +14171,24 @@
 			weight: 10.0f
 		}
 		{
+			id: "1D35200C0E90D0E6"
+			item: {
+				count: 1
+				id: "delighto_flight:lotus_leaf"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "2E4881BF4A98CB5A"
+			item: {
+				count: 1
+				id: "delighto_flight:lotus_leaf_rice_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "01FFFE891632779C"
 			item: {
 				count: 1
@@ -14008,6 +14203,15 @@
 				count: 1
 				id: "delighto_flight:mixing_crescent_silvermelon"
 			}
+			random_bonus: 37
+			weight: 10.0f
+		}
+		{
+			id: "15753EE52E89E1F0"
+			item: {
+				count: 1
+				id: "delighto_flight:moonshade_petals"
+			}
 			random_bonus: 63
 			weight: 10.0f
 		}
@@ -14017,7 +14221,34 @@
 				count: 1
 				id: "delighto_flight:mushroom_hotpot_block"
 			}
-			random_bonus: 6
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "33E71D1446198A48"
+			item: {
+				count: 1
+				id: "delighto_flight:phantom_membrane_balloon"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "6A4AFBCB4E500E58"
+			item: {
+				count: 1
+				id: "delighto_flight:phantom_wing"
+			}
+			random_bonus: 32
+			weight: 10.0f
+		}
+		{
+			id: "3787C28E8C4FBA53"
+			item: {
+				count: 1
+				id: "delighto_flight:rainy_cloudshroom"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -14025,6 +14256,15 @@
 			item: {
 				count: 1
 				id: "delighto_flight:raw_moon_cake_skin"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "0DABF9EB8BB9E2FE"
+			item: {
+				count: 1
+				id: "delighto_flight:thunder_cloudshroom"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -14062,7 +14302,7 @@
 				count: 1
 				id: "delighto_flight:waning_crescent_jelly_block"
 			}
-			random_bonus: 63
+			random_bonus: 52
 			weight: 10.0f
 		}
 		{
@@ -14071,7 +14311,7 @@
 				count: 1
 				id: "delighto_flight:waning_crescent_silvermelon"
 			}
-			random_bonus: 63
+			random_bonus: 37
 			weight: 10.0f
 		}
 		{
@@ -14088,6 +14328,15 @@
 			item: {
 				count: 1
 				id: "delighto_flight:waxing_crescent_silvermelon"
+			}
+			random_bonus: 37
+			weight: 10.0f
+		}
+		{
+			id: "047CE0A27E6CD080"
+			item: {
+				count: 1
+				id: "delighto_flight:weather_soil"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -14259,7 +14508,7 @@
 				count: 1
 				id: "easy_villagers:converter"
 			}
-			random_bonus: 9
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -14313,7 +14562,7 @@
 				count: 1
 				id: "elevatorid:elevator_blue"
 			}
-			random_bonus: 37
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -14322,7 +14571,7 @@
 				count: 1
 				id: "elevatorid:elevator_brown"
 			}
-			random_bonus: 27
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -14349,7 +14598,7 @@
 				count: 1
 				id: "elevatorid:elevator_green"
 			}
-			random_bonus: 39
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -14358,7 +14607,7 @@
 				count: 1
 				id: "elevatorid:elevator_lime"
 			}
-			random_bonus: 38
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -14385,7 +14634,7 @@
 				count: 1
 				id: "elevatorid:elevator_pink"
 			}
-			random_bonus: 40
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -14421,7 +14670,7 @@
 				count: 1
 				id: "elevatorid:elevator_yellow"
 			}
-			random_bonus: 37
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -14438,15 +14687,7 @@
 				count: 1
 				id: "enderio:alloy_smelter"
 			}
-			weight: 10.0f
-		}
-		{
-			id: "0C35B0D7917B9A63"
-			item: {
-				count: 1
-				id: "enderio:animal_token"
-			}
-			random_bonus: 11
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -14456,14 +14697,6 @@
 				id: "enderio:basic_capacitor"
 			}
 			random_bonus: 6
-			weight: 10.0f
-		}
-		{
-			id: "273A949DBD068325"
-			item: {
-				count: 1
-				id: "enderio:basic_capacitor_bank"
-			}
 			weight: 10.0f
 		}
 		{
@@ -14596,7 +14829,7 @@
 				count: 1
 				id: "enderio:conduit_probe"
 			}
-			random_bonus: 3
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -14614,6 +14847,7 @@
 				count: 1
 				id: "enderio:crafter"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -14622,7 +14856,7 @@
 				count: 1
 				id: "enderio:dark_bimetal_gear"
 			}
-			random_bonus: 1
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -14785,20 +15019,19 @@
 			weight: 10.0f
 		}
 		{
+			id: "1A0CAED642622950"
+			item: {
+				count: 1
+				id: "enderio:energized_gear"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "09A8F78A407ADE45"
 			item: {
 				count: 1
 				id: "enderio:experience_rod"
 			}
-			weight: 10.0f
-		}
-		{
-			id: "0ACF829C6CEA2208"
-			item: {
-				count: 1
-				id: "enderio:fluid_tank"
-			}
-			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -14880,12 +15113,11 @@
 			weight: 10.0f
 		}
 		{
-			id: "2F8E8BA3149DE4AE"
+			id: "15A94669093B5DB0"
 			item: {
 				count: 1
-				id: "enderio:monster_token"
+				id: "enderio:limited_item_filter"
 			}
-			random_bonus: 11
 			weight: 10.0f
 		}
 		{
@@ -14942,15 +15174,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "586E198AC848DC67"
-			item: {
-				count: 1
-				id: "enderio:player_token"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
 			id: "652F305E18BEA38F"
 			item: {
 				count: 1
@@ -14992,16 +15215,7 @@
 				count: 1
 				id: "enderio:powdered_quartz"
 			}
-			random_bonus: 19
-			weight: 10.0f
-		}
-		{
-			id: "623C0B2B62ADD235"
-			item: {
-				count: 1
-				id: "enderio:pressurized_fluid_tank"
-			}
-			random_bonus: 1
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -15145,7 +15359,7 @@
 				count: 1
 				id: "enderio:redstone_sensor_filter"
 			}
-			random_bonus: 1
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -15280,6 +15494,7 @@
 				count: 1
 				id: "enderio:sag_mill"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -15358,6 +15573,7 @@
 				count: 1
 				id: "enderio:stirling_generator"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -15393,6 +15609,7 @@
 				count: 1
 				id: "enderio:vat"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -15479,7 +15696,7 @@
 				count: 1
 				id: "enderio_endergy:crude_steel_block"
 			}
-			random_bonus: 15
+			random_bonus: 32
 			weight: 10.0f
 		}
 		{
@@ -15571,38 +15788,21 @@
 			weight: 10.0f
 		}
 		{
-			id: "7DF488F9CBF0C7ED"
-			item: {
-				count: 1
-				id: "enderstorage:ender_chest"
-			}
-			random_bonus: 2
-			weight: 10.0f
-		}
-		{
-			id: "591B94EEB97E5B66"
-			item: {
-				count: 1
-				id: "enderstorage:ender_pouch"
-			}
-			random_bonus: 9
-			weight: 10.0f
-		}
-		{
-			id: "136E3207DA9B8F0D"
-			item: {
-				count: 1
-				id: "enderstorage:ender_tank"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "1DB0B1D2FCE781D8"
 			item: {
 				count: 1
 				id: "energizedpower:advanced_alloy_ingot"
 			}
 			random_bonus: 6
+			weight: 10.0f
+		}
+		{
+			id: "3A582E241DB46295"
+			item: {
+				count: 1
+				id: "energizedpower:advanced_circuit"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -15615,12 +15815,28 @@
 			weight: 10.0f
 		}
 		{
+			id: "0F9A43AFD96D1DEC"
+			item: {
+				count: 1
+				id: "energizedpower:advanced_solar_cell"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "6FF4225565F34470"
 			item: {
 				count: 1
 				id: "energizedpower:alloy_furnace"
 			}
-			random_bonus: 9
+			random_bonus: 13
+			weight: 10.0f
+		}
+		{
+			id: "6E2439773A3BC3BE"
+			item: {
+				count: 1
+				id: "energizedpower:assembling_machine"
+			}
 			weight: 10.0f
 		}
 		{
@@ -15629,6 +15845,15 @@
 				count: 1
 				id: "energizedpower:auto_crafter"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "4A5132A36DF73A48"
+			item: {
+				count: 1
+				id: "energizedpower:auto_press_mold_maker"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -15646,7 +15871,7 @@
 				count: 1
 				id: "energizedpower:basic_circuit"
 			}
-			random_bonus: 10
+			random_bonus: 12
 			weight: 10.0f
 		}
 		{
@@ -15676,37 +15901,10 @@
 			weight: 10.0f
 		}
 		{
-			id: "5DE0BA4578490713"
+			id: "51013020739E5AD2"
 			item: {
 				count: 1
-				id: "energizedpower:battery_1"
-			}
-			random_bonus: 7
-			weight: 10.0f
-		}
-		{
-			id: "01D82604DFCD2915"
-			item: {
-				count: 1
-				id: "energizedpower:battery_2"
-			}
-			random_bonus: 3
-			weight: 10.0f
-		}
-		{
-			id: "20E97E6EE929F78F"
-			item: {
-				count: 1
-				id: "energizedpower:battery_3"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "49E2B7EF1D1B25BE"
-			item: {
-				count: 1
-				id: "energizedpower:battery_4"
+				id: "energizedpower:blast_furnace_upgrade_module"
 			}
 			weight: 10.0f
 		}
@@ -15760,6 +15958,7 @@
 				count: 1
 				id: "energizedpower:compressor"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -15768,6 +15967,15 @@
 				count: 1
 				id: "energizedpower:configurable_lv_transformer"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "4C4491677FF6C267"
+			item: {
+				count: 1
+				id: "energizedpower:copper_cable"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -15807,6 +16015,60 @@
 			weight: 10.0f
 		}
 		{
+			id: "440F3C0C81CDDE63"
+			item: {
+				count: 1
+				id: "energizedpower:energized_copper_cable"
+			}
+			random_bonus: 57
+			weight: 10.0f
+		}
+		{
+			id: "487CD57B8F08C3F3"
+			item: {
+				count: 1
+				id: "energizedpower:energized_copper_ingot"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "6DEBB4DD73595931"
+			item: {
+				count: 1
+				id: "energizedpower:energized_copper_wire"
+			}
+			random_bonus: 58
+			weight: 10.0f
+		}
+		{
+			id: "63A769591051334A"
+			item: {
+				count: 1
+				id: "energizedpower:energized_gold_cable"
+			}
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "05CCD8166A58F71B"
+			item: {
+				count: 1
+				id: "energizedpower:energized_gold_ingot"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "396F57D7D4FFCD95"
+			item: {
+				count: 1
+				id: "energizedpower:energized_gold_wire"
+			}
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
 			id: "534EFEEC60A5566C"
 			item: {
 				count: 1
@@ -15824,11 +16086,20 @@
 			weight: 10.0f
 		}
 		{
+			id: "04638A63ABB24008"
+			item: {
+				count: 1
+				id: "energizedpower:energy_capacity_upgrade_module_1"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "28690192A96DB2A4"
 			item: {
 				count: 1
 				id: "energizedpower:express_item_conveyor_belt"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -15936,21 +16207,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "54934C3A72ECE000"
+			id: "70FAF0D3EE871D26"
 			item: {
 				count: 1
-				id: "energizedpower:fluid_tank_medium"
+				id: "energizedpower:gold_cable"
 			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "5E50FCF7075F3B63"
-			item: {
-				count: 1
-				id: "energizedpower:fluid_tank_small"
-			}
-			random_bonus: 9
+			random_bonus: 14
 			weight: 10.0f
 		}
 		{
@@ -15959,7 +16221,7 @@
 				count: 1
 				id: "energizedpower:gold_wire"
 			}
-			random_bonus: 4
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -15995,6 +16257,14 @@
 				id: "energizedpower:heat_generator"
 			}
 			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "3F3C1749EFCA5765"
+			item: {
+				count: 1
+				id: "energizedpower:induction_smelter"
+			}
 			weight: 10.0f
 		}
 		{
@@ -16070,6 +16340,14 @@
 			weight: 10.0f
 		}
 		{
+			id: "5FC9A9F500EF53F1"
+			item: {
+				count: 1
+				id: "energizedpower:item_ejector_upgrade_module_1"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "2B7301B1AEE532F7"
 			item: {
 				count: 1
@@ -16129,7 +16407,7 @@
 				count: 1
 				id: "energizedpower:press_mold_maker"
 			}
-			random_bonus: 17
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -16208,6 +16486,24 @@
 				id: "energizedpower:steel_fluid_pipe"
 			}
 			random_bonus: 57
+			weight: 10.0f
+		}
+		{
+			id: "03FD8DCF887880D7"
+			item: {
+				count: 1
+				id: "energizedpower:tin_cable"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "549AF2095BC19BCC"
+			item: {
+				count: 1
+				id: "energizedpower:tin_wire"
+			}
+			random_bonus: 60
 			weight: 10.0f
 		}
 		{
@@ -16304,7 +16600,7 @@
 				count: 1
 				id: "energymeter:meter"
 			}
-			random_bonus: 1
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -16313,7 +16609,49 @@
 				count: 1
 				id: "energymeter:monitor"
 			}
-			random_bonus: 1
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "49034BABA1142C3D"
+			item: {
+				count: 1
+				id: "envirocore:carbon_crystal"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "4A2FDBCEBD726939"
+			item: {
+				count: 1
+				id: "envirocore:erodium_crystal"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "79C902FD031E7D92"
+			item: {
+				count: 1
+				id: "envirocore:erodium_wafer"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "44F73AEA41787993"
+			item: {
+				count: 1
+				id: "envirocore:flash_memory"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "61CC872377D98D19"
+			item: {
+				count: 1
+				id: "envirocore:kyronite_wafer"
+			}
 			weight: 10.0f
 		}
 		{
@@ -16353,6 +16691,24 @@
 			weight: 10.0f
 		}
 		{
+			id: "1190BC56D7B22B4B"
+			item: {
+				count: 1
+				id: "envirocore:litherite_interconnect"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "3009FC2BAD266EBB"
+			item: {
+				count: 1
+				id: "envirocore:litherite_powder"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
 			id: "08A7136865A4B415"
 			item: {
 				count: 1
@@ -16371,12 +16727,29 @@
 			weight: 10.0f
 		}
 		{
+			id: "507625346323EB24"
+			item: {
+				count: 1
+				id: "envirocore:pladium_wafer"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "42B419C30AB30AF6"
 			item: {
 				count: 1
 				id: "envirocore:quartz_powder"
 			}
-			random_bonus: 41
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "3DCE3DC377B3B619"
+			item: {
+				count: 1
+				id: "envirocore:silicon_crystal"
+			}
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -17592,7 +17965,7 @@
 				count: 1
 				id: "excessive_utilities:culinary_generator"
 			}
-			random_bonus: 11
+			random_bonus: 10
 			weight: 10.0f
 		}
 		{
@@ -17658,12 +18031,47 @@
 			weight: 10.0f
 		}
 		{
+			id: "0359A0CF145EC150"
+			item: {
+				count: 1
+				id: "excessive_utilities:ender_marker"
+			}
+			random_bonus: 38
+			weight: 10.0f
+		}
+		{
 			id: "0B6B397AF929D650"
 			item: {
 				count: 1
 				id: "excessive_utilities:ender_porcupine"
 			}
 			random_bonus: 12
+			weight: 10.0f
+		}
+		{
+			id: "69F323183DCBB138"
+			item: {
+				count: 1
+				id: "excessive_utilities:ender_quarry_upgrade_base"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "1114C3ADA3D8B06D"
+			item: {
+				count: 1
+				id: "excessive_utilities:ender_quarry_world_hole_upgrade"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "5519D7DE211863FE"
+			item: {
+				count: 1
+				id: "excessive_utilities:ender_receiver"
+			}
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -17682,6 +18090,24 @@
 				id: "excessive_utilities:ender_shard"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "633D11EFB3D573A2"
+			item: {
+				count: 1
+				id: "excessive_utilities:ender_transmitter"
+			}
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "5D5A4388815E89C2"
+			item: {
+				count: 1
+				id: "excessive_utilities:energy_retrieval_node"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -17920,7 +18346,7 @@
 				count: 1
 				id: "excessive_utilities:machine_block"
 			}
-			random_bonus: 16
+			random_bonus: 15
 			weight: 10.0f
 		}
 		{
@@ -18106,7 +18532,7 @@
 				count: 1
 				id: "excessive_utilities:scanner"
 			}
-			random_bonus: 10
+			random_bonus: 23
 			weight: 10.0f
 		}
 		{
@@ -18205,7 +18631,7 @@
 				count: 1
 				id: "excessive_utilities:trash_can_chest"
 			}
-			random_bonus: 63
+			random_bonus: 35
 			weight: 10.0f
 		}
 		{
@@ -18267,15 +18693,6 @@
 				id: "excessive_utilities:wind_mill"
 			}
 			random_bonus: 8
-			weight: 10.0f
-		}
-		{
-			id: "31D00FE1DE165647"
-			item: {
-				count: 1
-				id: "excessive_utilities:wireless_fe_battery"
-			}
-			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -18400,7 +18817,7 @@
 				count: 1
 				id: "expandeddelight:cranberry_cobbler"
 			}
-			random_bonus: 32
+			random_bonus: 33
 			weight: 10.0f
 		}
 		{
@@ -18413,12 +18830,30 @@
 			weight: 10.0f
 		}
 		{
+			id: "668D4A54C737B131"
+			item: {
+				count: 1
+				id: "expandeddelight:goat_cheese_wheel"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "6CCF761B24C77586"
 			item: {
 				count: 1
 				id: "expandeddelight:goat_milk_bottle"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "18DC148960826D2A"
+			item: {
+				count: 1
+				id: "expandeddelight:honeyed_goat_cheese_tart"
+			}
+			random_bonus: 37
 			weight: 10.0f
 		}
 		{
@@ -18827,87 +19262,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "61351B333BCF134B"
-			item: {
-				count: 1
-				id: "functionalstorage:acacia_1"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "3069A1EBA568B44F"
-			item: {
-				count: 1
-				id: "functionalstorage:acacia_2"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "52AEF2F2C9D78711"
-			item: {
-				count: 1
-				id: "functionalstorage:acacia_4"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "7665802F63DE54C9"
-			item: {
-				count: 1
-				id: "functionalstorage:birch_1"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "0C6188058B8C3EE7"
-			item: {
-				count: 1
-				id: "functionalstorage:birch_2"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "6A79FC4FD505D627"
-			item: {
-				count: 1
-				id: "functionalstorage:birch_4"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "20C501930963A5E5"
-			item: {
-				count: 1
-				id: "functionalstorage:cherry_1"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "1E0EA2648F82FBF4"
-			item: {
-				count: 1
-				id: "functionalstorage:cherry_2"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "57D827E19AB1EF6E"
-			item: {
-				count: 1
-				id: "functionalstorage:cherry_4"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
 			id: "37B73460C1A60BD4"
 			item: {
 				count: 1
@@ -18933,60 +19287,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "4332F900EF0C8BD4"
-			item: {
-				count: 1
-				id: "functionalstorage:crimson_1"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "7C82B4BF77D55799"
-			item: {
-				count: 1
-				id: "functionalstorage:crimson_2"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "1F37BCA5B50A9958"
-			item: {
-				count: 1
-				id: "functionalstorage:crimson_4"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "2DB250D3CD1F26C2"
-			item: {
-				count: 1
-				id: "functionalstorage:dark_oak_1"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "62AAC4DBCD609AA9"
-			item: {
-				count: 1
-				id: "functionalstorage:dark_oak_2"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "468F58A7376E4479"
-			item: {
-				count: 1
-				id: "functionalstorage:dark_oak_4"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
 			id: "03713D13C0752031"
 			item: {
 				count: 1
@@ -18996,93 +19296,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "4D668B561DA5E491"
-			item: {
-				count: 1
-				id: "functionalstorage:fluid_1"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "2FC78CE709E4F721"
-			item: {
-				count: 1
-				id: "functionalstorage:fluid_2"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "6FF7F43BE70963BD"
-			item: {
-				count: 1
-				id: "functionalstorage:fluid_4"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "1E399F8BBD930A36"
-			item: {
-				count: 1
-				id: "functionalstorage:framed_1"
-			}
-			random_bonus: 23
-			weight: 10.0f
-		}
-		{
-			id: "795428EC62982C89"
-			item: {
-				count: 1
-				id: "functionalstorage:framed_2"
-			}
-			random_bonus: 52
-			weight: 10.0f
-		}
-		{
-			id: "2F8FC8B5A72D82E1"
-			item: {
-				count: 1
-				id: "functionalstorage:framed_4"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
 			id: "495F7785A3AB2096"
 			item: {
 				count: 1
 				id: "functionalstorage:framed_controller_extension"
 			}
 			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "33A599BEDE61F6AE"
-			item: {
-				count: 1
-				id: "functionalstorage:framed_fluid_1"
-			}
-			random_bonus: 22
-			weight: 10.0f
-		}
-		{
-			id: "0B3DF192E4569F36"
-			item: {
-				count: 1
-				id: "functionalstorage:framed_fluid_2"
-			}
-			random_bonus: 47
-			weight: 10.0f
-		}
-		{
-			id: "036D635DB05A3996"
-			item: {
-				count: 1
-				id: "functionalstorage:framed_fluid_4"
-			}
-			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -19101,87 +19320,6 @@
 				id: "functionalstorage:iron_downgrade"
 			}
 			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "6327196F37AA89BC"
-			item: {
-				count: 1
-				id: "functionalstorage:jungle_1"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "63003E5FE880835B"
-			item: {
-				count: 1
-				id: "functionalstorage:jungle_2"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "53CF4C169C228892"
-			item: {
-				count: 1
-				id: "functionalstorage:jungle_4"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "5E508C18CA9D46FF"
-			item: {
-				count: 1
-				id: "functionalstorage:mangrove_1"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "494A27B3325F26FB"
-			item: {
-				count: 1
-				id: "functionalstorage:mangrove_2"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "3244F807CCA2A67F"
-			item: {
-				count: 1
-				id: "functionalstorage:mangrove_4"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "0920B966C392F57B"
-			item: {
-				count: 1
-				id: "functionalstorage:oak_1"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "0046D7AC4E230CF4"
-			item: {
-				count: 1
-				id: "functionalstorage:oak_2"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "0AC4C583AAEC001B"
-			item: {
-				count: 1
-				id: "functionalstorage:oak_4"
-			}
-			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -19212,33 +19350,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "191F92F7467AD396"
-			item: {
-				count: 1
-				id: "functionalstorage:spruce_1"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "48756B90396FD141"
-			item: {
-				count: 1
-				id: "functionalstorage:spruce_2"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "3CCE1FFD2A730728"
-			item: {
-				count: 1
-				id: "functionalstorage:spruce_4"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
 			id: "7E60CBD3F341B8A7"
 			item: {
 				count: 1
@@ -19253,34 +19364,7 @@
 				count: 1
 				id: "functionalstorage:void_upgrade"
 			}
-			random_bonus: 30
-			weight: 10.0f
-		}
-		{
-			id: "6A7350EFEBDD0023"
-			item: {
-				count: 1
-				id: "functionalstorage:warped_1"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "0FCBF7A39493ECC5"
-			item: {
-				count: 1
-				id: "functionalstorage:warped_2"
-			}
-			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "7EEE0C813B3EAC82"
-			item: {
-				count: 1
-				id: "functionalstorage:warped_4"
-			}
-			random_bonus: 63
+			random_bonus: 25
 			weight: 10.0f
 		}
 		{
@@ -19363,6 +19447,451 @@
 			weight: 10.0f
 		}
 		{
+			id: "0CE843F1FAC7F014"
+			item: {
+				count: 1
+				id: "geore:aluminum_shard"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "031CDE2E1E2AB1B3"
+			item: {
+				count: 1
+				id: "geore:aluminum_spyglass"
+			}
+			random_bonus: 13
+			weight: 10.0f
+		}
+		{
+			id: "04BEDE6AA6B38FD7"
+			item: {
+				count: 1
+				id: "geore:black_quartz_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "286349947CD18BBF"
+			item: {
+				count: 1
+				id: "geore:black_quartz_shard"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "0748F943406872EA"
+			item: {
+				count: 1
+				id: "geore:black_quartz_spyglass"
+			}
+			random_bonus: 19
+			weight: 10.0f
+		}
+		{
+			id: "6926021BD989586E"
+			item: {
+				count: 1
+				id: "geore:coal_block"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "65F5610B0145A1DE"
+			item: {
+				count: 1
+				id: "geore:coal_shard"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "6B076645BBB50D24"
+			item: {
+				count: 1
+				id: "geore:coal_spyglass"
+			}
+			random_bonus: 13
+			weight: 10.0f
+		}
+		{
+			id: "6EE9D1A7AC731E93"
+			item: {
+				count: 1
+				id: "geore:copper_block"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "3788B1F1A440BB1C"
+			item: {
+				count: 1
+				id: "geore:copper_shard"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "627CD425630C3BB1"
+			item: {
+				count: 1
+				id: "geore:copper_spyglass"
+			}
+			random_bonus: 13
+			weight: 10.0f
+		}
+		{
+			id: "2ACACFC4736AA8EF"
+			item: {
+				count: 1
+				id: "geore:gold_shard"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "49DCBF79B5755333"
+			item: {
+				count: 1
+				id: "geore:gold_spyglass"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "530BF8F0E64E6BDC"
+			item: {
+				count: 1
+				id: "geore:iron_block"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "42EF47966128D24A"
+			item: {
+				count: 1
+				id: "geore:iron_shard"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "4EF353C02714749B"
+			item: {
+				count: 1
+				id: "geore:iron_spyglass"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "365DD2D3CF7AD461"
+			item: {
+				count: 1
+				id: "geore:lapis_block"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "54E4A7592CCCD198"
+			item: {
+				count: 1
+				id: "geore:lapis_shard"
+			}
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "68E2E5A63FCE342E"
+			item: {
+				count: 1
+				id: "geore:lapis_spyglass"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "36CE872CACEB3E08"
+			item: {
+				count: 1
+				id: "geore:lead_shard"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "2DB44405526D6886"
+			item: {
+				count: 1
+				id: "geore:lead_spyglass"
+			}
+			random_bonus: 6
+			weight: 10.0f
+		}
+		{
+			id: "0B53FD6FD3101B49"
+			item: {
+				count: 1
+				id: "geore:nickel_shard"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "7592EE0D865D299B"
+			item: {
+				count: 1
+				id: "geore:nickel_spyglass"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "50E52FB6CCCFD85B"
+			item: {
+				count: 1
+				id: "geore:osmium_shard"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "5001828FD3A35EDA"
+			item: {
+				count: 1
+				id: "geore:osmium_spyglass"
+			}
+			random_bonus: 6
+			weight: 10.0f
+		}
+		{
+			id: "778FCAF5CB44F97D"
+			item: {
+				count: 1
+				id: "geore:platinum_shard"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "42B4127196CE2796"
+			item: {
+				count: 1
+				id: "geore:platinum_spyglass"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "5221BE1A296F3396"
+			item: {
+				count: 1
+				id: "geore:quartz_block"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "136AD998D6E58496"
+			item: {
+				count: 1
+				id: "geore:quartz_shard"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "5E65016239FA2492"
+			item: {
+				count: 1
+				id: "geore:quartz_spyglass"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "4B624407BA1C9479"
+			item: {
+				count: 1
+				id: "geore:redstone_block"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "7786CB38CAE1E54E"
+			item: {
+				count: 1
+				id: "geore:redstone_shard"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "780AF331EB8089BF"
+			item: {
+				count: 1
+				id: "geore:redstone_spyglass"
+			}
+			random_bonus: 16
+			weight: 10.0f
+		}
+		{
+			id: "26ED8B25E82B5E21"
+			item: {
+				count: 1
+				id: "geore:ruby_shard"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "0A3124119A3A1A4B"
+			item: {
+				count: 1
+				id: "geore:ruby_spyglass"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "56A69BF05DDE5E3B"
+			item: {
+				count: 1
+				id: "geore:sapphire_shard"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "1707BBFE2451A948"
+			item: {
+				count: 1
+				id: "geore:sapphire_spyglass"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "2309E653496E55EC"
+			item: {
+				count: 1
+				id: "geore:silver_shard"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "5E5FF4EBE9AF1D5A"
+			item: {
+				count: 1
+				id: "geore:silver_spyglass"
+			}
+			random_bonus: 6
+			weight: 10.0f
+		}
+		{
+			id: "18CA62E8AE2C5E16"
+			item: {
+				count: 1
+				id: "geore:tin_shard"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "47C7CE19488BCE21"
+			item: {
+				count: 1
+				id: "geore:tin_spyglass"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "0BE2349332AB2D3C"
+			item: {
+				count: 1
+				id: "geore:topaz_shard"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "62B4458485674581"
+			item: {
+				count: 1
+				id: "geore:topaz_spyglass"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "68892D4F0D6B1D9C"
+			item: {
+				count: 1
+				id: "geore:tungsten_block"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "6E82B4409A28BAAB"
+			item: {
+				count: 1
+				id: "geore:tungsten_shard"
+			}
+			random_bonus: 14
+			weight: 10.0f
+		}
+		{
+			id: "69CCC4E05C0818B2"
+			item: {
+				count: 1
+				id: "geore:tungsten_spyglass"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "7D4480D74B314291"
+			item: {
+				count: 1
+				id: "geore:uranium_shard"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "58A863C680B38F7D"
+			item: {
+				count: 1
+				id: "geore:uranium_spyglass"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "52F2EF8C023C974B"
+			item: {
+				count: 1
+				id: "geore:zinc_shard"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "6EEA701DFF05CCA8"
+			item: {
+				count: 1
+				id: "geore:zinc_spyglass"
+			}
+			random_bonus: 13
+			weight: 10.0f
+		}
+		{
 			id: "41BE3F5B60740D2B"
 			item: {
 				count: 1
@@ -19403,7 +19932,7 @@
 				count: 1
 				id: "hostilenetworks:deep_learner"
 			}
-			random_bonus: 6
+			random_bonus: 11
 			weight: 10.0f
 		}
 		{
@@ -19632,6 +20161,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "788939DE691E1728"
+			item: {
+				count: 1
+				id: "immersiveengineering:bannerpattern_hammer"
+			}
+			random_bonus: 8
+			weight: 10.0f
+		}
+		{
 			id: "30DC7AC16CAB7B03"
 			item: {
 				count: 1
@@ -19665,6 +20203,15 @@
 				id: "immersiveengineering:bannerpattern_windmill"
 			}
 			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "0AD66183A07DD485"
+			item: {
+				count: 1
+				id: "immersiveengineering:bannerpattern_wirecutter"
+			}
+			random_bonus: 17
 			weight: 10.0f
 		}
 		{
@@ -19718,7 +20265,7 @@
 				count: 1
 				id: "immersiveengineering:breaker_switch"
 			}
-			random_bonus: 20
+			random_bonus: 37
 			weight: 10.0f
 		}
 		{
@@ -19835,34 +20382,7 @@
 				count: 1
 				id: "immersiveengineering:cagelamp"
 			}
-			random_bonus: 7
-			weight: 10.0f
-		}
-		{
-			id: "792AF47368E15CA4"
-			item: {
-				count: 1
-				id: "immersiveengineering:capacitor_hv"
-			}
-			random_bonus: 23
-			weight: 10.0f
-		}
-		{
-			id: "28DAB1C7599B50D2"
-			item: {
-				count: 1
-				id: "immersiveengineering:capacitor_lv"
-			}
-			random_bonus: 4
-			weight: 10.0f
-		}
-		{
-			id: "24BD9F76147CDA13"
-			item: {
-				count: 1
-				id: "immersiveengineering:capacitor_mv"
-			}
-			random_bonus: 1
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -20087,7 +20607,7 @@
 				count: 1
 				id: "immersiveengineering:coil_lv"
 			}
-			random_bonus: 6
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -20204,7 +20724,7 @@
 				count: 1
 				id: "immersiveengineering:connector_bundled"
 			}
-			random_bonus: 14
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -20213,7 +20733,7 @@
 				count: 1
 				id: "immersiveengineering:connector_hv"
 			}
-			random_bonus: 33
+			random_bonus: 53
 			weight: 10.0f
 		}
 		{
@@ -20231,7 +20751,7 @@
 				count: 1
 				id: "immersiveengineering:connector_lv"
 			}
-			random_bonus: 33
+			random_bonus: 53
 			weight: 10.0f
 		}
 		{
@@ -20249,7 +20769,7 @@
 				count: 1
 				id: "immersiveengineering:connector_mv"
 			}
-			random_bonus: 11
+			random_bonus: 13
 			weight: 10.0f
 		}
 		{
@@ -20258,7 +20778,7 @@
 				count: 1
 				id: "immersiveengineering:connector_mv_relay"
 			}
-			random_bonus: 37
+			random_bonus: 42
 			weight: 10.0f
 		}
 		{
@@ -20267,7 +20787,7 @@
 				count: 1
 				id: "immersiveengineering:connector_probe"
 			}
-			random_bonus: 6
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -20276,7 +20796,7 @@
 				count: 1
 				id: "immersiveengineering:connector_redstone"
 			}
-			random_bonus: 60
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -20549,6 +21069,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "1940354C5A107934"
+			item: {
+				count: 1
+				id: "immersiveengineering:fluorescent_tube"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
 			id: "6FDD2E0FDC561C20"
 			item: {
 				count: 1
@@ -20573,6 +21102,24 @@
 				id: "immersiveengineering:glider"
 			}
 			random_bonus: 8
+			weight: 10.0f
+		}
+		{
+			id: "69693C208B52C088"
+			item: {
+				count: 1
+				id: "immersiveengineering:graphite_electrode"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "60C3325AEAA60CEC"
+			item: {
+				count: 1
+				id: "immersiveengineering:grindingdisk"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -20714,7 +21261,7 @@
 				count: 1
 				id: "immersiveengineering:logic_unit"
 			}
-			random_bonus: 1
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -20723,7 +21270,7 @@
 				count: 1
 				id: "immersiveengineering:machine_interface"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -20817,12 +21364,57 @@
 			weight: 10.0f
 		}
 		{
+			id: "7871A61C1A95F99E"
+			item: {
+				count: 1
+				id: "immersiveengineering:mold_gear"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
 			id: "3F97D09F62BAB7C5"
 			item: {
 				count: 1
 				id: "immersiveengineering:mold_packing_4"
 			}
 			random_bonus: 28
+			weight: 10.0f
+		}
+		{
+			id: "6A9045C98908F86F"
+			item: {
+				count: 1
+				id: "immersiveengineering:mold_packing_9"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "00CF934810FD2091"
+			item: {
+				count: 1
+				id: "immersiveengineering:mold_rod"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "44AE5B5C7C5BB040"
+			item: {
+				count: 1
+				id: "immersiveengineering:mold_unpacking"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "134D3ECA4629A0D7"
+			item: {
+				count: 1
+				id: "immersiveengineering:mold_wire"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -20848,7 +21440,7 @@
 				count: 1
 				id: "immersiveengineering:powerpack"
 			}
-			random_bonus: 6
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -20884,7 +21476,7 @@
 				count: 1
 				id: "immersiveengineering:redstone_breaker"
 			}
-			random_bonus: 3
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -20893,7 +21485,7 @@
 				count: 1
 				id: "immersiveengineering:redstone_state_cell"
 			}
-			random_bonus: 10
+			random_bonus: 11
 			weight: 10.0f
 		}
 		{
@@ -21010,7 +21602,7 @@
 				count: 1
 				id: "immersiveengineering:sheetmetal_colored_blue"
 			}
-			random_bonus: 62
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -21019,7 +21611,7 @@
 				count: 1
 				id: "immersiveengineering:sheetmetal_colored_brown"
 			}
-			random_bonus: 58
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -21118,7 +21710,7 @@
 				count: 1
 				id: "immersiveengineering:sheetmetal_colored_yellow"
 			}
-			random_bonus: 62
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -21437,7 +22029,7 @@
 				count: 1
 				id: "immersiveengineering:toolupgrade_drill_waterproof"
 			}
-			random_bonus: 11
+			random_bonus: 12
 			weight: 10.0f
 		}
 		{
@@ -21446,7 +22038,7 @@
 				count: 1
 				id: "immersiveengineering:toolupgrade_powerpack_antenna"
 			}
-			random_bonus: 9
+			random_bonus: 10
 			weight: 10.0f
 		}
 		{
@@ -21500,7 +22092,7 @@
 				count: 1
 				id: "immersiveengineering:toolupgrade_revolver_bayonet"
 			}
-			random_bonus: 9
+			random_bonus: 10
 			weight: 10.0f
 		}
 		{
@@ -21518,7 +22110,7 @@
 				count: 1
 				id: "immersiveengineering:toolupgrade_revolver_magazine"
 			}
-			random_bonus: 5
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -21536,7 +22128,7 @@
 				count: 1
 				id: "immersiveengineering:toolupgrade_shield_magnet"
 			}
-			random_bonus: 3
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -21545,7 +22137,7 @@
 				count: 1
 				id: "immersiveengineering:toolupgrade_shield_shock"
 			}
-			random_bonus: 4
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -21625,7 +22217,7 @@
 				count: 1
 				id: "immersiveengineering:turntable"
 			}
-			random_bonus: 5
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -21742,7 +22334,7 @@
 				count: 1
 				id: "immersiveengineering:wirecoil_copper_ins"
 			}
-			random_bonus: 49
+			random_bonus: 57
 			weight: 10.0f
 		}
 		{
@@ -22028,7 +22620,7 @@
 				count: 1
 				id: "industrialforegoing:brown_laser_lens"
 			}
-			random_bonus: 49
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -22129,11 +22721,20 @@
 			weight: 10.0f
 		}
 		{
+			id: "3313601A8F4E46C3"
+			item: {
+				count: 1
+				id: "industrialforegoing:fluid_collector"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "735AC7A9F5D93839"
 			item: {
 				count: 1
 				id: "industrialforegoing:fluid_placer"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -22274,6 +22875,7 @@
 				count: 1
 				id: "industrialforegoing:plant_sower"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -22389,6 +22991,7 @@
 				count: 1
 				id: "industrialforegoing:sewage_composter"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -22397,6 +23000,7 @@
 				count: 1
 				id: "industrialforegoing:sewer"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -22405,6 +23009,7 @@
 				count: 1
 				id: "industrialforegoing:spores_recreator"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -22422,6 +23027,7 @@
 				count: 1
 				id: "industrialforegoing:water_condensator"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -22466,7 +23072,51 @@
 				count: 1
 				id: "industrialforegoingsouls:soul_surge"
 			}
-			random_bonus: 3
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "2B7C515A9187CDCC"
+			item: {
+				count: 1
+				id: "integratedcrafting:part_crafting_writer"
+			}
+			random_bonus: 19
+			weight: 10.0f
+		}
+		{
+			id: "65455E771CDF9A96"
+			item: {
+				count: 1
+				id: "integratedcrafting:part_interface_crafting"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "2727CEA0A0801478"
+			item: {
+				count: 1
+				id: "integrateddynamics:cable"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "078198CD91A6B3C5"
+			item: {
+				count: 1
+				id: "integrateddynamics:crystalized_menril_block"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "09AAE0E855A0758F"
+			item: {
+				count: 1
+				id: "integrateddynamics:crystalized_menril_chunk"
+			}
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -22479,12 +23129,219 @@
 			weight: 10.0f
 		}
 		{
+			id: "5E875AC039E4FF0B"
+			item: {
+				count: 1
+				id: "integrateddynamics:facade"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "32E52FD06EF2621D"
+			item: {
+				count: 1
+				id: "integrateddynamics:labeller"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "5EC4E1E17AFFC229"
+			item: {
+				count: 1
+				id: "integrateddynamics:logic_programmer"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "57CED61EB671177D"
+			item: {
+				count: 1
+				id: "integrateddynamics:materializer"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
 			id: "60896386AB44E65B"
 			item: {
 				count: 1
 				id: "integrateddynamics:menril_torch"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "4B36ACD5FF820631"
+			item: {
+				count: 1
+				id: "integrateddynamics:on_the_dynamics_of_integration"
+			}
+			random_bonus: 8
+			weight: 10.0f
+		}
+		{
+			id: "3BAB76B632E8E0C6"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_audio_reader"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "1723F45DD8EBB066"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_audio_writer"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "3EB4EA3E5EE61F65"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_block_reader"
+			}
+			random_bonus: 25
+			weight: 10.0f
+		}
+		{
+			id: "17B42E0A05187770"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_connector_mono_directional"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "691C91ED80EF3F09"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_effect_writer"
+			}
+			random_bonus: 19
+			weight: 10.0f
+		}
+		{
+			id: "06660FEF56E2C589"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_entity_reader"
+			}
+			random_bonus: 14
+			weight: 10.0f
+		}
+		{
+			id: "7523A9000B711B65"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_entity_writer"
+			}
+			random_bonus: 14
+			weight: 10.0f
+		}
+		{
+			id: "005A2D150B38C5EC"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_extradimensional_reader"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "4DEB2C5F22347080"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_fluid_reader"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "0CA326B71D4ED071"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_inventory_reader"
+			}
+			random_bonus: 16
+			weight: 10.0f
+		}
+		{
+			id: "4CF8F42B3CFD0872"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_inventory_writer"
+			}
+			random_bonus: 16
+			weight: 10.0f
+		}
+		{
+			id: "13EF34BF39745C25"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_machine_reader"
+			}
+			random_bonus: 6
+			weight: 10.0f
+		}
+		{
+			id: "756FD1A0432FC602"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_machine_writer"
+			}
+			random_bonus: 6
+			weight: 10.0f
+		}
+		{
+			id: "612FBD2746F8BC8D"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_network_reader"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "55B12DDCC6EBB52F"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_redstone_reader"
+			}
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "6A9886BB01E6D6D3"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_redstone_writer"
+			}
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "25B67698BA77F1C5"
+			item: {
+				count: 1
+				id: "integrateddynamics:part_world_reader"
+			}
+			random_bonus: 18
+			weight: 10.0f
+		}
+		{
+			id: "558D1D5D97AFA200"
+			item: {
+				count: 1
+				id: "integrateddynamics:portable_logic_programmer"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -22503,6 +23360,200 @@
 				id: "integrateddynamics:squeezer"
 			}
 			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "19AA73ED37A4A95E"
+			item: {
+				count: 1
+				id: "integrateddynamics:variable"
+			}
+			random_bonus: 62
+			weight: 10.0f
+		}
+		{
+			id: "59B2924923E45B1E"
+			item: {
+				count: 1
+				id: "integrateddynamics:variable_transformer_input"
+			}
+			random_bonus: 26
+			weight: 10.0f
+		}
+		{
+			id: "1DE1F94C7DADD9FE"
+			item: {
+				count: 1
+				id: "integrateddynamics:variable_transformer_output"
+			}
+			random_bonus: 26
+			weight: 10.0f
+		}
+		{
+			id: "69D6218209C28B37"
+			item: {
+				count: 1
+				id: "integrateddynamics:wrench"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "6E1F97C62AB7C852"
+			item: {
+				count: 1
+				id: "integratedmekanism:part_exporter_chemical"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "6A7E63C9CBA9E89D"
+			item: {
+				count: 1
+				id: "integratedmekanism:part_importer_chemical"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "27D62FEB6029F553"
+			item: {
+				count: 1
+				id: "integratedmekanism:part_interface_chemical"
+			}
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "3011A6B95D4CA4C0"
+			item: {
+				count: 1
+				id: "integratedmekanism:part_interface_filter_chemical"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "0EE210AEDEE81F12"
+			item: {
+				count: 1
+				id: "integratednbt:nbt_extractor"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "492F618A48DDEF99"
+			item: {
+				count: 1
+				id: "integratednbt:nbt_extractor_remote"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "0DE10F1BEED7C105"
+			item: {
+				count: 1
+				id: "integratedtunnels:part_exporter_energy"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "27FA082CB0EF790F"
+			item: {
+				count: 1
+				id: "integratedtunnels:part_exporter_fluid"
+			}
+			random_bonus: 6
+			weight: 10.0f
+		}
+		{
+			id: "3F73012E7DA778E2"
+			item: {
+				count: 1
+				id: "integratedtunnels:part_exporter_item"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "4427D9659A6A931F"
+			item: {
+				count: 1
+				id: "integratedtunnels:part_importer_energy"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "1AB55164446235C7"
+			item: {
+				count: 1
+				id: "integratedtunnels:part_importer_fluid"
+			}
+			random_bonus: 6
+			weight: 10.0f
+		}
+		{
+			id: "54168547EE42CE15"
+			item: {
+				count: 1
+				id: "integratedtunnels:part_importer_item"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "4CB818E1123CBD22"
+			item: {
+				count: 1
+				id: "integratedtunnels:part_interface_energy"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "618EFC8EE73A6316"
+			item: {
+				count: 1
+				id: "integratedtunnels:part_interface_filter_energy"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "01922F4C6E1D66DD"
+			item: {
+				count: 1
+				id: "integratedtunnels:part_interface_filter_fluid"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "35E3D43D5E27641A"
+			item: {
+				count: 1
+				id: "integratedtunnels:part_interface_filter_item"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "7AEC70CB0347DD7F"
+			item: {
+				count: 1
+				id: "integratedtunnels:part_interface_fluid"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "0EB07F80DD901C58"
+			item: {
+				count: 1
+				id: "integratedtunnels:part_interface_item"
+			}
+			random_bonus: 15
 			weight: 10.0f
 		}
 		{
@@ -22536,7 +23587,7 @@
 				count: 1
 				id: "ironfurnaces:augment_factory"
 			}
-			random_bonus: 9
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -22554,7 +23605,7 @@
 				count: 1
 				id: "ironfurnaces:augment_generator"
 			}
-			random_bonus: 12
+			random_bonus: 17
 			weight: 10.0f
 		}
 		{
@@ -22590,7 +23641,7 @@
 				count: 1
 				id: "ironfurnaces:heater"
 			}
-			random_bonus: 4
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -22617,7 +23668,7 @@
 				count: 1
 				id: "ironfurnaces:item_heater"
 			}
-			random_bonus: 6
+			random_bonus: 11
 			weight: 10.0f
 		}
 		{
@@ -22733,6 +23784,15 @@
 				id: "itemcollectors:basic_collector"
 			}
 			random_bonus: 48
+			weight: 10.0f
+		}
+		{
+			id: "67899B6D9AF554A8"
+			item: {
+				count: 1
+				id: "jumbofurnace:jumbo_furnace"
+			}
+			random_bonus: 24
 			weight: 10.0f
 		}
 		{
@@ -22983,7 +24043,7 @@
 				count: 1
 				id: "justdirethings:gooblock_tier1"
 			}
-			random_bonus: 35
+			random_bonus: 54
 			weight: 10.0f
 		}
 		{
@@ -22992,7 +24052,7 @@
 				count: 1
 				id: "justdirethings:gooblock_tier2"
 			}
-			random_bonus: 6
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -23280,10 +24340,37 @@
 			weight: 10.0f
 		}
 		{
+			id: "45F9C04B3647B977"
+			item: {
+				count: 1
+				id: "justdynathings:echoing_budding_black_quartz"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
 			id: "7AF8B60272A5EB0C"
 			item: {
 				count: 1
 				id: "justdynathings:echoing_budding_certus"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "4664D313508EA218"
+			item: {
+				count: 1
+				id: "justdynathings:echoing_budding_coal"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "450D4348D6B20041"
+			item: {
+				count: 1
+				id: "justdynathings:echoing_budding_copper"
 			}
 			random_bonus: 1
 			weight: 10.0f
@@ -23295,6 +24382,33 @@
 				id: "justdynathings:echoing_budding_entro"
 			}
 			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "082A428D9E2B5F4F"
+			item: {
+				count: 1
+				id: "justdynathings:echoing_budding_iron"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "3AE16FB401B369B2"
+			item: {
+				count: 1
+				id: "justdynathings:echoing_budding_quartz"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "44C24204AB09C373"
+			item: {
+				count: 1
+				id: "justdynathings:echoing_budding_redstone"
+			}
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -23467,7 +24581,7 @@
 				count: 1
 				id: "laserio:filter_count"
 			}
-			random_bonus: 8
+			random_bonus: 14
 			weight: 10.0f
 		}
 		{
@@ -23543,15 +24657,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "42A339AFA64759A6"
-			item: {
-				count: 1
-				id: "little_big_redstone:battery"
-			}
-			random_bonus: 12
-			weight: 10.0f
-		}
-		{
 			id: "75720994427482DE"
 			item: {
 				count: 1
@@ -23620,7 +24725,7 @@
 				count: 1
 				id: "little_big_redstone:brown_logic_array"
 			}
-			random_bonus: 1
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -23629,7 +24734,7 @@
 				count: 1
 				id: "little_big_redstone:brown_sticky_note"
 			}
-			random_bonus: 42
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -23853,7 +24958,7 @@
 				count: 1
 				id: "little_big_redstone:pulse_throttler"
 			}
-			random_bonus: 9
+			random_bonus: 18
 			weight: 10.0f
 		}
 		{
@@ -24226,37 +25331,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "04E8ABB40D4FDAA4"
-			item: {
-				count: 1
-				id: "mekanism:advanced_bin"
-			}
-			random_bonus: 2
-			weight: 10.0f
-		}
-		{
-			id: "3D11114A318F59DD"
-			item: {
-				count: 1
-				id: "mekanism:advanced_chemical_tank"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "62C8EA9AEEB0A587"
 			item: {
 				count: 1
 				id: "mekanism:advanced_control_circuit"
 			}
 			random_bonus: 8
-			weight: 10.0f
-		}
-		{
-			id: "0EA69EB147C5AA8D"
-			item: {
-				count: 1
-				id: "mekanism:advanced_fluid_tank"
-			}
 			weight: 10.0f
 		}
 		{
@@ -24340,63 +25420,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "564B2114B258DDC4"
-			item: {
-				count: 1
-				id: "mekanism:basic_bin"
-			}
-			random_bonus: 7
-			weight: 10.0f
-		}
-		{
-			id: "554173E5F0ACEFE8"
-			item: {
-				count: 1
-				id: "mekanism:basic_chemical_tank"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
 			id: "5FA41091FB73711B"
 			item: {
 				count: 1
 				id: "mekanism:basic_control_circuit"
 			}
 			random_bonus: 9
-			weight: 10.0f
-		}
-		{
-			id: "746322E93A55DF8A"
-			item: {
-				count: 1
-				id: "mekanism:basic_crushing_factory"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "591FF3ADAB2CAE34"
-			item: {
-				count: 1
-				id: "mekanism:basic_enriching_factory"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "31534CA147CA0206"
-			item: {
-				count: 1
-				id: "mekanism:basic_fluid_tank"
-			}
-			random_bonus: 3
-			weight: 10.0f
-		}
-		{
-			id: "0CA68398E36A3BD9"
-			item: {
-				count: 1
-				id: "mekanism:basic_infusing_factory"
-			}
 			weight: 10.0f
 		}
 		{
@@ -24427,22 +25456,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "6D852DD2D3B747AA"
-			item: {
-				count: 1
-				id: "mekanism:basic_sawing_factory"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "58BF3A5BE72F8003"
-			item: {
-				count: 1
-				id: "mekanism:basic_smelting_factory"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "285AD822DBB0A7C9"
 			item: {
 				count: 1
@@ -24465,6 +25478,24 @@
 			item: {
 				count: 1
 				id: "mekanism:basic_universal_cable"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "0EB2CD1E16FA46FE"
+			item: {
+				count: 1
+				id: "mekanism:bio_fuel"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5148B7AD34E92A13"
+			item: {
+				count: 1
+				id: "mekanism:block_bio_fuel"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -24503,15 +25534,6 @@
 				id: "mekanism:canteen"
 			}
 			random_bonus: 4
-			weight: 10.0f
-		}
-		{
-			id: "5DB5031195A51FAF"
-			item: {
-				count: 1
-				id: "mekanism:cardboard_box"
-			}
-			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -24646,15 +25668,6 @@
 				id: "mekanism:dye_base"
 			}
 			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "5A5178FD7EAA1B6F"
-			item: {
-				count: 1
-				id: "mekanism:dynamic_tank"
-			}
-			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -25323,15 +26336,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "499A3A5C937730EC"
-			item: {
-				count: 1
-				id: "mekanismengineering:guide_book"
-			}
-			random_bonus: 29
-			weight: 10.0f
-		}
-		{
 			id: "502F3B6BCCD348E7"
 			item: {
 				count: 1
@@ -25574,6 +26578,7 @@
 				count: 1
 				id: "mekmm:cnc_stamper"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -25591,6 +26596,15 @@
 				count: 1
 				id: "mekmm:recycler"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "7A1A18C990E9B296"
+			item: {
+				count: 1
+				id: "mekmm:reflector"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -25625,15 +26639,6 @@
 				count: 1
 				id: "mffs:anti_spawn_module"
 			}
-			weight: 10.0f
-		}
-		{
-			id: "2EC9D7FEF4291EDC"
-			item: {
-				count: 1
-				id: "mffs:battery"
-			}
-			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -26357,6 +27362,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "3A987D111144069F"
+			item: {
+				count: 1
+				id: "minecolonies:composted_dirt"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "7F5491D42AFE7061"
 			item: {
 				count: 1
@@ -26397,6 +27411,15 @@
 			item: {
 				count: 1
 				id: "minecolonies:large_empty_bottle"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "00C2855C376C5A91"
+			item: {
+				count: 1
+				id: "minecolonies:large_milk_bottle"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -26500,15 +27523,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "5894A7765043C847"
-			item: {
-				count: 1
-				id: "minecolonies:questlog"
-			}
-			random_bonus: 37
-			weight: 10.0f
-		}
-		{
 			id: "488F23EE685DF35B"
 			item: {
 				count: 1
@@ -26568,7 +27582,7 @@
 				count: 1
 				id: "minecolonies:supplychestdeployer"
 			}
-			random_bonus: 63
+			random_bonus: 43
 			weight: 10.0f
 		}
 		{
@@ -26644,14 +27658,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "6CB9FE2FF8822955"
-			item: {
-				count: 1
-				id: "mob_grinding_utils:jumbo_tank"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "24B623CFB8D45A6E"
 			item: {
 				count: 1
@@ -26710,15 +27716,6 @@
 				count: 1
 				id: "mob_grinding_utils:spikes"
 			}
-			weight: 10.0f
-		}
-		{
-			id: "5ACB5594682ED41D"
-			item: {
-				count: 1
-				id: "mob_grinding_utils:tank"
-			}
-			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -26859,7 +27856,7 @@
 				count: 1
 				id: "mobflowutilities:radius_increase_module"
 			}
-			random_bonus: 1
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -26931,7 +27928,7 @@
 				count: 1
 				id: "modularrouters:camouflage_upgrade"
 			}
-			random_bonus: 11
+			random_bonus: 12
 			weight: 10.0f
 		}
 		{
@@ -26940,7 +27937,7 @@
 				count: 1
 				id: "modularrouters:detector_module"
 			}
-			random_bonus: 8
+			random_bonus: 15
 			weight: 10.0f
 		}
 		{
@@ -26992,7 +27989,7 @@
 				count: 1
 				id: "modularrouters:extruder_module_2"
 			}
-			random_bonus: 37
+			random_bonus: 29
 			weight: 10.0f
 		}
 		{
@@ -27091,7 +28088,7 @@
 				count: 1
 				id: "modularrouters:puller_module_1"
 			}
-			random_bonus: 10
+			random_bonus: 19
 			weight: 10.0f
 		}
 		{
@@ -27100,7 +28097,7 @@
 				count: 1
 				id: "modularrouters:puller_module_2"
 			}
-			random_bonus: 10
+			random_bonus: 19
 			weight: 10.0f
 		}
 		{
@@ -27109,7 +28106,7 @@
 				count: 1
 				id: "modularrouters:pushing_augment"
 			}
-			random_bonus: 5
+			random_bonus: 13
 			weight: 10.0f
 		}
 		{
@@ -27145,7 +28142,7 @@
 				count: 1
 				id: "modularrouters:regulator_augment"
 			}
-			random_bonus: 2
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -27302,6 +28299,51 @@
 			weight: 10.0f
 		}
 		{
+			id: "630EE20D5CB10036"
+			item: {
+				count: 1
+				id: "more_immersive_wires:id_coil"
+			}
+			random_bonus: 8
+			weight: 10.0f
+		}
+		{
+			id: "21FBB502BB2803C8"
+			item: {
+				count: 1
+				id: "more_immersive_wires:id_connector"
+			}
+			random_bonus: 17
+			weight: 10.0f
+		}
+		{
+			id: "52C1AD8B050BE3BE"
+			item: {
+				count: 1
+				id: "more_immersive_wires:id_relay"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "1EC3F18E89E86F0A"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:azure_silver_ingot"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "5F72FDBFE27E91E3"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:azure_silver_nugget"
+			}
+			random_bonus: 23
+			weight: 10.0f
+		}
+		{
 			id: "4F09EFBF7A31AA7E"
 			item: {
 				count: 1
@@ -27316,6 +28358,41 @@
 				id: "moremekanismprocessing:calorite_nugget"
 			}
 			random_bonus: 11
+			weight: 10.0f
+		}
+		{
+			id: "77B87158465ECA3D"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:clump_calorite"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "60E3E4F2C4E7B90C"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:clump_desh"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "51426C67E8E43392"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:clump_ostrum"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "3C559185D6321B93"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:clump_palladium"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -27337,6 +28414,59 @@
 			weight: 10.0f
 		}
 		{
+			id: "106346D26611C76A"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:crimson_iron_ingot"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "0E1062A510C50909"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:crimson_iron_nugget"
+			}
+			random_bonus: 47
+			weight: 10.0f
+		}
+		{
+			id: "0BA50DDF2CC2F1DA"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:crystal_calorite"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "5D7E6283587CAA7C"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:crystal_desh"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "499EB9864803BDF9"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:crystal_ostrum"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "2C99750F4D565A10"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:crystal_palladium"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
 			id: "5031AE00279AAAFE"
 			item: {
 				count: 1
@@ -27352,6 +28482,41 @@
 				id: "moremekanismprocessing:desh_nugget"
 			}
 			random_bonus: 47
+			weight: 10.0f
+		}
+		{
+			id: "3554C10D9563619C"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:dirty_dust_calorite"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "54799D1F7F5C9210"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:dirty_dust_desh"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "7723233032E0EC1C"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:dirty_dust_ostrum"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "590B0793901809AB"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:dirty_dust_palladium"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -27382,12 +28547,47 @@
 			weight: 10.0f
 		}
 		{
+			id: "78091B8E50C478C6"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:dust_azure_silver"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "7A869E13A4147EF8"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:dust_calorite"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "71C543D0666AD606"
 			item: {
 				count: 1
 				id: "moremekanismprocessing:dust_cobalt"
 			}
 			random_bonus: 12
+			weight: 10.0f
+		}
+		{
+			id: "6E8665F247E0B994"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:dust_crimson_iron"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "410F64BB0EF7F9C2"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:dust_desh"
+			}
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -27400,12 +28600,39 @@
 			weight: 10.0f
 		}
 		{
+			id: "2545E02A184F1C4D"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:dust_electrotine"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "0D9B71B5FF7776F7"
 			item: {
 				count: 1
 				id: "moremekanismprocessing:dust_niter"
 			}
 			random_bonus: 36
+			weight: 10.0f
+		}
+		{
+			id: "55EAB45795BCB7D8"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:dust_ostrum"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "3AADDE370ECAAA6E"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:dust_palladium"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -27424,6 +28651,15 @@
 				id: "moremekanismprocessing:dust_tungsten"
 			}
 			random_bonus: 14
+			weight: 10.0f
+		}
+		{
+			id: "0DE82BF1DA277E79"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:gem_bort"
+			}
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -27481,6 +28717,59 @@
 			weight: 10.0f
 		}
 		{
+			id: "1E5593E6231D0F39"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:palladium_ingot"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "18FCE33E1BDA992C"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:palladium_nugget"
+			}
+			random_bonus: 23
+			weight: 10.0f
+		}
+		{
+			id: "24337E157DE6A80F"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:shard_calorite"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "4C952711917A1540"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:shard_desh"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "2AE4B67EFB96BBCC"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:shard_ostrum"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "7275AC8F57D36CE2"
+			item: {
+				count: 1
+				id: "moremekanismprocessing:shard_palladium"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
 			id: "07F420CEE7CF8893"
 			item: {
 				count: 1
@@ -27517,6 +28806,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "5EDA1457DA1C851F"
+			item: {
+				count: 1
+				id: "morered:bitwise_diode"
+			}
+			random_bonus: 13
+			weight: 10.0f
+		}
+		{
 			id: "4D4BCE8D4B2D72E1"
 			item: {
 				count: 1
@@ -27550,6 +28848,15 @@
 				id: "morered:diode"
 			}
 			random_bonus: 26
+			weight: 10.0f
+		}
+		{
+			id: "70AE87AC3BB26D88"
+			item: {
+				count: 1
+				id: "morered:hexidecrubrometer"
+			}
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -27621,7 +28928,7 @@
 				count: 1
 				id: "multipiston:multipistonblock"
 			}
-			random_bonus: 1
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -27856,12 +29163,21 @@
 			weight: 10.0f
 		}
 		{
-			id: "2B8D024ADA693041"
+			id: "0D851135E6239D3B"
 			item: {
 				count: 1
-				id: "oritech:basic_battery"
+				id: "oritech:advanced_computing_engine"
 			}
-			random_bonus: 3
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "6FAA3A27F76FA2CB"
+			item: {
+				count: 1
+				id: "oritech:biomass_block"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -27880,6 +29196,15 @@
 				id: "oritech:biosteel_dust"
 			}
 			random_bonus: 42
+			weight: 10.0f
+		}
+		{
+			id: "0A9671977B9B5358"
+			item: {
+				count: 1
+				id: "oritech:camo_paint"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -28303,7 +29628,7 @@
 				count: 1
 				id: "oritech:machine_redstone_addon"
 			}
-			random_bonus: 3
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -28489,7 +29814,7 @@
 				count: 1
 				id: "oritech:raw_silicon"
 			}
-			random_bonus: 62
+			random_bonus: 31
 			weight: 10.0f
 		}
 		{
@@ -28507,7 +29832,7 @@
 				count: 1
 				id: "oritech:reactor_condenser"
 			}
-			random_bonus: 40
+			random_bonus: 41
 			weight: 10.0f
 		}
 		{
@@ -28600,6 +29925,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "79CFFBF4960894D1"
+			item: {
+				count: 1
+				id: "oritech:silicon_wafer"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "06A548783D9C7E5D"
 			item: {
 				count: 1
@@ -28644,6 +29978,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "63A527EE3DDF4656"
+			item: {
+				count: 1
+				id: "oritech:small_uranium_pellet"
+			}
+			random_bonus: 6
+			weight: 10.0f
+		}
+		{
 			id: "13878EBF6214CE00"
 			item: {
 				count: 1
@@ -28667,6 +30010,15 @@
 				count: 1
 				id: "oritech:steam_boiler_addon"
 			}
+			weight: 10.0f
+		}
+		{
+			id: "2FCFBCF9B53ACCF9"
+			item: {
+				count: 1
+				id: "oritech:still_biofuel_bucket"
+			}
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -28954,7 +30306,7 @@
 				count: 1
 				id: "pamhc2trees:gooseberry_sapling"
 			}
-			random_bonus: 33
+			random_bonus: 35
 			weight: 10.0f
 		}
 		{
@@ -29025,6 +30377,15 @@
 			item: {
 				count: 1
 				id: "pamhc2trees:mango_sapling"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "03B4763CA846B996"
+			item: {
+				count: 1
+				id: "pamhc2trees:maple_sapling"
 			}
 			random_bonus: 4
 			weight: 10.0f
@@ -29433,6 +30794,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "4DED0479CA8C70BD"
+			item: {
+				count: 1
+				id: "pneumaticcraft:bandage"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "042E4BFAB8EC41F2"
 			item: {
 				count: 1
@@ -29474,7 +30844,7 @@
 				count: 1
 				id: "pneumaticcraft:charging_module"
 			}
-			random_bonus: 7
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -29483,7 +30853,7 @@
 				count: 1
 				id: "pneumaticcraft:charging_station"
 			}
-			random_bonus: 34
+			random_bonus: 46
 			weight: 10.0f
 		}
 		{
@@ -29578,7 +30948,7 @@
 				count: 1
 				id: "pneumaticcraft:diagnostic_subroutine"
 			}
-			random_bonus: 35
+			random_bonus: 30
 			weight: 10.0f
 		}
 		{
@@ -29588,6 +30958,24 @@
 				id: "pneumaticcraft:dispenser_upgrade"
 			}
 			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "11D328B19F8DBCA4"
+			item: {
+				count: 1
+				id: "pneumaticcraft:drill_bit_compressed_iron"
+			}
+			random_bonus: 8
+			weight: 10.0f
+		}
+		{
+			id: "0958931F9FB03779"
+			item: {
+				count: 1
+				id: "pneumaticcraft:drill_bit_iron"
+			}
+			random_bonus: 12
 			weight: 10.0f
 		}
 		{
@@ -29614,7 +31002,7 @@
 				count: 1
 				id: "pneumaticcraft:elevator_caller"
 			}
-			random_bonus: 35
+			random_bonus: 39
 			weight: 10.0f
 		}
 		{
@@ -29736,7 +31124,7 @@
 				count: 1
 				id: "pneumaticcraft:inventory_upgrade"
 			}
-			random_bonus: 5
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -29841,7 +31229,7 @@
 				count: 1
 				id: "pneumaticcraft:module_expansion_card"
 			}
-			random_bonus: 26
+			random_bonus: 27
 			weight: 10.0f
 		}
 		{
@@ -29859,7 +31247,7 @@
 				count: 1
 				id: "pneumaticcraft:network_api"
 			}
-			random_bonus: 24
+			random_bonus: 30
 			weight: 10.0f
 		}
 		{
@@ -29868,7 +31256,7 @@
 				count: 1
 				id: "pneumaticcraft:network_data_storage"
 			}
-			random_bonus: 35
+			random_bonus: 30
 			weight: 10.0f
 		}
 		{
@@ -29877,7 +31265,7 @@
 				count: 1
 				id: "pneumaticcraft:network_io_port"
 			}
-			random_bonus: 26
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -29895,7 +31283,7 @@
 				count: 1
 				id: "pneumaticcraft:network_registry"
 			}
-			random_bonus: 27
+			random_bonus: 30
 			weight: 10.0f
 		}
 		{
@@ -30029,7 +31417,7 @@
 				count: 1
 				id: "pneumaticcraft:redstone_module"
 			}
-			random_bonus: 12
+			random_bonus: 17
 			weight: 10.0f
 		}
 		{
@@ -30065,7 +31453,16 @@
 				count: 1
 				id: "pneumaticcraft:reinforced_chest_kit"
 			}
-			random_bonus: 3
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "7D3C2DF6B226013E"
+			item: {
+				count: 1
+				id: "pneumaticcraft:reinforced_pressure_tube"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -30109,7 +31506,7 @@
 				count: 1
 				id: "pneumaticcraft:seismic_sensor"
 			}
-			random_bonus: 13
+			random_bonus: 19
 			weight: 10.0f
 		}
 		{
@@ -30119,15 +31516,6 @@
 				id: "pneumaticcraft:sentry_turret"
 			}
 			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "4357FEA7C4D56DA1"
-			item: {
-				count: 1
-				id: "pneumaticcraft:small_tank"
-			}
-			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -30180,7 +31568,7 @@
 				count: 1
 				id: "pneumaticcraft:stomp_upgrade"
 			}
-			random_bonus: 1
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -30277,7 +31665,7 @@
 				count: 1
 				id: "pneumaticcraft:universal_sensor"
 			}
-			random_bonus: 5
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -30339,7 +31727,7 @@
 				count: 1
 				id: "pocketstorage:psu_1"
 			}
-			random_bonus: 1
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -30348,24 +31736,7 @@
 				count: 1
 				id: "powah:aerial_pearl"
 			}
-			random_bonus: 11
-			weight: 10.0f
-		}
-		{
-			id: "3330E8218D4BDCEF"
-			item: {
-				count: 1
-				id: "powah:battery_basic"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "205022B55A1C3D2A"
-			item: {
-				count: 1
-				id: "powah:battery_starter"
-			}
-			random_bonus: 1
+			random_bonus: 12
 			weight: 10.0f
 		}
 		{
@@ -30446,6 +31817,7 @@
 				count: 1
 				id: "powah:capacitor_hardened"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -30512,31 +31884,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "7A85E51DDFF99731"
-			item: {
-				count: 1
-				id: "powah:ender_cell_basic"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "3B638B2A0BB684A6"
-			item: {
-				count: 1
-				id: "powah:ender_cell_blazing"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "640D3231A864BDEB"
-			item: {
-				count: 1
-				id: "powah:ender_cell_starter"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
 			id: "5846C7EF7E6DBB38"
 			item: {
 				count: 1
@@ -30577,7 +31924,7 @@
 				count: 1
 				id: "powah:energy_cable_basic"
 			}
-			random_bonus: 56
+			random_bonus: 57
 			weight: 10.0f
 		}
 		{
@@ -30586,7 +31933,7 @@
 				count: 1
 				id: "powah:energy_cable_blazing"
 			}
-			random_bonus: 14
+			random_bonus: 15
 			weight: 10.0f
 		}
 		{
@@ -30616,28 +31963,20 @@
 			weight: 10.0f
 		}
 		{
-			id: "566866773E398DB7"
-			item: {
-				count: 1
-				id: "powah:energy_cell_basic"
-			}
-			weight: 10.0f
-		}
-		{
-			id: "00D279499DC611ED"
-			item: {
-				count: 1
-				id: "powah:energy_cell_starter"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "43505C667BA1F7C1"
 			item: {
 				count: 1
 				id: "powah:energy_discharger_basic"
 			}
 			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "43C93F616C50FD9C"
+			item: {
+				count: 1
+				id: "powah:energy_discharger_blazing"
+			}
 			weight: 10.0f
 		}
 		{
@@ -30705,7 +32044,7 @@
 				count: 1
 				id: "powah:player_aerial_pearl"
 			}
-			random_bonus: 11
+			random_bonus: 12
 			weight: 10.0f
 		}
 		{
@@ -30911,6 +32250,7 @@
 				count: 1
 				id: "prettypipes:low_retrieval_module"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -30928,6 +32268,7 @@
 				count: 1
 				id: "prettypipes:medium_extraction_module"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -31079,7 +32420,7 @@
 				count: 1
 				id: "productivebees:blue_petrified_honey"
 			}
-			random_bonus: 25
+			random_bonus: 28
 			weight: 10.0f
 		}
 		{
@@ -31097,7 +32438,7 @@
 				count: 1
 				id: "productivebees:brown_petrified_honey"
 			}
-			random_bonus: 20
+			random_bonus: 28
 			weight: 10.0f
 		}
 		{
@@ -31808,7 +33149,7 @@
 				count: 1
 				id: "productivebees:green_petrified_honey"
 			}
-			random_bonus: 27
+			random_bonus: 28
 			weight: 10.0f
 		}
 		{
@@ -31888,7 +33229,7 @@
 				count: 1
 				id: "productivebees:lime_petrified_honey"
 			}
-			random_bonus: 26
+			random_bonus: 28
 			weight: 10.0f
 		}
 		{
@@ -31933,7 +33274,7 @@
 				count: 1
 				id: "productivebees:pink_petrified_honey"
 			}
-			random_bonus: 27
+			random_bonus: 28
 			weight: 10.0f
 		}
 		{
@@ -32013,7 +33354,16 @@
 				count: 1
 				id: "productivebees:yellow_petrified_honey"
 			}
-			random_bonus: 25
+			random_bonus: 28
+			weight: 10.0f
+		}
+		{
+			id: "4C297164823EE4D7"
+			item: {
+				count: 1
+				id: "productivemetalworks:black_foundry_capacitor"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -32022,7 +33372,7 @@
 				count: 1
 				id: "productivemetalworks:black_foundry_drain"
 			}
-			random_bonus: 37
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32031,7 +33381,16 @@
 				count: 1
 				id: "productivemetalworks:black_foundry_tank"
 			}
-			random_bonus: 36
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "22DDA2F62706B014"
+			item: {
+				count: 1
+				id: "productivemetalworks:blue_foundry_capacitor"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -32040,7 +33399,7 @@
 				count: 1
 				id: "productivemetalworks:blue_foundry_drain"
 			}
-			random_bonus: 33
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32049,7 +33408,16 @@
 				count: 1
 				id: "productivemetalworks:blue_foundry_tank"
 			}
-			random_bonus: 33
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3F3A9595D65C0AF9"
+			item: {
+				count: 1
+				id: "productivemetalworks:brown_foundry_capacitor"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -32058,7 +33426,7 @@
 				count: 1
 				id: "productivemetalworks:brown_foundry_drain"
 			}
-			random_bonus: 25
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32067,7 +33435,7 @@
 				count: 1
 				id: "productivemetalworks:brown_foundry_tank"
 			}
-			random_bonus: 25
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32076,7 +33444,16 @@
 				count: 1
 				id: "productivemetalworks:casting_basin"
 			}
-			random_bonus: 42
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "29BAB5B9623FCF93"
+			item: {
+				count: 1
+				id: "productivemetalworks:cyan_foundry_capacitor"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -32085,7 +33462,7 @@
 				count: 1
 				id: "productivemetalworks:cyan_foundry_drain"
 			}
-			random_bonus: 36
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32094,7 +33471,7 @@
 				count: 1
 				id: "productivemetalworks:cyan_foundry_tank"
 			}
-			random_bonus: 36
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32116,12 +33493,21 @@
 			weight: 10.0f
 		}
 		{
+			id: "78D0E9858FEC7B3A"
+			item: {
+				count: 1
+				id: "productivemetalworks:gray_foundry_capacitor"
+			}
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
 			id: "152BD2EAE6A840CD"
 			item: {
 				count: 1
 				id: "productivemetalworks:gray_foundry_drain"
 			}
-			random_bonus: 36
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32130,7 +33516,16 @@
 				count: 1
 				id: "productivemetalworks:gray_foundry_tank"
 			}
-			random_bonus: 36
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7686DFDF5D2F509E"
+			item: {
+				count: 1
+				id: "productivemetalworks:green_foundry_capacitor"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -32139,7 +33534,7 @@
 				count: 1
 				id: "productivemetalworks:green_foundry_drain"
 			}
-			random_bonus: 35
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32148,7 +33543,16 @@
 				count: 1
 				id: "productivemetalworks:green_foundry_tank"
 			}
-			random_bonus: 34
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "244A608CD1B42BA5"
+			item: {
+				count: 1
+				id: "productivemetalworks:lime_foundry_capacitor"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -32157,7 +33561,7 @@
 				count: 1
 				id: "productivemetalworks:lime_foundry_drain"
 			}
-			random_bonus: 34
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32166,7 +33570,7 @@
 				count: 1
 				id: "productivemetalworks:lime_foundry_tank"
 			}
-			random_bonus: 34
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32175,7 +33579,16 @@
 				count: 1
 				id: "productivemetalworks:liquid_heating_coil"
 			}
-			random_bonus: 6
+			random_bonus: 7
+			weight: 10.0f
+		}
+		{
+			id: "0B4180F5CC727DFF"
+			item: {
+				count: 1
+				id: "productivemetalworks:magenta_foundry_capacitor"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -32184,7 +33597,7 @@
 				count: 1
 				id: "productivemetalworks:magenta_foundry_drain"
 			}
-			random_bonus: 36
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32193,7 +33606,16 @@
 				count: 1
 				id: "productivemetalworks:magenta_foundry_tank"
 			}
-			random_bonus: 36
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5C220C4BF365DF17"
+			item: {
+				count: 1
+				id: "productivemetalworks:orange_foundry_capacitor"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -32202,7 +33624,7 @@
 				count: 1
 				id: "productivemetalworks:orange_foundry_drain"
 			}
-			random_bonus: 36
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32211,7 +33633,16 @@
 				count: 1
 				id: "productivemetalworks:orange_foundry_tank"
 			}
-			random_bonus: 36
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "373365F1468E5A57"
+			item: {
+				count: 1
+				id: "productivemetalworks:pink_foundry_capacitor"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -32220,7 +33651,7 @@
 				count: 1
 				id: "productivemetalworks:pink_foundry_drain"
 			}
-			random_bonus: 36
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32229,7 +33660,16 @@
 				count: 1
 				id: "productivemetalworks:pink_foundry_tank"
 			}
-			random_bonus: 35
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7D2221ED491541E9"
+			item: {
+				count: 1
+				id: "productivemetalworks:purple_foundry_capacitor"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -32238,7 +33678,7 @@
 				count: 1
 				id: "productivemetalworks:purple_foundry_drain"
 			}
-			random_bonus: 36
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32247,7 +33687,16 @@
 				count: 1
 				id: "productivemetalworks:purple_foundry_tank"
 			}
-			random_bonus: 36
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7DDA5084D8B0021A"
+			item: {
+				count: 1
+				id: "productivemetalworks:red_foundry_capacitor"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -32256,7 +33705,7 @@
 				count: 1
 				id: "productivemetalworks:red_foundry_drain"
 			}
-			random_bonus: 36
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32265,7 +33714,16 @@
 				count: 1
 				id: "productivemetalworks:red_foundry_tank"
 			}
-			random_bonus: 36
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "4151F799DEF2EEC0"
+			item: {
+				count: 1
+				id: "productivemetalworks:white_foundry_capacitor"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -32274,7 +33732,7 @@
 				count: 1
 				id: "productivemetalworks:white_foundry_drain"
 			}
-			random_bonus: 36
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32283,7 +33741,16 @@
 				count: 1
 				id: "productivemetalworks:white_foundry_tank"
 			}
-			random_bonus: 36
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "309D6B73C971E1CC"
+			item: {
+				count: 1
+				id: "productivemetalworks:yellow_foundry_capacitor"
+			}
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -32292,7 +33759,7 @@
 				count: 1
 				id: "productivemetalworks:yellow_foundry_drain"
 			}
-			random_bonus: 33
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32301,7 +33768,7 @@
 				count: 1
 				id: "productivemetalworks:yellow_foundry_tank"
 			}
-			random_bonus: 33
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -32328,7 +33795,7 @@
 				count: 1
 				id: "projectred_core:blue_illumar"
 			}
-			random_bonus: 5
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -32346,7 +33813,7 @@
 				count: 1
 				id: "projectred_core:brown_illumar"
 			}
-			random_bonus: 5
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -32368,6 +33835,84 @@
 			weight: 10.0f
 		}
 		{
+			id: "2184BBAEEB941DBB"
+			item: {
+				count: 1
+				id: "projectred_core:electrotine_dust"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "0DFBBE1B152AC92D"
+			item: {
+				count: 1
+				id: "projectred_core:electrotine_generator"
+			}
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "56A32CFFA7FE6EDA"
+			item: {
+				count: 1
+				id: "projectred_core:electrotine_ingot"
+			}
+			random_bonus: 6
+			weight: 10.0f
+		}
+		{
+			id: "4941C9BAC0EEADFF"
+			item: {
+				count: 1
+				id: "projectred_core:electrotine_iron_comp"
+			}
+			random_bonus: 6
+			weight: 10.0f
+		}
+		{
+			id: "72F04EA0D0E85E08"
+			item: {
+				count: 1
+				id: "projectred_core:electrotine_silicon"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "630BBA215DBDA645"
+			item: {
+				count: 1
+				id: "projectred_core:electrotine_silicon_comp"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
+			id: "3EDCB91CA1E952E4"
+			item: {
+				count: 1
+				id: "projectred_core:energized_silicon"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "63D328AC8ADAEC4E"
+			item: {
+				count: 1
+				id: "projectred_core:energized_silicon_chip"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "18F9E669D301A8AE"
+			item: {
+				count: 1
+				id: "projectred_core:glow_silicon_comp"
+			}
+			weight: 10.0f
+		}
+		{
 			id: "6F2E0ACBB72AF5DF"
 			item: {
 				count: 1
@@ -32386,12 +33931,21 @@
 			weight: 10.0f
 		}
 		{
+			id: "1E18CC4AD0D0D584"
+			item: {
+				count: 1
+				id: "projectred_core:infused_silicon"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
 			id: "66E0840B455FE10A"
 			item: {
 				count: 1
 				id: "projectred_core:lime_illumar"
 			}
-			random_bonus: 5
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -32476,6 +34030,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "33787FD775DCC146"
+			item: {
+				count: 1
+				id: "projectred_core:red_silicon_comp"
+			}
+			random_bonus: 2
+			weight: 10.0f
+		}
+		{
 			id: "1786FA514D7E6B04"
 			item: {
 				count: 1
@@ -32499,7 +34062,25 @@
 				count: 1
 				id: "projectred_core:screwdriver"
 			}
-			random_bonus: 5
+			random_bonus: 6
+			weight: 10.0f
+		}
+		{
+			id: "1E8DDBDA20F892E7"
+			item: {
+				count: 1
+				id: "projectred_core:silicon"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "271E08007F4A4428"
+			item: {
+				count: 1
+				id: "projectred_core:silicon_chip"
+			}
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -32526,7 +34107,7 @@
 				count: 1
 				id: "projectred_core:yellow_illumar"
 			}
-			random_bonus: 5
+			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -32589,7 +34170,7 @@
 				count: 1
 				id: "projectred_transmission:blue_framed_insulated_wire"
 			}
-			random_bonus: 21
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -32598,7 +34179,7 @@
 				count: 1
 				id: "projectred_transmission:blue_insulated_wire"
 			}
-			random_bonus: 24
+			random_bonus: 26
 			weight: 10.0f
 		}
 		{
@@ -32625,7 +34206,7 @@
 				count: 1
 				id: "projectred_transmission:brown_framed_insulated_wire"
 			}
-			random_bonus: 21
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -32634,7 +34215,7 @@
 				count: 1
 				id: "projectred_transmission:brown_insulated_wire"
 			}
-			random_bonus: 24
+			random_bonus: 26
 			weight: 10.0f
 		}
 		{
@@ -32751,7 +34332,7 @@
 				count: 1
 				id: "projectred_transmission:green_insulated_wire"
 			}
-			random_bonus: 25
+			random_bonus: 26
 			weight: 10.0f
 		}
 		{
@@ -32778,7 +34359,7 @@
 				count: 1
 				id: "projectred_transmission:lime_framed_insulated_wire"
 			}
-			random_bonus: 21
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -32787,7 +34368,25 @@
 				count: 1
 				id: "projectred_transmission:lime_insulated_wire"
 			}
-			random_bonus: 25
+			random_bonus: 26
+			weight: 10.0f
+		}
+		{
+			id: "27526BFECD0377CF"
+			item: {
+				count: 1
+				id: "projectred_transmission:low_load_framed_power_wire"
+			}
+			random_bonus: 22
+			weight: 10.0f
+		}
+		{
+			id: "77C1837CD898BD2C"
+			item: {
+				count: 1
+				id: "projectred_transmission:low_load_power_wire"
+			}
+			random_bonus: 26
 			weight: 10.0f
 		}
 		{
@@ -33057,7 +34656,7 @@
 				count: 1
 				id: "projectred_transmission:yellow_framed_insulated_wire"
 			}
-			random_bonus: 21
+			random_bonus: 22
 			weight: 10.0f
 		}
 		{
@@ -33066,7 +34665,7 @@
 				count: 1
 				id: "projectred_transmission:yellow_insulated_wire"
 			}
-			random_bonus: 24
+			random_bonus: 26
 			weight: 10.0f
 		}
 		{
@@ -33268,7 +34867,7 @@
 				count: 1
 				id: "restrictions:attractor"
 			}
-			random_bonus: 5
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -33295,7 +34894,7 @@
 				count: 1
 				id: "restrictions:pusher"
 			}
-			random_bonus: 5
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -33349,7 +34948,7 @@
 				count: 1
 				id: "rftoolsbase:smartwrench"
 			}
-			random_bonus: 18
+			random_bonus: 20
 			weight: 10.0f
 		}
 		{
@@ -33367,7 +34966,7 @@
 				count: 1
 				id: "rftoolsbuilder:builder"
 			}
-			random_bonus: 1
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -33438,6 +35037,7 @@
 				count: 1
 				id: "rftoolsbuilder:mover_controller"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -33446,6 +35046,7 @@
 				count: 1
 				id: "rftoolsbuilder:mover_status"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -33463,7 +35064,7 @@
 				count: 1
 				id: "rftoolsbuilder:shape_card_def"
 			}
-			random_bonus: 7
+			random_bonus: 9
 			weight: 10.0f
 		}
 		{
@@ -33472,7 +35073,7 @@
 				count: 1
 				id: "rftoolsbuilder:shape_card_liquid"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -33499,7 +35100,7 @@
 				count: 1
 				id: "rftoolsbuilder:shape_card_void"
 			}
-			random_bonus: 6
+			random_bonus: 8
 			weight: 10.0f
 		}
 		{
@@ -33517,7 +35118,7 @@
 				count: 1
 				id: "rftoolsbuilder:space_chamber_card"
 			}
-			random_bonus: 10
+			random_bonus: 13
 			weight: 10.0f
 		}
 		{
@@ -33641,7 +35242,7 @@
 				count: 1
 				id: "rftoolscontrol:network_identifier"
 			}
-			random_bonus: 2
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -33694,15 +35295,6 @@
 				id: "rftoolscontrol:tank"
 			}
 			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "68651670D89A883D"
-			item: {
-				count: 1
-				id: "rftoolscontrol:token"
-			}
-			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -33798,7 +35390,7 @@
 				count: 1
 				id: "rftoolspower:power_monitor"
 			}
-			random_bonus: 1
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -33852,7 +35444,7 @@
 				count: 1
 				id: "rftoolsutility:analog"
 			}
-			random_bonus: 3
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -33905,6 +35497,7 @@
 				count: 1
 				id: "rftoolsutility:destination_analyzer"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -33965,7 +35558,7 @@
 				count: 1
 				id: "rftoolsutility:invchecker"
 			}
-			random_bonus: 3
+			random_bonus: 4
 			weight: 10.0f
 		}
 		{
@@ -33974,7 +35567,7 @@
 				count: 1
 				id: "rftoolsutility:inventory_module"
 			}
-			random_bonus: 13
+			random_bonus: 12
 			weight: 10.0f
 		}
 		{
@@ -33991,6 +35584,7 @@
 				count: 1
 				id: "rftoolsutility:logic"
 			}
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -34043,7 +35637,7 @@
 				count: 1
 				id: "rftoolsutility:redstone_module"
 			}
-			random_bonus: 8
+			random_bonus: 10
 			weight: 10.0f
 		}
 		{
@@ -34097,6 +35691,7 @@
 				count: 1
 				id: "rftoolsutility:sensor"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -34133,14 +35728,6 @@
 				id: "rftoolsutility:syringe"
 			}
 			random_bonus: 9
-			weight: 10.0f
-		}
-		{
-			id: "765174F8150622E0"
-			item: {
-				count: 1
-				id: "rftoolsutility:tank"
-			}
 			weight: 10.0f
 		}
 		{
@@ -34259,6 +35846,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "74EA7ACF9CB26B8E"
+			item: {
+				count: 1
+				id: "routers:reinforced_pressure_upgrade"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
 			id: "2A9404D0E5B97A55"
 			item: {
 				count: 1
@@ -34307,7 +35903,7 @@
 				count: 1
 				id: "routers:soul_upgrade"
 			}
-			random_bonus: 1
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -34359,7 +35955,7 @@
 				count: 1
 				id: "sfm:disk"
 			}
-			random_bonus: 4
+			random_bonus: 5
 			weight: 10.0f
 		}
 		{
@@ -34459,12 +36055,30 @@
 			weight: 10.0f
 		}
 		{
+			id: "35B7AF7088000BB3"
+			item: {
+				count: 1
+				id: "sgjourney:bronze_iris"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
 			id: "1CFA587A8FE16444"
 			item: {
 				count: 1
 				id: "sgjourney:charcoal_stick"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "73AA637BD97A03C0"
+			item: {
+				count: 1
+				id: "sgjourney:copper_iris"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -34503,6 +36117,172 @@
 			weight: 10.0f
 		}
 		{
+			id: "27AF510AA9279A67"
+			item: {
+				count: 1
+				id: "sgjourney:iron_iris"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "358849A06C23833E"
+			item: {
+				count: 1
+				id: "sgjourney:matter_projector"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "4F1B44A86B4A2226"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "19D865C8D411A4D8"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_block"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "3AB88BA892D3D201"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_copper_alloy"
+			}
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "5AD3B80A5EF3A809"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_copper_nugget"
+			}
+			random_bonus: 54
+			weight: 10.0f
+		}
+		{
+			id: "7A4D7DEBFBBDBDD1"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_copper_rod"
+			}
+			random_bonus: 11
+			weight: 10.0f
+		}
+		{
+			id: "5397C76CB9E54128"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_ingot"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "6C8083ADCA6CBFDD"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_iris"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "087A7B37734CA8C6"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_iron_alloy"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "53ABDADA8BB7A139"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_iron_block"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "2D343639360907E9"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_iron_iris"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "26969ABB81AD93D9"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_iron_nugget"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "13A442ACCE89827E"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_iron_rod"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "3A21211ACC02AC1F"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_nugget"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "555769A746D1A614"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_rod"
+			}
+			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "7530E882B40F3AE9"
+			item: {
+				count: 1
+				id: "sgjourney:naquadah_wire"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "0DF4463FCE12CB1D"
+			item: {
+				count: 1
+				id: "sgjourney:pure_naquadah"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "6DD5B8AE66EC63B2"
+			item: {
+				count: 1
+				id: "sgjourney:pure_naquadah_block"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
 			id: "61107F1BB68871B4"
 			item: {
 				count: 1
@@ -34527,6 +36307,15 @@
 				id: "sgjourney:red_sandstone_symbol"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "27E24FD70F4E9355"
+			item: {
+				count: 1
+				id: "sgjourney:refined_naquadah"
+			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -34557,6 +36346,42 @@
 			weight: 10.0f
 		}
 		{
+			id: "0D5B241C5E4F19C4"
+			item: {
+				count: 1
+				id: "sgjourney:small_naquadah_cable"
+			}
+			random_bonus: 5
+			weight: 10.0f
+		}
+		{
+			id: "3AD82A7713BE3FEF"
+			item: {
+				count: 1
+				id: "sgjourney:stargate_shielding_ring"
+			}
+			random_bonus: 3
+			weight: 10.0f
+		}
+		{
+			id: "664A16B0CA5DA174"
+			item: {
+				count: 1
+				id: "sgjourney:steel_iris"
+			}
+			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "53F6FCE1C89A3EAB"
+			item: {
+				count: 1
+				id: "sgjourney:syringe"
+			}
+			random_bonus: 36
+			weight: 10.0f
+		}
+		{
 			id: "10E3E8DE8E948109"
 			item: {
 				count: 1
@@ -34566,12 +36391,163 @@
 			weight: 10.0f
 		}
 		{
+			id: "790200940E742B69"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_arrow"
+			}
+			random_bonus: 60
+			weight: 10.0f
+		}
+		{
+			id: "5DF5E62BF822D48B"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_axe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "669176489E2102D9"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_block"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "7C385FD733ECE829"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_boots"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "53896C7D2A60A6C8"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_chestplate"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "18E4AB9C7DCC44A6"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_graver"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "66AB8DAB503D5FE4"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_helmet"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "43A3F0F61CAD3E70"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_hoe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "546B2022486C572E"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_ingot"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
+			id: "04D87CC33BD46257"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_iris"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "66202BBE27EF003B"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_leggings"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "0390B28B04A7A1AE"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_nugget"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "137AD1CAAC566236"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_pickaxe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "11143B1AEBE8A3F4"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_rod"
+			}
+			random_bonus: 20
+			weight: 10.0f
+		}
+		{
+			id: "128A828C2299E721"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_shovel"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "6BEBFB56289D3C3B"
+			item: {
+				count: 1
+				id: "sgjourney:trinium_sword"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "6DD862D8FCAD8C6C"
+			item: {
+				count: 1
+				id: "sgjourney:vial"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "03EA090B7D2E24DF"
 			item: {
 				count: 1
 				id: "sgjourney:wooden_graver"
 			}
 			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5E7385191414F19D"
+			item: {
+				count: 1
+				id: "sgjourney:zpm_holder"
+			}
+			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -34637,15 +36613,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "331CBA387139C536"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:backpack"
-			}
-			random_bonus: 39
-			weight: 10.0f
-		}
-		{
 			id: "2C188853469FDC3C"
 			item: {
 				count: 1
@@ -34676,6 +36643,7 @@
 				count: 1
 				id: "sophisticatedbackpacks:compacting_upgrade"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -34839,15 +36807,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "36C33BDF13D5829F"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:tank_upgrade"
-			}
-			random_bonus: 4
-			weight: 10.0f
-		}
-		{
 			id: "5F1033D8A59D4AD0"
 			item: {
 				count: 1
@@ -34977,6 +36936,7 @@
 				count: 1
 				id: "sophisticatedstorage:compacting_upgrade"
 			}
+			random_bonus: 1
 			weight: 10.0f
 		}
 		{
@@ -34994,7 +36954,7 @@
 				count: 1
 				id: "sophisticatedstorage:controller"
 			}
-			random_bonus: 4
+			random_bonus: 11
 			weight: 10.0f
 		}
 		{
@@ -35130,14 +37090,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "03AE1E656D3BD70B"
-			item: {
-				count: 1
-				id: "sophisticatedstorage:shulker_box"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "0669F1C8A4963BE0"
 			item: {
 				count: 1
@@ -35257,7 +37209,7 @@
 				count: 1
 				id: "sophisticatedstorage:storage_link"
 			}
-			random_bonus: 21
+			random_bonus: 37
 			weight: 10.0f
 		}
 		{
@@ -35441,10 +37393,28 @@
 			weight: 10.0f
 		}
 		{
+			id: "5E91034BB08D8BB1"
+			item: {
+				count: 1
+				id: "supplementaries:antique_ink"
+			}
+			random_bonus: 9
+			weight: 10.0f
+		}
+		{
 			id: "4AAAE656B669AC2B"
 			item: {
 				count: 1
 				id: "supplementaries:ars_nouveau/cannon_boat_archwood"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3FF8892524E2A703"
+			item: {
+				count: 1
+				id: "supplementaries:ash"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -36240,6 +38210,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "773BE4BF6F0296C0"
+			item: {
+				count: 1
+				id: "supplementaries:pancake"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "3DA0F92B8F4293FE"
 			item: {
 				count: 1
@@ -36263,7 +38242,7 @@
 				count: 1
 				id: "supplementaries:planter"
 			}
-			random_bonus: 30
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -36545,12 +38524,21 @@
 			weight: 10.0f
 		}
 		{
+			id: "5200667CBCFA7AF7"
+			item: {
+				count: 1
+				id: "supplementaries:soap_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "1732878B9925571B"
 			item: {
 				count: 1
 				id: "supplementaries:spring_launcher"
 			}
-			random_bonus: 1
+			random_bonus: 2
 			weight: 10.0f
 		}
 		{
@@ -36768,14 +38756,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "6201EACD835401AE"
-			item: {
-				count: 1
-				id: "tempad:chronon_cell"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "41C2E37A2887DD99"
 			item: {
 				count: 1
@@ -36896,7 +38876,7 @@
 				count: 1
 				id: "trashcans:ultimate_trash_can"
 			}
-			random_bonus: 50
+			random_bonus: 37
 			weight: 10.0f
 		}
 		{
@@ -36906,15 +38886,6 @@
 				id: "travelersbackpack:backpack_tank"
 			}
 			random_bonus: 9
-			weight: 10.0f
-		}
-		{
-			id: "2693EFA864F2D275"
-			item: {
-				count: 1
-				id: "travelersbackpack:bee"
-			}
-			random_bonus: 13
 			weight: 10.0f
 		}
 		{
@@ -36945,15 +38916,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "55D16394AAB42984"
-			item: {
-				count: 1
-				id: "travelersbackpack:blaze"
-			}
-			random_bonus: 1
-			weight: 10.0f
-		}
-		{
 			id: "5EC7D388AB62D0ED"
 			item: {
 				count: 1
@@ -36963,66 +38925,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "29970FC24A36F364"
-			item: {
-				count: 1
-				id: "travelersbackpack:bookshelf"
-			}
-			random_bonus: 19
-			weight: 10.0f
-		}
-		{
 			id: "6D00BC2E8207045E"
 			item: {
 				count: 1
 				id: "travelersbackpack:brown_sleeping_bag"
 			}
-			random_bonus: 54
-			weight: 10.0f
-		}
-		{
-			id: "6C2A55F4B856B1BC"
-			item: {
-				count: 1
-				id: "travelersbackpack:cactus"
-			}
-			random_bonus: 30
-			weight: 10.0f
-		}
-		{
-			id: "27ED03FA897C5C52"
-			item: {
-				count: 1
-				id: "travelersbackpack:cake"
-			}
-			random_bonus: 12
-			weight: 10.0f
-		}
-		{
-			id: "24EE8858A82E8817"
-			item: {
-				count: 1
-				id: "travelersbackpack:chicken"
-			}
-			random_bonus: 18
-			weight: 10.0f
-		}
-		{
-			id: "441180473219A708"
-			item: {
-				count: 1
-				id: "travelersbackpack:coal"
-			}
-			random_bonus: 26
-			weight: 10.0f
-		}
-		{
-			id: "3C7FC4ACF7369B83"
-			item: {
-				count: 1
-				id: "travelersbackpack:cow"
-			}
-			random_bonus: 9
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -37035,15 +38943,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "0C12F082F89DF040"
-			item: {
-				count: 1
-				id: "travelersbackpack:creeper"
-			}
-			random_bonus: 6
-			weight: 10.0f
-		}
-		{
 			id: "69F103C1DB252626"
 			item: {
 				count: 1
@@ -37053,48 +38952,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "566BA29ADD68369A"
-			item: {
-				count: 1
-				id: "travelersbackpack:end"
-			}
-			random_bonus: 7
-			weight: 10.0f
-		}
-		{
-			id: "365DCFE76C085038"
-			item: {
-				count: 1
-				id: "travelersbackpack:enderman"
-			}
-			random_bonus: 20
-			weight: 10.0f
-		}
-		{
-			id: "6B053214A855FF18"
-			item: {
-				count: 1
-				id: "travelersbackpack:fox"
-			}
-			random_bonus: 26
-			weight: 10.0f
-		}
-		{
 			id: "382357CABC3F6199"
 			item: {
 				count: 1
 				id: "travelersbackpack:furnace_upgrade"
 			}
 			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "67E1ADD9DE20D483"
-			item: {
-				count: 1
-				id: "travelersbackpack:ghast"
-			}
-			random_bonus: 12
 			weight: 10.0f
 		}
 		{
@@ -37116,24 +38979,6 @@
 			weight: 10.0f
 		}
 		{
-			id: "7B22B4AFCFECA87E"
-			item: {
-				count: 1
-				id: "travelersbackpack:hay"
-			}
-			random_bonus: 15
-			weight: 10.0f
-		}
-		{
-			id: "254DD37A52DFDFB2"
-			item: {
-				count: 1
-				id: "travelersbackpack:horse"
-			}
-			random_bonus: 10
-			weight: 10.0f
-		}
-		{
 			id: "7D5947CE72A762A9"
 			item: {
 				count: 1
@@ -37149,15 +38994,6 @@
 				id: "travelersbackpack:hose_nozzle"
 			}
 			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "391E6C07FD8D893F"
-			item: {
-				count: 1
-				id: "travelersbackpack:iron"
-			}
-			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -37196,48 +39032,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "1F6D39F7BC8DA373"
-			item: {
-				count: 1
-				id: "travelersbackpack:magma_cube"
-			}
-			random_bonus: 23
-			weight: 10.0f
-		}
-		{
 			id: "62543582665B556F"
 			item: {
 				count: 1
 				id: "travelersbackpack:magnet_upgrade"
 			}
 			random_bonus: 1
-			weight: 10.0f
-		}
-		{
-			id: "61B037A3FE110C53"
-			item: {
-				count: 1
-				id: "travelersbackpack:melon"
-			}
-			random_bonus: 21
-			weight: 10.0f
-		}
-		{
-			id: "3E3826C75F5FB185"
-			item: {
-				count: 1
-				id: "travelersbackpack:nether"
-			}
-			random_bonus: 6
-			weight: 10.0f
-		}
-		{
-			id: "70DC98E9F51AA51E"
-			item: {
-				count: 1
-				id: "travelersbackpack:ocelot"
-			}
-			random_bonus: 13
 			weight: 10.0f
 		}
 		{
@@ -37258,30 +39058,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "7739FD4A31F76FDF"
-			item: {
-				count: 1
-				id: "travelersbackpack:pig"
-			}
-			random_bonus: 12
-			weight: 10.0f
-		}
-		{
 			id: "3BA1339783A96BEF"
 			item: {
 				count: 1
 				id: "travelersbackpack:pink_sleeping_bag"
 			}
 			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "4B9BDB89D91EC7AD"
-			item: {
-				count: 1
-				id: "travelersbackpack:pumpkin"
-			}
-			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -37294,29 +39076,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "37CA4431BD01C196"
-			item: {
-				count: 1
-				id: "travelersbackpack:quartz"
-			}
-			weight: 10.0f
-		}
-		{
 			id: "34499F9C74AFE314"
 			item: {
 				count: 1
 				id: "travelersbackpack:red_sleeping_bag"
 			}
 			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "79E00CA7273DA1DA"
-			item: {
-				count: 1
-				id: "travelersbackpack:redstone"
-			}
-			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -37329,84 +39094,12 @@
 			weight: 10.0f
 		}
 		{
-			id: "08E8F660F0CCD38E"
-			item: {
-				count: 1
-				id: "travelersbackpack:sandstone"
-			}
-			random_bonus: 32
-			weight: 10.0f
-		}
-		{
-			id: "77B069CDD8FD0C25"
-			item: {
-				count: 1
-				id: "travelersbackpack:sheep"
-			}
-			random_bonus: 11
-			weight: 10.0f
-		}
-		{
-			id: "0A5F733F4560E388"
-			item: {
-				count: 1
-				id: "travelersbackpack:skeleton"
-			}
-			random_bonus: 6
-			weight: 10.0f
-		}
-		{
 			id: "7F80A0B07C12CA73"
 			item: {
 				count: 1
 				id: "travelersbackpack:smoker_upgrade"
 			}
-			random_bonus: 35
-			weight: 10.0f
-		}
-		{
-			id: "432A76BB4F26B8CB"
-			item: {
-				count: 1
-				id: "travelersbackpack:snow"
-			}
-			random_bonus: 35
-			weight: 10.0f
-		}
-		{
-			id: "66F3E7F961F2B7E0"
-			item: {
-				count: 1
-				id: "travelersbackpack:spider"
-			}
-			random_bonus: 30
-			weight: 10.0f
-		}
-		{
-			id: "3EFD3E87EE4BABDF"
-			item: {
-				count: 1
-				id: "travelersbackpack:sponge"
-			}
-			random_bonus: 3
-			weight: 10.0f
-		}
-		{
-			id: "50A43C10BB8F018E"
-			item: {
-				count: 1
-				id: "travelersbackpack:squid"
-			}
-			random_bonus: 20
-			weight: 10.0f
-		}
-		{
-			id: "41787EE55D57A826"
-			item: {
-				count: 1
-				id: "travelersbackpack:standard"
-			}
-			random_bonus: 40
+			random_bonus: 28
 			weight: 10.0f
 		}
 		{
@@ -37415,7 +39108,7 @@
 				count: 1
 				id: "travelersbackpack:stonecutter_upgrade"
 			}
-			random_bonus: 19
+			random_bonus: 16
 			weight: 10.0f
 		}
 		{
@@ -37443,15 +39136,6 @@
 				id: "travelersbackpack:white_sleeping_bag"
 			}
 			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "4BEE6F1C4BBD91DD"
-			item: {
-				count: 1
-				id: "travelersbackpack:wolf"
-			}
-			random_bonus: 6
 			weight: 10.0f
 		}
 		{
@@ -37560,6 +39244,15 @@
 				id: "undergarden:brute_tusk"
 			}
 			random_bonus: 27
+			weight: 10.0f
+		}
+		{
+			id: "1CC4EF1D029000A9"
+			item: {
+				count: 1
+				id: "undergarden:carved_gloomgourd"
+			}
+			random_bonus: 37
 			weight: 10.0f
 		}
 		{
@@ -38337,12 +40030,48 @@
 			weight: 10.0f
 		}
 		{
+			id: "0A1AFD64FF99FABD"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:acan_coralstone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "01A23F9D04D60AD6"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:beachgrass"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "43FFE0E09ED87D65"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:beachgrass_thatch"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "4B4B7F03D9248BEC"
 			item: {
 				count: 1
 				id: "upgrade_aquatic:bedroll"
 			}
 			random_bonus: 30
+			weight: 10.0f
+		}
+		{
+			id: "01D6D6C57840AD8B"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:brain_coralstone"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -38368,6 +40097,24 @@
 			item: {
 				count: 1
 				id: "upgrade_aquatic:branch_coral_fan"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5303D641CD55EFCC"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:branch_coralstone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "499240FE98A05264"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:bubble_coralstone"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -38400,12 +40147,192 @@
 			weight: 10.0f
 		}
 		{
+			id: "11769E1899CB301E"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:chrome_coralstone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "6FF28029DA63AD88"
 			item: {
 				count: 1
 				id: "upgrade_aquatic:coralstone"
 			}
 			random_bonus: 41
+			weight: 10.0f
+		}
+		{
+			id: "327B7FA08B1DCEA2"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_acan_coral"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5E28DF52BD994F16"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_acan_coral_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "590D8766C8B5CB98"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_branch_coral"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "2F8C9B48DDF12603"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_branch_coral_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "5EB03D6003A9A2F1"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_chrome_coral"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "13D70E71CA05302A"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_chrome_coral_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "47C901AAC4C6B1E6"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_coralstone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "7A13084F3ACC0716"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_finger_coral"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "1DE9B00FAF02EA07"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_finger_coral_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "4303ACB9B5B7C433"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_moss_coral"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "3ECBF7ABF4739B07"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_moss_coral_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "20EBDF40D6E54930"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_petal_coral"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "6E24AA37200E6700"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_petal_coral_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "18E27F229CD0FA3D"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_pillow_coral"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "4BEE6F76457BE8F4"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_pillow_coral_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "62EA7F8260B02747"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_silk_coral"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "0C5D484FCB621171"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_silk_coral_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "25268C1319BE24AF"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_star_coral"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "6BC78053C54F3389"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:dead_star_coral_block"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -38431,6 +40358,33 @@
 			item: {
 				count: 1
 				id: "upgrade_aquatic:driftwood_chest_boat"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "14873CA7BCF70055"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:elder_prismarine_coral"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "41C8D5AD62F3ECBD"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:elder_prismarine_coral_block"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "34E70AC4B7E191A0"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:elder_prismarine_coralstone"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -38463,10 +40417,37 @@
 			weight: 10.0f
 		}
 		{
+			id: "40B12DED31F164D1"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:finger_coralstone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "4DE34463CB1C9D79"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:fire_coralstone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "5FC73FCDBE679902"
 			item: {
 				count: 1
 				id: "upgrade_aquatic:flowering_rush"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
+			id: "6E667D170B3488EB"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:horn_coralstone"
 			}
 			random_bonus: 63
 			weight: 10.0f
@@ -38526,6 +40507,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "543899F58C364E32"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:moss_coralstone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "3C46B789CB64BD2D"
 			item: {
 				count: 1
@@ -38562,6 +40552,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "7478622B085B19D9"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:petal_coralstone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "4F9ECC0CACC83D2F"
 			item: {
 				count: 1
@@ -38589,12 +40588,47 @@
 			weight: 10.0f
 		}
 		{
+			id: "1D10094987A02F4C"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:pillow_coralstone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "6787132FB6B9DCC5"
 			item: {
 				count: 1
 				id: "upgrade_aquatic:predator_pottery_sherd"
 			}
 			random_bonus: 24
+			weight: 10.0f
+		}
+		{
+			id: "1448B0A3CE1A4409"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:prismarine_coral"
+			}
+			random_bonus: 4
+			weight: 10.0f
+		}
+		{
+			id: "488F453E0CA741FA"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:prismarine_coral_block"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "5D08DA3BC7FE6E85"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:prismarine_coralstone"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -38678,6 +40712,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "2B2B5E8233544C72"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:silk_coralstone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "046AA3D38A09BF68"
 			item: {
 				count: 1
@@ -38705,6 +40748,15 @@
 			weight: 10.0f
 		}
 		{
+			id: "3993CFE8CAD29687"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:star_coralstone"
+			}
+			random_bonus: 63
+			weight: 10.0f
+		}
+		{
 			id: "54E07756C595B2A3"
 			item: {
 				count: 1
@@ -38720,6 +40772,15 @@
 				id: "upgrade_aquatic:tooth_block"
 			}
 			random_bonus: 1
+			weight: 10.0f
+		}
+		{
+			id: "70649A1ADEB5CCD2"
+			item: {
+				count: 1
+				id: "upgrade_aquatic:tube_coralstone"
+			}
+			random_bonus: 63
 			weight: 10.0f
 		}
 		{
@@ -38849,15 +40910,6 @@
 				id: "woot_revived:green_dye_casing"
 			}
 			random_bonus: 63
-			weight: 10.0f
-		}
-		{
-			id: "649D89AF11547479"
-			item: {
-				count: 1
-				id: "woot_revived:guide"
-			}
-			random_bonus: 3
 			weight: 10.0f
 		}
 		{
@@ -39158,7 +41210,7 @@
 				count: 1
 				id: "xycraft_machines:buffer"
 			}
-			random_bonus: 63
+			random_bonus: 43
 			weight: 10.0f
 		}
 		{
@@ -39194,7 +41246,7 @@
 				count: 1
 				id: "xycraft_machines:collector"
 			}
-			random_bonus: 14
+			random_bonus: 13
 			weight: 10.0f
 		}
 		{
@@ -39212,7 +41264,7 @@
 				count: 1
 				id: "xycraft_machines:extractor"
 			}
-			random_bonus: 5
+			random_bonus: 7
 			weight: 10.0f
 		}
 		{
@@ -39425,7 +41477,7 @@
 				count: 1
 				id: "xycraft_machines:soaryn_box"
 			}
-			random_bonus: 20
+			random_bonus: 19
 			weight: 10.0f
 		}
 		{

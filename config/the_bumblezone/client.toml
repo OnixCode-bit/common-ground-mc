@@ -39,6 +39,6 @@
 
 ["Silly Stuff configs"]
 	showBeesOnGuiAllYearRound = false
-	showBeesOnGuiOnAprilFools = true
+	showBeesOnGuiOnAprilFools = false
 	restrictBeesOnGuiToBzDimension = false
 	maximumBeesOnGui = false

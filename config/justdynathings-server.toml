@@ -24,11 +24,11 @@
 
 [3-echoing_budding]
 	echoing_budding_max_fluid_storage = 10000
-	echoing_budding_fluid_every_tick = 100
+	echoing_budding_fluid_every_tick = 250
 	echoing_budding_max_energy_storage = 10000
-	echoing_budding_energy_every_tick = 100
-	echoing_budding_random_energy_cost = true
-	echoing_budding_random_fluid_cost = true
+	echoing_budding_energy_every_tick = 2500
+	echoing_budding_random_energy_cost = false
+	echoing_budding_random_fluid_cost = false
 	echoing_budding_emit_sound = true
 
 [4-goo]
