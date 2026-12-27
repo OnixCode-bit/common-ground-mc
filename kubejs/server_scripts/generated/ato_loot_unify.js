@@ -563,11 +563,11 @@ LootJS.lootTables(event => {
       }
       return entry
     })
-    console.info(`ATO loot: ${replaced} entradas trocadas (${ids.length} itens) em ${Date.now() - start} ms`)
+    console.info(`ATO loot: ${replaced} entries replaced (${ids.length} items) in ${Date.now() - start} ms`)
   } catch (e) {
-    console.warn(`ATO loot: passagem única falhou, trocando item a item (${e})`)
+    console.warn(`ATO loot: single pass failed, replacing item by item (${e})`)
     ids.forEach(id => {
-      try { tables.replaceItem(id, ATO_LOOT_UNIFY_ITEMS[id]) } catch (e) { console.warn(`ATO loot: ${id} ignorado (${e})`) }
+      try { tables.replaceItem(id, ATO_LOOT_UNIFY_ITEMS[id]) } catch (e) { console.warn(`ATO loot: ${id} skipped (${e})`) }
     })
   }
 })
@@ -576,7 +576,7 @@ if (Object.keys(ATO_LOOT_UNIFY_GLM).length > 0) {
   LootJS.modifiers(event => {
     const any = event.addTableModifier(/.*/)
     Object.keys(ATO_LOOT_UNIFY_GLM).filter(id => Item.exists(id)).forEach(id => {
-      try { any.replaceLoot(id, ATO_LOOT_UNIFY_GLM[id], true) } catch (e) { console.warn(`ATO GLM: ${id} ignorado (${e})`) }
+      try { any.replaceLoot(id, ATO_LOOT_UNIFY_GLM[id], true) } catch (e) { console.warn(`ATO GLM: ${id} skipped (${e})`) }
     })
   })
 }

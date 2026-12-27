@@ -3,7 +3,7 @@ ServerEvents.recipes(event => {
   try { flag = JsonIO.read('kubejs/ato_check.json') } catch (e) { flag = null }
   if (!flag) return
   if (typeof ATO_LOOT_UNIFY_ITEMS === 'undefined') {
-    console.warn('ATO check: mapa ATO_LOOT_UNIFY_ITEMS não encontrado (generated/ato_loot_unify.js)')
+    console.warn('ATO check: ATO_LOOT_UNIFY_ITEMS map not found (generated/ato_loot_unify.js)')
     return
   }
   let dups = Object.keys(ATO_LOOT_UNIFY_ITEMS).filter(id => Item.exists(id))
@@ -22,7 +22,7 @@ ServerEvents.recipes(event => {
     byType[type] = (byType[type] || 0) + 1
     if (examples.length < 40) examples.push(`${recipe.getId()} (${type}): ${found.slice(0, 3).join(', ')}`)
   })
-  console.info(`ATO check: ${hits} de ${total} receitas ainda citam item duplicado do ATO`)
+  console.info(`ATO check: ${hits} of ${total} recipes still use a duplicate of an ATO item`)
   Object.keys(byType).sort((a, b) => byType[b] - byType[a]).forEach(t => console.info(`ATO check:   ${t}: ${byType[t]}`))
-  examples.forEach(x => console.info(`ATO check:   ex.: ${x}`))
+  examples.forEach(x => console.info(`ATO check:   e.g.: ${x}`))
 })

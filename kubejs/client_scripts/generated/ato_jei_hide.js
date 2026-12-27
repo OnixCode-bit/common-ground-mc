@@ -828,9 +828,9 @@ const ATO_JEI_HIDE_HIDE = [
 
 RecipeViewerEvents.removeEntries('item', event => {
   Object.keys(ATO_JEI_HIDE_MAP).forEach(tag => {
-    try { event.remove(Ingredient.of(tag).except(ATO_JEI_HIDE_MAP[tag])) } catch (e) { console.warn(`ATO JEI: ${tag} ignorada (${e})`) }
+    try { event.remove(Ingredient.of(tag).except(ATO_JEI_HIDE_MAP[tag])) } catch (e) { console.warn(`ATO JEI: ${tag} skipped (${e})`) }
   })
   ATO_JEI_HIDE_HIDE.filter(id => Item.exists(id)).forEach(id => {
-    try { event.remove(id) } catch (e) { console.warn(`ATO JEI: ${id} ignorado (${e})`) }
+    try { event.remove(id) } catch (e) { console.warn(`ATO JEI: ${id} skipped (${e})`) }
   })
 })

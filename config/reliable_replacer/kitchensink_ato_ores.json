@@ -1,6 +1,5 @@
 [
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "immersiveengineering:ore_aluminum",
       "xycraft_world:aluminum_ore_stone"
@@ -11,7 +10,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "thaumaturge:ore_cinnabar"
     ],
@@ -21,7 +19,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "immersiveengineering:deepslate_ore_aluminum",
       "xycraft_world:aluminum_ore_deepslate"
@@ -32,7 +29,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "thaumaturge:deepslate_ore_cinnabar"
     ],
@@ -42,7 +38,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "mekanism:deepslate_fluorite_ore"
     ],
@@ -52,7 +47,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "immersiveengineering:deepslate_ore_lead",
       "mekanism:deepslate_lead_ore"
@@ -63,7 +57,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "immersiveengineering:deepslate_ore_nickel",
       "oritech:deepslate_nickel_ore"
@@ -74,7 +67,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "mekanism:deepslate_osmium_ore"
     ],
@@ -84,7 +76,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "silentgems:deepslate_peridot_ore"
     ],
@@ -94,7 +85,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "oritech:deepslate_platinum_ore"
     ],
@@ -104,7 +94,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "silentgems:deepslate_ruby_ore"
     ],
@@ -114,7 +103,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "expandeddelight:deepslate_salt_ore"
     ],
@@ -124,7 +112,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "silentgems:deepslate_sapphire_ore"
     ],
@@ -134,7 +121,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "iceandfire:deepslate_silver_ore",
       "immersiveengineering:deepslate_ore_silver",
@@ -150,7 +136,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "energizedpower:deepslate_tin_ore",
       "mekanism:deepslate_tin_ore"
@@ -161,7 +146,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "immersiveengineering:deepslate_ore_uranium",
       "mekanism:deepslate_uranium_ore",
@@ -173,7 +157,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "create:deepslate_zinc_ore"
     ],
@@ -183,7 +166,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "evolvedmekanism:end_stone_fluorite_ore"
     ],
@@ -193,7 +175,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "evolvedmekanism:end_stone_lead_ore"
     ],
@@ -203,7 +184,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "evolvedmekanism:end_stone_osmium_ore"
     ],
@@ -213,7 +193,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "silentgems:end_peridot_ore"
     ],
@@ -223,7 +202,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "oritech:endstone_platinum_ore"
     ],
@@ -233,7 +211,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "silentgems:end_ruby_ore"
     ],
@@ -243,7 +220,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "silentgems:end_sapphire_ore"
     ],
@@ -253,7 +229,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "evolvedmekanism:end_stone_tin_ore"
     ],
@@ -263,7 +238,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "evolvedmekanism:end_stone_uranium_ore"
     ],
@@ -273,7 +247,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "mekanism:fluorite_ore"
     ],
@@ -283,7 +256,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "eidolon_repraised:deep_lead_ore",
       "eidolon_repraised:lead_ore",
@@ -296,7 +268,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "evolvedmekanism:netherrack_fluorite_ore"
     ],
@@ -306,7 +277,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "evolvedmekanism:netherrack_lead_ore"
     ],
@@ -316,7 +286,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "evolvedmekanism:netherrack_osmium_ore"
     ],
@@ -326,7 +295,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "silentgems:nether_peridot_ore"
     ],
@@ -336,7 +304,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "silentgems:nether_ruby_ore"
     ],
@@ -346,7 +313,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "silentgems:nether_sapphire_ore"
     ],
@@ -356,7 +322,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "evolvedmekanism:netherrack_tin_ore"
     ],
@@ -366,7 +331,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "evolvedmekanism:netherrack_uranium_ore"
     ],
@@ -376,7 +340,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "immersiveengineering:ore_nickel",
       "oritech:nickel_ore"
@@ -387,7 +350,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "mekanism:osmium_ore"
     ],
@@ -397,7 +359,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "silentgems:peridot_ore"
     ],
@@ -407,7 +368,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "wyrmroost:platinum_ore"
     ],
@@ -417,7 +377,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "silentgems:ruby_ore"
     ],
@@ -427,7 +386,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "expandeddelight:salt_ore"
     ],
@@ -437,7 +395,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "iceandfire:sapphire_ore",
       "silentgems:sapphire_ore"
@@ -448,7 +405,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "eidolon_repraised:deep_silver_ore",
       "eidolon_repraised:silver_ore",
@@ -466,7 +422,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "energizedpower:tin_ore",
       "mekanism:tin_ore"
@@ -477,7 +432,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "immersiveengineering:ore_uranium",
       "mekanism:uranium_ore"
@@ -488,7 +442,6 @@
     "retrogen": true
   },
   {
-    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
       "create:zinc_ore"
     ],

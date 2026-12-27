@@ -77,7 +77,7 @@ function KS_TIP_SCALE() {
       event.setCanceled(true)
     } catch (e) {
       KS_TIP_FAIL = true
-      console.warn(`tooltip_compact, tamanho: ${e}`)
+      console.warn(`tooltip_compact, size: ${e}`)
     } finally {
       pose.popPose()
     }

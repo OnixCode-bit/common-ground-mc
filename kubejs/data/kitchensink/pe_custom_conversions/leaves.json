@@ -3539,7 +3539,7 @@
     ]
   },
   "groups": {
-    "bruto_bloqueado": {
+    "blocked_raw": {
       "conversions": [
         {
           "ingredients": [

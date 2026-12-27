@@ -810,18 +810,18 @@ ServerEvents.recipes(event => {
   let ids = ATO_RECIPE_UNIFY_DUPS.filter(id => Item.exists(id))
   try {
     let found = event.findRecipeIds({ output: Ingredient.of(ids) })
-    console.info(`ATO receitas: ${found.size()} com saída duplicada (${ids.length} itens) em ${Date.now() - start} ms`)
+    console.info(`ATO recipes: ${found.size()} with a duplicate output (${ids.length} items) in ${Date.now() - start} ms`)
     if (found.isEmpty()) return
-    console.info(`ATO receitas: trocando a saída de ${String(found).slice(0, 1500)}`)
-  } catch (e) { console.warn(`ATO receitas: busca única falhou, passando por todas (${e})`) }
+    console.info(`ATO recipes: replacing the output of ${String(found).slice(0, 1500)}`)
+  } catch (e) { console.warn(`ATO recipes: single search failed, going through all of them (${e})`) }
   Object.keys(ATO_RECIPE_UNIFY_MAP).forEach(tag => {
     try {
       event.replaceOutput({ output: tag, not: { output: KS_ATO_KEEP } }, tag, ATO_RECIPE_UNIFY_MAP[tag])
-    } catch (e) { console.warn(`ATO receitas: ${tag} ignorada (${e})`) }
+    } catch (e) { console.warn(`ATO recipes: ${tag} skipped (${e})`) }
   })
   Object.keys(ATO_RECIPE_UNIFY_EXTRA).filter(id => Item.exists(id)).forEach(id => {
     try {
       event.replaceOutput({ output: id }, id, ATO_RECIPE_UNIFY_EXTRA[id][0])
-    } catch (e) { console.warn(`ATO receitas: ${id} ignorado (${e})`) }
+    } catch (e) { console.warn(`ATO recipes: ${id} skipped (${e})`) }
   })
 })

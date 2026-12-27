@@ -44,11 +44,11 @@ function ksSpawnToGround(player, why) {
     if (player.y - base <= 2) return
     let spot = ksGroundSpot(level, x0, z0)
     if (!spot) {
-      console.info(`[spawn_ground] ${why}: ${player.username} em y ${Math.floor(player.y)} (terreno ${base}), sem chão livre perto; fica`)
+      console.info(`[spawn_ground] ${why}: ${player.username} at y ${Math.floor(player.y)} (terrain ${base}), no free ground nearby; staying`)
       return
     }
     player.teleportTo(spot.x + 0.5, spot.y, spot.z + 0.5)
-    console.info(`[spawn_ground] ${why}: ${player.username} de ${x0} ${Math.floor(player.y)} ${z0} para ${spot.x} ${spot.y} ${spot.z} (terreno ${spot.base})`)
+    console.info(`[spawn_ground] ${why}: ${player.username} from ${x0} ${Math.floor(player.y)} ${z0} to ${spot.x} ${spot.y} ${spot.z} (terrain ${spot.base})`)
   } catch (e) {
     console.error(`[spawn_ground] ${why}: ${e}`)
   }
@@ -60,10 +60,10 @@ PlayerEvents.loggedIn(event => {
     let played = player.getStats().getPlayTime()
     if (played > KS_SPAWN_MAX_PLAYTIME) return
   } catch (e) {
-    console.error(`[spawn_ground] tempo de jogo: ${e}`)
+    console.error(`[spawn_ground] play time: ${e}`)
     return
   }
-  event.server.scheduleInTicks(1, () => ksSpawnToGround(player, '1º login'))
+  event.server.scheduleInTicks(1, () => ksSpawnToGround(player, 'first login'))
 })
 
 PlayerEvents.respawned(event => {

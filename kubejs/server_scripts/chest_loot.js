@@ -33,7 +33,7 @@ if (Platform.isLoaded('herbsandharvest')) {
       tables[`minecraft:${m[2]}`] = true
     })
     if (items.length === 0) {
-      console.warn('chest_loot: nenhum modifier de baú do Herbs and Harvest; o mod mudou os nomes?')
+      console.warn('chest_loot: no Herbs and Harvest chest modifier found; did the mod rename them?')
       return
     }
     event.removeGlobalModifiers(KS_HERB_MODIFIER)

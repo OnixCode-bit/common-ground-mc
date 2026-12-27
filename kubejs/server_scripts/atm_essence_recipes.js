@@ -10,11 +10,11 @@ ServerEvents.recipes(event => {
       .map(ns => `${ns}:${mat}_essence`)
       .find(id => Item.exists(id))
     if (!essence) {
-      console.warn(`ATM essência: item de essência de ${mat} não encontrado — receita não criada`)
+      console.warn(`ATM essence: no essence item found for ${mat}, recipe not created`)
       return
     }
     event.shaped(KS_ATM_ESSENCE_OUTPUT[mat], ['EEE', 'E E', 'EEE'], { E: essence })
       .id(`kubejs:mystical/${mat}_ingot_from_essence`)
-    console.info(`ATM essência: ${essence} -> ${KS_ATM_ESSENCE_OUTPUT[mat]}`)
+    console.info(`ATM essence: ${essence} -> ${KS_ATM_ESSENCE_OUTPUT[mat]}`)
   })
 })

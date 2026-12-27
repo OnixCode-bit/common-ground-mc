@@ -1,6 +1,6 @@
 {
   "groups": {
-    "equivalencia_unify": {
+    "unify_equivalents": {
       "conversions": [
         {
           "ingredients": [
@@ -4756,7 +4756,7 @@
         }
       ]
     },
-    "equivalencia_tag": {
+    "tag_equivalents": {
       "conversions": [
         {
           "ingredients": [
@@ -15032,7 +15032,7 @@
         }
       ]
     },
-    "categoria": {
+    "category": {
       "conversions": [
         {
           "ingredients": [

@@ -7,11 +7,11 @@ ServerEvents.loaded(event => {
     if (server.persistentData.getBoolean(KS_SEASONAL_MARK)) return
     server.gameRules.set(KS_SEASONAL_RULE, 'false')
     if (String(server.gameRules.get(KS_SEASONAL_RULE)) !== 'false') {
-      console.warn(`seasonal_events: gamerule ${KS_SEASONAL_RULE} não encontrada`)
+      console.warn(`seasonal_events: gamerule ${KS_SEASONAL_RULE} not found`)
       return
     }
     server.persistentData.putBoolean(KS_SEASONAL_MARK, true)
-    console.info(`seasonal_events: ${KS_SEASONAL_RULE} = false (uma vez neste mundo)`)
+    console.info(`seasonal_events: ${KS_SEASONAL_RULE} = false (once in this world)`)
   } catch (e) {
     console.warn(`seasonal_events: ${e}`)
   }

@@ -13,7 +13,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.client.event.ClientT
   try {
     let ksStart = Date.now()
     KsFtbClientUtils.rebuildAllCreativeTabsIfNeeded()
-    console.info(`quests_warmup: abas do criativo prontas em ${Date.now() - ksStart} ms`)
+    console.info(`quests_warmup: creative tabs ready in ${Date.now() - ksStart} ms`)
   } catch (e) {
     console.warn(`quests_warmup: ${e}`)
   }

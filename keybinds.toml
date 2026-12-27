@@ -7,7 +7,7 @@
 "key.occultism.ender_bag" = "key.keyboard.e:ALT"
 "key.ars_nouveau.selection_hud" = "key.keyboard.c:ALT"
 "key.aether.invisibility_toggle.desc" = "key.keyboard.i:ALT"
-"key.twilightforest.swap_hotbar" = "key.keyboard.0:ALT"  # Alt+X/Z são do Sophisticated Backpacks
+"key.twilightforest.swap_hotbar" = "key.keyboard.0:ALT"
 "key.deeperdarker.transmit" = "key.keyboard.t:ALT"
 "justdirethings.key.toggle_tool" = "key.keyboard.d:ALT"
 "key.toolbelt.slot" = "key.keyboard.9:ALT"
@@ -19,10 +19,10 @@
 "key.mekanism.feet_mode" = "key.keyboard.4:ALT"
 "key.cataclysm.ability" = "key.keyboard.f:ALT"
 
-"key.thaumaturge.change_focus" = "key.keyboard.g"          # frequente com a varinha na mão; o G do GuideME e do Simply Tooltips só vale em telas
+"key.thaumaturge.change_focus" = "key.keyboard.g"
 "key.thaumaturge.misc_toggle" = "key.keyboard.g:ALT"
 "key.thaumaturge.toggle_hover" = "key.keyboard.n:ALT"
-"key.thaumaturge.thaumonomicon" = ""                       # no menu Magic (0)
+"key.thaumaturge.thaumonomicon" = ""
 "key.cataclysm.boots_ability" = "key.keyboard.5:ALT"
 "key.cataclysm.helmet_ability" = "key.keyboard.6:ALT"
 "key.cataclysm.chestplate_ability" = "key.keyboard.7:ALT"
@@ -52,19 +52,19 @@
 "key.aether.open_accessories.desc" = ""
 "key.loadToolbarActivator" = ""
 "key.twilightforest.zoom" = ""
-"key.socialInteractions" = ""          # P do vanilla: dividia a tecla com o Stick It
+"key.socialInteractions" = ""
 "key.kubejs.kubedex" = ""
 "key.immersiveengineering.magnetEquip" = "key.keyboard.w:ALT"
-"key.unmountVehicle" = "key.keyboard.end"  # RFTools Builder; \ fica com o Mekanism (módulos)
+"key.unmountVehicle" = "key.keyboard.end"
 
-"key.bridgingmod.toggle_bridging" = "key.keyboard.comma:CONTROL"       # , e . = acelerador do jetpack
+"key.bridgingmod.toggle_bridging" = "key.keyboard.comma:CONTROL"
 "key.neovitae.lex_mode" = "key.keyboard.period:CONTROL"
-"pneumaticcraft.helmet.hack" = "key.keyboard.l:CONTROL"               # K = ligar shaders (Iris)
-"key.structurize.mirror" = "key.keyboard.m:CONTROL"                   # M = mapa (JourneyMap)
+"pneumaticcraft.helmet.hack" = "key.keyboard.l:CONTROL"
+"key.structurize.mirror" = "key.keyboard.m:CONTROL"
 "key.immersivepetroleum.projector.flip" = "key.keyboard.f10"
-"iris.keybind.reload" = "key.keyboard.insert"                          # R = roda de magias (Iron s)
-"key.deep_aether.stratus_dash_ability.desc" = "key.keyboard.k:ALT"     # Ctrl+J = minimapa do JourneyMap; Ctrl+WASD = correr+andar
-"key.ad_astra.toggle_suit_flight" = "key.keyboard.v:CONTROL"          # V = lançar magia (Iron's)
+"iris.keybind.reload" = "key.keyboard.insert"
+"key.deep_aether.stratus_dash_ability.desc" = "key.keyboard.k:ALT"
+"key.ad_astra.toggle_suit_flight" = "key.keyboard.v:CONTROL"
 "key.deep_aether.toggle_skyjade_transparency" = "key.keyboard.1:CONTROL"
 
 "key.projecte.charge" = "key.keyboard.v:SHIFT"
@@ -73,11 +73,11 @@
 "key.projecte.extra_function" = "key.keyboard.e:SHIFT"
 "key.projecte.boots_toggle" = ""
 "key.projecte.curios.open_transmutation_tablet" = ""
-"key.genericAttack" = "key.keyboard.w:CONTROL"          # Wyrmroost: ataque da montaria
-"key.dragon_fireAttack" = "key.keyboard.w:CONTROL"      # Ice and Fire: fogo do dragão
-"key.specialAttack" = "key.keyboard.q:CONTROL"          # Wyrmroost: ataque especial
-"key.dragon_strike" = "key.keyboard.q:CONTROL"          # Ice and Fire: golpe do dragão
-"key.dragon_down" = "key.keyboard.s:CONTROL"            # Ice and Fire: descer
+"key.genericAttack" = "key.keyboard.w:CONTROL"
+"key.dragon_fireAttack" = "key.keyboard.w:CONTROL"
+"key.specialAttack" = "key.keyboard.q:CONTROL"
+"key.dragon_strike" = "key.keyboard.q:CONTROL"
+"key.dragon_down" = "key.keyboard.s:CONTROL"
 "key.dragon_change_view" = "key.keyboard.f4"
 "key.ars_affinity.ability" = "key.keyboard.f:SHIFT"
 "key.utilityvest.radial" = "key.keyboard.u:SHIFT"
@@ -109,12 +109,12 @@
 "key.inventorypets.petnaming" = ""
 "key.dungeonconfig.open" = ""
 
-"quark.keybind.variant_selector" = "key.keyboard.f:CONTROL"     # R = roda de magias do Iron's
-"quark.keybind.change_hotbar" = "key.keyboard.z:CONTROL"        # Z = esquiva do Bosses'Rise
-"key.betterblockz.cycle_pillar_axis" = ""                       # pelo scroll
+"quark.keybind.variant_selector" = "key.keyboard.f:CONTROL"
+"quark.keybind.change_hotbar" = "key.keyboard.z:CONTROL"
+"key.betterblockz.cycle_pillar_axis" = ""
 "key.keybindatlas.cycle_sets" = ""
-"key.evilcraft.fart" = ""                                        # P = Stick It!
-"gnetum.config.keyMapping" = ""                                  # config pelo menu de mods
+"key.evilcraft.fart" = ""
+"gnetum.config.keyMapping" = ""
 "framedblocks.key.update_cull" = ""
 "key.ftbfiltersystem.get_or_filter_hotbar" = ""
 
@@ -122,9 +122,9 @@
 "quark.keybind.sort_container" = "key.mouse.middle"
 "key.apotheosis.compare_equipment" = ""
 
-"key.journeymap.map_toggle_alt" = "key.keyboard.m"          # J = Enigmatic Legacy
+"key.journeymap.map_toggle_alt" = "key.keyboard.m"
 "key.journeymap.hold_entity_names" = ""
-"key.journeymap.fullscreen_waypoints" = ""                 # N vale também fora do mapa: dividia com o modo do Mekanism
+"key.journeymap.fullscreen_waypoints" = ""
 "key.ftbchunks.minimap.zoomIn" = ""
 "key.ftbchunks.minimap.zoomOut" = ""
 "key.tacz.reload.desc" = "key.keyboard.r:CONTROL"
@@ -164,7 +164,7 @@
 
 "key.null_shortcut_merge.desc" = ""
 "key.roots.open_reputation" = ""
-"key.clickthrough.toggle" = ""                             # F9 = Extra Special Hub
+"key.clickthrough.toggle" = ""
 "key.thaumictwilight.crown_ring" = ""
 "key.thaumictwilight.crown_use" = ""
 "key.hazentouvelib.ability_1" = ""
@@ -282,7 +282,7 @@ entries = [
 
 [[bundle]]
 name = "Building"
-key = "key.keyboard.h:CONTROL"  # Shift+` é a troca de forma do Ultimine (19/12); Ctrl+B é o narrador
+key = "key.keyboard.h:CONTROL"
 entries = [
   ["key.buildinggadgets2.settings_menu", "Building Gadgets", "minecraft:bricks"],
   ["key.blockprints.open_menu", "Blockprints", "minecraft:paper"],

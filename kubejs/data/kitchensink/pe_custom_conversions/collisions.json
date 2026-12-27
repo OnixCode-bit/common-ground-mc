@@ -1,6 +1,6 @@
 {
   "groups": {
-    "fios_ie": {
+    "ie_wires": {
       "conversions": [
         {
           "ingredients": [
@@ -69,7 +69,7 @@
         }
       ]
     },
-    "outros": {
+    "others": {
       "conversions": [
         {
           "ingredients": [
@@ -101,7 +101,7 @@
         }
       ]
     },
-    "d65_pendentes": {
+    "pending": {
       "conversions": [
         {
           "ingredients": [

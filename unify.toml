@@ -1,25 +1,25 @@
 [items.crafting_table]
-tag = "c:player_workstations/crafting_tables"   # vanilla + 25 do Oh The Biomes We've Gone
+tag = "c:player_workstations/crafting_tables"
 
 [items.wooden_chest]
-tag = "c:chests/wooden"                          # Twilight Forest, Ars Nouveau (archwood)
-exclude_tag = "c:chests/trapped"                 # baú com armadilha é outro bloco (grupo abaixo)
+tag = "c:chests/wooden"
+exclude_tag = "c:chests/trapped"
 
 [items.trapped_chest]
 tag = "c:chests/trapped"
 
 [items.bookshelf]
-tag = "c:bookshelves"                            # BWG, Productive Trees, Aether, ATM, Iron's, TF
-exclude_ns = ["apothic_enchanting"]              # estantes do Apotheosis têm poder de encantamento próprio
+tag = "c:bookshelves"
+exclude_ns = ["apothic_enchanting"]
 
 [items.beehive]
-tag = "c:hives"                                  # colmeias de madeira do Friends & Foes
-exclude = ["minecraft:bee_nest"]                 # ninho natural não é colmeia
+tag = "c:hives"
+exclude = ["minecraft:bee_nest"]
 
-[items.ender_star]    # componente de estrela do Nether: Actually Additions x Extended Crafting (29/11)
+[items.ender_star]
 members = ["extendedcrafting:ender_star", "actuallyadditions:ender_star"]
 
-[items.ender_shard]   # fragmento de pérola: Ender's Delight (faca: 1 pérola -> 2) x Excessive Utilities (cortador de vidro)
+[items.ender_shard]
 members = ["excessive_utilities:ender_shard", "endersdelight:ender_shard"]
 
 [items.silicon]
@@ -52,13 +52,13 @@ members = ["oritech:biomass", "createaddition:biomass"]
 [items.wax]
 members = ["productivebees:wax", "forbidden_arcanus:wax"]
 
-[items.salt_block]   # mesma receita (4 sal); só o do Mekanism fica ([replace]; 12/12)
+[items.salt_block]
 members = ["mekanism:block_salt", "culturaldelights:salt_block"]
 
-[items.charcoal_block]   # mesma receita (9 carvões vegetais); só o do Mekanism fica ([replace]; 12/12)
+[items.charcoal_block]
 members = ["mekanism:block_charcoal", "quark:charcoal_block"]
 
-[items.silicon_block]    # mesma receita (9 silícios); só o do Oritech fica ([replace]; 12/12)
+[items.silicon_block]
 members = ["oritech:silicon_block", "energizedpower:silicon_block"]
 
 [items.snad]
@@ -70,7 +70,7 @@ members = ["snad:red_snad", "utilitarian:red_snad"]
 [items.honey_bucket]
 members = ["productivebees:honey_bucket", "the_bumblezone:honey_bucket"]
 
-[items.tiny_coal]   # só o do Utilitarian aparece e é produzido ([replace] no fim; 12/12)
+[items.tiny_coal]
 members = ["utilitarian:tiny_coal", "actuallyadditions:tiny_coal", "pickletweaks:coal_piece"]
 
 [items.tiny_charcoal]
@@ -313,19 +313,19 @@ members = ["expandeddelight:sugar_cookie", "silentgems:sugar_cookie", "extradeli
 [items.sweet_roll]
 members = ["create:sweet_roll", "expandeddelight:sweet_roll"]
 
-[items.beer]   # lote 29/11 (5): Brewin' And Chewin'
+[items.beer]
 members = ["brewinandchewin:beer", "culturaldelights:beer"]
 
-[items.bloody_mary]   # lote 29/11 (5): Brewin' And Chewin'
+[items.bloody_mary]
 members = ["brewinandchewin:bloody_mary", "culturaldelights:bloody_mary"]
 
-[items.mead]   # lote 29/11 (5): Brewin' And Chewin'
+[items.mead]
 members = ["brewinandchewin:mead", "culturaldelights:mead"]
 
-[items.vodka]   # lote 29/11 (5): Brewin' And Chewin'
+[items.vodka]
 members = ["brewinandchewin:vodka", "culturaldelights:vodka"]
 
-[items.sweet_berry_jam]   # lote 29/11 (5): Brewin' And Chewin'
+[items.sweet_berry_jam]
 members = ["brewinandchewin:sweet_berry_jam", "refurbished_furniture:sweet_berry_jam"]
 
 [items.coal_dust]
@@ -414,10 +414,10 @@ members = ["farmersdelight:bacon", "herbsandharvest:bacon"]
 [items.ham]
 members = ["farmersdelight:ham", "merrymaking:ham"]
 
-[items.fried_egg]   # mesmo ovo, mesma fornalha (26/12)
+[items.fried_egg]
 members = ["farmersdelight:fried_egg", "herbsandharvest:eggs"]
 
-[items.netherite_nugget]   # o ATO não tem pepita de netherite
+[items.netherite_nugget]
 members = ["immersiveengineering:nugget_netherite", "inventorypets:nugget_netherite", "cyclic:netherite_nugget", "createdeco:netherite_nugget"]
 [items.netherite_scrap_dust]
 members = ["neovitae:netherite_scrap_dust", "occultism:netherite_scrap_dust"]
@@ -1343,25 +1343,25 @@ members = ["croptopia:zucchini_seed", "herbsandharvest:zucchini_seeds", "pamhc2c
 
 [ignore]
 fluids = [
-  "mekanism:hydrogen", "mekanism:oxygen", "mekanism:steam", "mekanism:sulfuric_acid",  # químicos do Mekanism
-  "modularbees:dragon_breath_flow",               # fluido corrente (o parado está no grupo dragon_breath)
-  "immersivepetroleum:diesel_sulfur",            # diesel com enxofre: etapa antes do hidrotratamento
-  "create_enchantment_industry:infused_dragon_breath",  # infuso != comum
-  "ad_astra:fuel",                               # combustível de foguete (tag c:fuel genérica)
-  "ad_astra:hydrogen", "ad_astra:oxygen",        # 11/12: único fluido de H2/O2 depois da saída do Stellaris (o par do Mekanism é químico, acima)
-  "create:potion", "hexerei:potion", "immersiveengineering:potion",  # poção líquida: o efeito vem do componente
+  "mekanism:hydrogen", "mekanism:oxygen", "mekanism:steam", "mekanism:sulfuric_acid",
+  "modularbees:dragon_breath_flow",
+  "immersivepetroleum:diesel_sulfur",
+  "create_enchantment_industry:infused_dragon_breath",
+  "ad_astra:fuel",
+  "ad_astra:hydrogen", "ad_astra:oxygen",
+  "create:potion", "hexerei:potion", "immersiveengineering:potion",
   "extradelight:milk_chocolate_syrup_fluid", "extradelight:dark_chocolate_syrup_fluid",
   "extradelight:white_chocolate_syrup_fluid", "extradelight:blood_chocolate_syrup_fluid", "milk:still_milk",
 ]
 items = [
-  "quark:iron_plate",       # bloco decorativo (8 lingotes -> 24), não a placa de metal (26/12)
-  "quark:iron_rod",         # bloco que o pistão empurra (2 lingotes + haste do End), não a haste de metal (26/12)
-  "inventorypets:banana",   # comida de pet do Inventory Pets, não é a fruta
-  "chemlib:silicon",        # elemento do Alchemistry (receitas atômicas), não o silício industrial
-  "projectred_core:silicon",  # wafer cortado do boule (etapa própria do Project Red)
-  "chemlib:carbon_dust",    # elemento do Alchemistry (11/12)
-  "bosses_of_mass_destruction:charged_ender_pearl",  # item de chefe; o do Extended Terminal/Myotus é peça do AE2
-  "chemlib:sulfur",         # elemento do Alchemistry (auditoria 11/12, mesmo critério do silício e do carbono)
+  "quark:iron_plate",
+  "quark:iron_rod",
+  "inventorypets:banana",
+  "chemlib:silicon",
+  "projectred_core:silicon",
+  "chemlib:carbon_dust",
+  "bosses_of_mass_destruction:charged_ender_pearl",
+  "chemlib:sulfur",
   "woot_revived:copper_shard", "woot_revived:gold_shard", "woot_revived:iron_shard",
 ]
 names = [
@@ -1377,7 +1377,7 @@ names = [
   "and gate", "nand gate", "nor gate", "not gate", "or gate", "xor gate", "comparator", "randomizer", "sequencer", "battery", "chips",
   "cinder essence", "dragon bone", "hydra heart", "wire cutters", "squash seeds",
   "soul dust", "soul powder", "artifact shard", "artifact shards", "tentacle", "tentacles", "bee", "bottle of bee",
-  "endermite", "bottle of endermite",   # 29/11: itens diferentes (Deeper and Darker x Mystical Agriculture x Ender IO; Astral x Better Archeology; mob x comida; inseto x engarrafado)  # materiais de mods diferentes; abóbora do Aether   # 29/11: ferramentas/peças/itens diferentes (Create S&A x Mekanism Weapons, Mekanism Weapons x Silent Gear, Ars Hex x Twilight, Productive Bees x Create Diesel)   # Gaze x Malum: itens-base de pactos diferentes (abas "Forced Pacts" e "Sworn Oaths"), sem receita (29/11)
+  "endermite", "bottle of endermite",
   "1m portable item cell", "4m portable item cell", "16m portable item cell", "64m portable item cell",
   "1m portable fluid cell", "4m portable fluid cell", "16m portable fluid cell", "64m portable fluid cell",
   "1m portable chemical cell", "4m portable chemical cell", "16m portable chemical cell", "64m portable chemical cell",
@@ -1394,20 +1394,20 @@ names = [
   "wooden sickle", "iron scythe", "netherite scythe", "night vision goggles", "soap", "mortar and pestle",
   "packing tape", "plate mold", "rocket fin", "rocket nose cone", "screwdriver", "soul crystal", "synchronizer",
   "wooden shears", "oil", "aquamarine plate", "carbon dust", "silicon dust", "amethyst dust",
-  "black pearl",   # cutelo único do Simply More x pérola do Tropicraft (09/12)
+  "black pearl",
 ]
-tags = ["c:rods/wooden",   # gravetos de madeiras especiais (skyroot, tratado, antigo, netherwood)
-        "c:gems/quartz",   # tioquartzo (Eternal Starlight) e quartzo natural (Malum): gemas próprias
+tags = ["c:rods/wooden",
+        "c:gems/quartz",
         "c:drinks/milk", "c:food/starch", "c:sandstone/red_blocks", "c:sandstone/slabs", "c:sandstone/stairs",
         "c:sandstone/uncolored_blocks",
         "c:chocolate", "c:milk",
-        "c:drinks/magic", "c:drinks/syrup", "c:potions/bottle", "c:juices/lemon_juice", "c:juices/lime_juice"]   # tioquartzo (Eternal Starlight) e quartzo natural (Malum): gemas próprias; a tag já serve onde a receita usa tag
+        "c:drinks/magic", "c:drinks/syrup", "c:potions/bottle", "c:juices/lemon_juice", "c:juices/lime_juice"]
 ores = [
-  "oritech:deepslate_uranium_ore",   # o Oritech não gera esse bloco no mundo (e o urânio é do ATO)
+  "oritech:deepslate_uranium_ore",
 ]
 loot = [
-  "minecraft:nether_star@neovitae:chests/foreman/treasure",   # decisão do usuário (28/11): deixar como está
-  "minecraft:nether_star@mns:chests/mega_fortress/intact_library",   # decisão do usuário (29/11): deixar
+  "minecraft:nether_star@neovitae:chests/foreman/treasure",
+  "minecraft:nether_star@mns:chests/mega_fortress/intact_library",
   "minecraft:nether_star@dldungeonsjbg:items/chests/special",
   "minecraft:nether_star@dldungeonsjbg:items/oceanic_chests/special",
   "evolvedmekanism:creative_personal_chest@evolvedmekanism:blocks/creative_personal_chest",
@@ -1416,8 +1416,8 @@ loot = [
 
 [ato]
 "xycraft_machines:sulfur" = "alltheores:sulfur"
-"herbsandharvest:salt" = "alltheores:salt"   # sem tag c:dusts/salt (29/11)
-"croptopia:salt" = "alltheores:salt"          # 11/12: sal de cozinha = sal do ATO
+"herbsandharvest:salt" = "alltheores:salt"
+"croptopia:salt" = "alltheores:salt"
 "pamhc2foodcore:saltitem" = "alltheores:salt"
 "synergy:salt" = "alltheores:salt"
 
@@ -1427,8 +1427,8 @@ loot = [
 "actuallyadditions:tiny_charcoal" = "utilitarian:tiny_charcoal"
 "pickletweaks:charcoal_piece" = "utilitarian:tiny_charcoal"
 "inventorypets:nugget_netherite" = "immersiveengineering:nugget_netherite"
-"cyclic:netherite_nugget" = "immersiveengineering:nugget_netherite"       # 26/12
-"createdeco:netherite_nugget" = "immersiveengineering:nugget_netherite"   # 26/12
+"cyclic:netherite_nugget" = "immersiveengineering:nugget_netherite"
+"createdeco:netherite_nugget" = "immersiveengineering:nugget_netherite"
 "culturaldelights:salt_block" = "mekanism:block_salt"
 "utilitarian:snad" = "snad:snad"
 "utilitarian:red_snad" = "snad:red_snad"
@@ -1438,5 +1438,5 @@ loot = [
 "the_bumblezone:honey_bucket" = "productivebees:honey_bucket"
 "quark:charcoal_block" = "mekanism:block_charcoal"
 "energizedpower:silicon" = "oritech:silicon"
-"refinedstorage:silicon" = "oritech:silicon"   # 26/12: o mesmo quartzo do Nether na fornalha
+"refinedstorage:silicon" = "oritech:silicon"
 "energizedpower:silicon_block" = "oritech:silicon_block"

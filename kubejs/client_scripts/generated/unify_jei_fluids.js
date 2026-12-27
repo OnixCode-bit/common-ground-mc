@@ -129,12 +129,12 @@ const KS_UNIFY_BUCKET_HIDE = [
 
 RecipeViewerEvents.removeEntries('fluid', event => {
   KS_UNIFY_FLUID_HIDE.forEach(id => {
-    try { event.remove(id) } catch (e) { console.warn(`unify JEI: fluido ${id} ignorado (${e})`) }
+    try { event.remove(id) } catch (e) { console.warn(`unify JEI: fluid ${id} skipped (${e})`) }
   })
 })
 
 RecipeViewerEvents.removeEntries('item', event => {
   KS_UNIFY_BUCKET_HIDE.forEach(id => {
-    try { event.remove(id) } catch (e) { console.warn(`unify JEI: balde ${id} ignorado (${e})`) }
+    try { event.remove(id) } catch (e) { console.warn(`unify JEI: bucket ${id} skipped (${e})`) }
   })
 })

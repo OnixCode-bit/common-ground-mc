@@ -43,6 +43,5 @@
     "silentgems:overworld/opal_glowrose",
     "silentgems:overworld/pearl_glowrose"
   ],
-  "step": "underground_ores",
-  "_ato_override": "parcial: removidas 4 feature(s) de peridot, ruby, sapphire, silver (gerado pelo AllTheOres); mantidas 40"
+  "step": "underground_ores"
 }

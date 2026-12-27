@@ -56,7 +56,7 @@ function ksStarterKit(server, name) {
     if (rest.isEmpty()) moved++
   })
   player.give(bp)
-  console.info(`starter_tome: mochila inicial entregue a ${name} com ${moved} item(ns)`)
+  console.info(`starter_tome: starter backpack given to ${name} with ${moved} item(s)`)
 }
 
 function ksTomeId() {
@@ -92,16 +92,16 @@ PlayerEvents.loggedIn(event => {
 
     player.addTag(KS_TOME_FLAG)
     if (player.inventory.count(KS_TOME_ITEM) <= ksBefore) {
-      console.warn(`starter_tome: tome de ${player.username} não está no inventário (inventário cheio? caiu no chão)`)
+      console.warn(`starter_tome: ${player.username}'s tome is not in the inventory (inventory full? dropped on the ground)`)
     }
-    console.info(`starter_tome: tome entregue a ${player.username} com ${ksEntries.length} livro(s)`)
+    console.info(`starter_tome: tome given to ${player.username} with ${ksEntries.length} book(s)`)
 
     let ksName = player.username
     event.server.scheduleInTicks(KS_KIT_DELAY, () => {
       try {
         ksStarterKit(event.server, ksName)
       } catch (e2) {
-        console.warn(`starter_tome (kit inicial): ${e2}`)
+        console.warn(`starter_tome (starter kit): ${e2}`)
       }
     })
   } catch (e) {

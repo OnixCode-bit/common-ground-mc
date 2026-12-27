@@ -19,7 +19,7 @@ function ksSampleMapOffer(info) {
     map.set(Components.ITEM_NAME, Text.translate(info.name))
     return new Offer(new Cost(Items.EMERALD, info.emeralds), Optional.of(new Cost(Items.COMPASS)), map, info.uses, info.xp, info.mult)
   } catch (e) {
-    console.warn(`trade_sim_skip: oferta de exemplo: ${e}`)
+    console.warn(`trade_sim_skip: sample offer: ${e}`)
     return null
   }
 }
@@ -51,7 +51,7 @@ MoreJS.villagerTrades(event => {
       })
       f.list.remove(original)
     })
-    console.info(`trade_sim_skip: ${found.length} troca(s) de mapa sem busca na simulação do JEI Stuff`)
+    console.info(`trade_sim_skip: ${found.length} map trade(s) without a search in the JEI Stuff simulation`)
   } catch (e) {
     console.warn(`trade_sim_skip: ${e}`)
   }
@@ -66,7 +66,7 @@ MoreJS.wandererTrades(event => {
     })
     if (found.length === 0) return
     if (found.length !== KS_WANDERER_MAPS.length) {
-      console.warn(`trade_sim_skip: ${found.length} mapas do Goety no mercador errante, esperava ${KS_WANDERER_MAPS.length}`)
+      console.warn(`trade_sim_skip: ${found.length} Goety maps in the wandering trader, expected ${KS_WANDERER_MAPS.length}`)
       return
     }
     found.forEach((original, i) => {
@@ -77,8 +77,8 @@ MoreJS.wandererTrades(event => {
       })
       trades.remove(original)
     })
-    console.info(`trade_sim_skip: ${found.length} troca(s) do mercador errante sem busca na simulação do JEI Stuff`)
+    console.info(`trade_sim_skip: ${found.length} wandering trader trade(s) without a search in the JEI Stuff simulation`)
   } catch (e) {
-    console.warn(`trade_sim_skip (mercador errante): ${e}`)
+    console.warn(`trade_sim_skip (wandering trader): ${e}`)
   }
 })

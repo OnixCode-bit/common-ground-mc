@@ -21,11 +21,11 @@ ServerEvents.commandRegistry(event => {
   event.register(Commands.literal('guia')
     .requires(src => true)
     .executes(ctx => open(ctx, null))
-    .then(Commands.argument('entrada', Arguments.GREEDY_STRING.create(event))
+    .then(Commands.argument('entry', Arguments.GREEDY_STRING.create(event))
       .suggests((ctx, builder) => {
         let typed = String(builder.remaining).toLowerCase()
         KS_GUIA_ENTRIES.forEach(e => { if (e.indexOf(typed) >= 0) builder.suggest(e) })
         return builder.buildFuture()
       })
-      .executes(ctx => open(ctx, String(Arguments.GREEDY_STRING.getResult(ctx, 'entrada')).trim()))))
+      .executes(ctx => open(ctx, String(Arguments.GREEDY_STRING.getResult(ctx, 'entry')).trim()))))
 })

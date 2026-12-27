@@ -13,7 +13,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.client.event.ScreenE
       event.setCanceled(true)
     }
   } catch (e) {
-    console.warn(`silence_join_popups (tela): ${e}`)
+    console.warn(`silence_join_popups (screen): ${e}`)
   }
 })
 

@@ -5,6 +5,5 @@
     "thaumaturge:ore_quartz",
     "thaumaturge:ore_amber"
   ],
-  "step": "underground_ores",
-  "_ato_override": "parcial: removidas 1 feature(s) de cinnabar (gerado pelo AllTheOres); mantidas 2"
+  "step": "underground_ores"
 }

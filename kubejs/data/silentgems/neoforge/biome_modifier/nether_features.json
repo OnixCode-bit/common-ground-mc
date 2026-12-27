@@ -42,6 +42,5 @@
     "silentgems:the_nether/opal_glowrose",
     "silentgems:the_nether/pearl_glowrose"
   ],
-  "step": "underground_ores",
-  "_ato_override": "parcial: removidas 3 feature(s) de peridot, ruby, sapphire (gerado pelo AllTheOres); mantidas 39"
+  "step": "underground_ores"
 }

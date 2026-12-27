@@ -20,6 +20,5 @@
     "meadow:terrain/replace_grass_with_cobbled_limestone",
     "meadow:terrain/replace_grass_with_coarse_dirt"
   ],
-  "step": "vegetal_decoration",
-  "_ato_override": "parcial: removidas 2 feature(s) de salt (gerado pelo AllTheOres); mantidas 17"
+  "step": "vegetal_decoration"
 }

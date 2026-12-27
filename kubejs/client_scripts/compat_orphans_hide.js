@@ -67,6 +67,6 @@ const KS_COMPAT_ORPHANS = [
 
 RecipeViewerEvents.removeEntries('item', event => {
   KS_COMPAT_ORPHANS.filter(id => Item.exists(id)).forEach(id => {
-    try { event.remove(id) } catch (e) { console.warn(`compat_orphans: ${id} ignorado (${e})`) }
+    try { event.remove(id) } catch (e) { console.warn(`compat_orphans: ${id} skipped (${e})`) }
   })
 })

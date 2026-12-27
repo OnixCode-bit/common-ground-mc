@@ -19,23 +19,23 @@ if (typeof CGEvents !== 'undefined') CGEvents.groups(event => {
         let ids = KS_JEI_ITEM_GROUPS[g].filter(id => Item.exists(id))
         if (ids.length < 2) return
         b.add('ks_item_' + g, label('item', g) + ' ×' + ids.length, b.any(ids.map(id => b.itemId(id))))
-      } catch (e) { console.warn(`unify_jei_groups: item ${g} ignorado (${e})`) }
+      } catch (e) { console.warn(`unify_jei_groups: item ${g} skipped (${e})`) }
     })
     Object.keys(KS_JEI_COLOR_GROUPS).forEach(g => {
       try {
         let ids = KS_JEI_COLOR_GROUPS[g].ids.filter(id => Item.exists(id))
         if (ids.length < 10) return
         b.add('ks_color_' + g.replace(/[^a-z0-9_]/g, '_'), KS_JEI_COLOR_GROUPS[g].name + ' ×' + ids.length, b.any(ids.map(id => b.itemId(id))))
-      } catch (e) { console.warn(`unify_jei_groups: cores ${g} ignorado (${e})`) }
+      } catch (e) { console.warn(`unify_jei_groups: colors ${g} skipped (${e})`) }
     })
     KS_JEI_TAG_GROUPS.forEach(t => {
-      try { b.add('ks_tag_' + t[0], t[1], b.itemTag(t[2])) } catch (e) { console.warn(`unify_jei_groups: tag ${t[2]} ignorada (${e})`) }
+      try { b.add('ks_tag_' + t[0], t[1], b.itemTag(t[2])) } catch (e) { console.warn(`unify_jei_groups: tag ${t[2]} skipped (${e})`) }
     })
     Object.keys(KS_JEI_FLUID_GROUPS).forEach(g => {
       try {
         let ids = KS_JEI_FLUID_GROUPS[g]
         b.add('ks_fluid_' + g, label('fluid', g) + ' ×' + ids.length, b.any(ids.map(id => b.fluidId(id))))
-      } catch (e) { console.warn(`unify_jei_groups: fluido ${g} ignorado (${e})`) }
+      } catch (e) { console.warn(`unify_jei_groups: fluid ${g} skipped (${e})`) }
     })
   })
 })

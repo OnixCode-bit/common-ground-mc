@@ -1,6 +1,6 @@
 {
   "groups": {
-    "bancada": {
+    "crafting_table": {
       "conversions": [
         {
           "ingredients": [
@@ -36,7 +36,7 @@
         }
       ]
     },
-    "mundo": {
+    "in_world": {
       "conversions": [
         {
           "ingredients": [
@@ -88,7 +88,7 @@
         }
       ]
     },
-    "liga_criativa": {
+    "creative_alloy": {
       "conversions": [
         {
           "ingredients": [
@@ -854,7 +854,7 @@
         }
       ]
     },
-    "mesa_extended_crafting": {
+    "extended_crafting_table": {
       "conversions": [
         {
           "ingredients": [
@@ -1720,7 +1720,7 @@
         }
       ]
     },
-    "blocos_crus": {
+    "raw_blocks": {
       "conversions": [
         {
           "ingredients": [
@@ -2322,7 +2322,7 @@
         }
       ]
     },
-    "oxidacao": {
+    "oxidation": {
       "conversions": [
         {
           "ingredients": [
@@ -4562,7 +4562,7 @@
         }
       ]
     },
-    "fluidos_extradelight": {
+    "extradelight_fluids": {
       "conversions": [
         {
           "ingredients": [
@@ -4916,7 +4916,7 @@
         }
       ]
     },
-    "hastes_ato": {
+    "ato_rods": {
       "conversions": [
         {
           "ingredients": [
@@ -5115,7 +5115,7 @@
         }
       ]
     },
-    "torrada_de_queijo": {
+    "cheese_toast": {
       "conversions": [
         {
           "ingredients": [
@@ -5147,7 +5147,7 @@
         }
       ]
     },
-    "ingrediente_mais_barato": {
+    "cheapest_ingredient": {
       "conversions": [
         {
           "ingredients": [
@@ -5542,7 +5542,7 @@
         }
       ]
     },
-    "maquinas_nao_lidas": {
+    "unread_machines": {
       "conversions": [
         {
           "ingredients": [
@@ -6557,7 +6557,7 @@
         }
       ]
     },
-    "biocombustivel_oritech": {
+    "oritech_biofuel": {
       "conversions": [
         {
           "ingredients": [
@@ -10145,7 +10145,7 @@
         }
       ]
     },
-    "neovitae_materiais": {
+    "neovitae_materials": {
       "conversions": [
         {
           "ingredients": [
@@ -11538,7 +11538,7 @@
         }
       ]
     },
-    "barril_brewin": {
+    "brewin_keg": {
       "conversions": [
         {
           "ingredients": [
@@ -11594,7 +11594,7 @@
         }
       ]
     },
-    "certus_perfeito": {
+    "flawless_certus": {
       "conversions": [
         {
           "ingredients": [

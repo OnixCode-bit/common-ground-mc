@@ -39,6 +39,6 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.bus.api.EventPriority').LOWES
         } catch (e) {  }
       })
     } catch (e) {
-      console.warn(`menu_tweaks (pausa): ${e}`)
+      console.warn(`menu_tweaks (pause): ${e}`)
     }
   })

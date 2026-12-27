@@ -18,9 +18,9 @@ ServerEvents.loaded(event => {
     let ids = []
     reg.ITEM.keySet().forEach(k => ids.push(String(k)))
     JsonIO.write('kubejs/exported/ks_items.json', { items: ids })
-    console.info(`ks_registry_export: ${ids.length} itens registrados -> kubejs/exported/ks_items.json`)
+    console.info(`ks_registry_export: ${ids.length} registered items -> kubejs/exported/ks_items.json`)
   } catch (e) {
-    console.warn(`ks_registry_export: itens: ${e}`)
+    console.warn(`ks_registry_export: items: ${e}`)
   }
 
   try {
@@ -35,9 +35,9 @@ ServerEvents.loaded(event => {
       } catch (e) {}
     })
     JsonIO.write('kubejs/exported/ks_names_broken.json', bad)
-    console.info(`ks_registry_export: ${Object.keys(bad).length} itens com nome quebrado -> kubejs/exported/ks_names_broken.json`)
+    console.info(`ks_registry_export: ${Object.keys(bad).length} items with a broken name -> kubejs/exported/ks_names_broken.json`)
   } catch (e) {
-    console.warn(`ks_registry_export: nomes: ${e}`)
+    console.warn(`ks_registry_export: names: ${e}`)
   }
 
   try {
@@ -71,9 +71,9 @@ ServerEvents.loaded(event => {
       } catch (e) { }
     })
     JsonIO.write('kubejs/exported/ks_foods.json', foods)
-    console.info(`ks_registry_export: ${Object.keys(foods).length} comidas -> kubejs/exported/ks_foods.json`)
+    console.info(`ks_registry_export: ${Object.keys(foods).length} foods -> kubejs/exported/ks_foods.json`)
   } catch (e) {
-    console.warn(`ks_registry_export: comidas: ${e}`)
+    console.warn(`ks_registry_export: foods: ${e}`)
   }
 })
 
@@ -87,13 +87,13 @@ PlayerEvents.loggedIn(event => {
       let reg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
       let emc = {}
       let all = {}
-      let comEmc = 0
-      let semEmc = 0
+      let withEmc = 0
+      let noEmc = 0
       reg.ITEM.keySet().forEach(k => {
         let id = String(k)
         let v = emcOf(() => Item.of(id))
         all[id] = v
-        if (v > 0) comEmc++; else semEmc++
+        if (v > 0) withEmc++; else noEmc++
         if (id.indexOf('creative') < 0 && id.indexOf('kitchensink:') !== 0 && id.indexOf('infinity') < 0 &&
             id.indexOf('infinite') < 0 && id.indexOf('ultimate') < 0) return
         emc[id] = v
@@ -107,12 +107,12 @@ PlayerEvents.loggedIn(event => {
             emc[`extendedcrafting:singularity{${s.getId()}}`] = emcOf(() => SU.getItemForSingularity(s))
           })
         } catch (e) {
-          console.warn(`ks_registry_export: singularidades: ${e}`)
+          console.warn(`ks_registry_export: singularities: ${e}`)
         }
       }
       JsonIO.write('kubejs/exported/ks_emc.json', emc)
       JsonIO.write('kubejs/exported/ks_emc_all.json', all)
-      console.info(`ks_registry_export: EMC de ${Object.keys(all).length} itens (${comEmc} com EMC, ${semEmc} sem) -> kubejs/exported/ks_emc_all.json`)
+      console.info(`ks_registry_export: EMC of ${Object.keys(all).length} items (${withEmc} with EMC, ${noEmc} without) -> kubejs/exported/ks_emc_all.json`)
     }
   } catch (e) {
     console.warn(`ks_registry_export: emc: ${e}`)
@@ -122,9 +122,9 @@ PlayerEvents.loggedIn(event => {
     let ids = []
     event.server.getRecipeManager().getRecipes().forEach(h => ids.push(String(h.id())))
     JsonIO.write('kubejs/exported/ks_recipes.json', { recipes: ids })
-    console.info(`ks_registry_export: ${ids.length} receitas ativas -> kubejs/exported/ks_recipes.json`)
+    console.info(`ks_registry_export: ${ids.length} active recipes -> kubejs/exported/ks_recipes.json`)
   } catch (e) {
-    console.warn(`ks_registry_export: receitas: ${e}`)
+    console.warn(`ks_registry_export: recipes: ${e}`)
   }
 })
 
