@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "alltheores:zinc_nugget"
+    }
+  ],
+  "results": [
+    {
+      "id": "createdeco:zinc_coin"
+    }
+  ]
+}

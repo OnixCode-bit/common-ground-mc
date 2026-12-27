@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:molten_copper",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_copper",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_copper",
+      "required": false
+    }
+  ]
+}

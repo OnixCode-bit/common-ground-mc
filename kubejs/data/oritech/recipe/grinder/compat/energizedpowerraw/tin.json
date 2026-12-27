@@ -20,8 +20,16 @@
   ],
   "results": [
     {
-      "count": 1,
-      "id": "alltheores:tin_dust"
+      "id": "alltheores:tin_clump",
+      "count": 1
+    },
+    {
+      "id": "alltheores:tin_nugget",
+      "count": 3
+    },
+    {
+      "id": "alltheores:lead_nugget",
+      "count": 3
     }
   ],
   "time": 40

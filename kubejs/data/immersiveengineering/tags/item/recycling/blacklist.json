@@ -1,0 +1,21 @@
+{
+  "values": [
+    { "id": "alltheores:netherite_gear", "required": false },
+    { "id": "justdirethings:blazegold_boots", "required": false },
+    { "id": "justdirethings:blazegold_chestplate", "required": false },
+    { "id": "justdirethings:blazegold_helmet", "required": false },
+    { "id": "justdirethings:blazegold_leggings", "required": false },
+    { "id": "justdirethings:eclipsealloy_boots", "required": false },
+    { "id": "justdirethings:eclipsealloy_chestplate", "required": false },
+    { "id": "justdirethings:eclipsealloy_helmet", "required": false },
+    { "id": "justdirethings:eclipsealloy_leggings", "required": false },
+    "minecraft:bucket",
+    "minecraft:cauldron",
+    "minecraft:chainmail_boots",
+    "minecraft:chainmail_chestplate",
+    "minecraft:chainmail_leggings",
+    "minecraft:golden_chestplate",
+    "minecraft:golden_leggings",
+    "minecraft:shears"
+  ]
+}

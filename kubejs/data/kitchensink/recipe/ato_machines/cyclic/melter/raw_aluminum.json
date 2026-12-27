@@ -1,0 +1,16 @@
+{
+  "type": "cyclic:melter",
+  "ingredients": [
+    {
+      "tag": "c:raw_materials/aluminum"
+    }
+  ],
+  "energy": {
+    "rfpertick": 100,
+    "ticks": 120
+  },
+  "result": {
+    "id": "alltheores:molten_aluminum",
+    "amount": 90
+  }
+}

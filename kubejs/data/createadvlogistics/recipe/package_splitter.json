@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "alltheores:brass_ingot"
+    },
+    "C": {
+      "item": "create:cardboard_block"
+    },
+    "E": {
+      "tag": "kitchensink:unify/electron_tube"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    " I ",
+    "ICI",
+    "EBE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createadvlogistics:package_splitter"
+  }
+}

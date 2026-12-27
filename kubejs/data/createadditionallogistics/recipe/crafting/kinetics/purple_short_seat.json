@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "result": {
+    "count": 1,
+    "id": "createadditionallogistics:purple_short_seat"
+  },
+  "pattern": [
+    "AB"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:purple_wool"
+    },
+    "B": {
+      "tag": "minecraft:wooden_pressure_plates"
+    }
+  }
+}

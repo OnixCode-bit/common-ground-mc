@@ -1,6 +1,8 @@
 const KS_REPLACE_DUPE_RECIPES = [
   'inventorypets:nugget_netherite',
   'inventorypets:nugget_netherite_alt',
+  'cyclic:shapeless/netherite_nugget',
+  'createdeco:netherite_nugget_from_netherite_ingot',
   'culturaldelights:salt_block',
   'utilitarian:snad/snad',
   'utilitarian:snad/red_snad',

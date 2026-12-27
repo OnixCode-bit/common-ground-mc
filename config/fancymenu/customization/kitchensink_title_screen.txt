@@ -17,34 +17,74 @@ customization {
   keepaspectratio = false
 }
 
+menu_background {
+  background_type = color_fancymenu
+  instance_identifier = ks_menu_color
+  show_background = true
+  color = #0B1220
+}
+
+element {
+  element_type = image
+  instance_identifier = ks_background
+  source = [source:local]/config/fancymenu/assets/ks_menu_background.png
+  repeat_texture = false
+  x = -840
+  y = -1080
+  width = 1920
+  height = 1080
+  anchor_point = bottom-centered
+  stay_on_screen = false
+}
+
+element {
+  element_type = image
+  instance_identifier = ks_island
+  source = [source:local]/config/fancymenu/assets/ks_menu_island.png
+  repeat_texture = false
+  x = 10
+  y = -114
+  width = 220
+  height = 200
+  anchor_point = mid-centered
+  stay_on_screen = false
+}
+
 element {
   element_type = shape
   instance_identifier = ks_panel
-  color = #000000A0
+  color = #0B1220CC
   x = 0
   y = 0
   width = 240
-  height = 2000
+  height = 2160
   anchor_point = top-left
   stay_on_screen = false
 }
 
 element {
-  element_type = text_v2
-  instance_identifier = ks_title_name
-  source = # Common Ground
-  source_mode = direct
-  markdown_style_headline_1_decoration = none
-  markdown_style_headline_1_scale = 2.5
-  x = 20
-  y = 22
-  width = 216
-  height = 32
+  element_type = shape
+  instance_identifier = ks_panel_line
+  color = #4A8FE7
+  x = 240
+  y = 0
+  width = 1
+  height = 2160
   anchor_point = top-left
-  stay_on_screen = true
-  auto_line_wrapping = false
-  enable_scrolling = false
-  interactable = false
+  stay_on_screen = false
+}
+
+element {
+  element_type = image
+  instance_identifier = ks_logo
+  source = [source:local]/config/fancymenu/assets/ks_logo.png
+  repeat_texture = false
+  x = 19
+  y = 22
+  width = 201
+  height = 24
+  anchor_point = top-left
+  stay_on_screen = false
 }
 
 element {
@@ -52,14 +92,14 @@ element {
   instance_identifier = ks_slogan
   source = /config/fancymenu/assets/ks_slogans.txt
   source_mode = text_file
-  base_color = #FFD24A
+  base_color = #B39DDB
   rotation = 0
   scale = 1.0
   shadow = true
   bouncing = false
   refresh = true
   x = 20
-  y = 56
+  y = 52
   width = 200
   height = 12
   anchor_point = top-left
@@ -69,8 +109,9 @@ element {
 element {
   element_type = text_v2
   instance_identifier = ks_footer
-  source = &7Common Ground v0.6.4 · {"placeholder":"loadedmods"} mods%n%&7Minecraft {"placeholder":"mcversion"} · {"placeholder":"loadername"} {"placeholder":"loaderver"}
+  source = Common Ground v0.6.4 · {"placeholder":"loadedmods"} mods%n%Minecraft {"placeholder":"mcversion"} · {"placeholder":"loadername"} {"placeholder":"loaderver"}
   source_mode = direct
+  markdown_style_text_color = #94A3B8
   x = 4
   y = -24
   width = 300
@@ -85,8 +126,11 @@ element {
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_singleplayer_button
+  backgroundnormal = [source:local]/config/fancymenu/assets/ks_button_gold.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ks_button_gold_hover.png
+  label_base_color = #EDF2F7
   x = 20
-  y = -60
+  y = -52
   width = 200
   height = 20
   anchor_point = mid-left
@@ -95,8 +139,11 @@ vanilla_button {
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_multiplayer_button
+  backgroundnormal = [source:local]/config/fancymenu/assets/ks_button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ks_button_hover.png
+  label_base_color = #EDF2F7
   x = 20
-  y = -36
+  y = -28
   width = 200
   height = 20
   anchor_point = mid-left
@@ -105,8 +152,11 @@ vanilla_button {
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = titlescreen_mods_button
+  backgroundnormal = [source:local]/config/fancymenu/assets/ks_button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ks_button_hover.png
+  label_base_color = #EDF2F7
   x = 20
-  y = -12
+  y = -4
   width = 200
   height = 20
   anchor_point = mid-left
@@ -115,8 +165,11 @@ vanilla_button {
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_options_button
+  backgroundnormal = [source:local]/config/fancymenu/assets/ks_button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ks_button_hover.png
+  label_base_color = #EDF2F7
   x = 20
-  y = 12
+  y = 20
   width = 200
   height = 20
   anchor_point = mid-left
@@ -125,8 +178,11 @@ vanilla_button {
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_quit_button
+  backgroundnormal = [source:local]/config/fancymenu/assets/ks_button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ks_button_hover.png
+  label_base_color = #EDF2F7
   x = 20
-  y = 36
+  y = 44
   width = 200
   height = 20
   anchor_point = mid-left
@@ -135,8 +191,11 @@ vanilla_button {
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_language_button
+  backgroundnormal = [source:local]/config/fancymenu/assets/ks_button_small.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ks_button_small_hover.png
+  label_base_color = #EDF2F7
   x = 20
-  y = 64
+  y = 72
   width = 20
   height = 20
   anchor_point = mid-left
@@ -145,8 +204,28 @@ vanilla_button {
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_accessibility_button
+  backgroundnormal = [source:local]/config/fancymenu/assets/ks_button_small.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ks_button_small_hover.png
+  label_base_color = #EDF2F7
   x = 44
-  y = 64
+  y = 72
+  width = 20
+  height = 20
+  anchor_point = mid-left
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = ks_discord
+  label = 
+  description = Join our Discord
+  backgroundnormal = [source:local]/config/fancymenu/assets/ks_discord.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ks_discord_hover.png
+  button_element_executable_block_identifier = ks_discord_actions
+  [executable_block:ks_discord_actions][type:generic] = [executables:ks_discord_open;]
+  [executable_action_instance:ks_discord_open][action_type:openlink] = https://discord.com/invite/pxJMkPE83w
+  x = 68
+  y = 72
   width = 20
   height = 20
   anchor_point = mid-left

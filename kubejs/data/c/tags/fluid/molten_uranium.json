@@ -1,0 +1,29 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_uranium",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_uranium",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_uranium",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_uranium",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_uranium",
+      "required": false
+    },
+    {
+      "id": "synergy:molten_uranium_source",
+      "required": false
+    }
+  ]
+}

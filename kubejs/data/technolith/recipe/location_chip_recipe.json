@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "location_chip",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "alltheores:steel_ingot"
+    },
+    "b": {
+      "item": "minecraft:compass"
+    }
+  },
+  "result": {
+    "id": "technolith:location_chip",
+    "count": 1
+  }
+}

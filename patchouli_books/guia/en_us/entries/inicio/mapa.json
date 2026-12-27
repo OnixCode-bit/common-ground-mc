@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)M$() opens the world map (Xaero's World Map); the minimap sits in the top right corner. Waypoints, claims and map options are in the $(bold)Ctrl+N$() radial menu.$(br2)On death, a waypoint marks where you died."
+      "text": "$(bold)M$() opens the world map (JourneyMap); the minimap sits in the top right corner. Waypoints, claims and map options are in the $(bold)Ctrl+N$() radial menu.$(br2)On death, a waypoint marks where you died."
     },
     {
       "type": "patchouli:spotlight",

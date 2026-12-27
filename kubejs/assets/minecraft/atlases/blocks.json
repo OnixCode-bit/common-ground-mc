@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:filter",
+      "pattern": {
+        "namespace": "^(?!(?:nautec|quarryplus)$)",
+        "path": "^entity/(?!(?:bed|bell|chest|comforts/hammock|comforts/sleeping_bag|conduit|creeper|decorated_pot|enchantment|hammock|piglin|player|rabbit|shulker|shulker_box|signs|skeleton|sleeping_bag|snail|wither_skeleton|zombie)/|(?:apothic_book|armor/blank|armor/mekasuit_armor_body|armor/mekasuit_armor_exoskeleton|armor/mekasuit_armor_helmet|armor/mekasuit_armor_modules|armor/mekasuit_elytra|armor/mekasuit_gravitational_modulator|armor/mekasuit_player|armor/mekatool|armorstand/wood|badlands/badlands_enderman|balloon|balloon_string|banner_base|blueprint_large|blueprint_medium|blueprint_small|buckler/golden_buckler|chicken|coupling|cow/cow|drone/collector_drone|drone/default_drone|drone/guard_drone|drone/harvesting_drone|drone/logistics_drone|enchanter_book|enchanting_infuser_book|enchanting_table_book|enderdragon/dragon|equipment/humanoid/mob_charm_belt|gilded_beads/gilded_beads_body|gilded_beads/gilded_beads_head|goat/goat|haunted_broom|horse/horse_gray|lead_knot|liquid_hat|logistics_hat|mimic|obelisk_cap_altar|pig/pig|raven_book|sheep/sheep_fur|soda_can|taintacle|train_hat)$)"
+      }
+    }
+  ]
+}

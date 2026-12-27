@@ -23,7 +23,7 @@ members = ["extendedcrafting:ender_star", "actuallyadditions:ender_star"]
 members = ["excessive_utilities:ender_shard", "endersdelight:ender_shard"]
 
 [items.silicon]
-members = ["ae2:silicon", "enderio:silicon", "oritech:silicon", "energizedpower:silicon"]
+members = ["ae2:silicon", "enderio:silicon", "oritech:silicon", "energizedpower:silicon", "refinedstorage:silicon"]
 
 [items.obsidian_dust]
 members = ["mekanism:dust_obsidian", "create:powdered_obsidian", "enderio:powdered_obsidian", "occultism:obsidian_dust"]
@@ -414,8 +414,11 @@ members = ["farmersdelight:bacon", "herbsandharvest:bacon"]
 [items.ham]
 members = ["farmersdelight:ham", "merrymaking:ham"]
 
+[items.fried_egg]   # mesmo ovo, mesma fornalha (26/12)
+members = ["farmersdelight:fried_egg", "herbsandharvest:eggs"]
+
 [items.netherite_nugget]   # o ATO não tem pepita de netherite
-members = ["immersiveengineering:nugget_netherite", "inventorypets:nugget_netherite"]
+members = ["immersiveengineering:nugget_netherite", "inventorypets:nugget_netherite", "cyclic:netherite_nugget", "createdeco:netherite_nugget"]
 [items.netherite_scrap_dust]
 members = ["neovitae:netherite_scrap_dust", "occultism:netherite_scrap_dust"]
 [items.charcoal_dust]
@@ -602,10 +605,10 @@ members = ["extradelight:graham_cracker", "herbsandharvest:graham_crackers"]
 [items.hazelnut]
 members = ["productivetrees:hazelnut", "extradelight:hazelnuts", "pamhc2trees:hazelnutitem"]
 [items.roasted_hazelnut]
-members = ["productivetrees:roasted_hazelnut", "extradelight:roasted_hazelnuts"]
+members = ["productivetrees:roasted_hazelnut", "extradelight:roasted_hazelnuts", "pamhc2trees:roastedhazelnutitem"]
 
 [fluids.crude_oil]
-members = ["immersivepetroleum:crudeoil", "pneumaticcraft:oil", "ad_astra:oil", "oritech:still_oil", "createdieselgenerators:crude_oil"]
+members = ["immersivepetroleum:crudeoil", "pneumaticcraft:oil", "ad_astra:oil", "oritech:still_oil", "createdieselgenerators:crude_oil", "nautec:oil"]
 
 [fluids.diesel]
 members = ["immersivepetroleum:diesel", "pneumaticcraft:diesel", "oritech:still_diesel", "createdieselgenerators:diesel"]
@@ -629,7 +632,7 @@ members = ["immersiveengineering:ethanol", "pneumaticcraft:ethanol", "createaddi
 members = ["industrialforegoing:biofuel", "oritech:still_biofuel"]
 
 [fluids.biodiesel]
-members = ["immersiveengineering:biodiesel", "pneumaticcraft:biodiesel", "createdieselgenerators:biodiesel"]
+members = ["immersiveengineering:biodiesel", "pneumaticcraft:biodiesel", "createdieselgenerators:biodiesel", "nautec:biodiesel"]
 
 [fluids.plant_oil]
 members = ["immersiveengineering:plantoil", "pneumaticcraft:vegetable_oil", "createaddition:seed_oil", "createdieselgenerators:plant_oil"]
@@ -662,7 +665,8 @@ members = ["immersiveengineering:high_power_biodiesel", "oritech:still_fuel"]
 
 [fluids.molten]
 owner = "alltheores:molten_{m}"
-members = ["productivemetalworks:molten_{m}"]
+members = ["productivemetalworks:molten_{m}", "evolvedmekanism:molten_{m}", "createbigcannons:molten_{m}", "synergy:molten_{m}_source"]
+swap = ["synergy"]
 metals = ["aluminum", "brass", "bronze", "constantan", "copper", "electrum", "enderium", "gold", "invar",
           "iridium", "iron", "lead", "lumium", "netherite", "nickel", "osmium", "platinum", "signalum",
           "silver", "steel", "tin", "uranium", "zinc"]
@@ -1350,6 +1354,8 @@ fluids = [
   "extradelight:white_chocolate_syrup_fluid", "extradelight:blood_chocolate_syrup_fluid", "milk:still_milk",
 ]
 items = [
+  "quark:iron_plate",       # bloco decorativo (8 lingotes -> 24), não a placa de metal (26/12)
+  "quark:iron_rod",         # bloco que o pistão empurra (2 lingotes + haste do End), não a haste de metal (26/12)
   "inventorypets:banana",   # comida de pet do Inventory Pets, não é a fruta
   "chemlib:silicon",        # elemento do Alchemistry (receitas atômicas), não o silício industrial
   "projectred_core:silicon",  # wafer cortado do boule (etapa própria do Project Red)
@@ -1365,6 +1371,7 @@ names = [
   "motor", "multimeter", "pancake", "permafrost shard", "personal shrinking device", "pestle", "saw",
   "silverfish", "slingshot", "soul", "spicy noodle soup", "straw", "tape measure", "turbine blade",
   "witch hat", "worm",
+  "blazing rod", "mundane belt", "research notes", "chicken nugget",
   "geas",
   "flamethrower", "katana blade", "moon dial", "wood chip",
   "and gate", "nand gate", "nor gate", "not gate", "or gate", "xor gate", "comparator", "randomizer", "sequencer", "battery", "chips",
@@ -1420,6 +1427,8 @@ loot = [
 "actuallyadditions:tiny_charcoal" = "utilitarian:tiny_charcoal"
 "pickletweaks:charcoal_piece" = "utilitarian:tiny_charcoal"
 "inventorypets:nugget_netherite" = "immersiveengineering:nugget_netherite"
+"cyclic:netherite_nugget" = "immersiveengineering:nugget_netherite"       # 26/12
+"createdeco:netherite_nugget" = "immersiveengineering:nugget_netherite"   # 26/12
 "culturaldelights:salt_block" = "mekanism:block_salt"
 "utilitarian:snad" = "snad:snad"
 "utilitarian:red_snad" = "snad:red_snad"
@@ -1429,4 +1438,5 @@ loot = [
 "the_bumblezone:honey_bucket" = "productivebees:honey_bucket"
 "quark:charcoal_block" = "mekanism:block_charcoal"
 "energizedpower:silicon" = "oritech:silicon"
+"refinedstorage:silicon" = "oritech:silicon"   # 26/12: o mesmo quartzo do Nether na fornalha
 "energizedpower:silicon_block" = "oritech:silicon_block"

@@ -6530,6 +6530,30 @@
             "type": "projecte:item",
             "id": "supplementaries:suspicious_gravel_bricks"
           }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bucket"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:pink_pigment"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:yellow_pigment"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:liquid_crystal_bucket"
+          }
         }
       ]
     },
@@ -6547,6 +6571,5114 @@
             "id": "oritech:still_biofuel"
           },
           "count": 100
+        }
+      ]
+    },
+    "display_delight": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "abnormals_delight:perch_with_mushrooms"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:abd_perch_with_mushrooms"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "abnormals_delight:mulberry_cookie",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:abd_plated_mulberry_cookie"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:baked_pollock_with_carrots"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_baked_pollock_with_carrots"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:bass_stew"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_bass_stew"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:buckling"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_buckling"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:crispy_nori_kelp"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_crispy_nori_kelp"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:fish_and_chips"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_fish_and_chips"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:fish_chorba"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_fish_chorba"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:halaszle"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_halaszle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:halibut_with_tartar_sauce"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_halibut_with_tartar_sauce"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:jellyfish_jelly"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_jellyfish_jelly"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:large_fish_with_vegetables"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_large_fish_with_vegetables"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:catfish_barbecue",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_plated_catfish_barbecue"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:poor_fisher_chowder"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_poor_fisher_chowder"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:rollmops"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_rollmops"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:fried_perch_roll"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_small_plated_fried_perch_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:raw_fish_fillet_roll"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_small_plated_raw_fish_fillet_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:tuna_spaghetti"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_tuna_spaghetti"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:turtle_meat_dish"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_turtle_meat_dish"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aquaculturedelight:unusual_fish_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:acd_unusual_fish_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:apple_cider"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:apple_cider"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:bacon_and_eggs"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:bacon_and_eggs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:baked_cod_stew"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:baked_cod_stew"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:beef_stew"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:beef_stew"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:beetroot_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:beetroot_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "brewinandchewin:cheesy_pasta"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:bnc_cheesy_pasta"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "brewinandchewin:creamy_onion_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:bnc_creamy_onion_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "brewinandchewin:fiery_fondue"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:bnc_fiery_fondue"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "brewinandchewin:horror_lasagna"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:bnc_horror_lasagna"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "brewinandchewin:ham_and_cheese_sandwich"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:bnc_plated_ham_and_cheese_sandwich"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "brewinandchewin:scarlet_pierogi"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:bnc_scarlet_pierogi"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "brewinandchewin:quiche_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:bnc_small_plated_quiche_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "brewinandchewin:vegetable_omelet"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:bnc_vegetable_omelet"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:bone_broth"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:bone_broth"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:chicken_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:chicken_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:cooked_rice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:cooked_rice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "crabbersdelight:bisque"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:crd_bisque"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "crabbersdelight:clam_chowder"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:crd_clam_chowder"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "crabbersdelight:coconut_milk"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:crd_coconut_milk"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "crabbersdelight:coconut_pudding"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:crd_coconut_pudding"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "crabbersdelight:coral_crunch"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:crd_coral_crunch"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "crabbersdelight:kelp_shake"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:crd_kelp_shake"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "crabbersdelight:fish_stick"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:crd_plated_fish_stick"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "crabbersdelight:frog_leg_kebab"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:crd_plated_frog_leg_kebab"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "crabbersdelight:shrimp_skewer",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:crd_plated_shrimp_skewer"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "crabbersdelight:squid_kebab"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:crd_plated_squid_kebab"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "crabbersdelight:stuffed_nautilus_shell"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:crd_plated_stuffed_nautilus_shell"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "crabbersdelight:shrimp_fried_rice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:crd_shrimp_fried_rice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "crabbersdelight:surf_and_turf"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:crd_surf_and_turf"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:creamed_corn"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_creamed_corn"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:eggplant_parmesan"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_eggplant_parmesan"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:hearty_salad"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_hearty_salad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:avocado_toast"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_avocado_toast"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:calamari_roll",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_calamari_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:chicken_roll",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_chicken_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:chicken_roll_slice",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_chicken_roll_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:chicken_taco",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_chicken_taco"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:egg_roll",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_egg_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:eggplant_burger"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_eggplant_burger"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:elote",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_elote"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:empanada",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_empanada"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:fish_taco",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_fish_taco"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:midori_roll",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_midori_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:midori_roll_slice",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_midori_roll_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:mutton_sandwich"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_mutton_sandwich"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:pork_wrap",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_pork_wrap"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:pufferfish_roll",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_pufferfish_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:rice_ball",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_rice_ball"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:tropical_roll",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_plated_tropical_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:poached_eggplants"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_poached_eggplants"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:calamari_roll"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_small_plated_calamari_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:chicken_roll_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_small_plated_chicken_roll_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:cut_pickle"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_small_plated_cut_pickle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:egg_roll"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_small_plated_egg_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:midori_roll_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_small_plated_midori_roll_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:pufferfish_roll"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_small_plated_pufferfish_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:tropical_roll"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_small_plated_tropical_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "culturaldelights:spicy_curry"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ctd_spicy_curry"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:apple_juice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_apple_juice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:asparagus_and_bacon_cheesy"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_asparagus_and_bacon_cheesy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:asparagus_frittata"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_asparagus_frittata"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:asparagus_mushroom_pasta"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_asparagus_mushroom_pasta"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:asparagus_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_asparagus_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:asparagus_soup_creamy"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_asparagus_soup_creamy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:chili_pepper_salmon"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_chili_pepper_salmon"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:cinnamon_apples"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_cinnamon_apples"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:cinnamon_rice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_cinnamon_rice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:cranberry_chicken"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_cranberry_chicken"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:cranberry_juice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_cranberry_juice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:glow_berry_juice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_glow_berry_juice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:goat_cheese_beetroot_salad"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_goat_cheese_beetroot_salad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:mac_and_cheese"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_mac_and_cheese"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:peanut_honey_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_peanut_honey_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:peanut_salad"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_peanut_salad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:peperonata"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_peperonata"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:berry_sweet_roll",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_berry_sweet_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:cheese_sandwich"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_cheese_sandwich"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:chocolate_cookie",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_chocolate_cookie"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:cranberry_goat_cheese_toast"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_cranberry_goat_cheese_toast"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:cranberry_jelly_sandwich"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_cranberry_jelly_sandwich"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:glow_berry_jelly_sandwich"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_glow_berry_jelly_sandwich"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:glow_berry_sweet_roll",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_glow_berry_sweet_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:grilled_cheese"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_grilled_cheese"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:peanut_butter_honey_sandwich"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_peanut_butter_honey_sandwich"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:peanut_butter_sandwich"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_peanut_butter_sandwich"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:snickerdoodle",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_snickerdoodle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:sugar_cookie",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_sugar_cookie"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:sweet_berry_jelly_sandwich"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_sweet_berry_jelly_sandwich"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:sweet_roll",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_plated_sweet_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:berry_sweet_roll"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_small_plated_berry_sweet_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:cheese_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_small_plated_cheese_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:cranberry_cobbler_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_small_plated_cranberry_cobbler_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:glow_berry_sweet_roll"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_small_plated_glow_berry_sweet_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:honeyed_goat_cheese_tart_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_small_plated_honeyed_goat_cheese_tart_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:sweet_roll"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_small_plated_sweet_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:sweet_berry_juice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_sweet_berry_juice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:sweet_potato_casserole"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_sweet_potato_casserole"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "expandeddelight:sweet_potato_salad"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ed_sweet_potato_salad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:assorted_salad"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_assorted_salad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:bubble_tea"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_bubble_tea"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:chorus_flower_tea"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_chorus_flower_tea"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:chorus_fruit_milk_tea"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_chorus_fruit_milk_tea"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:chorus_fruit_wine"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_chorus_fruit_wine"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:dragon_breath_and_chorus_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_dragon_breath_and_chorus_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:dragon_breath_soda"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_dragon_breath_soda"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:end_mixed_salad"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_end_mixed_salad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:ender_congee"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_ender_congee"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:ender_noodle"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_ender_noodle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:enderman_gristle_stew"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_enderman_gristle_stew"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:chorus_flower_pie"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_plated_chorus_flower_pie"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:chorus_fruit_popsicle",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_plated_chorus_fruit_popsicle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:end_barbecue_stick",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_plated_end_barbecue_stick"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:ender_bamboo_rice",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_plated_ender_bamboo_rice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:stuffed_rice_cake",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_plated_stuffed_rice_cake"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:roasted_dragon_steak"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_roasted_dragon_steak"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:shulker_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_shulker_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:chorus_fruit_pie_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_small_plated_chorus_fruit_pie_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ends_delight:stir_fried_shulker_meat"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:edd_stir_fried_shulker_meat"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:amberveil_stew"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_amberveil_stew"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:amberveiled_curry"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_amberveiled_curry"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:chicken_curry"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_chicken_curry"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:chorus_juice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_chorus_juice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:chorus_stew"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_chorus_stew"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:ender_paella"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_ender_paella"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:endermite_stew"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_endermite_stew"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:pearl_pasta"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_pearl_pasta"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:crawling_sandwich",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_plated_crawling_sandwich"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:crispy_skewer",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_plated_crispy_skewer"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:strange_eclair",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_plated_strange_eclair"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:uncanny_cookies",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_plated_uncanny_cookies"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:chorus_pie_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_small_plated_chorus_pie_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:steak_fries"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_steak_fries"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:twisted_cereal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_twisted_cereal"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "endersdelight:veil_of_flames_risotto"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:erd_veil_of_flames_risotto"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:fish_stew"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:fish_stew"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:fried_rice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:fried_rice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:fruit_salad"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:fruit_salad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:glow_berry_custard"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:glow_berry_custard"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:grilled_salmon"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:grilled_salmon"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:hot_cocoa"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:hot_cocoa"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minersdelight:cave_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:md_cave_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minersdelight:glow_ink_pasta"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:md_glow_ink_pasta"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minersdelight:pasta_with_veggieballs"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:md_pasta_with_veggieballs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minersdelight:cave_hamburger"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:md_plated_cave_hamburger"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minersdelight:squid_sandwich",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:md_plated_squid_sandwich"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minersdelight:vegan_hamburger"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:md_plated_vegan_hamburger"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minersdelight:vegan_wrap",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:md_plated_vegan_wrap"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minersdelight:takoyaki"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:md_takoyaki"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minersdelight:vegan_steak_and_potatoes"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:md_vegan_steak_and_potatoes"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:melon_juice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:melon_juice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:mixed_salad"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mixed_salad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:bleeding_tartar"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_bleeding_tartar"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:blue_tenderloin_steak"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_blue_tenderloin_steak"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:breakfast_sampler"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_breakfast_sampler"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:crimson_stroganoff"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_crimson_stroganoff"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:dried_ghast_with_milk"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_dried_ghast_with_milk"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:egg_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_egg_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:ghast_salad"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_ghast_salad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:giant_takoyaki"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_giant_takoyaki"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:hot_wings"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_hot_wings"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:bacon-wrapped_sausage_on_a_stick",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_plated_bacon-wrapped_sausage_on_a_stick"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:chilidog",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_plated_chilidog"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:fries_ghasta",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_plated_fries_ghasta"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:hotdog_with_mixed_salad",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_plated_hotdog_with_mixed_salad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:hotdog_with_nether_salad",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_plated_hotdog_with_nether_salad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:nether_burger"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_plated_nether_burger"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:red_loin_on_a_stick",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_plated_red_loin_on_a_stick"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:spicy_cotton"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_plated_spicy_cotton"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:stuffed_pepper",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_plated_stuffed_pepper"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:rock_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_rock_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:sausage_and_potatoes"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_sausage_and_potatoes"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:scotch_eggs"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_scotch_eggs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:sizzling_pudding"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_sizzling_pudding"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:magma_cake_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_small_plated_magma_cake_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:spicy_curry"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_spicy_curry"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:spicy_noodle_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_spicy_noodle_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:strider_stew"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_strider_stew"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:strider_with_grilled_fungus"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_strider_with_grilled_fungus"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mynethersdelight:twisted_ghasta"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mnd_twisted_ghasta"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:mushroom_rice"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mushroom_rice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:mushroom_stew"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:mushroom_stew"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:nether_salad"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:nether_salad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:noodle_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:noodle_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "oceansdelight:braised_sea_pickle"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:od_braised_sea_pickle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "oceansdelight:baked_tentacle_on_a_stick",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:od_plated_baked_tentacle_on_a_stick"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "oceansdelight:cooked_stuffed_cod",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:od_plated_cooked_stuffed_cod"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "oceansdelight:elder_guardian_roll",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:od_plated_elder_guardian_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "oceansdelight:fugu_roll",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:od_plated_fugu_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "oceansdelight:honey_fried_kelp"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:od_plated_honey_fried_kelp"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "oceansdelight:seagrass_salad"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:od_seagrass_salad"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "oceansdelight:elder_guardian_roll"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:od_small_plated_elder_guardian_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "oceansdelight:fugu_roll"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:od_small_plated_fugu_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "oceansdelight:squid_rings"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:od_squid_rings"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:onion_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:onion_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:pasta_with_meatballs"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:pasta_with_meatballs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:pasta_with_mutton_chop"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:pasta_with_mutton_chop"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:bacon_sandwich"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_bacon_sandwich"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:barbecue_stick",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_barbecue_stick"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:cabbage_rolls",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_cabbage_rolls"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:chicken_sandwich",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_chicken_sandwich"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:cod_roll",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_cod_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:cookie",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_cookie"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:dumplings",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_dumplings"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:egg_sandwich",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_egg_sandwich"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:hamburger"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_hamburger"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:honey_cookie",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_honey_cookie"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:kelp_roll",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_kelp_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:kelp_roll_slice",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_kelp_roll_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:melon_popsicle",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_melon_popsicle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:mutton_wrap",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_mutton_wrap"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:pumpkin_pie"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_pumpkin_pie"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:salmon_roll",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_salmon_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:stuffed_potato",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_stuffed_potato"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:sweet_berry_cookie",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:plated_sweet_berry_cookie"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:pumpkin_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:pumpkin_soup"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:rabbit_stew"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:rabbit_stew"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:ratatouille"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:ratatouille"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:roast_chicken"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:roast_chicken"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:roasted_mutton_chops"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:roasted_mutton_chops"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:shepherds_pie"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:shepherds_pie"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:apple_pie_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:small_plated_apple_pie_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:cabbage_rolls"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:small_plated_cabbage_rolls"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:cake_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:small_plated_cake_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:chocolate_pie_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:small_plated_chocolate_pie_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:cod_roll"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:small_plated_cod_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:kelp_roll_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:small_plated_kelp_roll_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:pumpkin_pie_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:small_plated_pumpkin_pie_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:salmon_roll"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:small_plated_salmon_roll"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:stuffed_potato"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:small_plated_stuffed_potato"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:sweet_berry_cheesecake_slice"
+            },
+            {
+              "type": "projecte:item",
+              "id": "displaydelight:small_food_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:small_plated_sweet_berry_cheesecake_slice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:squid_ink_pasta"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:squid_ink_pasta"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:steak_and_potatoes"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:steak_and_potatoes"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:vegetable_noodles"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:vegetable_noodles"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "farmersdelight:vegetable_soup"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "displaydelight:vegetable_soup"
+          }
+        }
+      ]
+    },
+    "neovitae_materiais": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:iron_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:iron_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:gold_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:gold_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:copper_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:copper_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:netherite_scrap_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:netherite_scrap_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:diamond"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:diamond_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:diamond_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:diamond_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:emerald_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:emerald_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:lapis_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:lapis_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:quartz_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:quartz_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:amethyst_shard"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:amethyst_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:amethyst_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:amethyst_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:alexandrite"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:alexandrite_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:alexandrite_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:alexandrite_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:allthemodium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:allthemodium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:aluminum_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:aluminum_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:ammolite"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:ammolite_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:ammolite_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:ammolite_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "astralsorcery:aquamarine"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:aquamarine_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:aquamarine_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:aquamarine_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "forbidden_arcanus:arcane_crystal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:arcane_crystal_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:arcane_crystal_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:arcane_crystal_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "moremekanismprocessing:azure_silver_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:azure_silver_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:azure_silver_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:azure_silver_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:black_diamond"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:black_diamond_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:black_diamond_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:black_diamond_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:black_quartz_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:black_quartz_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "moremekanismprocessing:gem_bort"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:bort_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:bort_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:bort_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:calorite_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:calorite_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:carnelian"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:carnelian_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:carnelian_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:carnelian_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:cinnabar"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:cinnabar_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:cinnabar_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:cinnabar_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:citrine"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:citrine_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:citrine_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:citrine_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "undergarden:cloggrum_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:cloggrum_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:cloggrum_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:cloggrum_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "moremekanismprocessing:crimson_iron_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:crimson_iron_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:crimson_iron_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:crimson_iron_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "evilcraft:dark_gem"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:dark_gem_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:dark_gem_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:dark_gem_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:desh_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:desh_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:draconium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:draconium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:fluorite"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:fluorite_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:fluorite_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:fluorite_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "undergarden:froststeel_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:froststeel_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:froststeel_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:froststeel_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "irons_jewelry:garnet"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:garnet_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:garnet_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:garnet_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:heliodor"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:heliodor_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:heliodor_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:heliodor_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mysticalagriculture:inferium_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:inferium_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:inferium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:inferium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:iolite"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:iolite_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:iolite_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:iolite_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:iridium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:iridium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:kyanite"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:kyanite_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:kyanite_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:kyanite_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:lead_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:lead_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:malarite"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:malarite_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:malarite_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:malarite_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:mithril_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:mithril_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:moldavite"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:moldavite_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:moldavite_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:moldavite_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:nickel_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:nickel_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:opal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:opal_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:opal_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:opal_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:osmium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:osmium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:ostrum_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:ostrum_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:palladium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:palladium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:pearl"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:pearl_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:pearl_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:pearl_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:peridot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:peridot_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:peridot_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:peridot_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:platinum_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:platinum_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mysticalagriculture:prosperity_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:prosperity_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:prosperity_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:prosperity_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "undergarden:regalium_crystal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:regalium_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:regalium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:regalium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "undergarden:rogdorium"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rogdorium_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:rogdorium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rogdorium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:rose_quartz"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rose_quartz_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:rose_quartz_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rose_quartz_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:ruby"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:ruby_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:ruby_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:ruby_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "alltheores:sapphire"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:sapphire_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:sapphire_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:sapphire_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:silver_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:silver_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mysticalagriculture:soulium_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:soulium_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:soulium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:soulium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starcore"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:starcore_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:starcore_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:starcore_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starlit_diamond"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:starlit_diamond_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:starlit_diamond_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:starlit_diamond_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:tanzanite"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:tanzanite_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tanzanite_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:tanzanite_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tin_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:tin_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:topaz_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:topaz_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:turquoise"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:turquoise_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:turquoise_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:turquoise_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:unobtainium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:unobtainium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "powah:uraninite"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:uraninite_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:uraninite_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:uraninite_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:uranium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:uranium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "undergarden:utherium_crystal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:utherium_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:utherium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:utherium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:vibranium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:vibranium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgems:white_diamond"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:white_diamond_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:white_diamond_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:white_diamond_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "xycraft_world:xychorium_gem_blue"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:xychorium_dust"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:xychorium_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:xychorium_gravel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:zinc_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:zinc_gravel"
+          }
+        }
+      ]
+    },
+    "synergy": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "mekanism:dust_coal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "synergy:carbon_fiber"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "synergy:carbon_fiber"
+            },
+            {
+              "type": "projecte:item",
+              "id": "alltheores:steel_plate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "synergy:carbon_plate"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "synergy:chip"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "synergy:electron_tube"
+          }
+        }
+      ]
+    },
+    "barril_brewin": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:wheat"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:wheat_seeds"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:brown_mushroom"
+            },
+            {
+              "type": "projecte:item",
+              "id": "brewinandchewin:tankard",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "brewinandchewin:beer"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:potato"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:wheat"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:wheat_seeds"
+            },
+            {
+              "type": "projecte:item",
+              "id": "brewinandchewin:tankard",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "brewinandchewin:vodka"
+          },
+          "count": 4
+        }
+      ]
+    },
+    "certus_perfeito": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ae2:charged_certus_quartz_crystal",
+              "amount": 20
+            },
+            {
+              "type": "projecte:item",
+              "id": "ae2:flawed_budding_quartz"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "ae2:flawless_budding_quartz"
+          }
+        }
+      ]
+    },
+    "silent_gear": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgear:crimson_iron_ingot",
+              "amount": 9
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:blaze_rod",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:magma_cream"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "silentgear:crimson_steel_ingot"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "silentgear:azure_silver_ingot",
+              "amount": 9
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:gold_ingot",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:ender_pearl"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "silentgear:azure_electrum_ingot"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:gold_ingot"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:blaze_powder",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "silentgear:blaze_gold_ingot"
+          }
         }
       ]
     }

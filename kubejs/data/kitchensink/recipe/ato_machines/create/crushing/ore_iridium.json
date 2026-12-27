@@ -1,0 +1,22 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "c:ores/iridium"
+    }
+  ],
+  "results": [
+    {
+      "id": "alltheores:iridium_clump"
+    },
+    {
+      "id": "alltheores:iridium_clump",
+      "chance": 0.75
+    },
+    {
+      "id": "create:experience_nugget",
+      "chance": 0.75
+    }
+  ],
+  "processing_time": 400
+}

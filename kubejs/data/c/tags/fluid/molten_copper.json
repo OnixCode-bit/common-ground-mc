@@ -1,0 +1,29 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_copper",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_copper",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_copper",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_copper",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_copper",
+      "required": false
+    },
+    {
+      "id": "synergy:molten_copper_source",
+      "required": false
+    }
+  ]
+}

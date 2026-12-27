@@ -1,0 +1,22 @@
+[common]
+	collectStats = false
+
+	[common.internal]
+		integrationsNotifier = ""
+		optifineBloodvisionWarning = false
+
+[common-server]
+	autoConvertGlassBottles = true
+	umbrella = false
+	enableFactionLogging = false
+
+	[common-server.world]
+		addVampireForestToOverworld = true
+		vampireForestWeight_terrablender = 2
+		enableHunterTentGeneration = true
+		useVanillaCampfire = false
+
+		[common-server.world.village]
+			totemWeight = 20
+			villageHunterTrainerWeight = 50
+			villageReplaceTemples = true

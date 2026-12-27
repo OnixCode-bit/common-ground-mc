@@ -347,6 +347,120 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "aether:angelic_stone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "aether:angelic_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aether:angelic_stone",
+              "amount": 6
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "aether:angelic_wall"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aether:carved_stone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "aether:carved_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aether:carved_stone",
+              "amount": 6
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "aether:carved_wall"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aether:hellfire_stone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "aether:hellfire_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aether:hellfire_stone",
+              "amount": 6
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "aether:hellfire_wall"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aether:hellfire_stone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "aether:light_hellfire_stone"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aether:angelic_stone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "aether:pillar"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "aether:angelic_stone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "aether:pillar_top"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "allthemodium:ancient_chiseled_stone_bricks",
               "amount": 3
             }
@@ -3154,6 +3268,18 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "deep_aether:light_nimbus_stone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "deep_aether:light_nimbus_pillar"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "deep_aether:aether_mud"
             },
             {
@@ -3165,6 +3291,44 @@
             "type": "projecte:item",
             "id": "deep_aether:muddy_yagroot_roots"
           }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "deep_aether:light_nimbus_stone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "deep_aether:nimbus_pillar"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "deep_aether:nimbus_stone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "deep_aether:nimbus_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "deep_aether:nimbus_stone",
+              "amount": 6
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "deep_aether:nimbus_wall"
+          },
+          "count": 6
         },
         {
           "ingredients": [
@@ -4875,6 +5039,24 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "minecraft:acacia_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:acacia_starfire_bird_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "eternal_starlight:creteor_hide"
             },
             {
@@ -4991,6 +5173,90 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "minecraft:bamboo_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:bamboo_starfire_bird_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:banyin_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:banyin_starfire_bird_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:birch_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:birch_starfire_bird_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:black_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:black_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:black_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:black_yeti_fur_carpet"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "eternal_starlight:blue_crystal_moss_block",
               "amount": 2
             }
@@ -5022,6 +5288,66 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "minecraft:blue_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:blue_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:blue_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:blue_yeti_fur_carpet"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:brown_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:brown_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:brown_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:brown_yeti_fur_carpet"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "eternal_starlight:cave_moss_block",
               "amount": 2
             }
@@ -5031,6 +5357,24 @@
             "id": "eternal_starlight:cave_moss_carpet"
           },
           "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:cherry_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:cherry_starfire_bird_aviary"
+          }
         },
         {
           "ingredients": [
@@ -5068,6 +5412,75 @@
             "id": "eternal_starlight:cinder_brick"
           },
           "count": 8
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:cradlewood_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:cradlewood_starfire_bird_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:crimson_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:crimson_starfire_bird_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:crinoa",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:crinoa_bale"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:crinoa"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:crinoa"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:lunar_berries"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:crinoa_ball"
+          }
         },
         {
           "ingredients": [
@@ -5148,6 +5561,54 @@
           "output": {
             "type": "projecte:item",
             "id": "eternal_starlight:crystalborn_catalyst"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:cyan_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:cyan_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:cyan_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:cyan_yeti_fur_carpet"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:dark_oak_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:dark_oak_starfire_bird_aviary"
           }
         },
         {
@@ -5415,6 +5876,66 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "minecraft:gray_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:gray_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:gray_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:gray_yeti_fur_carpet"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:green_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:green_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:green_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:green_yeti_fur_carpet"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "eternal_starlight:jinglestem_crisp"
             },
             {
@@ -5427,6 +5948,180 @@
             "type": "projecte:item",
             "id": "eternal_starlight:jinglestem_sandwich"
           }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:jinglestem_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:jinglestem_starfire_bird_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:jungle_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:jungle_starfire_bird_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:light_blue_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:light_blue_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:light_blue_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:light_blue_yeti_fur_carpet"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:light_gray_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:light_gray_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:light_gray_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:light_gray_yeti_fur_carpet"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:lime_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:lime_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:lime_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:lime_yeti_fur_carpet"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:lunar_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:lunar_starfire_bird_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:magenta_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:magenta_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:magenta_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:magenta_yeti_fur_carpet"
+          },
+          "count": 3
         },
         {
           "ingredients": [
@@ -5633,6 +6328,24 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "minecraft:mangrove_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:mangrove_starfire_bird_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "eternal_starlight:banyin_roots"
             },
             {
@@ -5644,6 +6357,126 @@
             "type": "projecte:item",
             "id": "eternal_starlight:muddy_banyin_roots"
           }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:nightfall_mud_bricks",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:nightfall_mud_brick_slab"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:nightfall_mud_bricks"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:nightfall_mud_brick_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:nightfall_mud_bricks",
+              "amount": 6
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:nightfall_mud_brick_wall"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:packed_nightfall_mud",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:nightfall_mud_bricks"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:northland_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:northland_starfire_bird_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:oak_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:oak_starfire_bird_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:orange_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:orange_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:orange_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:orange_yeti_fur_carpet"
+          },
+          "count": 3
         },
         {
           "ingredients": [
@@ -5662,6 +6495,82 @@
             "type": "projecte:item",
             "id": "eternal_starlight:orb_of_prophecy"
           }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:nightfall_mud"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:crinoa"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:packed_nightfall_mud"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:pink_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:pink_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:pink_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:pink_yeti_fur_carpet"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:purple_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:purple_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:purple_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:purple_yeti_fur_carpet"
+          },
+          "count": 3
         },
         {
           "ingredients": [
@@ -5698,6 +6607,36 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "minecraft:red_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:red_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:red_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:red_yeti_fur_carpet"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "eternal_starlight:glacite_shard",
               "amount": 4
             },
@@ -5712,6 +6651,24 @@
             "id": "eternal_starlight:reinforced_ice"
           },
           "count": 8
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:scarlet_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:scarlet_starfire_bird_aviary"
+          }
         },
         {
           "ingredients": [
@@ -5749,6 +6706,24 @@
             "id": "eternal_starlight:spiral_arrow"
           },
           "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:spruce_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:spruce_starfire_bird_aviary"
+          }
         },
         {
           "ingredients": [
@@ -6010,6 +6985,23 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:skyroot_stick",
+              "amount": 8
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:starlit_painting"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "eternal_starlight:pungency_fruit",
               "amount": 4
             },
@@ -6048,6 +7040,182 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "eternal_starlight:thermal_springstone_ingot",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:skyroot_stick",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:thermal_springstone_axe"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:thermal_springstone_ingot",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:thermal_springstone_boots"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:thermal_springstone_ingot",
+              "amount": 8
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:thermal_springstone_chestplate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:thermal_springstone_ingot",
+              "amount": 5
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:skyroot_stick",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:thermal_springstone_hammer"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:thermal_springstone_ingot",
+              "amount": 5
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:thermal_springstone_helmet"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:thermal_springstone_ingot",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:skyroot_stick",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:thermal_springstone_hoe"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:thermal_springstone_ingot",
+              "amount": 7
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:thermal_springstone_leggings"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:thermal_springstone_ingot",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:skyroot_stick",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:thermal_springstone_pickaxe"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:thermal_springstone_ingot",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:skyroot_stick",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:thermal_springstone_scythe"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:thermal_springstone_ingot"
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:skyroot_stick",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:thermal_springstone_shovel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:thermal_springstone_ingot",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:skyroot_stick"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:thermal_springstone_sword"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "earthmobsmod:fancy_feather"
             },
             {
@@ -6078,6 +7246,24 @@
             "id": "eternal_starlight:thioquartz_block"
           },
           "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:torreya_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:torreya_starfire_bird_aviary"
+          }
         },
         {
           "ingredients": [
@@ -6325,6 +7511,68 @@
             "type": "projecte:item",
             "id": "eternal_starlight:unrealium_sword"
           }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:warped_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:starfire",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:warped_starfire_bird_aviary"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:white_yeti_fur_carpet"
+          },
+          "count": 3
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:yellow_dye"
+            },
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:white_yeti_fur"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:yellow_yeti_fur"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:yellow_yeti_fur",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "eternal_starlight:yellow_yeti_fur_carpet"
+          },
+          "count": 3
         },
         {
           "ingredients": [
@@ -6841,7 +8089,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -6917,7 +8165,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "delighto_flight:clear_cloudshroom"
+              "id": "biomeswevegone:green_mushroom"
             },
             {
               "type": "projecte:item",
@@ -6925,7 +8173,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "delighto_flight:clear_cloudshroom"
+              "id": "biomeswevegone:green_mushroom"
             },
             {
               "type": "projecte:item",
@@ -7033,7 +8281,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -7857,7 +9105,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -8111,7 +9359,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "delighto_flight:clear_cloudshroom"
+              "id": "biomeswevegone:green_mushroom"
             },
             {
               "type": "projecte:item",
@@ -8213,7 +9461,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "delighto_flight:clear_cloudshroom"
+              "id": "biomeswevegone:green_mushroom"
             },
             {
               "type": "projecte:item",
@@ -8410,7 +9658,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -8450,7 +9698,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -12333,48 +13581,6 @@
         {
           "ingredients": [
             {
-              "type": "projecte:item",
-              "id": "malum:alchemical_impetus"
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:gunpowder",
-              "amount": 4
-            },
-            {
-              "type": "projecte:fake",
-              "description": "ks_gap_unit",
-              "amount": 2048
-            },
-            {
-              "type": "projecte:item",
-              "id": "alltheores:aluminum_ingot",
-              "amount": 6
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:earthen_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:infernal_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:aqueous_spirit",
-              "amount": 8
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "malum:aluminum_impetus"
-          }
-        },
-        {
-          "ingredients": [
-            {
               "type": "projecte:fake",
               "description": "ks_gap_unit",
               "amount": 18432
@@ -12383,342 +13589,6 @@
           "output": {
             "type": "projecte:item",
             "id": "malum:block_of_cthonic_gold"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "malum:alchemical_impetus"
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:gunpowder",
-              "amount": 4
-            },
-            {
-              "type": "projecte:fake",
-              "description": "ks_gap_unit",
-              "amount": 2048
-            },
-            {
-              "type": "projecte:item",
-              "id": "chemlib:cobalt_ingot",
-              "amount": 6
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:earthen_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:infernal_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:aqueous_spirit",
-              "amount": 8
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "malum:cobalt_impetus"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "malum:alchemical_impetus"
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:gunpowder",
-              "amount": 4
-            },
-            {
-              "type": "projecte:fake",
-              "description": "ks_gap_unit",
-              "amount": 2048
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:copper_ingot",
-              "amount": 6
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:earthen_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:infernal_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:aqueous_spirit",
-              "amount": 8
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "malum:copper_impetus"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "malum:alchemical_impetus"
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:gunpowder",
-              "amount": 4
-            },
-            {
-              "type": "projecte:fake",
-              "description": "ks_gap_unit",
-              "amount": 2048
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:gold_ingot",
-              "amount": 6
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:earthen_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:infernal_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:aqueous_spirit",
-              "amount": 8
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "malum:gold_impetus"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "malum:alchemical_impetus"
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:gunpowder",
-              "amount": 4
-            },
-            {
-              "type": "projecte:fake",
-              "description": "ks_gap_unit",
-              "amount": 2048
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:iron_ingot",
-              "amount": 6
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:earthen_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:infernal_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:aqueous_spirit",
-              "amount": 8
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "malum:iron_impetus"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "malum:alchemical_impetus"
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:gunpowder",
-              "amount": 4
-            },
-            {
-              "type": "projecte:fake",
-              "description": "ks_gap_unit",
-              "amount": 2048
-            },
-            {
-              "type": "projecte:item",
-              "id": "alltheores:lead_ingot",
-              "amount": 6
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:earthen_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:infernal_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:aqueous_spirit",
-              "amount": 8
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "malum:lead_impetus"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "malum:alchemical_impetus"
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:gunpowder",
-              "amount": 4
-            },
-            {
-              "type": "projecte:fake",
-              "description": "ks_gap_unit",
-              "amount": 2048
-            },
-            {
-              "type": "projecte:item",
-              "id": "alltheores:nickel_ingot",
-              "amount": 6
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:earthen_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:infernal_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:aqueous_spirit",
-              "amount": 8
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "malum:nickel_impetus"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "malum:alchemical_impetus"
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:gunpowder",
-              "amount": 4
-            },
-            {
-              "type": "projecte:fake",
-              "description": "ks_gap_unit",
-              "amount": 2048
-            },
-            {
-              "type": "projecte:item",
-              "id": "alltheores:osmium_ingot",
-              "amount": 6
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:earthen_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:infernal_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:aqueous_spirit",
-              "amount": 8
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "malum:osmium_impetus"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "malum:alchemical_impetus"
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:gunpowder",
-              "amount": 4
-            },
-            {
-              "type": "projecte:fake",
-              "description": "ks_gap_unit",
-              "amount": 2048
-            },
-            {
-              "type": "projecte:item",
-              "id": "alltheores:silver_ingot",
-              "amount": 6
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:earthen_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:infernal_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:aqueous_spirit",
-              "amount": 8
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "malum:silver_impetus"
           }
         },
         {
@@ -12747,132 +13617,6 @@
           "output": {
             "type": "projecte:item",
             "id": "malum:soulbinding_brazier"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "malum:alchemical_impetus"
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:gunpowder",
-              "amount": 4
-            },
-            {
-              "type": "projecte:fake",
-              "description": "ks_gap_unit",
-              "amount": 2048
-            },
-            {
-              "type": "projecte:item",
-              "id": "alltheores:tin_ingot",
-              "amount": 6
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:earthen_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:infernal_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:aqueous_spirit",
-              "amount": 8
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "malum:tin_impetus"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "malum:alchemical_impetus"
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:gunpowder",
-              "amount": 4
-            },
-            {
-              "type": "projecte:fake",
-              "description": "ks_gap_unit",
-              "amount": 2048
-            },
-            {
-              "type": "projecte:item",
-              "id": "alltheores:uranium_ingot",
-              "amount": 6
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:earthen_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:infernal_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:aqueous_spirit",
-              "amount": 8
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "malum:uranium_impetus"
-          }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "malum:alchemical_impetus"
-            },
-            {
-              "type": "projecte:item",
-              "id": "minecraft:gunpowder",
-              "amount": 4
-            },
-            {
-              "type": "projecte:fake",
-              "description": "ks_gap_unit",
-              "amount": 2048
-            },
-            {
-              "type": "projecte:item",
-              "id": "alltheores:zinc_ingot",
-              "amount": 6
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:earthen_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:infernal_spirit",
-              "amount": 8
-            },
-            {
-              "type": "projecte:item",
-              "id": "malum:aqueous_spirit",
-              "amount": 8
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "malum:zinc_impetus"
           }
         },
         {
@@ -13790,6 +14534,33 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "minecraft:iron_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_animata",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:furnace"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:deepslate",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:athanor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "neovitae:plant_oil"
             },
             {
@@ -13827,6 +14598,49 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "eternal_starlight:cobbled_grimstone",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:colored_coal_block_black"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_rasa"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:furnacecell_primitive"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "undergarden:ditchbulb_paste"
+            },
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:glacian_log",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:deepslate",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:incense_altar"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "neovitae:tau_oil"
             },
             {
@@ -13858,6 +14672,91 @@
           "output": {
             "type": "projecte:item",
             "id": "neovitae:intermediate_cutting_fluid"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:colored_obsidian_black",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:ritual_stone",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:master_ritual_stone"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:obsidian"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:obsidian"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:obsidian"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:obsidian"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:obsidian_brick_path"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:obsidian_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:obsidian_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:obsidian_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:obsidian_brick_path"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:obsidian_tile_path"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "eternal_starlight:cobbled_grimstone",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_rasa"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:primitive_hydration_cell"
           }
         },
         {
@@ -13916,6 +14815,286 @@
           "output": {
             "type": "projecte:item",
             "id": "neovitae:reagent_suppression"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:colored_obsidian_black",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:ritual_stone",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_spiritus"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:ritual_anchor"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:colored_obsidian_black",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_robur",
+              "amount": 4
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:ritual_stone"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bucket",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_spiritus"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:gold_ingot",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:rune_speed"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rune_acceleration"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:deepslate",
+              "amount": 7
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_rasa"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rune_blank"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:deepslate",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bucket",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:rune_blank"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_animata"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rune_capacity"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "excessive_utilities:colored_obsidian_black",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_spiritus"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bucket",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:rune_capacity"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rune_capacity_augmented"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glowstone_dust",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:rune_blank"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_spiritus"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rune_charging"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:deepslate",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:rune_blank"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_animata"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rune_dislocation"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:deepslate",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:rune_blank",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rune_orb"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:deepslate",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_robur"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:gold_ingot",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:rune_blank"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rune_sacrifice"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:deepslate",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_robur"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glowstone_dust",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:rune_blank"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rune_sacrifice_self"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:deepslate",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:tabula_rasa",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:rune_blank"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:rune_speed"
           }
         },
         {
@@ -14322,6 +15501,56 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "minecraft:deepslate"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:deepslate"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:deepslate"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:deepslate"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:stone_brick_path"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:stone_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:stone_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:stone_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:stone_brick_path"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:stone_tile_path"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "neovitae:reagent_binding"
             },
             {
@@ -14333,6 +15562,106 @@
             "type": "projecte:item",
             "id": "neovitae:training_bracelet"
           }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:aeronos_planks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:aeronos_planks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:aeronos_planks"
+            },
+            {
+              "type": "projecte:item",
+              "id": "ad_astra:aeronos_planks"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:wood_brick_path"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:wood_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:wood_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:wood_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:wood_brick_path"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:wood_tile_path"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:stone_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:stone_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:stone_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:stone_brick_path"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:worn_stone_brick_path"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "neovitae:worn_stone_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:worn_stone_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:worn_stone_brick_path"
+            },
+            {
+              "type": "projecte:item",
+              "id": "neovitae:worn_stone_brick_path"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "neovitae:worn_stone_tile_path"
+          },
+          "count": 4
         },
         {
           "ingredients": [
@@ -14406,7 +15735,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "oritech:biomass",
+              "id": "createaddition:biomass",
               "amount": 9
             }
           ],
@@ -14419,7 +15748,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "mekanism:bio_fuel"
+              "id": "createaddition:biomass"
             },
             {
               "type": "projecte:item",
@@ -14442,7 +15771,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "delighto_flight:clear_cloudshroom"
+              "id": "biomeswevegone:green_mushroom"
             }
           ],
           "output": {
@@ -14526,7 +15855,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             }
           ],
           "output": {
@@ -14598,7 +15927,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -14674,7 +16003,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -14767,7 +16096,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -14823,7 +16152,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -14899,7 +16228,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -14935,7 +16264,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -14997,7 +16326,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15033,7 +16362,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15069,7 +16398,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15105,7 +16434,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15121,7 +16450,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15165,7 +16494,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15201,7 +16530,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15237,7 +16566,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15397,7 +16726,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15417,7 +16746,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15441,7 +16770,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "delighto_flight:clear_cloudshroom"
+              "id": "biomeswevegone:green_mushroom"
             },
             {
               "type": "projecte:item",
@@ -15465,7 +16794,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "minecraft:cod"
+              "id": "pamhc2foodextended:rawtofishitem"
             },
             {
               "type": "projecte:item",
@@ -15517,7 +16846,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15533,7 +16862,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15613,7 +16942,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15633,7 +16962,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "delighto_flight:clear_cloudshroom"
+              "id": "biomeswevegone:green_mushroom"
             }
           ],
           "output": {
@@ -15653,7 +16982,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             }
           ],
           "output": {
@@ -15689,7 +17018,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15705,7 +17034,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15733,7 +17062,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15777,7 +17106,7 @@
             },
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15845,7 +17174,7 @@
           "ingredients": [
             {
               "type": "projecte:item",
-              "id": "extradelight:cooking_oil"
+              "id": "pamhc2foodcore:cookingoilitem"
             },
             {
               "type": "projecte:item",
@@ -15888,6 +17217,101 @@
             "type": "projecte:item",
             "id": "pamhc2foodextended:yorkshirepuddingitem"
           }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_basalt",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:amethyst_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:amethyst_basalt_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_calcite",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:amethyst_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:amethyst_calcite_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_calcite"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:amethyst_shard",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:string"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_basalt"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:amethyst_chime"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:polished_andesite",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 5
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:andesite_shimmerstone_light"
+          },
+          "count": 4
         },
         {
           "ingredients": [
@@ -15942,6 +17366,67 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "pastel:polished_basalt",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 5
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:basalt_shimmerstone_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:black_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:black_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_blackslag",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 5
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:blackslag_shimmerstone_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "minecraft:copper_ingot",
               "amount": 3
             },
@@ -15968,6 +17453,98 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:blue_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:blue_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:fermented_spider_eye",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:blaze_powder",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honey_bottle"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:bottle_of_fading"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:brown_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:brown_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_calcite",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 5
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:calcite_shimmerstone_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "pastel:chestnut_noxcap_block",
               "amount": 4
             },
@@ -15982,6 +17559,82 @@
             "id": "pastel:chestnut_noxwood_pillar"
           },
           "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_basalt",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:citrine_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:citrine_basalt_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_calcite",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:citrine_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:citrine_calcite_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_calcite"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:citrine_shard",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:string"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_basalt"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:citrine_chime"
+          }
         },
         {
           "ingredients": [
@@ -16004,6 +17657,67 @@
             "type": "projecte:item",
             "id": "pastel:crystal_apothecary"
           }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:cyan_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:cyan_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:polished_deepslate",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 5
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:deepslate_shimmerstone_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:polished_diorite",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 5
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:diorite_shimmerstone_light"
+          },
+          "count": 4
         },
         {
           "ingredients": [
@@ -16092,6 +17806,101 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "minecraft:stick",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glow_ink_sac"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:leather"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:phantom_membrane"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:glow_phantom_frame"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:polished_granite",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 5
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:granite_shimmerstone_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:gray_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:gray_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:green_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:green_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "minecraft:honey_bottle"
             },
             {
@@ -16118,6 +17927,65 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_basalt",
+              "amount": 5
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:item_bowl_basalt"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_calcite",
+              "amount": 5
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:item_bowl_calcite"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_basalt",
+              "amount": 5
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_calcite",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:item_roundel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "pastel:ivory_noxcap_block",
               "amount": 4
             },
@@ -16132,6 +18000,174 @@
             "id": "pastel:ivory_noxwood_pillar"
           },
           "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:light_blue_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:light_blue_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:light_gray_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:light_gray_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:lime_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:lime_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:magenta_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:magenta_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_basalt",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:moonstone_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:moonstone_basalt_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_calcite",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:moonstone_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:moonstone_calcite_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_calcite"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:moonstone_shard",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:string"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_basalt"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:moonstone_chime"
+          }
         },
         {
           "ingredients": [
@@ -16159,6 +18195,199 @@
             "id": "pastel:night_salts"
           },
           "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_basalt",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:onyx_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:onyx_basalt_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_calcite",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:onyx_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:onyx_calcite_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_calcite"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:onyx_shard",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:string"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_basalt"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:onyx_chime"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:orange_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:orange_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:onyx_shard"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:obsidian",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:pedestal_onyx"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:stick",
+              "amount": 5
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:leather"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:phantom_membrane"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:phantom_frame"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:pink_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:pink_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:purple_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:purple_lamp"
+          },
+          "count": 2
         },
         {
           "ingredients": [
@@ -16353,6 +18582,106 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "pastel:yellow_pigment",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:stick",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:radiance_staff"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glass"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:radiant_glass"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:radiant_glass",
+              "amount": 6
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:radiant_glass_pane"
+          },
+          "count": 16
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glass",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:purple_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:radiant_semi_permeable_glass"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:red_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:red_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "minecraft:chorus_fruit",
               "amount": 4
             },
@@ -16376,6 +18705,19 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 9
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:shimmerstone_block"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "pastel:slate_noxcap_block",
               "amount": 4
             },
@@ -16390,6 +18732,25 @@
             "id": "pastel:slate_noxwood_pillar"
           },
           "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:smooth_stone",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 5
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:stone_shimmerstone_light"
+          },
+          "count": 4
         },
         {
           "ingredients": [
@@ -16415,6 +18776,82 @@
           "output": {
             "type": "projecte:item",
             "id": "pastel:take_off_belt"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_basalt",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:topaz_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:topaz_basalt_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_calcite",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:topaz_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:topaz_calcite_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_calcite"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:topaz_shard",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:string"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:polished_basalt"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:topaz_chime"
           }
         },
         {
@@ -16484,6 +18921,64 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "pastel:weeping_gala_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_block"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:weeping_gala_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem"
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:weeping_gala_planks"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:weeping_gala_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:weeping_gala_planks",
+              "amount": 6
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_block",
+              "amount": 3
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:weeping_gala_light"
+          },
+          "count": 4
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "pastel:fanciful_circlet"
             },
             {
@@ -16506,6 +19001,52 @@
             "type": "projecte:item",
             "id": "pastel:whispy_circlet"
           }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:white_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:white_lamp"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "pastel:shimmerstone_gem",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "pastel:yellow_pigment",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "pastel:yellow_lamp"
+          },
+          "count": 2
         },
         {
           "ingredients": [
@@ -22367,6 +24908,405 @@
             "type": "projecte:item",
             "id": "the_bumblezone:stinger_spear"
           }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:grave_dust",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "aether:skyroot_stick",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:gold_ingot"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:ankh_of_prayer"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:grave_dust"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:stone"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:lapis_lazuli"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:blue_marble"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:blue_marble"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:blue_marble_slab"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:blue_marble"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:blue_marble_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:blue_marble",
+              "amount": 6
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:blue_marble_wall"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:grave_dust"
+            },
+            {
+              "type": "projecte:item",
+              "id": "block_factorys_bosses:dragon_bone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:bone_needle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "block_factorys_bosses:dragon_bone",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "tombstone:grave_dust",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:bone_scepter"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:grave_dust"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:stone"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:red_sand"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:carmin_marble"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:carmin_marble"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:carmin_marble_slab"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:carmin_marble"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:carmin_marble_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:carmin_marble",
+              "amount": 6
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:carmin_marble_wall"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:grave_dust"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:stone"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:dark_marble"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:dark_marble"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:dark_marble_slab"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:dark_marble"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:dark_marble_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:dark_marble",
+              "amount": 6
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:dark_marble_wall"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:stone",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "tombstone:grave_dust"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:grave_plate"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:grave_dust"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:stone"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:emerald"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:green_marble"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:green_marble"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:green_marble_slab"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:green_marble"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:green_marble_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:green_marble",
+              "amount": 6
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:green_marble_wall"
+          },
+          "count": 6
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:grave_dust",
+              "amount": 8
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:diamond"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:impregnated_diamond"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:dark_marble",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "tombstone:grave_dust",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:strange_tablet"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:grave_dust"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:stone"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bone_meal"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:white_marble"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:white_marble"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:white_marble_slab"
+          },
+          "count": 2
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:white_marble"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:white_marble_stairs"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "tombstone:white_marble",
+              "amount": 6
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "tombstone:white_marble_wall"
+          },
+          "count": 6
         },
         {
           "ingredients": [

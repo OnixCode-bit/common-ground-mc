@@ -1,0 +1,14 @@
+{
+  "type": "energizedpower:metal_press",
+  "ingredient": {
+    "tag": "c:plates/zinc"
+  },
+  "inputCount": 4,
+  "pressMold": {
+    "tag": "energizedpower:metal_press/press_molds/gear"
+  },
+  "output": {
+    "item": "alltheores:zinc_gear",
+    "count": 1
+  }
+}

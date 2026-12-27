@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ],
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [],
+  "energy": 51200,
+  "input": {
+    "tag": "c:gears/netherite"
+  },
+  "results": [
+    {
+      "basePredicate": {
+        "item": "minecraft:netherite_scrap"
+      },
+      "count": 4
+    }
+  ],
+  "time": 100
+}

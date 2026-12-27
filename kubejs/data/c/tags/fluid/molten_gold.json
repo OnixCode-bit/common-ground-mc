@@ -1,0 +1,29 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_gold",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_gold",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_gold",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_gold",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_gold",
+      "required": false
+    },
+    {
+      "id": "synergy:molten_gold_source",
+      "required": false
+    }
+  ]
+}

@@ -12,7 +12,7 @@
       "tag": "c:condiments/soy_sauce"
     },
     {
-      "item": "farmersdelight:fried_egg"
+      "tag": "kitchensink:unify/fried_egg"
     }
   ],
   "result": {

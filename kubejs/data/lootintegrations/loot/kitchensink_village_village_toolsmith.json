@@ -2,6 +2,7 @@
   "loot_table": "minecraft:chests/village/village_toolsmith",
   "max_result_itemcount": 12,
   "integrated_loot_tables": {
+    "cataclysm:chests/sunken_city/sunken_city_tools": 2,
     "idas:chests/the_log/the_log_tools": 2,
     "skyvillages:chests/sky_village_toolsmith": 2
   }

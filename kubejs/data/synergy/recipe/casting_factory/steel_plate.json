@@ -1,10 +1,16 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ],
   "type": "synergy:machine/casting_factory",
   "consume_item": false,
   "energy": 500,
   "input_fluid": {
-    "amount": 45,
-    "fluid": "synergy:molten_steel_source"
+    "amount": 90,
+    "fluid": "alltheores:molten_steel"
   },
   "input_item": {
     "count": 1,

@@ -2,6 +2,12 @@
   "loot_table": "minecraft:chests/pillager_outpost",
   "max_result_itemcount": 12,
   "integrated_loot_tables": {
+    "integrated_aether:chests/outpost/prospect": 2,
+    "integrated_aether:chests/outpost/roost": 2,
+    "integrated_aether:chests/outpost/skiff": 2,
+    "integrated_aether:chests/outpost/surveyor": 2,
+    "integrated_aether:chests/outpost/waystation": 2,
+    "nautec:chests/research_outpost": 2,
     "repurposed_structures:chests/outposts/birch": 2,
     "repurposed_structures:chests/outposts/giant_tree_taiga": 2,
     "repurposed_structures:chests/outposts/icy": 2,
@@ -10,6 +16,14 @@
     "repurposed_structures:chests/outposts/ocean": 2,
     "repurposed_structures:chests/outposts/savanna": 2,
     "repurposed_structures:chests/outposts/snowy": 2,
-    "repurposed_structures:chests/outposts/taiga": 2
+    "repurposed_structures:chests/outposts/taiga": 2,
+    "technolith:chests/ancient_outpost/brewery": 2,
+    "technolith:chests/ancient_outpost/observatory": 2,
+    "vampirism:chests/hunter_outpost_alchemy": 2,
+    "vampirism:chests/hunter_outpost_smith": 2,
+    "vampirism:chests/hunter_outpost_tent": 2,
+    "vampirism:chests/hunter_outpost_tower_basic": 2,
+    "vampirism:chests/hunter_outpost_tower_food": 2,
+    "vampirism:chests/hunter_outpost_tower_special": 2
   }
 }

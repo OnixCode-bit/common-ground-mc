@@ -7,7 +7,7 @@
     "item": "minecraft:copper_ingot"
   },
   "output": {
-    "count": 2,
+    "count": 1,
     "id": "alltheores:copper_plate"
   },
   "plate": {

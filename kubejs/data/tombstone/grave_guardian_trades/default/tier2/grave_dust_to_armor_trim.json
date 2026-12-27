@@ -1,0 +1,19 @@
+{
+  "tier": 0,
+  "cost_a": {
+    "item": "tombstone:grave_dust",
+    "count": 10
+  },
+  "cost_b": {
+    "item": "minecraft:diamond"
+  },
+  "reward": {
+    "entry": {
+      "type": "tombstone:random_weighted_tag",
+      "tag": "tombstone:armor_trims"
+    }
+  },
+  "max_uses": 1,
+  "villager_xp": 5,
+  "restock": "refresh_always"
+}

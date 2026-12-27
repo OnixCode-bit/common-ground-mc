@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/nickel"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ],
+  "type": "synergy:foundry",
+  "fluid": {
+    "amount": 90,
+    "id": "alltheores:molten_nickel"
+  },
+  "input": {
+    "tag": "c:ingots/nickel"
+  },
+  "ticks": 100
+}

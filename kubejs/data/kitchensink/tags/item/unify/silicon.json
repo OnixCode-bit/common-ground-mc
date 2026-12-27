@@ -16,6 +16,10 @@
     {
       "id": "oritech:silicon",
       "required": false
+    },
+    {
+      "id": "refinedstorage:silicon",
+      "required": false
     }
   ]
 }

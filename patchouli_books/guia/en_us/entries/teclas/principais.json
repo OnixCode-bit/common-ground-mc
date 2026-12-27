@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(li)$(bold)M$(): world map$(li)$(bold)B$(): backpack$(li)$(bold)`$() (backquote, hold): Ultimine$(li)$(bold)R / U$(): recipes / uses in JEI$(li)$(bold)Alt + key$(): armor actions and toggles (jetpack, Mekanism modes, Cataclysm abilities)$(li)$(bold)G / H$(): Curios / Accessories slots$(li)$(bold)= / -$(): minimap zoom"
+      "text": "$(li)$(bold)M$(): world map$(li)$(bold)B$(): backpack$(li)$(bold)`$() (backquote, hold): Ultimine$(li)$(bold)R / U$(): recipes / uses in JEI$(li)$(bold)Alt + key$(): armor actions and toggles (jetpack, Mekanism modes, Cataclysm abilities)$(li)$(bold)H$(): Accessories slots$(li)$(bold)= / -$(): minimap zoom"
     },
     {
       "type": "patchouli:text",

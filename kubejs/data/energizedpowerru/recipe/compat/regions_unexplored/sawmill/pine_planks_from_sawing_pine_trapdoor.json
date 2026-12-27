@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "energizedpower:sawmill",
+  "ingredient": {
+    "item": "regions_unexplored:pine_trapdoor"
+  },
+  "output": {
+    "count": 1,
+    "item": "regions_unexplored:pine_planks"
+  },
+  "sawdustAmount": 3
+}

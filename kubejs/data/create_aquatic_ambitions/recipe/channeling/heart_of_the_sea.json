@@ -1,0 +1,14 @@
+{
+  "type": "create_aquatic_ambitions:channeling",
+  "ingredients": [
+    {
+      "item": "minecraft:nautilus_shell"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.03,
+      "id": "minecraft:heart_of_the_sea"
+    }
+  ]
+}

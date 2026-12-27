@@ -1,9 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ],
   "type": "synergy:casting_table",
   "consume_input": false,
   "fluid": {
-    "amount": 180,
-    "fluid": "synergy:molten_iron_source"
+    "amount": 360,
+    "fluid": "alltheores:molten_iron"
   },
   "input": {
     "item": "synergy:gear_mold"

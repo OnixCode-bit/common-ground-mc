@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_thaumaturgy:feature",
+      "feature": "flux_hood"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 2
+    }
+  ],
+  "key": {
+    "N": {
+      "item": "alltheores:brass_nugget"
+    },
+    "P": {
+      "item": "thaumaturge:plate_thaumium"
+    }
+  },
+  "pattern": [
+    "N",
+    "P"
+  ],
+  "research": {
+    "entry": "create_thaumaturgy:flux_hood"
+  },
+  "result": {
+    "id": "create_thaumaturgy:flux_vent",
+    "count": 2
+  },
+  "vis": 10
+}

@@ -1,0 +1,25 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_netherite",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_netherite",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_netherite",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_netherite",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_netherite",
+      "required": false
+    }
+  ]
+}

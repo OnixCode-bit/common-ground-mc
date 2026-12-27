@@ -1,0 +1,30 @@
+{
+  "tier": 0,
+  "cost_a": {
+    "item": "minecraft:wither_skeleton_skull"
+  },
+  "cost_b": {
+    "entry": {
+      "type": "tombstone:random_weighted_tag",
+      "tag": "c:gems"
+    },
+    "count": 10
+  },
+  "reward": {
+    "entry": {
+      "type": "minecraft:item",
+      "name": "minecraft:book",
+      "functions": [
+        {
+          "function": "tombstone:enchanted_equipment",
+          "type": "armor",
+          "enchanted_chance": 100,
+          "random_enchantability": 60
+        }
+      ]
+    }
+  },
+  "max_uses": 1,
+  "villager_xp": 5,
+  "restock": "refresh_always"
+}

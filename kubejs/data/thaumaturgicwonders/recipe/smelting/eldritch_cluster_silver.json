@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/silver"
+      }
+    },
+    {
+      "type": "thaumaturgicwonders:feature",
+      "feature": "primordial"
+    }
+  ],
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "thaumaturgicwonders:eldritch_cluster_silver"
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "result": {
+    "id": "alltheores:silver_ingot",
+    "count": 3
+  }
+}

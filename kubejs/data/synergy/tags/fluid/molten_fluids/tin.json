@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:molten_tin",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_tin",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_tin",
+      "required": false
+    }
+  ]
+}

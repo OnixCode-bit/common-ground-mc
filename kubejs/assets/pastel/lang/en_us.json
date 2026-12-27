@@ -1,6 +1,15 @@
 {
+  "book.pastel.guidebook.cinderhearth.page5.text": "- Speed ([#](aa32a0)Magenta Ink[#]()):\nfaster smelt times\n- Experience ([#](ff4ff6)Purple Ink[#]()):\nvastly increases experience gain",
+  "book.pastel.guidebook.crystallarieum.page3.text": "[#](449900)Metallic resources[#]() require unrefined materials such as [#](bb00bb)Raw Iron[#](), resulting in a [#](bb00bb)Small Iron Bud[#]() that will grow steadily until it can be safely harvested.\\\n\\\nFor [#](449900)crystalline resources[#](), an existing crystal is the seed. Coal, Diamond, Emerald, Lapis and Redstone need a full storage block, and Prismarine needs a Sea Lantern.",
+  "book.pastel.guidebook.mod_integration.ae2.pure_resources.text": "[#](bb00bb)Certus Quartz[#]() cannot be grown in the [Crystallarieum](entry://ink/crystallarieum) in this modpack. Its own budding blocks are the way to grow it.",
+  "book.pastel.guidebook.pure_resources.page1.text": "Ironically, I found that this same sheen also seems to make them withstand the heat of [Furnaces](item://minecraft:furnace). A [](item://minecraft:blast_furnace) did the job (poorly, but it did!).\\\n\\\nThis works for metals, Coal, Diamond, Emerald, Lapis, Redstone and Prismarine. Pure Echo, Glowstone, Quartz and Netherite Scrap cannot be turned back.",
+  "book.pastel.guidebook.pure_resources.page2.text": "Smelting pure metals in the [Cinderhearth](entry://ink/cinderhearth) will give me a much more decent output. Pure crystals only give one item each.",
   "item.pastel.hot_chocolate": "Light Hot Chocolate",
   "item.pastel.meatloaf": "Hearty Meatloaf",
   "item.pastel.meatloaf_sandwich": "Simple Meatloaf Sandwich",
-  "item.pastel.peach_jam": "Rich Peach Jam"
+  "item.pastel.peach_jam": "Rich Peach Jam",
+  "item.pastel.upgrade_efficiency.tooltip": "Not obtainable in this modpack",
+  "item.pastel.upgrade_efficiency2.tooltip": "Not obtainable in this modpack",
+  "item.pastel.upgrade_yield.tooltip": "Not obtainable in this modpack",
+  "item.pastel.upgrade_yield2.tooltip": "Not obtainable in this modpack"
 }

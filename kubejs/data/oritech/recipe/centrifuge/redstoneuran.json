@@ -1,0 +1,15 @@
+{
+  "type": "oritech:centrifuge",
+  "ingredients": [
+    {
+      "item": "minecraft:redstone_block"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "oritech:small_uranium_dust"
+    }
+  ],
+  "time": 100
+}

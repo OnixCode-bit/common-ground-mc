@@ -1,0 +1,29 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_platinum",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_platinum",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_platinum",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_platinum",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_platinum",
+      "required": false
+    },
+    {
+      "id": "synergy:molten_platinum_source",
+      "required": false
+    }
+  ]
+}

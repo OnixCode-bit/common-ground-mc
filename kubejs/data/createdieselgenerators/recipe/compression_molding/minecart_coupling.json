@@ -1,0 +1,17 @@
+{
+  "type": "createdieselgenerators:compression_molding",
+  "ingredients": [
+    {
+      "item": "create:andesite_alloy"
+    },
+    {
+      "tag": "c:plates/iron"
+    }
+  ],
+  "mold": "createdieselgenerators:chain",
+  "results": [
+    {
+      "id": "create:minecart_coupling"
+    }
+  ]
+}

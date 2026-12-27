@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:sawing",
+  "input": {
+    "count": 1,
+    "item": "minecraft:jungle_fence_gate"
+  },
+  "main_output": {
+    "count": 1,
+    "id": "minecraft:jungle_planks"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "tier": 1,
+  "cost_a": {
+    "item": "minecraft:pink_petals",
+    "count": 14
+  },
+  "reward": {
+    "entry": {
+      "type": "minecraft:item",
+      "name": "minecraft:potion",
+      "functions": [
+        {
+          "function": "minecraft:set_potion",
+          "id": "tombstone:earthly_garden"
+        }
+      ]
+    }
+  },
+  "max_uses": 1,
+  "villager_xp": 1
+}

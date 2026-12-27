@@ -10,6 +10,10 @@
       "required": false
     },
     {
+      "id": "nautec:biodiesel",
+      "required": false
+    },
+    {
       "id": "oritech:still_diesel",
       "required": false
     },

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "eidolon_repraised",
+  "ingredients": [
+    {
+      "item": "alltheores:raw_lead_block"
+    }
+  ],
+  "result": {
+    "id": "alltheores:raw_lead",
+    "count": 9
+  }
+}

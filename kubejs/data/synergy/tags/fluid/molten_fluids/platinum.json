@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:molten_platinum",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_platinum",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_platinum",
+      "required": false
+    }
+  ]
+}

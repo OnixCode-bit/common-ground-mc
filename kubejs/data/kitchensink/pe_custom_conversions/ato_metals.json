@@ -568,6 +568,11 @@
       },
       {
         "type": "projecte:item",
+        "emc_value": 512,
+        "tag": "c:dusts/iesnium"
+      },
+      {
+        "type": "projecte:item",
         "emc_value": 1024,
         "tag": "c:ingots/desh"
       },
@@ -585,6 +590,31 @@
         "type": "projecte:item",
         "emc_value": 2048,
         "tag": "c:ingots/palladium"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 296,
+        "tag": "c:ingots/steel"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 296,
+        "tag": "c:dusts/steel"
+      }
+    ],
+    "conversion": [
+      {
+        "ingredients": [
+          {
+            "type": "projecte:item",
+            "id": "alltheores:bronze_ingot"
+          }
+        ],
+        "output": {
+          "type": "projecte:item",
+          "tag": "c:dusts/bronze"
+        },
+        "propagateTags": true
       }
     ]
   }

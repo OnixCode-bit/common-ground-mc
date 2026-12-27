@@ -1,0 +1,29 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_osmium",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_osmium",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_osmium",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_osmium",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_osmium",
+      "required": false
+    },
+    {
+      "id": "synergy:molten_osmium_source",
+      "required": false
+    }
+  ]
+}

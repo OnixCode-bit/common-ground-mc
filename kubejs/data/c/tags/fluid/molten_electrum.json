@@ -1,0 +1,25 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_electrum",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_electrum",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_electrum",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_electrum",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_electrum",
+      "required": false
+    }
+  ]
+}

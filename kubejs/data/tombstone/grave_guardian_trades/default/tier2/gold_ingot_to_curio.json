@@ -1,0 +1,28 @@
+{
+  "tier": 0,
+  "cost_a": {
+    "item": "minecraft:gold_ingot",
+    "count": 5
+  },
+  "cost_b": {
+    "entry": {
+      "type": "tombstone:random_weighted_tag",
+      "tag": "c:gems"
+    },
+    "count": 10
+  },
+  "reward": {
+    "entry": {
+      "type": "minecraft:item",
+      "name": "minecraft:book",
+      "functions": [
+        {
+          "function": "tombstone:random_curio"
+        }
+      ]
+    }
+  },
+  "max_uses": 1,
+  "villager_xp": 5,
+  "restock": "refresh_always"
+}

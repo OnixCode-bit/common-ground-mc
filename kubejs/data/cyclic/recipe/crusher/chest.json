@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "cyclic",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "item": "cyclic:crusher",
+      "type": "neoforge:item_exists"
+    }
+  ],
+  "type": "cyclic:crusher",
+  "ingredient": {
+    "tag": "kitchensink:unify/wooden_chest"
+  },
+  "energy": {
+    "ticks": 100,
+    "rfpertick": 20
+  },
+  "result": {
+    "count": 16,
+    "id": "minecraft:stick"
+  }
+}

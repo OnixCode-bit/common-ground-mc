@@ -3,13 +3,13 @@
   "category": "misc",
   "ingredients": [
     {
-      "tag": "kitchensink:unify/raw_fishes_fugu"
+      "item": "oceansdelight:fugu_slice"
     },
     {
-      "tag": "kitchensink:unify/raw_fishes_fugu"
+      "item": "oceansdelight:fugu_slice"
     },
     {
-      "tag": "kitchensink:unify/raw_fishes_fugu"
+      "item": "oceansdelight:fugu_slice"
     }
   ],
   "result": {

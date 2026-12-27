@@ -4,6 +4,8 @@
   "integrated_loot_tables": {
     "ars_additions:chests/arcane_library": 2,
     "betterstrongholds:chests/library_md": 2,
+    "cataclysm:chests/cursed_pyramid/cursed_pyramid_library": 2,
+    "cataclysm:chests/sunken_city/sunken_city_library": 2,
     "galosphere:chests/pink_salt_shrine_library": 2,
     "idas:chests/collectors_museum/museum_library": 2,
     "incendium:castle/barrel/library": 2,
@@ -11,6 +13,8 @@
     "mos:church/church_scriptorium": 2,
     "mvs:large_floating_island/study": 2,
     "pastel:chests/undergrowth_manor/floor2_library": 2,
-    "pastel:chests/undergrowth_manor/floor2_library_secret": 2
+    "pastel:chests/undergrowth_manor/floor2_library_secret": 2,
+    "technolith:chests/ancient_outpost/library": 2,
+    "thaumaturge:chests/treasure_library": 2
   }
 }

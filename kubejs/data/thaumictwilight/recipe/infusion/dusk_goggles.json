@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "thaumictwilight:recipe_group",
+      "group": "routes"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 30,
+      "aspect": "thaumictwilight:crepusculum"
+    },
+    {
+      "amount": 15,
+      "aspect": "thaumaturge:sensus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:thaumometer"
+  },
+  "components": [
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "item": "alltheores:brass_ingot"
+    }
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "thaumaturge:unlock_artifice"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:goggles_revealing"
+  }
+}

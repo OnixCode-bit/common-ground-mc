@@ -23,3 +23,22 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.client.event.ScreenE
     console.warn(`menu_tweaks: ${e}`)
   }
 })
+
+const KS_WORLDSURE_KEY = "'worldsure.button.pause"
+
+NativeEvents.onEvent(Java.loadClass('net.neoforged.bus.api.EventPriority').LOWEST,
+  Java.loadClass('net.neoforged.neoforge.client.event.ScreenEvent$Init$Post'), event => {
+    try {
+      let screen = event.getScreen()
+      if (String(screen).split('@')[0] !== 'net.minecraft.client.gui.screens.PauseScreen') return
+      event.getListenersList().forEach(w => {
+        try {
+          if (!String(w.getMessage().getContents()).includes(KS_WORLDSURE_KEY)) return
+          w.setX(screen.width - w.getWidth() - 8)
+          w.setY(screen.height - 34)
+        } catch (e) {  }
+      })
+    } catch (e) {
+      console.warn(`menu_tweaks (pausa): ${e}`)
+    }
+  })

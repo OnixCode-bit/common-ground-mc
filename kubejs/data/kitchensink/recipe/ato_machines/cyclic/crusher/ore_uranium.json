@@ -1,0 +1,21 @@
+{
+  "type": "cyclic:crusher",
+  "ingredient": {
+    "tag": "c:ores/uranium"
+  },
+  "energy": {
+    "rfpertick": 60,
+    "ticks": 600
+  },
+  "result": {
+    "id": "alltheores:raw_uranium",
+    "count": 3
+  },
+  "bonus": {
+    "percent": 70,
+    "bonus": {
+      "id": "alltheores:uranium_nugget",
+      "count": 9
+    }
+  }
+}

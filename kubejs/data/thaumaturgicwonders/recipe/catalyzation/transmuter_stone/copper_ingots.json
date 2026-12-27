@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/tin"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/copper"
+      }
+    },
+    {
+      "type": "thaumaturgicwonders:feature",
+      "feature": "primordial"
+    }
+  ],
+  "type": "thaumaturgicwonders:catalyzation",
+  "stone": {
+    "item": "thaumaturgicwonders:transmuter_stone"
+  },
+  "input": {
+    "tag": "c:ingots/copper"
+  },
+  "result": {
+    "id": "alltheores:tin_ingot"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:storage_blocks/silver"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:storage_blocks/lead"
+      }
+    },
+    {
+      "type": "thaumaturgicwonders:feature",
+      "feature": "primordial"
+    }
+  ],
+  "type": "thaumaturgicwonders:catalyzation",
+  "stone": {
+    "item": "thaumaturgicwonders:transmuter_stone"
+  },
+  "input": {
+    "tag": "c:storage_blocks/lead"
+  },
+  "result": {
+    "id": "alltheores:silver_block"
+  }
+}

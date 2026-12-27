@@ -1,0 +1,27 @@
+{
+  "type": "cyclic:melter",
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "c:crops"
+      },
+      "subtracted": [
+        {
+          "item": "minecraft:cocoa_beans"
+        },
+        {
+          "item": "minecraft:chorus_fruit"
+        }
+      ]
+    }
+  ],
+  "energy": {
+    "rfpertick": 250,
+    "ticks": 600
+  },
+  "result": {
+    "id": "cyclic:biomass",
+    "amount": 500
+  }
+}

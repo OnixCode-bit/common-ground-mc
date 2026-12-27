@@ -765,6 +765,121 @@
         "type": "projecte:item",
         "id": "regions_unexplored:tall_yellow_bioshroom",
         "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:iron_chestplate",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:iron_leggings",
+        "emc_value": 1792
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:golden_axe",
+        "emc_value": 6152
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:golden_boots",
+        "emc_value": 8192
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:golden_chestplate",
+        "emc_value": 11332
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:golden_helmet",
+        "emc_value": 10240
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:golden_hoe",
+        "emc_value": 4104
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:golden_leggings",
+        "emc_value": 11076
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:golden_pickaxe",
+        "emc_value": 6152
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:golden_sword",
+        "emc_value": 4100
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:diamond_axe",
+        "emc_value": 24584
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:diamond_boots",
+        "emc_value": 32768
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:diamond_chestplate",
+        "emc_value": 45640
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:diamond_helmet",
+        "emc_value": 40960
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:diamond_hoe",
+        "emc_value": 16392
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:diamond_leggings",
+        "emc_value": 45384
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:diamond_pickaxe",
+        "emc_value": 24584
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:diamond_sword",
+        "emc_value": 16388
+      },
+      {
+        "type": "projecte:item",
+        "id": "sophisticatedbackpacks:stack_upgrade_omega_tier",
+        "emc_value": 39306852
+      },
+      {
+        "type": "projecte:item",
+        "id": "sophisticatedstorage:stack_upgrade_omega_tier",
+        "emc_value": 13102297
+      },
+      {
+        "type": "projecte:item",
+        "id": "immersiveengineering:dust_hop_graphite",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "immersiveengineering:ingot_hop_graphite",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "immersiveengineering:plate_hop_graphite",
+        "emc_value": 2048
       }
     ]
   }

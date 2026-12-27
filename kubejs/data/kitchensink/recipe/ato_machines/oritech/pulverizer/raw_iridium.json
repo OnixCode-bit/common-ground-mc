@@ -1,0 +1,19 @@
+{
+  "type": "oritech:pulverizer",
+  "time": 150,
+  "ingredients": [
+    {
+      "tag": "c:raw_materials/iridium"
+    }
+  ],
+  "results": [
+    {
+      "id": "alltheores:iridium_dust",
+      "count": 1
+    },
+    {
+      "id": "alltheores:iridium_nugget",
+      "count": 3
+    }
+  ]
+}

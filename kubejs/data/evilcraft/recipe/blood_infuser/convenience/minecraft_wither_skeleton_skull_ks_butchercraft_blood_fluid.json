@@ -7,7 +7,7 @@
   ],
   "type": "evilcraft:blood_infuser",
   "input_item": {
-    "item": "minecraft:creeper_head"
+    "item": "malum:malignant_pewter_ingot"
   },
   "input_fluid": {
     "id": "butchercraft:blood_fluid",

@@ -462,7 +462,7 @@
 	quest.097DB8C68260F7AD.quest_desc: [
 		"AE2 starts with the Charger: it turns certus quartz into charged certus. It takes FE from any cable, or turn a Crank on it by hand."
 		""
-		"The AE2 guide is in your Akashic Tome, and holding &eG&r over any AE2 item opens its page. Most AE2 addons have pages in the same guide."
+		"The AE2 guide is in your Eccentric Tome, and holding &eG&r over any AE2 item opens its page. Most AE2 addons have pages in the same guide."
 	]
 	quest.097DB8C68260F7AD.quest_subtitle: "Hold G for the guide"
 	quest.097DB8C68260F7AD.title: "The Charger"
@@ -492,13 +492,13 @@
 	quest.09D82366CEF4C05F.quest_desc: ["The security desk locks machines to you or a list of players. The personal chest holds your own items that only you can open."]
 	quest.09D82366CEF4C05F.title: "Security and Chests"
 	quest.0A092A3B6BF12D72.quest_desc: [
-		"You start with an &6Akashic Tome&r: one book holding the guide books of many mods and this pack's guide. Right click to open it and pick a book."
+		"You start with an &6Eccentric Tome&r: one book holding the guide books of many mods and this pack's guide. Right click to open it and pick a book; Shift + right click turns the open book back into the tome."
 		""
 		"Found another guide book later? Combine it with the tome in a crafting grid to store it."
 		""
-		"{\"text\": \"» Open in the pack guide: Akashic Tome\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia inicio/tomo\"}}"
+		"{\"text\": \"» Open in the pack guide: Eccentric Tome\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia inicio/tomo\"}}"
 	]
-	quest.0A092A3B6BF12D72.title: "Akashic Tome"
+	quest.0A092A3B6BF12D72.title: "Eccentric Tome"
 	quest.0A250C1636F19478.quest_desc: ["Iron and gold in the Orb make 2 Energized Steel for 10,000 FE. Energized Steel and a Large Capacitor give the Hardened Capacitor."]
 	quest.0A250C1636F19478.title: "Hardened Tier"
 	quest.0A420EDA59DE932C.quest_desc: ["Lard, bone meal and a flower. Wash up when you finish."]
@@ -585,7 +585,7 @@
 	quest.0CDEA083E9FF2453.quest_desc: [
 		"The mod's tree: it has a blue wood that gives a resin, and it grows mostly in Meneglin biomes. Take the logs and a few saplings."
 		""
-		"The guide in your Akashic Tome has a full tutorial."
+		"The guide in your Eccentric Tome has a full tutorial."
 	]
 	quest.0CDEA083E9FF2453.quest_subtitle: "Logic networks"
 	quest.0CDEA083E9FF2453.title: "Menril"
@@ -2025,7 +2025,7 @@
 	quest.2F41CE33FFFB93F0.quest_desc: ["Adds an import bus to pattern interfaces. Crafted items are pulled back into the network automatically."]
 	quest.2F41CE33FFFB93F0.title: "Result Import Card"
 	quest.2F4D379473030A77.quest_desc: [
-		"&eM&r opens the world map (Xaero's); the minimap is in the top-right corner, zoom with &e=&r and &e-&r. Waypoint options are in the &eCtrl+N&r menu."
+		"&eM&r opens the world map (JourneyMap); the minimap is in the top-right corner, zoom with &e=&r and &e-&r. Waypoint options are in the &eCtrl+N&r menu."
 		""
 		"The map also shows claimed land and the targets of your Explorer's and Nature's Compass."
 		""
@@ -2135,7 +2135,7 @@
 	quest.31CF51866DB5EA74.quest_desc: [
 		"Almost every early Mekanism machine needs osmium. The ore is the AllTheOres osmium ore, so osmium from any mod is the same metal."
 		""
-		"Mekanism has no manual: use JEI (R and U) on machines and chemicals. Screens show FE. The Mekanism: Engineering guide is inside your Akashic Tome."
+		"Mekanism has no manual: use JEI (R and U) on machines and chemicals. Screens show FE. The Mekanism: Engineering guide is inside your Eccentric Tome."
 	]
 	quest.31CF51866DB5EA74.quest_subtitle: "Mekanism runs on it"
 	quest.31CF51866DB5EA74.title: "Osmium"
@@ -2638,7 +2638,7 @@
 	quest.3E941AA300F954E2.quest_desc: [
 		"A book and four iron tools. This mod doesn't hand you finished spells: you build them from pieces called glyphs."
 		""
-		"The mod's manual, the Worn Notebook, is already inside your Akashic Tome."
+		"The mod's manual, the Worn Notebook, is already inside your Eccentric Tome."
 	]
 	quest.3E941AA300F954E2.quest_subtitle: "Magic you write yourself"
 	quest.3E941AA300F954E2.title: "Novice Spell Book"
@@ -2863,7 +2863,7 @@
 	quest.439B6D7B7AA7AB1D.quest_desc: [
 		"Dielectric Paste comes from coal, clay and lava (or blaze powder). Paste and iron bars make Dielectric Rods, and rods plus iron make the Dielectric Casing inside every Powah block."
 		""
-		"The Powah manual is in your Akashic Tome; holding &eG&r over a Powah item opens its page."
+		"The Powah manual is in your Eccentric Tome; holding &eG&r over a Powah item opens its page."
 	]
 	quest.439B6D7B7AA7AB1D.quest_subtitle: "The glue of Powah"
 	quest.439B6D7B7AA7AB1D.title: "Dielectric Casing"
@@ -2881,7 +2881,7 @@
 	quest.43EA184EAFFC1FD2.quest_desc: [
 		"Hunger drains faster when you sprint, mine and fight. Any food counts here."
 		""
-		"Variety pays: eating new foods gives extra hearts over time (see the Cooking and Farming chapter). Many mods add the same food (cheese, bread, juice...). They all work in each other's recipes, and JEI groups them under the base food name so the list stays short."
+		"Variety pays: eating new foods gives extra hearts over time (see the Cooking and Farming chapter). Many mods add the same food (cheese, bread, juice...). They all work in each other's recipes."
 		""
 		"{\"text\": \"» Open in the pack guide: Identical Items Between Mods\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia recursos/iguais\"}}"
 	]
@@ -2949,7 +2949,7 @@
 	quest.45A05E9E248C3F43.title: "The Lunar Monstrosity"
 	quest.462C4ED535150CE9.quest_desc: ["Twenty-five swords and nothing else, assembled in a 5x5 of Create Mechanical Crafters. The Draconic Chaotic Sword sits in the middle, ringed by the Allthemodium Alloy, Awakened Supremium, Red Matter, Eclipse Alloy, Noctis Rozuli, Lightning Dragonsteel, Warden and Netherite Grandsword swords. The outer ring brings the fire and ice Dragonsteel swords, a Netherite Claymore, the Immolation Blade, the Spirit Saber, the Netherite Diamond sword, the Fiery sword, the Draconic Sword, the Forgotten sword, the Moonring Greatsword, the Dark Warblade, the Hallow Sword, a Netherite sword, the Shatterblade, the Soul-Stained Steel sword and the Cognitive Sword."]
 	quest.462C4ED535150CE9.title: "Blade Nexus"
-	quest.463769605E6A535C.quest_desc: ["The PneumaticCraft manual is in your Akashic Tome. Its chapters unlock as you earn the mod's advancements, so check back after each new machine."]
+	quest.463769605E6A535C.quest_desc: ["The PneumaticCraft manual is in your Eccentric Tome. Its chapters unlock as you earn the mod's advancements, so check back after each new machine."]
 	quest.463769605E6A535C.title: "The Manual"
 	quest.463CF215D753D97F.quest_desc: [
 		"Oritech Things adds a Magnetic Field that helps particles through tight turns and a Speed Sensor that sends redstone when a particle reaches a recipe's speed."
@@ -3723,7 +3723,7 @@
 	quest.59A1ECC5F1ABD607.quest_desc: [
 		"Smelt coal or charcoal into Graphite Bars for every casing and rod. Any uranium ingot works as reactor fuel, including the AllTheOres one."
 		""
-		"The Extreme Book is in your Akashic Tome. Click any part of an unformed multiblock to see what is wrong."
+		"The Extreme Book is in your Eccentric Tome. Click any part of an unformed multiblock to see what is wrong."
 	]
 	quest.59A1ECC5F1ABD607.quest_subtitle: "Any uranium is fuel"
 	quest.59A1ECC5F1ABD607.title: "Graphite and Uranium"
@@ -3810,7 +3810,7 @@
 	quest.5B6B3CC6E6CF2EA2.quest_desc: [
 		"Every Industrial Foregoing machine is built around a Machine Frame; the cheapest is logs, iron and a block of redstone."
 		""
-		"Machines run on FE and never push or pull items on their own: use pipes or the side configuration in each GUI. The Industrial Foregoing manual is in your Akashic Tome."
+		"Machines run on FE and never push or pull items on their own: use pipes or the side configuration in each GUI. The Industrial Foregoing manual is in your Eccentric Tome."
 	]
 	quest.5B6B3CC6E6CF2EA2.quest_subtitle: "Machines never auto-eject"
 	quest.5B6B3CC6E6CF2EA2.title: "Pity Machine Frame"
@@ -4181,11 +4181,11 @@
 	quest.6360D6168D1E034D.quest_desc: [
 		"JEI is the item list on the right. &eR&r over an item shows its recipes, &eU&r its uses, &eBackspace&r goes back, &eA&r adds a favourite."
 		""
-		"Search with &e@mod&r or &e#tag&r. Entries with a number are &6groups&r: the same item made by several mods, or foods of one kind; click to expand. Loot, drops, trades and ore heights have their own JEI tabs."
+		"Search with &e@mod&r or &e#tag&r. Loot, drops, trades and ore heights have their own JEI tabs."
 		""
-		"{\"text\": \"» Open in the pack guide: JEI and Groups\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia inicio/jei\"}}"
+		"{\"text\": \"» Open in the pack guide: JEI\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia inicio/jei\"}}"
 	]
-	quest.6360D6168D1E034D.title: "JEI: Recipes and Groups"
+	quest.6360D6168D1E034D.title: "JEI: Recipes and Search"
 	quest.6364CD631F87FFD9.quest_desc: ["Storage Controller and Stabilizers: a huge network of chests connected by magic, much larger than a normal chest, with a screen to search all of it."]
 	quest.6364CD631F87FFD9.quest_subtitle: "Storage by spirits"
 	quest.6364CD631F87FFD9.title: "Dimensional Storage"
@@ -4576,7 +4576,7 @@
 	quest.6D2012565FFA23EA.quest_desc: [
 		"With Integrated Dynamics, Tunnels moves items over Logic Cables and Terminals shows the whole network in one screen."
 		""
-		"Item Interfaces on your chests plus a Storage Terminal are enough to browse everything. The Integrated Dynamics book is in your Akashic Tome."
+		"Item Interfaces on your chests plus a Storage Terminal are enough to browse everything. The Integrated Dynamics book is in your Eccentric Tome."
 	]
 	quest.6D2012565FFA23EA.title: "Integrated Tunnels"
 	quest.6D25DFA1807AAA47.quest_desc: ["Turns a lost knowledge or an essence into a dimlet. A Knowledge Holder next to it is needed."]
@@ -4675,9 +4675,9 @@
 	]
 	quest.70EDEC3D2C4DD3B1.title: "Programmer"
 	quest.713EB660D684B288.quest_desc: [
-		"Many mods add the same food: cheese, bread, dough, butter, tomato, rice, beer... In Common Ground they are grouped. Each mod still makes its own item, but any of them is accepted where a recipe asks for one."
+		"Many mods add the same food: cheese, bread, dough, butter, tomato, rice, beer... In Common Ground they are interchangeable. Each mod still makes its own item, but any of them is accepted where a recipe asks for one."
 		""
-		"In JEI they are collapsed under the base food (Cheese, Dough, Bread...). Expand the group to see every version."
+		"Search the base name in JEI (Cheese, Dough, Bread...) to see every version."
 		""
 		"{\"text\": \"» Open in the pack guide: Identical Items Between Mods\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia recursos/iguais\"}}"
 	]
@@ -4913,7 +4913,7 @@
 		""
 		"When two recipes share the same ingredients, a small button next to the output lets you pick which one you get."
 		""
-		"{\"text\": \"» Open in the pack guide: JEI and Groups\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia inicio/jei\"}}"
+		"{\"text\": \"» Open in the pack guide: JEI\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia inicio/jei\"}}"
 	]
 	quest.76A5E156F4442E74.title: "Crafting Table"
 	quest.76D8934208335359.quest_desc: ["Upgrade from Wyvern with netherite and awakened parts. They have huge energy and a bigger module grid."]
@@ -4925,7 +4925,7 @@
 	quest.77125B100670040B.quest_desc: [
 		"The Woot addon turns Industrial Foregoing machines into upgrades for a Woot Revived factory. The Mob Crusher Upgrade makes it output Essence."
 		""
-		"You need a working Woot factory first; see the Woot guide in your Akashic Tome."
+		"You need a working Woot factory first; see the Woot guide in your Eccentric Tome."
 	]
 	quest.77125B100670040B.title: "Woot Factory Upgrades"
 	quest.77388AE08E571F93.quest_desc: ["Batteries are portable. Starter, basic and the next tiers hold more."]
@@ -5069,7 +5069,7 @@
 	quest.79C54C675B0B0BA7.quest_desc: [
 		"In Silent Gear a tool is built from parts: a head, a rod, a binding. Every part is made of a material, and the material sets its stats."
 		""
-		"Four paper and a blue dye make Blueprint Paper. Blueprints are crafted from it, and the guide is in your Akashic Tome."
+		"Four paper and a blue dye make Blueprint Paper. Blueprints are crafted from it, and the guide is in your Eccentric Tome."
 	]
 	quest.79C54C675B0B0BA7.quest_subtitle: "Tools made of parts"
 	quest.79C54C675B0B0BA7.title: "Blueprints"

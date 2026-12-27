@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "minecraft:oxidized_copper_bulb"
+    },
+    {
+      "tag": "kitchensink:unify/fat"
+    }
+  ],
+  "result": {
+    "id": "minecraft:waxed_oxidized_copper_bulb",
+    "count": 1
+  }
+}

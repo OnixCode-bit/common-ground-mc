@@ -1,0 +1,37 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_steel",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_steel",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:flowing_molten_steel",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:molten_steel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_steel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_steel",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_steel",
+      "required": false
+    },
+    {
+      "id": "synergy:molten_steel_source",
+      "required": false
+    }
+  ]
+}

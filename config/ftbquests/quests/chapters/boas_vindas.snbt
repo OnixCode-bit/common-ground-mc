@@ -215,7 +215,7 @@
 		{
 			dependencies: ["6977D6555085773A"]
 			icon: {
-				id: "akashictome:tome"
+				id: "eccentrictome:tome"
 			}
 			id: "0A092A3B6BF12D72"
 			rewards: [{
@@ -225,7 +225,7 @@
 			}]
 			tasks: [{
 				id: "28D36E8D47ACAFB6"
-				item: { count: 1, id: "akashictome:tome" }
+				item: { count: 1, id: "eccentrictome:tome" }
 				type: "item"
 			}]
 			x: -2.5d

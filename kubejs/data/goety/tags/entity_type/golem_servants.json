@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "goetytwilight:carminite_golem_servant",
+      "required": false
+    }
+  ]
+}

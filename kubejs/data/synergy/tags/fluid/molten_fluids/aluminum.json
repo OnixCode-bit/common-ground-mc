@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:molten_aluminum",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_aluminum",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_aluminum",
+      "required": false
+    }
+  ]
+}

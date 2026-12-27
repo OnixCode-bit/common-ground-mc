@@ -1,5 +1,7 @@
 const KS_CREATIVE_OLD_IDS = [
   "allthearcanistgear:creative_spell_book",
+  "appliedcreate:creative_motor_from_stress_cell",
+  "appliedcreate:creative_stress_cell",
   "ars_nouveau:dye_creative_spell_book",
   "evolvedmekanism:bin/creative",
   "evolvedmekanism:chemical_tank/creative",
@@ -57,6 +59,8 @@ const KS_CREATIVE_ITEMS = [
   "ae2:creative_energy_cell",
   "ae2:creative_storage_cell",
   "allthearcanistgear:creative_spell_book",
+  "applied_thaumaturgy:creative_essentia_cell",
+  "appliedcreate:creative_stress_cell",
   "ars_nouveau:creative_source_jar",
   "ars_nouveau:creative_spell_book",
   "bigreactors:basic_turbinecreativesteamgenerator",
@@ -142,6 +146,8 @@ const KS_CREATIVE_ITEMS = [
   "modularrouters:creative_module",
   "mysticalagradditions:creative_essence",
   "mysticalagriculture:creative_soulium_dagger",
+  "nautec:creative_energy_source",
+  "nautec:creative_power_source",
   "neovitae:activation_crystal_creative",
   "oritech:creative_storage_block",
   "oritech:creative_tank_block",
@@ -154,6 +160,10 @@ const KS_CREATIVE_ITEMS = [
   "quarryplus:creative_generator",
   "rftoolspower:dimensionalcell_creative",
   "rftoolsutility:creative_screen",
+  "thaumaturge:creative_flux_sponge",
+  "thaumaturge:creative_node_placer",
+  "thaumaturge:jar_creative",
+  "thaumaturgicwonders:creative_essentia_jar",
   "xycraft_machines:creative_cell"
 ]
 

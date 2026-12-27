@@ -1,0 +1,46 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 40,
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:volatus"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:motus"
+    },
+    {
+      "amount": 13,
+      "aspect": "thaumictwilight:crepusculum"
+    }
+  ],
+  "catalyst": {
+    "item": "twilightforest:raven_feather"
+  },
+  "components": [
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "thaumaturge:nitor_white"
+    },
+    {
+      "item": "alltheores:brass_ingot"
+    },
+    {
+      "item": "twilightforest:aurora_block"
+    }
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "thaumictwilight:twilight_lunar_relics"
+  },
+  "result": {
+    "count": 1,
+    "id": "twilightforest:peacock_feather_fan"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "cyclic:crusher",
+  "ingredient": {
+    "tag": "c:ores/lead"
+  },
+  "energy": {
+    "rfpertick": 60,
+    "ticks": 600
+  },
+  "result": {
+    "id": "alltheores:raw_lead",
+    "count": 3
+  },
+  "bonus": {
+    "percent": 70,
+    "bonus": {
+      "id": "alltheores:lead_nugget",
+      "count": 9
+    }
+  }
+}

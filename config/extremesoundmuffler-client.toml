@@ -4,7 +4,7 @@
 	defaultMuteVolume = 0.0
 	leftButtons = false
 	showTip = true
-	useDarkTheme = false
+	useDarkTheme = true
 	forbiddenMods = ["fabricloader", "neoforge", "java", "mixinextras", "fiber", "extremesoundmuffler"]
 	useGlobalMuffledSounds = false
 

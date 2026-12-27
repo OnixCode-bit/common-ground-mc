@@ -1,0 +1,10 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "tag": "c:storage_blocks/silver"
+  },
+  "output": {
+    "item": "alltheores:silver_plate",
+    "count": 9
+  }
+}

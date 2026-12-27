@@ -1,0 +1,27 @@
+{
+  "type": "alchemistry:combiner",
+  "group": "alchemistry:combiner",
+  "input": [
+    {
+      "count": 32,
+      "ingredient": {
+        "item": "chemlib:silicon_dioxide"
+      }
+    },
+    {
+      "count": 24,
+      "ingredient": {
+        "item": "chemlib:phosphorus"
+      }
+    },
+    {
+      "count": 8,
+      "ingredient": {
+        "item": "chemlib:selenium"
+      }
+    }
+  ],
+  "result": {
+    "item": "minecraft:prismarine_crystals"
+  }
+}

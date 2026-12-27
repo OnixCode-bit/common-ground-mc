@@ -1,0 +1,29 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_iridium",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_iridium",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_iridium",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_iridium",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_iridium",
+      "required": false
+    },
+    {
+      "id": "synergy:molten_iridium_source",
+      "required": false
+    }
+  ]
+}

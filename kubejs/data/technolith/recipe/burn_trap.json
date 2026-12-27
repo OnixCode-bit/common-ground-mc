@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "burn_trap",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "cdc"
+  ],
+  "key": {
+    "a": {
+      "item": "technolith:steel_plating"
+    },
+    "b": {
+      "item": "minecraft:lava_bucket"
+    },
+    "c": {
+      "item": "alltheores:steel_ingot"
+    },
+    "d": {
+      "item": "technolith:ancienttechnology"
+    }
+  },
+  "result": {
+    "id": "technolith:burner",
+    "count": 2
+  }
+}

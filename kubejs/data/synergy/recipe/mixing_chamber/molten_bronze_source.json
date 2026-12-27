@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ],
+  "type": "synergy:mixing_chamber",
+  "left": {
+    "amount": 270,
+    "fluid": "alltheores:molten_copper"
+  },
+  "output": {
+    "amount": 360,
+    "id": "alltheores:molten_bronze"
+  },
+  "right": {
+    "amount": 90,
+    "fluid": "alltheores:molten_tin"
+  },
+  "ticks": 20
+}

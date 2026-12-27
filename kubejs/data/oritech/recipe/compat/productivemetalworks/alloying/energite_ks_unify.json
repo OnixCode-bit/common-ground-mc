@@ -12,16 +12,16 @@
   "type": "productivemetalworks:fluid_alloying",
   "fluids": [
     {
-      "amount": 1,
+      "amount": 10,
       "fluid": "oritech:still_molten_fluxite"
     },
     {
-      "amount": 1,
+      "amount": 9,
       "fluid": "alltheores:molten_nickel"
     }
   ],
   "result": {
-    "amount": 1,
+    "amount": 9,
     "id": "oritech:still_molten_energite"
   },
   "speed": 10

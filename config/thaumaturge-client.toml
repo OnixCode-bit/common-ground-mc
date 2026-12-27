@@ -1,0 +1,16 @@
+donator_cape = true
+
+[tooltip]
+	show_aspects_by_default = true
+
+[graphics]
+	large_tag_text = false
+	eldritch_guardian_fog = true
+	warp_mist_fog = true
+	taint_environment_fog = true
+	tainted_lands_water_fog = true
+	flux_goo_fog = true
+	outer_lands_fog = true
+
+[hud]
+	dial_bottom = false

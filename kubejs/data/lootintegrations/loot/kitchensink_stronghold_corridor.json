@@ -3,9 +3,21 @@
   "max_result_itemcount": 12,
   "integrated_loot_tables": {
     "betterstrongholds:chests/cmd_yung": 2,
+    "eidolon_repraised:chests/catacomb_basic": 2,
+    "eidolon_repraised:chests/catacomb_coffin": 2,
+    "goety:chests/crypt_book": 2,
+    "goety:chests/crypt_loot": 2,
+    "goety:chests/crypt_tomb": 2,
+    "goety:chests/rich_crypt_loot": 2,
+    "goety:chests/ruined_monastery_crypt": 2,
+    "integrated_aether:chests/meridian/crypt": 2,
     "irons_spellbooks:chests/catacombs/coffin_loot": 2,
     "irons_spellbooks:chests/catacombs/hidden_trough_treasure": 2,
     "irons_spellbooks:chests/catacombs/wall_loot": 2,
-    "pastel:chests/city_below/memorial_crypts": 2
+    "legendary_monsters:chests/abandoned_crypt_loot_table": 2,
+    "legendary_monsters:chests/ancient_stronghold_loot_table": 2,
+    "legendary_monsters:chests/ancient_stronghold_luxury_loot_table": 2,
+    "pastel:chests/city_below/memorial_crypts": 2,
+    "vampirism:chests/crypt": 2
   }
 }

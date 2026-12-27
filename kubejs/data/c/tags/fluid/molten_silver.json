@@ -1,0 +1,29 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_silver",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_silver",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_silver",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_silver",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_silver",
+      "required": false
+    },
+    {
+      "id": "synergy:molten_silver_source",
+      "required": false
+    }
+  ]
+}

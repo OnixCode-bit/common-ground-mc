@@ -1,0 +1,29 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "type": "neoforge:difference",
+      "base": {
+        "tag": "minecraft:logs"
+      },
+      "subtracted": [
+        {
+          "item": "createdieselgenerators:chip_wood_beam"
+        },
+        {
+          "tag": "pastel:colored_logs"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "createdieselgenerators:wood_chip",
+      "count": 31
+    },
+    {
+      "id": "createdieselgenerators:wood_chip",
+      "chance": 0.5
+    }
+  ]
+}

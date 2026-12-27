@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    }
+  ],
+  "type": "energizedpower:sawmill",
+  "ingredient": {
+    "item": "regions_unexplored:mauve_sign"
+  },
+  "output": {
+    "count": 1,
+    "item": "regions_unexplored:mauve_planks"
+  },
+  "sawdustAmount": 1
+}

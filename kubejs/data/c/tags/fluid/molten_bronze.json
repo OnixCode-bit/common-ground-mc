@@ -1,0 +1,37 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_bronze",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_bronze",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:flowing_molten_bronze",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:molten_bronze",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_bronze",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_bronze",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_bronze",
+      "required": false
+    },
+    {
+      "id": "synergy:molten_bronze_source",
+      "required": false
+    }
+  ]
+}

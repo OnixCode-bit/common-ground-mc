@@ -7,8 +7,9 @@
     }
   },
   "pattern": [
-    "SS",
-    "SS"
+    "SSS",
+    "SSS",
+    "SSS"
   ],
   "result": {
     "count": 1,

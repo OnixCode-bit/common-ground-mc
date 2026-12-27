@@ -1,0 +1,72 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "thaumictwilight:recipe_group",
+      "group": "routes"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:potentia"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:machina"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:motus"
+    },
+    {
+      "amount": 30,
+      "aspect": "thaumictwilight:crepusculum"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:turret_basic"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:plank_greatwood"
+    },
+    {
+      "item": "thaumaturge:plank_greatwood"
+    },
+    {
+      "item": "thaumaturge:mechanism_complex"
+    },
+    {
+      "item": "alltheores:brass_plate"
+    },
+    {
+      "item": "twilightforest:borer_essence"
+    },
+    {
+      "item": "twilightforest:carminite"
+    },
+    {
+      "item": "thaumaturge:morphic_resonator"
+    },
+    {
+      "item": "thaumaturge:rare_earth"
+    }
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "thaumaturge:arcane_bore"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:arcane_bore"
+  }
+}

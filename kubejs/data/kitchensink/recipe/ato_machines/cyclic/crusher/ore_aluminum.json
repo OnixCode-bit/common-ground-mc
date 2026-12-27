@@ -1,0 +1,21 @@
+{
+  "type": "cyclic:crusher",
+  "ingredient": {
+    "tag": "c:ores/aluminum"
+  },
+  "energy": {
+    "rfpertick": 60,
+    "ticks": 600
+  },
+  "result": {
+    "id": "alltheores:raw_aluminum",
+    "count": 3
+  },
+  "bonus": {
+    "percent": 70,
+    "bonus": {
+      "id": "alltheores:aluminum_nugget",
+      "count": 9
+    }
+  }
+}

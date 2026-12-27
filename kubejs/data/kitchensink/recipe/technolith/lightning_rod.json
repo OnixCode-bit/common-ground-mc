@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "lightning_rod",
+  "category": "redstone",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:copper_ingot"
+    },
+    "b": {
+      "item": "technolith:coildedironrod"
+    }
+  },
+  "result": {
+    "id": "minecraft:lightning_rod",
+    "count": 1
+  }
+}

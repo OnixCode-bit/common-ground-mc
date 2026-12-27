@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "alltheores:zinc_ingot"
+    }
+  ],
+  "results": [
+    {
+      "id": "alltheores:zinc_plate"
+    }
+  ]
+}

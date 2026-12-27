@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GG",
+    "GG"
+  ],
+  "key": {
+    "G": [
+      {
+        "item": "pastel:onyx_block"
+      }
+    ]
+  },
+  "result": {
+    "id": "pastel:polished_onyx_block",
+    "count": 4
+  }
+}

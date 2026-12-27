@@ -6,6 +6,38 @@
       "required": false
     },
     {
+      "id": "goety:trapped_chorus_chest",
+      "required": false
+    },
+    {
+      "id": "goety:trapped_corrupt_chorus_chest",
+      "required": false
+    },
+    {
+      "id": "goety:trapped_haunted_chest",
+      "required": false
+    },
+    {
+      "id": "goety:trapped_marsh_chest",
+      "required": false
+    },
+    {
+      "id": "goety:trapped_pine_chest",
+      "required": false
+    },
+    {
+      "id": "goety:trapped_raiding_chest",
+      "required": false
+    },
+    {
+      "id": "goety:trapped_rotten_chest",
+      "required": false
+    },
+    {
+      "id": "goety:trapped_windswept_chest",
+      "required": false
+    },
+    {
       "id": "minecraft:trapped_chest",
       "required": false
     },

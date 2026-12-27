@@ -1,0 +1,46 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:metallum"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:desiderium"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:motus"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumictwilight:crepusculum"
+    }
+  ],
+  "catalyst": {
+    "item": "twilightforest:ironwood_ingot"
+  },
+  "components": [
+    {
+      "item": "twilightforest:knightmetal_ingot"
+    },
+    {
+      "item": "alltheores:brass_ingot"
+    },
+    {
+      "item": "minecraft:raw_iron"
+    },
+    {
+      "item": "minecraft:raw_gold"
+    }
+  ],
+  "instability": 3,
+  "research": {
+    "entry": "thaumictwilight:twilight_relics"
+  },
+  "result": {
+    "count": 1,
+    "id": "twilightforest:ore_magnet"
+  }
+}

@@ -1,8 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ],
   "type": "synergy:foundry",
   "fluid": {
     "amount": 90,
-    "id": "synergy:molten_silver_source"
+    "id": "alltheores:molten_silver"
   },
   "input": {
     "item": "alltheores:silver_dust"

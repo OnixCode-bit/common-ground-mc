@@ -1,0 +1,36 @@
+{
+  "type": "alchemistry:dissolver",
+  "group": "alchemistry:dissolver",
+  "input": {
+    "ingredient": {
+      "item": "minecraft:crying_obsidian"
+    }
+  },
+  "output": {
+    "groups": [
+      {
+        "probability": 100.0,
+        "results": [
+          {
+            "count": 8,
+            "item": "chemlib:magnesium_oxide"
+          },
+          {
+            "count": 8,
+            "item": "chemlib:potassium_chloride"
+          },
+          {
+            "count": 1,
+            "item": "chemlib:silicon_dioxide"
+          },
+          {
+            "count": 8,
+            "item": "chemlib:phosphorus"
+          }
+        ]
+      }
+    ],
+    "rolls": 1,
+    "weighted": false
+  }
+}

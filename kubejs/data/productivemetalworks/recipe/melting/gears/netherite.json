@@ -20,7 +20,7 @@
   "minimum_temperature": 1000,
   "result": [
     {
-      "amount": 360,
+      "amount": 90,
       "id": "alltheores:molten_netherite"
     }
   ]

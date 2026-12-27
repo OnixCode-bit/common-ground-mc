@@ -1,9 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ],
   "type": "synergy:machine/electric_melter",
   "energy": 5000,
   "fluid": {
-    "amount": 180,
-    "id": "synergy:molten_nickel_source"
+    "amount": 360,
+    "id": "alltheores:molten_nickel"
   },
   "input": {
     "count": 1,

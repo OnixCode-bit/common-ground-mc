@@ -1,9 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ],
   "type": "synergy:casting_table",
   "consume_input": false,
   "fluid": {
-    "amount": 45,
-    "fluid": "synergy:molten_silver_source"
+    "amount": 90,
+    "fluid": "alltheores:molten_silver"
   },
   "input": {
     "item": "synergy:plate_mold"

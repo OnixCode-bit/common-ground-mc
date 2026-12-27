@@ -12,33 +12,48 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [\[Let's Do\] Meadow](https://www.curseforge.com/minecraft/mc-mods/lets-do-meadow) | [issues](https://github.com/satisfyu/Let-s-Do-Hub/issues) |
 | [\[Let's Do\] Vinery](https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery) | [issues](https://github.com/satisfyu/Let-s-Do-Hub/issues) |
 | [\[NoCube's\] Undergarden Delight (A Farmer's Delight Add-on)](https://www.curseforge.com/minecraft/mc-mods/undergarden-delight) | CurseForge page |
+| [\[TACZ Addons\] Daffa's Arsenal](https://www.curseforge.com/minecraft/mc-mods/tacz-addons-daffas-arsenal) | CurseForge page |
+| [\[TaCZ\] Applied Ammo Box](https://www.curseforge.com/minecraft/mc-mods/tacz-applied-ammo-box) | CurseForge page |
+| [\[TACZ\] LesRaisins Tactical Equipements](https://www.curseforge.com/minecraft/mc-mods/tacz-lesraisins-tactical-equipements) | CurseForge page |
+| [\[TaCZ\] Timeless and Classics Zero Guns](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) | [issues](https://github.com/MCModderAnchor/TACZ/issues) |
 | [Aaron](https://www.curseforge.com/minecraft/mc-mods/aaron) | [issues](https://github.com/Berry-Club/aaron-lib/issues) |
 | [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) | [issues](https://github.com/team-abnormals/abnormals-delight/issues) |
+| [Absent by Design](https://www.curseforge.com/minecraft/mc-mods/absent-by-design) | [issues](https://github.com/Lothrazar/AbsentByDesign/issues) |
 | [Accessories](https://www.curseforge.com/minecraft/mc-mods/accessories) | [issues](https://github.com/wisp-forest/accessories/issues) |
 | [Ace's Spell Utils](https://www.curseforge.com/minecraft/mc-mods/aces-spell-utils) | CurseForge page |
 | [Actually Additions](https://www.curseforge.com/minecraft/mc-mods/actually-additions) | [issues](https://github.com/Ellpeck/ActuallyAdditions/issues) |
 | [Ad Astra](https://www.curseforge.com/minecraft/mc-mods/ad-astra) | [issues](https://github.com/terrarium-earth/Ad-Astra/issues) |
 | [Ad Astra: Giselle Addon](https://www.curseforge.com/minecraft/mc-mods/ad-astra-giselle-addon) | [issues](https://github.com/gisellevonbingen/Minecraft-Ad-Astra-Giselle-Addon/issues) |
+| [Ad Astra: More Structures](https://www.curseforge.com/minecraft/mc-mods/ad-astra-more-structures) | CurseForge page |
 | [Additional Enchanted Miner](https://www.curseforge.com/minecraft/mc-mods/additional-enchanted-miner) | [issues](https://github.com/Kotori316/QuarryPlus/issues) |
 | [Additional Lanterns](https://www.curseforge.com/minecraft/mc-mods/additional-lanterns) | [issues](https://github.com/SuperMartijn642/AdditionalLanterns/issues) |
 | [Additional Lights](https://www.curseforge.com/minecraft/mc-mods/additional-lights) | [issues](https://github.com/mgen256/AdditionalLights/issues) |
 | [Additional Structures](https://www.curseforge.com/minecraft/mc-mods/additional-structures) | CurseForge page |
+| [Advanced Core Info (ACI)](https://www.curseforge.com/minecraft/mc-mods/advanced-core-info) | CurseForge page |
 | [Advanced Hook Launchers](https://www.curseforge.com/minecraft/mc-mods/advanced-hook-launchers) | CurseForge page |
+| [Advanced Loot Info (ALI)](https://www.curseforge.com/minecraft/mc-mods/advanced-loot-info) | [issues](https://github.com/yanny7/AdvancedLootInfo/issues) |
+| [Advanced Memory Card](https://www.curseforge.com/minecraft/mc-mods/advanced-memory-card) | CurseForge page |
 | [Advanced Netherite (Forge / NeoForge)](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite) | [issues](https://github.com/Autovw/AdvancedNetherite/issues) |
 | [AdvancedAE](https://www.curseforge.com/minecraft/mc-mods/advancedae) | [issues](https://github.com/pedroksl/AdvancedAE/issues) |
+| [AdvancedAE Addon](https://www.curseforge.com/minecraft/mc-mods/advancedae-addon) | CurseForge page |
+| [AE Additions - ExtraCells2 Fork](https://www.curseforge.com/minecraft/mc-mods/ae-additions-extra-cells-2-fork) | [issues](https://github.com/the9grounds/AE-Additions/issues) |
+| [AE2 Better Encoding](https://www.curseforge.com/minecraft/mc-mods/ae2-better-encoding) | CurseForge page |
 | [AE2 Draconic Fusion Autocrafter](https://www.curseforge.com/minecraft/mc-mods/ae2-draconic-fusion-autocrafter) | CurseForge page |
+| [AE2 Drive Terminal](https://www.curseforge.com/minecraft/mc-mods/ae2-drive-terminal) | [issues](https://discord.gg/q7Bgj5qr7u) |
 | [AE2 Import Export Card](https://www.curseforge.com/minecraft/mc-mods/ae2-import-export-card) | [issues](https://github.com/starforcraft/AE2-Import-Export-Card/issues) |
 | [AE2 JEI Integration](https://www.curseforge.com/minecraft/mc-mods/ae2-jei-integration) | [issues](https://github.com/Tamaized/AE2-JEI-Integration/issues) |
+| [AE2 KeyCounter Overflow Fix](https://www.curseforge.com/minecraft/mc-mods/ae2-keycounter-overflow-fix) | CurseForge page |
+| [AE2 Lattice Neoforge](https://www.curseforge.com/minecraft/mc-mods/ae2-lattice-neoforge) | CurseForge page |
 | [AE2 MEGA Things](https://www.curseforge.com/minecraft/mc-mods/ae2-mega-things) | [issues](https://github.com/Lapis256/AE2MEGAThings/issues) |
 | [AE2 Network Analyser](https://www.curseforge.com/minecraft/mc-mods/ae2-network-analyser) | [issues](https://github.com/GlodBlock/ExtendedAE/issues) |
 | [AE2 Things \[Forge\]](https://www.curseforge.com/minecraft/mc-mods/ae2-things-forge) | [issues](https://github.com/Technici4n/AE2Things-Forge/issues) |
 | [AE2: Crafting Tree](https://www.curseforge.com/minecraft/mc-mods/ae2-crafting-tree) | CurseForge page |
 | [ae2helpers](https://www.curseforge.com/minecraft/mc-mods/ae2helpers) | [issues](https://github.com/Rearth/ae2helpers/issues) |
 | [AEInfinityBooster](https://www.curseforge.com/minecraft/mc-mods/aeinfinitybooster) | [issues](https://github.com/Hexeption/AEInfinityBooster/issues) |
+| [Aether Addon: Protect Your Moa](https://www.curseforge.com/minecraft/mc-mods/aether-protect-your-moa) | [issues](https://github.com/The-Aether-Team/Protect-Your-Moa/issues) |
 | [Aether Addon: Treasure Reforging](https://www.curseforge.com/minecraft/mc-mods/aether-treasure-reforging) | [issues](https://github.com/The-Aether-Team/Treasure-Reforging/issues) |
 | [Aether Villages](https://www.curseforge.com/minecraft/mc-mods/aether-villages) | CurseForge page |
 | [AI Improvements: Performance Tuning](https://www.curseforge.com/minecraft/mc-mods/ai-improvements) | [issues](https://github.com/BuiltBrokenModding/AI-Improvements/issues) |
-| [Akashic Tome](https://www.curseforge.com/minecraft/mc-mods/akashic-tome) | [issues](https://github.com/Vazkii/AkashicTome/issues) |
 | [Alchemistry](https://www.curseforge.com/minecraft/mc-mods/alchemistry) | [issues](https://github.com/al132mc/alchemistry/issues) |
 | [AlchemyLib](https://www.curseforge.com/minecraft/mc-mods/alchemylib) | [issues](https://github.com/al132mc/A-Lib/issues) |
 | [All The Arcanist Gear](https://www.curseforge.com/minecraft/mc-mods/all-the-arcanist-gear) | [issues](https://github.com/Jarva/All-The-Arcanist-Gear/issues) |
@@ -54,27 +69,36 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Ancient Reforging](https://www.curseforge.com/minecraft/mc-mods/ancient-reforging) | [issues](https://github.com/ianm1647/ancientreforging/issues) |
 | [Animal Pens](https://www.curseforge.com/minecraft/mc-mods/animal-pens) | [issues](https://github.com/BONNePlayground/AnimalPen/issues) |
 | [Animal Pens Expansion - Roots](https://www.curseforge.com/minecraft/mc-mods/animal-pens-expansion-roots) | [issues](https://github.com/BONNePlayground/AnimalPenExpansionRoots/issues) |
+| [Animus](https://www.curseforge.com/minecraft/mc-mods/animus) | [issues](https://github.com/TeamDman/Animus/issues) |
 | [Apotheosis](https://www.curseforge.com/minecraft/mc-mods/apotheosis) | [issues](https://github.com/Shadows-of-Fire/Apotheosis/issues) |
 | [Apotheosis x Iron's Spellbooks Compat](https://www.curseforge.com/minecraft/mc-mods/apotheosis-x-irons-spellbooks-compat) | [issues](https://github.com/muon-rw/Apotheosis-Irons-Spells/issues) |
 | [Apothic Aether](https://www.curseforge.com/minecraft/mc-mods/apothic-aether) | CurseForge page |
 | [Apothic Attributes](https://www.curseforge.com/minecraft/mc-mods/apothic-attributes) | [issues](https://github.com/Shadows-of-Fire/Apothic-Attributes/issues) |
 | [Apothic Attributes Categories](https://www.curseforge.com/minecraft/mc-mods/apothic-attributes-categories) | CurseForge page |
+| [Apothic Category Compat](https://www.curseforge.com/minecraft/mc-mods/apothic-category-compat) | CurseForge page |
 | [Apothic Compats](https://www.curseforge.com/minecraft/mc-mods/apothic-compats) | [issues](https://github.com/ianm1647/apothic-compats/issues) |
 | [Apothic Enchanting](https://www.curseforge.com/minecraft/mc-mods/apothic-enchanting) | [issues](https://github.com/Shadows-of-Fire/Apothic-Enchanting/issues) |
 | [Apothic Spawners](https://www.curseforge.com/minecraft/mc-mods/apothic-spawners) | [issues](https://github.com/Shadows-of-Fire/Apothic-Spawners/issues) |
 | [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) | [issues](https://github.com/squeek502/AppleSkin/issues) |
 | [Applied Construction Sticks](https://www.curseforge.com/minecraft/mc-mods/applied-construction-sticks) | CurseForge page |
 | [Applied Cooking](https://www.curseforge.com/minecraft/mc-mods/applied-cooking) | [issues](https://github.com/Sebastrn/AppliedCooking/issues) |
+| [Applied Create](https://www.curseforge.com/minecraft/mc-mods/applied-create) | CurseForge page |
 | [Applied Delight](https://www.curseforge.com/minecraft/mc-mods/applied-delight) | [issues](https://github.com/Sebastrn/AppliedDelight/issues) |
 | [Applied Dyenamics](https://www.curseforge.com/minecraft/mc-mods/applied-dyenamics) | CurseForge page |
 | [Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2) | [issues](https://github.com/AppliedEnergistics/Applied-Energistics-2/issues) |
 | [Applied Energistics 2 Wireless Terminals](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2-wireless-terminals) | [issues](https://github.com/Mari023/AE2WirelessTerminalLibrary/issues) |
+| [Applied Energistics Oddities](https://www.curseforge.com/minecraft/mc-mods/appliedenergisticsoddities) | CurseForge page |
 | [Applied Experienced](https://www.curseforge.com/minecraft/mc-mods/applied-experienced) | [issues](https://github.com/alec016/Applied-Experienced/issues) |
 | [Applied Extended Crafting](https://www.curseforge.com/minecraft/mc-mods/applied-extended-crafting) | CurseForge page |
 | [Applied Flux](https://www.curseforge.com/minecraft/mc-mods/applied-flux) | [issues](https://github.com/GlodBlock/ExtendedAE/issues) |
+| [Applied History](https://www.curseforge.com/minecraft/mc-mods/applied-history) | [issues](https://github.com/AichiChikuwa/ae2-recent-sort-neo/issues) |
 | [Applied KubeJS](https://www.curseforge.com/minecraft/mc-mods/applied-kubejs-kjs-ae2) | CurseForge page |
 | [Applied Mekanistics](https://www.curseforge.com/minecraft/mc-mods/applied-mekanistics) | [issues](https://github.com/AppliedEnergistics/Applied-Mekanistics/issues) |
+| [Applied Metalworks](https://www.curseforge.com/minecraft/mc-mods/applied-metalworks) | CurseForge page |
 | [Applied Pneumatics](https://www.curseforge.com/minecraft/mc-mods/applied-pneumatics) | CurseForge page |
+| [Applied Replicatics](https://www.curseforge.com/minecraft/mc-mods/applied-replicatics) | [issues](https://github.com/Lapis256/Applied-Replicatics/issues) |
+| [Applied Sorting](https://www.curseforge.com/minecraft/mc-mods/applied-sorting) | [issues](https://github.com/Meatwo310/applied-sorting/issues) |
+| [Applied Thaumaturgy](https://www.curseforge.com/minecraft/mc-mods/applied-thaumaturgy) | [issues](https://discord.gg/q7Bgj5qr7u) |
 | [AppliedE](https://www.curseforge.com/minecraft/mc-mods/appliede) | CurseForge page |
 | [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) | [issues](https://github.com/TeamMetallurgy/Aquaculture/issues) |
 | [Aquaculture Delight (A Farmer's Delight Add-on)](https://www.curseforge.com/minecraft/mc-mods/aquaculture-delight) | CurseForge page |
@@ -89,17 +113,21 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Ars Elemancy](https://www.curseforge.com/minecraft/mc-mods/ars-elemancy) | CurseForge page |
 | [Ars Elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental) | [issues](https://github.com/Alexthw46/Ars-Elemental/issues) |
 | [Ars Hex Unity](https://www.curseforge.com/minecraft/mc-mods/ars-hex-unity) | [issues](https://github.com/Alexthw46/Ars-Unity/issues) |
+| [Ars Mekanica](https://www.curseforge.com/minecraft/mc-mods/ars-mekanica) | CurseForge page |
 | [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau) | [issues](https://github.com/baileyholl/Ars-Nouveau) |
 | [Ars Nouveau's Flavors & Delight](https://www.curseforge.com/minecraft/mc-mods/ars-nouveaus-flavors-delight) | CurseForge page |
+| [Ars Nouveau: Two-Way Portals (with immersive portal support)](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau-two-way-portals-with-immersive-portal) | CurseForge page |
 | [Ars NumericHUD](https://www.curseforge.com/minecraft/mc-mods/ars-numerichud) | [issues](https://github.com/WFPhantom/ArsNumericHUD/issues) |
 | [Ars Ocultas](https://www.curseforge.com/minecraft/mc-mods/ars-ocultas) | [issues](https://github.com/mystchonky/Ars-Ocultas/issues) |
 | [Ars Polymorphia](https://www.curseforge.com/minecraft/mc-mods/ars-polymorphia) | CurseForge page |
+| [Ars Skyweave Shader Fix](https://www.curseforge.com/minecraft/mc-mods/ars-sky-shader-fix) | CurseForge page |
 | [Ars Technica](https://www.curseforge.com/minecraft/mc-mods/ars-technica) | [issues](https://github.com/zeroregard/Ars-Technica/issues) |
 | [Ars Unification](https://www.curseforge.com/minecraft/mc-mods/ars-unification) | [issues](https://github.com/Vonr/Ars-Unification/issues) |
 | [Ars Énergistique](https://www.curseforge.com/minecraft/mc-mods/ars-energistique) | [issues](https://github.com/62832/ArsEnergistique/issues) |
 | [Artifacts](https://www.curseforge.com/minecraft/mc-mods/artifacts) | [issues](https://github.com/ochotonida/artifacts/issues) |
 | [Ascended Quark](https://www.curseforge.com/minecraft/mc-mods/ascended-quark) | [issues](https://github.com/RazorDevs/ascended-quark/issues) |
 | [Astral Sorcery](https://www.curseforge.com/minecraft/mc-mods/astral-sorcery) | [issues](https://github.com/HellFirePvP/AstralSorcery/issues) |
+| [Astral Sorcery JEI Fix](https://www.curseforge.com/minecraft/mc-mods/as-jei-fix) | CurseForge page |
 | [Async Logger](https://www.curseforge.com/minecraft/mc-mods/asynclogger) | [issues](https://github.com/decce6/AsyncLogger/issues) |
 | [AsyncParticles](https://www.curseforge.com/minecraft/mc-mods/asyncparticles) | [issues](https://github.com/Harveykang/AsyncParticles/issues) |
 | [Athena](https://www.curseforge.com/minecraft/mc-mods/athena) | CurseForge page |
@@ -130,6 +158,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Better Third Person](https://www.curseforge.com/minecraft/mc-mods/better-third-person) | CurseForge page |
 | [Better Treasure Map](https://www.curseforge.com/minecraft/mc-mods/treasuredistance) | [issues](https://github.com/ldtteam/treasuredistance/issues) |
 | [BetterBlockZ](https://www.curseforge.com/minecraft/mc-mods/betterblockz) | [issues](https://github.com/ninjasci00/betterblockz-feedback/issues) |
+| [BetterF3](https://www.curseforge.com/minecraft/mc-mods/betterf3) | [issues](https://github.com/TreyRuffy/BetterF3/issues/) |
 | [Bibliocraft Legacy](https://www.curseforge.com/minecraft/mc-mods/bibliocraft-legacy) | [issues](https://github.com/MinecraftschurliMods/Bibliocraft-Legacy) |
 | [Block Prints](https://www.curseforge.com/minecraft/mc-mods/block-prints) | CurseForge page |
 | [BlockUI](https://www.curseforge.com/minecraft/mc-mods/blockui) | CurseForge page |
@@ -139,10 +168,13 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Born in Chaos](https://www.curseforge.com/minecraft/mc-mods/born-in-chaos) | CurseForge page |
 | [Bosses of Mass Destruction \[Forge \| NeoForge\]](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction-forge) | [issues](https://github.com/CERBON-MODS/Bosses-of-Mass-Destruction-FORGE/issues) |
 | [Bosses'Rise - Epic Souls like boss fights](https://www.curseforge.com/minecraft/mc-mods/bossesrise) | CurseForge page |
+| [Botania Backpack Upgrades Revived](https://www.curseforge.com/minecraft/mc-mods/botania-backpack-upgrades-revived) | [issues](https://github.com/Velron-Devs/Botania-Backpack-Upgrades-Revived/issues) |
+| [Botania Revived](https://www.curseforge.com/minecraft/mc-mods/botania-revived) | [issues](https://github.com/Velron-Devs/Botania-Revived/issues) |
 | [Botany Pots](https://www.curseforge.com/minecraft/mc-mods/botany-pots) | [issues](https://github.com/Darkhax-Minecraft/BotanyPots/issues) |
 | [Botany Pots - Mystical Agriculture Compat](https://www.curseforge.com/minecraft/mc-mods/botany-pots-mystical-agriculture-compat) | CurseForge page |
 | [Botany Pots Tiers](https://www.curseforge.com/minecraft/mc-mods/botany-pots-tiers) | [issues](https://github.com/starforcraft/Botany-Pots-Tiers/issues) |
 | [Botany Trees](https://www.curseforge.com/minecraft/mc-mods/botany-trees) | [issues](https://github.com/Darkhax-Minecraft/BotanyTrees/issues) |
+| [Bountiful](https://www.curseforge.com/minecraft/mc-mods/bountiful) | [issues](https://github.com/ejektaflex/Bountiful/issues) |
 | [Bow Infinity Fix (Forge/Fabric)](https://www.curseforge.com/minecraft/mc-mods/bow-infinity-fix) | [issues](https://github.com/Parker8283/BowInfinityFix/issues) |
 | [Brandon's Core](https://www.curseforge.com/minecraft/mc-mods/brandons-core) | [issues](https://github.com/brandon3055/BrandonsCore/issues) |
 | [Brewin' And Chewin'](https://www.curseforge.com/minecraft/mc-mods/brewin-and-chewin) | [issues](https://github.com/MerchantPug/BrewinAndChewin//issues) |
@@ -153,6 +185,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Buzzier Bees](https://www.curseforge.com/minecraft/mc-mods/buzzier-bees) | [issues](https://github.com/team-abnormals/buzzier-bees/issues) |
 | [Byzantine Styles Pack for Minecolonies](https://www.curseforge.com/minecraft/mc-mods/byzantine-styles-pack-for-minecolonies) | CurseForge page |
 | [Cable Facades](https://www.curseforge.com/minecraft/mc-mods/cable-facades) | CurseForge page |
+| [Cable Tiers](https://www.curseforge.com/minecraft/mc-mods/cable-tiers) | [issues](https://github.com/starforcraft/Cable-Tiers/issues) |
 | [Caelus API](https://www.curseforge.com/minecraft/mc-mods/caelus) | [issues](https://github.com/TheIllusiveC4/Caelus/issues) |
 | [Cat Jammies](https://www.curseforge.com/minecraft/mc-mods/cat-jammies) | [issues](https://github.com/Buuz135/CatJammies/issues) |
 | [Cataclysm x YUNG's Better Nether Fortresses Compat](https://www.curseforge.com/minecraft/mc-mods/cataclysm-x-yungs) | CurseForge page |
@@ -164,7 +197,9 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [CFM Refurbished: Watt About Power?](https://www.curseforge.com/minecraft/mc-mods/cfm-wap) | CurseForge page |
 | [Chalk](https://www.curseforge.com/minecraft/mc-mods/chalk) | [issues](https://github.com/mortuusars/Chalk/issues) |
 | [Champions Unofficial](https://www.curseforge.com/minecraft/mc-mods/champions-unofficial) | [issues](https://github.com/CrychicTeam/Champions/issues) |
+| [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes) | [issues](https://github.com/TheTurkeyDev/ChanceCubes/issues) |
 | [Charging Gadgets](https://www.curseforge.com/minecraft/mc-mods/charging-gadgets) | [issues](https://github.com/Direwolf20-MC/ChargingGadgets/issues) |
+| [Charm of Undying (Fabric/Forge/Quilt)](https://www.curseforge.com/minecraft/mc-mods/charm-of-undying) | [issues](https://github.com/TheIllusiveC4/CurioOfUndying/issues) |
 | [Chef's Delight \[Forge\] - Farmer's Delight Villagers](https://www.curseforge.com/minecraft/mc-mods/chefs-delight-forge) | CurseForge page |
 | [ChemLib](https://www.curseforge.com/minecraft/mc-mods/chemlib) | [issues](https://github.com/al132mc/chem-lib/issues) |
 | [Cherished Worlds](https://www.curseforge.com/minecraft/mc-mods/cherished-worlds) | [issues](https://github.com/TheIllusiveC4/CherishedWorlds/issues) |
@@ -176,7 +211,9 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Chroma Carvings](https://www.curseforge.com/minecraft/mc-mods/chroma-carvings) | [issues](https://github.com/JDKDigital/chroma-carvings/issues) |
 | [Chunk Sending](https://www.curseforge.com/minecraft/mc-mods/chunk-sending-forge-fabric) | [issues](https://github.com/someaddons/chunksending/issues) |
 | [Chunky (Forge/NeoForge)](https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator-forge) | [issues](https://github.com/pop4959/Chunky/issues) |
+| [Clean Spawners: Apotheosis Addon](https://www.curseforge.com/minecraft/mc-mods/clean-spawners-apotheosis-addon) | CurseForge page |
 | [Clean Swing Through Grass](https://www.curseforge.com/minecraft/mc-mods/clean-swing-through-grass) | [issues](https://github.com/ldtteam/cleanswing/issues) |
+| [ClickThrough Plus](https://www.curseforge.com/minecraft/mc-mods/clickthrough-plus) | CurseForge page |
 | [Client Tweaks](https://www.curseforge.com/minecraft/mc-mods/client-tweaks) | [issues](https://github.com/TwelveIterations/ClientTweaks/issues) |
 | [Cloth Config API (Fabric/Forge/NeoForge)](https://www.curseforge.com/minecraft/mc-mods/cloth-config) | [issues](https://github.com/shedaniel/ClothConfig/issues) |
 | [Cloud Glass](https://www.curseforge.com/minecraft/mc-mods/cloud-glass) | [issues](https://github.com/Mrbysco/CloudGlass/issues) |
@@ -185,7 +222,6 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Cobweb](https://www.curseforge.com/minecraft/mc-mods/cobweb) | [issues](https://github.com/Crystal-Nest/cobweb/issues) |
 | [CodeChicken Lib 1.8.+](https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8) | [issues](https://github.com/TheCBProject/CodeChickenLib/issues) |
 | [Cognition (Experience Obelisk)](https://www.curseforge.com/minecraft/mc-mods/cognition-mod) | CurseForge page |
-| [Collapsible Groups (JEI/EMI)](https://www.curseforge.com/minecraft/mc-mods/collapsible-groups) | [issues](https://github.com/StarskyXIII/Collapsible_Groups/issues) |
 | [Collective](https://www.curseforge.com/minecraft/mc-mods/collective) | [issues](https://github.com/Serilum/.issue-tracker/labels/Library: Collective) |
 | [Colorful Hearts](https://www.curseforge.com/minecraft/mc-mods/colorful-hearts) | [issues](https://github.com/Terrails/colorful-hearts/issues) |
 | [Colorwheel](https://www.curseforge.com/minecraft/mc-mods/colorwheel) | CurseForge page |
@@ -198,7 +234,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Compact Expansion](https://www.curseforge.com/minecraft/mc-mods/compact-expansion) | [issues](https://github.com/Robocraft999/CompactExpansion/issues) |
 | [Compact Machines](https://www.curseforge.com/minecraft/mc-mods/compact-machines) | [issues](https://github.com/compactmods/compactmachines/issues) |
 | [Compact Machines Preview Fixer](https://www.curseforge.com/minecraft/mc-mods/compact-machines-preview-fixer) | [issues](https://github.com/breakinblocks/CompactMachinesPreviewFix/issues) |
-| [Compass to Map: Xaero's Minimap & Explorer's Compass & Nature's Compass & Structure Compass](https://www.curseforge.com/minecraft/mc-mods/compass-to-map-xaeros) | CurseForge page |
+| [Compass to Map: JourneyMap & Explorer's Compass & Nature's Compass & Structure Compass](https://www.curseforge.com/minecraft/mc-mods/compass-to-map) | CurseForge page |
 | [Config Search](https://www.curseforge.com/minecraft/mc-mods/config-search) | CurseForge page |
 | [Configurable](https://www.curseforge.com/minecraft/mc-mods/configurable) | [issues](https://github.com/Bawnorton/Configurable) |
 | [Configured](https://www.curseforge.com/minecraft/mc-mods/configured) | [issues](https://github.com/MrCrayfish/Configured/issues) |
@@ -210,31 +246,44 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Corail Tombstone](https://www.curseforge.com/minecraft/mc-mods/corail-tombstone) | [issues](https://github.com/Corail31/tombstone_lite/issues) |
 | [Corail Woodcutter](https://www.curseforge.com/minecraft/mc-mods/corail-woodcutter) | [issues](https://github.com/Corail31/woodcutter/issues) |
 | [CorgiLib](https://www.curseforge.com/minecraft/mc-mods/corgilib) | [issues](https://github.com/CorgiTaco/CorgiLib/issues) |
-| [Cosmetic Armor Reworked](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked) | [issues](https://github.com/zlainsama/CosmeticArmorReworked/issues) |
 | [Crabber's Delight](https://www.curseforge.com/minecraft/mc-mods/crabbers-delight) | CurseForge page |
 | [Crafting on a stick](https://www.curseforge.com/minecraft/mc-mods/crafting-on-a-stick) | [issues](https://github.com/OfekN-mods/crafting-on-a-stick/issues) |
 | [Crafting Tweaks](https://www.curseforge.com/minecraft/mc-mods/crafting-tweaks) | [issues](https://github.com/TwelveIterations/CraftingTweaks/issues) |
+| [CraftPresence](https://www.curseforge.com/minecraft/mc-mods/craftpresence) | [issues](https://gitlab.com/CDAGaming/CraftPresence/issues) |
 | [Crash Assistant](https://www.curseforge.com/minecraft/mc-mods/crash-assistant) | [issues](https://github.com/KostromDan/Crash-Assistant/issues) |
 | [Crawl (Fabric/NeoForge)](https://www.curseforge.com/minecraft/mc-mods/crawl) | CurseForge page |
 | [Create](https://www.curseforge.com/minecraft/mc-mods/create) | [issues](https://github.com/Creators-of-Create/Create/issues) |
+| [Create Better FPS](https://www.curseforge.com/minecraft/mc-mods/create-better-fps) | [issues](https://github.com/MoePus/CreateBetterFPS/issues) |
 | [Create Big Cannons](https://www.curseforge.com/minecraft/mc-mods/create-big-cannons) | [issues](https://github.com/Cannoneers-of-Create/CreateBigCannons/issues) |
 | [Create Crafts & Additions](https://www.curseforge.com/minecraft/mc-mods/createaddition) | [issues](https://github.com/mrh0/createaddition/issues) |
+| [Create Deco](https://www.curseforge.com/minecraft/mc-mods/create-deco) | [issues](https://github.com/talrey/CreateDeco/issues) |
 | [Create Ender Storage](https://www.curseforge.com/minecraft/mc-mods/create-ender-storage) | [issues](https://github.com/Drullkus/CreateEnderStorage/issues) |
+| [Create More: Parallel Pipes](https://www.curseforge.com/minecraft/mc-mods/create-more-parallel-pipes) | CurseForge page |
 | [Create Slice & Dice](https://www.curseforge.com/minecraft/mc-mods/slice-and-dice) | [issues](https://github.com/PssbleTrngle/SliceAndDice/issues) |
 | [Create Stock Bridge](https://www.curseforge.com/minecraft/mc-mods/create-stock-bridge) | [issues](https://github.com/tom5454/Create-Stock-Bridge/issues) |
 | [Create Stuff 'N Additions](https://www.curseforge.com/minecraft/mc-mods/create-stuff-additions) | [issues](https://github.com/furti-two/create-stuff-n-additions/issues) |
+| [Create Train Lights](https://www.curseforge.com/minecraft/mc-mods/create-train-lights) | [issues](https://github.com/ProgrammerLP/Create-Train-Lights/issues) |
 | [Create Ultimine](https://www.curseforge.com/minecraft/mc-mods/create-ultimine) | [issues](https://github.com/ChAoSUnItY/Create-Ultimine/issues) |
+| [Create: Additional Logistics](https://www.curseforge.com/minecraft/mc-mods/create-additional-logistics) | [issues](https://github.com/KhloeLeclair/CreateAdditionalLogistics/issues) |
+| [Create: Advanced Logistics](https://www.curseforge.com/minecraft/mc-mods/create-advanced-logistics) | [issues](https://codeberg.org/ThePuzzlemaker/createadvlogistics/issues) |
 | [Create: Aquatic Ambitions](https://www.curseforge.com/minecraft/mc-mods/create-aquatic-ambitions) | CurseForge page |
 | [Create: Bells & Whistles](https://www.curseforge.com/minecraft/mc-mods/bellsandwhistles) | [issues](https://github.com/alexandsr/BellsAndWhistlesMod/issues) |
+| [Create: Blocks & Bogies](https://www.curseforge.com/minecraft/mc-mods/create-blocks-bogies) | [issues](https://github.com/WeidosOddities/Blocks-And-Bogies/issues) |
 | [Create: Central Kitchen](https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen) | [issues](https://github.com/DragonsPlusMinecraft/CreateCentralKitchen/issues) |
+| [Create: Compatible Storage](https://www.curseforge.com/minecraft/mc-mods/create-compatible-storage) | [issues](https://github.com/DadamaldaDad/create-compatible-storage/issues) |
 | [Create: Connected](https://www.curseforge.com/minecraft/mc-mods/create-connected) | [issues](https://github.com/hlysine/create_connected/issues) |
 | [Create: Copycats+](https://www.curseforge.com/minecraft/mc-mods/copycats) | [issues](https://github.com/copycats-plus/copycats/issues) |
 | [Create: Diesel Generators](https://www.curseforge.com/minecraft/mc-mods/create-diesel-generators) | [issues](https://github.com/george8188625/Create-Diesel-Generators/issues) |
 | [Create: Dragons Plus](https://www.curseforge.com/minecraft/mc-mods/create-dragons-plus) | [issues](https://github.com/DragonsPlusMinecraft/CreateDragonsPlus/issues) |
 | [Create: Enchantment Industry](https://www.curseforge.com/minecraft/mc-mods/create-enchantment-industry) | [issues](https://github.com/DragonsPlusMinecraft/CreateEnchantmentIndustry/issues) |
+| [Create: Escalated](https://www.curseforge.com/minecraft/mc-mods/create-escalated) | [issues](https://github.com/Create-In-Locomotion/Create-Escalated/issues) |
 | [Create: Hypertubes](https://www.curseforge.com/minecraft/mc-mods/hypertubes) | [issues](https://github.com/PedroRok/CreateHypertubes/issues) |
+| [Create: Interiors](https://www.curseforge.com/minecraft/mc-mods/interiors) | [issues](https://github.com/sudolev/CreateInteriorsMod/issues) |
+| [Create: Nowheel](https://www.curseforge.com/minecraft/mc-mods/create-nowheel) | CurseForge page |
 | [Create: Occult Engineering](https://www.curseforge.com/minecraft/mc-mods/create-occult-engineering) | [issues](https://github.com/irishgreencitrus/OccultEngineering/issues) |
+| [Create: Packagers PSI Compat](https://www.curseforge.com/minecraft/mc-mods/create-packagers-psi-compat) | CurseForge page |
 | [Create: Redline](https://www.curseforge.com/minecraft/mc-mods/create-redline) | CurseForge page |
+| [Create: Thaumaturgy](https://www.curseforge.com/minecraft/mc-mods/createthaumaturgy) | CurseForge page |
 | [Creeper Overhaul](https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul) | [issues](https://github.com/Toadstool-Studios/Creeper-Overhaul/issues) |
 | [Cristel Lib](https://www.curseforge.com/minecraft/mc-mods/cristel-lib) | [issues](https://github.com/Cristelknight999/Cristel-Lib/issues) |
 | [Critters and Companions](https://www.curseforge.com/minecraft/mc-mods/critters-and-companions) | [issues](https://github.com/bonsaistudi0s/CrittersAndCompanions/issues) |
@@ -248,13 +297,15 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Curios Backpack Slot](https://www.curseforge.com/minecraft/mc-mods/curios-backpack-slot) | CurseForge page |
 | [Curios Performance Fix](https://www.curseforge.com/minecraft/mc-mods/curios-performance-fix) | CurseForge page |
 | [Curious Armor Stands](https://www.curseforge.com/minecraft/mc-mods/curious-armor-stands) | [issues](https://github.com/ochotonida/curious-armor-stands/issues) |
+| [Cyclic](https://www.curseforge.com/minecraft/mc-mods/cyclic) | [issues](https://github.com/Lothrazar/Cyclic/issues) |
 | [Cyclops Core](https://www.curseforge.com/minecraft/mc-mods/cyclops-core) | [issues](https://github.com/CyclopsMC/CyclopsCore/issues) |
 | [Dank Storage](https://www.curseforge.com/minecraft/mc-mods/dank-storage) | [issues](https://github.com/Tfarcenim/Dank-Storage/issues) |
 | [Dark Doppelganger : Iron's Spells and Spellbooks Addon](https://www.curseforge.com/minecraft/mc-mods/dark-doppelganger) | [issues](https://github.com/Bandit-bytes/darkdoppelganger/issues) |
-| [Dark Mode Everywhere](https://www.curseforge.com/minecraft/mc-mods/dark-mode-everywhere) | [issues](https://github.com/Buuz135/DarkModeEverywhere/issues) |
 | [Dark Utilities](https://www.curseforge.com/minecraft/mc-mods/dark-utilities) | [issues](https://github.com/Darkhax-Minecraft/Dark-Utilities/issues) |
 | [Data Anchor](https://www.curseforge.com/minecraft/mc-mods/data-anchor) | [issues](https://github.com/CorgiTaco-MC/Data-Anchor/issues) |
 | [Databank](https://www.curseforge.com/minecraft/mc-mods/databank) | [issues](https://github.com/Cmdpro/Databank/issues) |
+| [DataPack Anvil](https://www.curseforge.com/minecraft/mc-mods/datapack-anvil) | [issues](https://github.com/Sirttas/DataPack-Anvil/issues) |
+| [Debugify Reforge](https://www.curseforge.com/minecraft/mc-mods/debugify-reforge) | CurseForge page |
 | [Deep Aether](https://www.curseforge.com/minecraft/mc-mods/deep-aether) | [issues](https://github.com/RazorDevs/Deep-Aether/issues) |
 | [Deep Resonance](https://www.curseforge.com/minecraft/mc-mods/deep-resonance) | [issues](https://github.com/McJty/DeepResonance/issues) |
 | [Deeper Additional Structures](https://www.curseforge.com/minecraft/mc-mods/deeper-additional-structures) | CurseForge page |
@@ -264,9 +315,11 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Default Options](https://www.curseforge.com/minecraft/mc-mods/default-options) | [issues](https://github.com/TwelveIterations/DefaultOptions/issues) |
 | [Deimos Lib](https://www.curseforge.com/minecraft/mc-mods/deimos-lib) | CurseForge page |
 | [Delight o' Flight](https://www.curseforge.com/minecraft/mc-mods/delighto-flight) | [issues](https://github.com/CloudMeow/DelightoFlight/issues) |
+| [DEUF - Duplicate Entity UUID Fix](https://www.curseforge.com/minecraft/mc-mods/deuf-duplicate-entity-uuid-fix) | [issues](https://github.com/CAS-ual-TY/DuplicateEntityUUIDFix/issues) |
 | [Diagonal Fences](https://www.curseforge.com/minecraft/mc-mods/diagonal-fences) | [issues](https://github.com/Fuzss/diagonalfences/issues) |
 | [Diagonal Walls](https://www.curseforge.com/minecraft/mc-mods/diagonal-walls) | [issues](https://github.com/Fuzss/diagonalwalls/issues) |
 | [Dimensional Dungeons](https://www.curseforge.com/minecraft/mc-mods/dimensional-dungeons) | [issues](https://github.com/AllenSeitz/DimDungeons/issues) |
+| [Dimensional Sync Fixes](https://www.curseforge.com/minecraft/mc-mods/dimensional-sync-fixes) | [issues](https://github.com/MCTeamPotato/Kasualix-Issue-Tracker) |
 | [DimStorage](https://www.curseforge.com/minecraft/mc-mods/dimstorage) | [issues](https://github.com/Edivad99/DimStorage/issues) |
 | [Dis-Enchanting Table](https://www.curseforge.com/minecraft/mc-mods/dis-enchanting-table) | CurseForge page |
 | [Display Delight](https://www.curseforge.com/minecraft/mc-mods/display-delight) | CurseForge page |
@@ -290,9 +343,12 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Easy Anvils](https://www.curseforge.com/minecraft/mc-mods/easy-anvils) | [issues](https://github.com/Fuzss/easyanvils/issues) |
 | [Easy Piglins](https://www.curseforge.com/minecraft/mc-mods/easy-piglins) | [issues](https://github.com/henkelmax/easy-piglins/issues) |
 | [Easy Villagers](https://www.curseforge.com/minecraft/mc-mods/easy-villagers) | [issues](https://github.com/henkelmax/easy-villagers/issues) |
+| [Eccentric Tome](https://www.curseforge.com/minecraft/mc-mods/eccentric-tome) | [issues](https://github.com/Porting-Dead-Mods/EccentricTome-Updated/issues) |
 | [Ecologics](https://www.curseforge.com/minecraft/mc-mods/ecologics) | [issues](https://github.com/samedifferent/Ecologics/issues) |
 | [EdivadLib](https://www.curseforge.com/minecraft/mc-mods/edivadlib) | [issues](https://github.com/Edivad99/EdivadLib/issues) |
 | [Effect Insights](https://www.curseforge.com/minecraft/mc-mods/effect-insights) | [issues](https://github.com/Fuzss/effectinsights/issues) |
+| [Eidolon : Repraised](https://www.curseforge.com/minecraft/mc-mods/eidolon-repraised) | [issues](https://github.com/Alexthw46/eidolon/issues) |
+| [Elemental Craft](https://www.curseforge.com/minecraft/mc-mods/elemental-craft) | [issues](https://github.com/Sirttas/ElementalCraft/issues) |
 | [Elytra Slot](https://www.curseforge.com/minecraft/mc-mods/elytra-slot) | [issues](https://github.com/illusivesoulworks/elytraslot/issues) |
 | [EMC for Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/emc-for-aquaculture) | CurseForge page |
 | [EMC for Artifacts](https://www.curseforge.com/minecraft/mc-mods/emc-for-artifacts) | CurseForge page |
@@ -309,6 +365,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [End's Delight](https://www.curseforge.com/minecraft/mc-mods/ends-delight) | [issues](https://github.com/FoggyHillside/End-s-Delight/issues) |
 | [Ender IO](https://www.curseforge.com/minecraft/mc-mods/ender-io) | [issues](https://github.com/Team-EnderIO/EnderIO/issues) |
 | [Ender IO Endergy](https://www.curseforge.com/minecraft/mc-mods/ender-io-endergy) | [issues](https://github.com/SleepyTrousers/EnderIO/issues) |
+| [Ender IO More Conduits](https://www.curseforge.com/minecraft/mc-mods/ender-io-more-conduits) | CurseForge page |
 | [Ender Storage 1.8.+](https://www.curseforge.com/minecraft/mc-mods/ender-storage-1-8) | [issues](https://github.com/TheCBProject/EnderStorage/issues) |
 | [Ender Zoology](https://www.curseforge.com/minecraft/mc-mods/ender-zoology) | [issues](https://github.com/Fuzss/enderzoology/issues) |
 | [Ender's Delight](https://www.curseforge.com/minecraft/mc-mods/enders-delight) | [issues](https://github.com/Ax3dGaming/EndersDelight/issues) |
@@ -322,11 +379,14 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Energy Meter](https://www.curseforge.com/minecraft/mc-mods/energymeter) | [issues](https://github.com/AlmostReliable/energymeter/issues) |
 | [Engineers Delight](https://www.curseforge.com/minecraft/mc-mods/engineers-delight) | CurseForge page |
 | [Enhanced Celestials - Blood, Blue, & Harvest (Super) Moons](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials) | [issues](https://github.com/CorgiTaco/Enhanced-Celestials/issues) |
+| [Enigmatic Arcana ](https://www.curseforge.com/minecraft/mc-mods/enigmatic-arcana) | CurseForge page |
 | [Enigmatic Delicacy](https://www.curseforge.com/minecraft/mc-mods/enigmatic-delicacy) | CurseForge page |
 | [Enigmatic Legacy Plus](https://www.curseforge.com/minecraft/mc-mods/enigmatic-legacy-plus) | CurseForge page |
 | [Entangled](https://www.curseforge.com/minecraft/mc-mods/entangled) | [issues](https://github.com/SuperMartijn642/Entangled/issues) |
 | [Entity Culling Fabric/Forge](https://www.curseforge.com/minecraft/mc-mods/entityculling) | [issues](https://github.com/tr7zw/EntityCulling/issues) |
 | [Environmental Core](https://www.curseforge.com/minecraft/mc-mods/environmental-core) | [issues](http://vd.valkilla.com/) |
+| [Environmental Energy](https://www.curseforge.com/minecraft/mc-mods/environmental-energy) | CurseForge page |
+| [Environmental Materials](https://www.curseforge.com/minecraft/mc-mods/environmental-materials) | CurseForge page |
 | [Environmental Tech](https://www.curseforge.com/minecraft/mc-mods/environmental-tech) | [issues](http://vd.valkilla.com/) |
 | [EpheroLib](https://www.curseforge.com/minecraft/mc-mods/epherolib) | CurseForge page |
 | [Equipment Compare \[Neo/Forge\]](https://www.curseforge.com/minecraft/mc-mods/equipment-compare) | [issues](https://discord.gg/UCKjnamDaW) |
@@ -347,17 +407,23 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Extended Terminal](https://www.curseforge.com/minecraft/mc-mods/extended-terminal) | CurseForge page |
 | [ExtendedAE](https://www.curseforge.com/minecraft/mc-mods/ex-pattern-provider) | [issues](https://github.com/GlodBlock/ExPatternProvider/issues) |
 | [Extra Delight](https://www.curseforge.com/minecraft/mc-mods/extradelight) | [issues](https://github.com/Lance5057/ExtraDelight/issues) |
+| [Extra Disks](https://www.curseforge.com/minecraft/mc-mods/extra-disks) | [issues](https://github.com/ChaoticTrials/ExtraDisks/issues) |
 | [Extra Hostile Neural Networks](https://www.curseforge.com/minecraft/mc-mods/extra-hostile-neural-networks) | CurseForge page |
+| [ExtraStorage](https://www.curseforge.com/minecraft/mc-mods/extrastorage) | [issues](https://github.com/Edivad99/ExtraStorage/issues) |
 | [Extreme Reactors](https://www.curseforge.com/minecraft/mc-mods/extreme-reactors) | [issues](https://github.com/ZeroNoRyouki/ExtremeReactors2) |
 | [Extreme sound muffler - (Neo)Forge](https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler) | [issues](https://github.com/LeoBeliik/ExtremeSoundMuffler/issues) |
 | [Factory Blocks \[Forge/Fabric/NeoForge\]](https://www.curseforge.com/minecraft/mc-mods/factory-blocks) | CurseForge page |
 | [FancyMenu](https://www.curseforge.com/minecraft/mc-mods/fancymenu) | [issues](https://github.com/Keksuccino/FancyMenu/issues) |
 | [Fantasy Armor (Medieval Series)](https://www.curseforge.com/minecraft/mc-mods/fantasy-armor) | CurseForge page |
 | [Farmer's (Delight) Croptopia](https://www.curseforge.com/minecraft/mc-mods/farmers-croptopia) | [issues](https://github.com/ACCBDD/farmers-croptopia/issues) |
+| [Farmer's Cutting: Oh The Biomes We've Gone](https://www.curseforge.com/minecraft/mc-mods/farmers-cutting-oh-the-biomes-weve-gone) | [issues](https://github.com/Joshcraft2002/farmers-cutting/issues) |
+| [Farmer's Cutting: Quark](https://www.curseforge.com/minecraft/mc-mods/farmers-cutting-quark) | [issues](https://github.com/Joshcraft2002/farmers-cutting/issues) |
+| [Farmer's Cutting: Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/farmers-cutting-twilight-forest) | [issues](https://github.com/Joshcraft2002/farmers-cutting/issues) |
 | [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) | [issues](https://github.com/vectorwing/FarmersDelight/issues) |
 | [Farmers Structures](https://www.curseforge.com/minecraft/mc-mods/farmers-structures) | CurseForge page |
 | [Farming for Blockheads](https://www.curseforge.com/minecraft/mc-mods/farming-for-blockheads) | [issues](https://github.com/TwelveIterations/FarmingForBlockheads/issues) |
 | [Farsight \[Forge/Neo\]](https://www.curseforge.com/minecraft/mc-mods/farsight) | [issues](https://github.com/someaddons/farsight/issues) |
+| [Fast Async World Save\[Forge/Neo/Fabric\]](https://www.curseforge.com/minecraft/mc-mods/fast-async-world-save-forge-fabric) | [issues](https://github.com/someaddons/FastAsyncWorldSave/issues) |
 | [Fast Item Frames](https://www.curseforge.com/minecraft/mc-mods/fast-item-frames) | [issues](https://github.com/Fuzss/fastitemframes/issues) |
 | [Fast Leaf Decay](https://www.curseforge.com/minecraft/mc-mods/fast-leaf-decay) | [issues](https://github.com/Olafski/FastLeafDecay/issues) |
 | [Fast Paintings](https://www.curseforge.com/minecraft/mc-mods/fast-paintings) | [issues](https://github.com/MehVahdJukaar/FastPaintings/issues) |
@@ -423,6 +489,11 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Glodium](https://www.curseforge.com/minecraft/mc-mods/glodium) | [issues](https://github.com/GlodBlock/Glodium/issues) |
 | [Gnetum](https://www.curseforge.com/minecraft/mc-mods/gnetum) | [issues](https://github.com/decce6/gnetum/issues) |
 | [Goblin Traders](https://www.curseforge.com/minecraft/mc-mods/goblin-traders) | [issues](https://github.com/MrCrayfish/GoblinTraders/issues) |
+| [Goety - The Dark Arts](https://www.curseforge.com/minecraft/mc-mods/goety) | [issues](https://github.com/Polarice3/Goety-2/issues) |
+| [Goety Cataclysm](https://www.curseforge.com/minecraft/mc-mods/goety-cataclysm) | [issues](https://github.com/Polarice3/Goety_Cataclysm/issues) |
+| [Goety Iron](https://www.curseforge.com/minecraft/mc-mods/goety-iron) | CurseForge page |
+| [Goety Lich HUD Fix Performance](https://www.curseforge.com/minecraft/mc-mods/goety-lich-hud-fix-performance) | CurseForge page |
+| [Goety Twilight](https://www.curseforge.com/minecraft/mc-mods/goety-twilight) | CurseForge page |
 | [GravelMiner](https://www.curseforge.com/minecraft/mc-mods/gravelminer) | [issues](https://github.com/TwelveIterations/GravelMiner) |
 | [Gravitational Modulating Additional Unit](https://www.curseforge.com/minecraft/mc-mods/gravitational-modulating-additional-unit) | [issues](https://github.com/gisellevonbingen/Minecraft-GravitationalModulatingAdditionalUnit/issues) |
 | [Growth Accelerator Tiers](https://www.curseforge.com/minecraft/mc-mods/growth-accelerator-tiers) | [issues](https://github.com/SathLabs/Growth-Accelerator-Tiers/issues) |
@@ -433,6 +504,8 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Hang Glider](https://www.curseforge.com/minecraft/mc-mods/hang-glider) | [issues](https://github.com/Fuzss/hangglider/issues) |
 | [Hardened Armadillos](https://www.curseforge.com/minecraft/mc-mods/hardened-armadillos) | CurseForge page |
 | [Harvest with ease](https://www.curseforge.com/minecraft/mc-mods/harvest-with-ease) | [issues](https://github.com/crystal-nest/harvest-with-ease/issues) |
+| [HazentouveLib](https://www.curseforge.com/minecraft/mc-mods/hazentouvelib) | CurseForge page |
+| [Hexerei](https://www.curseforge.com/minecraft/mc-mods/hexerei) | [issues](https://github.com/JoeFoxe/Hexerei-1.19/issues) |
 | [Hey Berry! SHUT UP](https://www.curseforge.com/minecraft/mc-mods/heyberryshutup) | [issues](https://github.com/JDKDigital/heyberry/issues) |
 | [Homesteads - Villager Expansion & New Professions](https://www.curseforge.com/minecraft/mc-mods/homesteads) | CurseForge page |
 | [Hostile Neural Networks](https://www.curseforge.com/minecraft/mc-mods/hostile-neural-networks) | [issues](https://github.com/Shadows-of-Fire/Hostile-Neural-Networks/issues) |
@@ -440,6 +513,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [I'm Fast](https://www.curseforge.com/minecraft/mc-mods/im-fast) | [issues](https://github.com/Gabriel-Hiss/Im-Fast/issues) |
 | [Icarus](https://www.curseforge.com/minecraft/mc-mods/icarus) | [issues](https://github.com/CammiesCorner/Icarus/issues) |
 | [Icarus: Re-Winged](https://www.curseforge.com/minecraft/mc-mods/icarus-rewinged) | CurseForge page |
+| [Ice and Fire — Ultimate Optimization](https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-ultimate-optimization) | CurseForge page |
 | [IceAndFire Community Edition](https://www.curseforge.com/minecraft/mc-mods/iceandfire-ce) | [issues](https://github.com/IAFEnvoy/IceAndFire-CE/issues) |
 | [Iceberg \[Neo/Forge\]](https://www.curseforge.com/minecraft/mc-mods/iceberg) | [issues](https://discord.gg/UCKjnamDaW) |
 | [Iglee's Library](https://www.curseforge.com/minecraft/mc-mods/iglee-library) | [issues](https://issues-lib.iglee.fr) |
@@ -448,17 +522,23 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Immersive Cooking & Farming](https://www.curseforge.com/minecraft/mc-mods/immersive-cookfarm) | [issues](https://github.com/akkiserver-dev/Immersive-Cooking/issues) |
 | [Immersive Energistics](https://www.curseforge.com/minecraft/mc-mods/immersive-energistics) | CurseForge page |
 | [Immersive Engineering](https://www.curseforge.com/minecraft/mc-mods/immersive-engineering) | [issues](https://github.com/BluSunrize/ImmersiveEngineering/issues) |
+| [Immersive Melodies](https://www.curseforge.com/minecraft/mc-mods/immersive-melodies) | [issues](https://github.com/Luke100000/ImmersiveMelodies/issues) |
 | [Immersive Optimization](https://www.curseforge.com/minecraft/mc-mods/immersive-optimization) | [issues](https://github.com/Luke100000/ImmersiveOptimization/issues) |
 | [Immersive Petroleum](https://www.curseforge.com/minecraft/mc-mods/immersive-petroleum) | [issues](https://github.com/TwistedGate/ImmersivePetroleum/issues) |
+| [Immersive Posts](https://www.curseforge.com/minecraft/mc-mods/immersiveposts) | [issues](https://github.com/TwistedGate/ImmersivePosts/issues) |
 | [In Control!](https://www.curseforge.com/minecraft/mc-mods/in-control) | [issues](https://github.com/McJty/InControl/issues) |
 | [Incendium](https://www.curseforge.com/minecraft/mc-mods/incendium) | CurseForge page |
 | [Industrial Foregoing](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing) | [issues](https://github.com/Buuz135/Industrial-Foregoing/issues) |
 | [Industrial Foregoing Souls](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing-souls) | [issues](https://github.com/InnovativeOnlineIndustries/Industrial-Foregoing-Souls/issues) |
 | [Industrial Foregoing: Woot Addon](https://www.curseforge.com/minecraft/mc-mods/ifwootaddon) | [issues](https://github.com/wootrevived/industrialforegoingaddon/issues) |
 | [Instrumentus](https://www.curseforge.com/minecraft/mc-mods/instrumentus) | [issues](https://github.com/Beanxxbot/instrumentus-issues/issues) |
+| [Integrated  Seven Seas](https://www.curseforge.com/minecraft/mc-mods/integrated-seven-seas) | CurseForge page |
+| [Integrated Aether](https://www.curseforge.com/minecraft/mc-mods/integrated-aether) | CurseForge page |
 | [Integrated API](https://www.curseforge.com/minecraft/mc-mods/integrated-api) | CurseForge page |
+| [Integrated Cataclysm](https://www.curseforge.com/minecraft/mc-mods/integrated-cataclysm) | CurseForge page |
 | [Integrated Crafting](https://www.curseforge.com/minecraft/mc-mods/integrated-crafting) | [issues](https://github.com/CyclopsMC/IntegratedCrafting/issues) |
 | [Integrated Dungeons and Structures](https://www.curseforge.com/minecraft/mc-mods/idas) | CurseForge page |
+| [Integrated Dungeons Arise](https://www.curseforge.com/minecraft/mc-mods/integrated-dungeons-arise) | CurseForge page |
 | [Integrated Dynamics](https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics) | [issues](https://github.com/CyclopsMC/IntegratedDynamics/issues) |
 | [Integrated Mekanism](https://www.curseforge.com/minecraft/mc-mods/integrated-mekanism) | [issues](https://github.com/CyclopsMC/IntegratedMekanism/issues) |
 | [Integrated NBT](https://www.curseforge.com/minecraft/mc-mods/integrated-nbt) | [issues](https://github.com/CyclopsMC/IntegratedNBT/issues) |
@@ -467,9 +547,12 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Integrated Stronghold](https://www.curseforge.com/minecraft/mc-mods/integrated-stronghold) | CurseForge page |
 | [Integrated Terminals](https://www.curseforge.com/minecraft/mc-mods/integrated-terminals) | [issues](https://github.com/CyclopsMC/IntegratedTerminals/issues) |
 | [Integrated Tunnels](https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels) | [issues](https://github.com/CyclopsMC/IntegratedTunnels/issues) |
+| [Integrated Villages](https://www.curseforge.com/minecraft/mc-mods/integrated-villages) | CurseForge page |
+| [Interdimensional Wireless Transmitter](https://www.curseforge.com/minecraft/mc-mods/interdimensional-wireless-transmitter) | [issues](https://github.com/starforcraft/Interdimensional-Wireless-Transmitter/issues) |
 | [Inventory Pets](https://www.curseforge.com/minecraft/mc-mods/inventory-pets) | [issues](https://github.com/capnkirok/Inventory-Pets/issues) |
 | [Iris & Oculus Additions](https://www.curseforge.com/minecraft/mc-mods/iris-additions) | [issues](https://github.com/SpacEagle17/IrisAdditions/issues) |
 | [Iris & Oculus Search](https://www.curseforge.com/minecraft/mc-mods/iris-search) | [issues](https://github.com/SpacEagle17/IrisSearch/issues) |
+| [Iris core shaders compat fix](https://www.curseforge.com/minecraft/mc-mods/iris-bonk) | CurseForge page |
 | [Iris Shaders](https://www.curseforge.com/minecraft/mc-mods/irisshaders) | [issues](https://github.com/IrisShaders/Iris/issues) |
 | [Iron Ender Chests](https://www.curseforge.com/minecraft/mc-mods/iron-ender-chests) | CurseForge page |
 | [Iron Furnaces](https://www.curseforge.com/minecraft/mc-mods/iron-furnaces) | [issues](https://github.com/Qelifern/IronFurnacesNeoForge/issues) |
@@ -479,6 +562,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Iron's Lib](https://www.curseforge.com/minecraft/mc-mods/irons-lib) | CurseForge page |
 | [Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) | [issues](https://github.com/iron431/Irons-Spells-n-Spellbooks/issues) |
 | [Item Collectors](https://www.curseforge.com/minecraft/mc-mods/item-collectors) | [issues](https://github.com/SuperMartijn642/ItemCollectors/issues) |
+| [Item Highlighter \[Neo/Forge\]](https://www.curseforge.com/minecraft/mc-mods/item-highlighter) | [issues](https://discord.gg/UCKjnamDaW) |
 | [Ixeris](https://www.curseforge.com/minecraft/mc-mods/ixeris) | [issues](https://github.com/decce6/Ixeris/issues) |
 | [Jade Addons (Neo/Forge)](https://www.curseforge.com/minecraft/mc-mods/jade-addons) | [issues](https://github.com/Snownee/JadeAddons/issues) |
 | [Jade 🔍](https://www.curseforge.com/minecraft/mc-mods/jade) | [issues](https://github.com/Snownee/Jade/issues?q=is%3Aissue) |
@@ -487,6 +571,8 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [JEI / REI / EMI WorldGen](https://www.curseforge.com/minecraft/mc-mods/jei-worldgen) | [issues](https://github.com/Larsens-Mods/JEIWorldGen/issues) |
 | [JEI Stuff](https://www.curseforge.com/minecraft/mc-mods/jei-stuff) | CurseForge page |
 | [Jonn's Trophies](https://www.curseforge.com/minecraft/mc-mods/jonns-trophies) | [issues](https://github.com/JDKDigital/trophymanager/issues) |
+| [JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap) | [issues](https://github.com/TeamJM/journeymap/issues) |
+| [JourneyMap Integration](https://www.curseforge.com/minecraft/mc-mods/journeymap-integration) | [issues](https://github.com/frank89722/JourneyMapIntegration/issues) |
 | [Jumbo Furnace](https://www.curseforge.com/minecraft/mc-mods/jumbo-furnace) | [issues](https://github.com/Commoble/jumbo-furnace/issues) |
 | [Jump Over Fences](https://www.curseforge.com/minecraft/mc-mods/jump-over-fences-forge) | [issues](https://gitlab.com/kreezxil/jump-over-fences/-/issues) |
 | [Jumpy Boats](https://www.curseforge.com/minecraft/mc-mods/jumpy-boats) | [issues](https://github.com/JDKDigital/jumpboat/issues) |
@@ -500,7 +586,9 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) | [issues](https://github.com/mezz/JustEnoughItems/issues?q=is%3Aissue) |
 | [Just Enough Loading](https://www.curseforge.com/minecraft/mc-mods/just-enough-loading) | CurseForge page |
 | [Just Enough Mekanism Multiblocks](https://www.curseforge.com/minecraft/mc-mods/just-enough-mekanism-multiblocks) | [issues](https://github.com/gisellevonbingen-Minecraft/JustEnoughMekanismMultiblocks/issues) |
+| [Just Enough Painting Previews (JEPP)](https://www.curseforge.com/minecraft/mc-mods/jepp) | CurseForge page |
 | [Just Zoom](https://www.curseforge.com/minecraft/mc-mods/just-zoom) | [issues](https://github.com/Keksuccino/JustZoom/issues) |
+| [Kambrik](https://www.curseforge.com/minecraft/mc-mods/kambrik) | CurseForge page |
 | [Keybind Atlas](https://www.curseforge.com/minecraft/mc-mods/keybind-atlas) | CurseForge page |
 | [KeyBind Bundles](https://www.curseforge.com/minecraft/mc-mods/keybind-bundles) | [issues](https://github.com/MatyrobbrtMods/KeyBindBundles/issues) |
 | [KeybindsPurger](https://www.curseforge.com/minecraft/mc-mods/keybindspurger) | CurseForge page |
@@ -521,7 +609,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [L_Ender 's Cataclysm](https://www.curseforge.com/minecraft/mc-mods/lendercataclysm) | CurseForge page |
 | [Laser Bridges & Doors ](https://www.curseforge.com/minecraft/mc-mods/laser-bridges-doors) | CurseForge page |
 | [LaserIO](https://www.curseforge.com/minecraft/mc-mods/laserio) | [issues](https://github.com/Direwolf20-MC/LaserIO/issues) |
-| [Legendary Tooltips \[Neo/Forge\]](https://www.curseforge.com/minecraft/mc-mods/legendary-tooltips) | [issues](https://discord.gg/UCKjnamDaW) |
+| [Legendary Monsters](https://www.curseforge.com/minecraft/mc-mods/legendary-monsters) | CurseForge page |
 | [Let Me Despawn](https://www.curseforge.com/minecraft/mc-mods/let-me-despawn) | [issues](https://github.com/frikinjay/let-me-despawn/issues) |
 | [Linking Books](https://www.curseforge.com/minecraft/mc-mods/linkingbooks) | [issues](https://github.com/TheFloydman/linking-books/issues) |
 | [Lionfish API](https://www.curseforge.com/minecraft/mc-mods/lionfish-api) | CurseForge page |
@@ -554,6 +642,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Lootr (Forge & NeoForge)](https://www.curseforge.com/minecraft/mc-mods/lootr) | [issues](https://github.com/noobanidus/lootr/issues) |
 | [Lootr Liaison](https://www.curseforge.com/minecraft/mc-mods/lootr-liaison) | CurseForge page |
 | [Lootr More Compat](https://www.curseforge.com/minecraft/mc-mods/lootr-more-compat) | CurseForge page |
+| [Lost Souls](https://www.curseforge.com/minecraft/mc-mods/lost-souls) | CurseForge page |
 | [Lucid Advancements](https://www.curseforge.com/minecraft/mc-mods/lucid-advancements) | CurseForge page |
 | [Lucky's Spelunker's Charm II](https://www.curseforge.com/minecraft/mc-mods/spelunkers-charm-ii) | [issues](https://github.com/LuckyOwlStudios/luckys-spelunkers-charm/issues) |
 | [Luggage](https://www.curseforge.com/minecraft/mc-mods/luggage) | [issues](https://github.com/GizmoTheMoonPig/luggage/issues) |
@@ -569,6 +658,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Macaw's Stairs](https://www.curseforge.com/minecraft/mc-mods/macaws-stairs) | [issues](https://github.com/sketchmacaw/MacawsModsIssues) |
 | [Macaw's Trapdoors](https://www.curseforge.com/minecraft/mc-mods/macaws-trapdoors) | [issues](https://github.com/sketchmacaw/MacawsModsIssues/issues) |
 | [Macaw's Windows](https://www.curseforge.com/minecraft/mc-mods/macaws-windows) | [issues](https://github.com/sketchmacaw/MacawsModsIssues/issues) |
+| [Magic From The East](https://www.curseforge.com/minecraft/mc-mods/magic-from-the-east) | CurseForge page |
 | [Mahou Tsukai](https://www.curseforge.com/minecraft/mc-mods/mahou-tsukai) | CurseForge page |
 | [Malum](https://www.curseforge.com/minecraft/mc-mods/malum) | [issues](https://github.com/SammySemicolon/Malum-Mod/issues) |
 | [Mama's Herbs and Harvest](https://www.curseforge.com/minecraft/mc-mods/mamas-herbs-and-harvest) | CurseForge page |
@@ -599,6 +689,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Memory Settings](https://www.curseforge.com/minecraft/mc-mods/memory-settings) | [issues](https://github.com/someaddons/MemorySettings/issues) |
 | [MES - Moog's End Structures](https://www.curseforge.com/minecraft/mc-mods/moogs-end-structures) | CurseForge page |
 | [MezzConfig](https://www.curseforge.com/minecraft/mc-mods/mezzconfig) | [issues](https://github.com/mezz/MezzConfig/issues?q=sort%3Aupdated-desc%20is%3Aissue) |
+| [MidnightLib](https://www.curseforge.com/minecraft/mc-mods/midnightlib) | [issues](https://github.com/TeamMidnightDust/MidnightLib/issues/) |
 | [MineColonies](https://www.curseforge.com/minecraft/mc-mods/minecolonies) | [issues](https://github.com/ldtteam/minecolonies/issues/new/choose) |
 | [Miner's Delight +](https://www.curseforge.com/minecraft/mc-mods/miners-delight-plus) | [issues](https://github.com/SammySemicolon/MinersDelight/issues) |
 | [Mining Gadgets](https://www.curseforge.com/minecraft/mc-mods/mining-gadgets) | [issues](https://github.com/Direwolf20-MC/MiningGadgets/issues) |
@@ -608,6 +699,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Mob Flow Utilities](https://www.curseforge.com/minecraft/mc-mods/mob-flow-utilities) | CurseForge page |
 | [Mob Grinding Utils](https://www.curseforge.com/minecraft/mc-mods/mob-grinding-utils) | [issues](https://github.com/vadis365/Mob-Grinding-Utils/issues) |
 | [Model Gap Fix](https://www.curseforge.com/minecraft/mc-mods/model-gap-fix) | [issues](https://github.com/MehVahdJukaar/modelfix-multi/issues) |
+| [Moderately Enough Effect Descriptions (MEED)](https://www.curseforge.com/minecraft/mc-mods/moderately-enough-effect-descriptions-meed) | [issues](https://github.com/NeonCranberries/MEED) |
 | [ModernFix](https://www.curseforge.com/minecraft/mc-mods/modernfix) | [issues](https://github.com/embeddedt/ModernFix/issues) |
 | [Modonomicon](https://www.curseforge.com/minecraft/mc-mods/modonomicon) | [issues](https://github.com/klikli-dev/modonomicon/issues) |
 | [Modular Bees](https://www.curseforge.com/minecraft/mc-mods/modular-bees) | [issues](https://github.com/GlodBlock/ModularBees/issues) |
@@ -645,13 +737,17 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Mystical Automation](https://www.curseforge.com/minecraft/mc-mods/mystical-automation) | [issues](https://github.com/BlakeBr0/MysticalAutomation/issues) |
 | [Mystical Customization](https://www.curseforge.com/minecraft/mc-mods/mystical-customization) | [issues](https://github.com/BlakeBr0/MysticalCustomization/issues) |
 | [Myths & Legends](https://www.curseforge.com/minecraft/mc-mods/myths-n-legends) | CurseForge page |
+| [Nameless Trinkets](https://www.curseforge.com/minecraft/mc-mods/nameless-trinkets) | [issues](https://github.com/Cozary/Nameless-Trinkets/issues) |
 | [NaNny (Fix NaN Health / Absorption)](https://www.curseforge.com/minecraft/mc-mods/nanny) | [issues](https://github.com/Vonr/NaNny/issues) |
 | [Naturalist](https://www.curseforge.com/minecraft/mc-mods/naturalist) | [issues](https://github.com/starfish-studios/Naturalist/issues) |
 | [Naturalist Delight](https://www.curseforge.com/minecraft/mc-mods/naturalist-delight) | CurseForge page |
 | [Nature's Aura](https://www.curseforge.com/minecraft/mc-mods/natures-aura) | [issues](https://github.com/Ellpeck/NaturesAura/issues) |
 | [Nature's Compass](https://www.curseforge.com/minecraft/mc-mods/natures-compass) | [issues](https://github.com/MattCzyr/NaturesCompass/issues) |
+| [Nautec 2](https://www.curseforge.com/minecraft/mc-mods/nautec-2) | [issues](https://github.com/breakinblocks/Nautec/issues) |
 | [Neo Vitae](https://www.curseforge.com/minecraft/mc-mods/neovitae) | [issues](https://github.com/BreakinBlocks/NeoVitae/issues) |
 | [Neruina - Ticking Entity Fixer](https://www.curseforge.com/minecraft/mc-mods/neruina) | [issues](https://github.com/Benjamin-Norton/Neruina/issues) |
+| [Nether Depths Upgrade](https://www.curseforge.com/minecraft/mc-mods/nether-depths-upgrade) | [issues](https://github.com/Scouter456/Nether_Depths_Upgrade/issues) |
+| [Nether Portal Accessibility](https://www.curseforge.com/minecraft/mc-mods/nether-portal-accessibility) | [issues](https://github.com/KxmischesDomi/Nether-Portal-Accessibility/issues) |
 | [Nether Trials & Chambers](https://www.curseforge.com/minecraft/mc-mods/hellish-trials) | CurseForge page |
 | [NetherPortalFix](https://www.curseforge.com/minecraft/mc-mods/netherportalfix) | [issues](https://github.com/TwelveIterations/NetherPortalFix/issues) |
 | [No Villager Death Messages](https://www.curseforge.com/minecraft/mc-mods/no-villager-death-messages) | [issues](https://github.com/jeremiahwinsley/novillagerdm/issues) |
@@ -664,6 +760,8 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Nyctography](https://www.curseforge.com/minecraft/mc-mods/nyctography) | [issues](https://github.com/Darkhax-Minecraft/Nyctography) |
 | [Observable](https://www.curseforge.com/minecraft/mc-mods/observable) | [issues](https://github.com/tasgon/observable/issues) |
 | [ObserverLib](https://www.curseforge.com/minecraft/mc-mods/observerlib) | [issues](https://github.com/HellFirePvP/ObserverLib/issues) |
+| [Occult AE](https://www.curseforge.com/minecraft/mc-mods/occult-ae) | CurseForge page |
+| [Occult Delight](https://www.curseforge.com/minecraft/mc-mods/occult-delight) | [issues](https://github.com/Sebastrn/OccultDelight/issues) |
 | [Occultism](https://www.curseforge.com/minecraft/mc-mods/occultism) | [issues](https://github.com/klikli-dev/occultism/issues) |
 | [Occultism KubeJS](https://www.curseforge.com/minecraft/mc-mods/occultism-kubejs) | CurseForge page |
 | [Occultism: Dyenamics Chalks](https://www.curseforge.com/minecraft/mc-mods/occultism-dyenamics-chalks) | CurseForge page |
@@ -705,6 +803,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Pipez](https://www.curseforge.com/minecraft/mc-mods/pipez) | [issues](https://github.com/henkelmax/pipez/issues) |
 | [Pipez Optimizer](https://www.curseforge.com/minecraft/mc-mods/pipez-optimizer) | CurseForge page |
 | [Placebo](https://www.curseforge.com/minecraft/mc-mods/placebo) | [issues](https://github.com/Shadows-of-Fire/Placebo/issues) |
+| [Player Inventory Sync](https://www.curseforge.com/minecraft/mc-mods/player-inventory-sync) | [issues](https://github.com/Holysweet/PlayerInventorySync/issues) |
 | [playerAnimator](https://www.curseforge.com/minecraft/mc-mods/playeranimator) | [issues](https://github.com/KosmX/fabricPlayerAnimation/issues) |
 | [PneumaticCraft: Repressurized](https://www.curseforge.com/minecraft/mc-mods/pneumaticcraft-repressurized) | [issues](https://github.com/TeamPneumatic/pnc-repressurized/issues) |
 | [Pocket Storage](https://www.curseforge.com/minecraft/mc-mods/pocket-storage) | [issues](https://github.com/Flanks255/pocketstorage/issues) |
@@ -715,6 +814,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Polymorphic Occultism](https://www.curseforge.com/minecraft/mc-mods/polymorphic-occultism) | CurseForge page |
 | [Ponder for KubeJS](https://www.curseforge.com/minecraft/mc-mods/ponder-kjs) | [issues](https://github.com/AlmostReliable/ponderjs-forge/issues) |
 | [Potion Bundles](https://www.curseforge.com/minecraft/mc-mods/potion-bundles) | [issues](https://github.com/IchHabeHunger54/PotionBundles/issues) |
+| [PotionLevelFix](https://www.curseforge.com/minecraft/mc-mods/potionlevelfix) | CurseForge page |
 | [Potions Master](https://www.curseforge.com/minecraft/mc-mods/potionsmaster) | CurseForge page |
 | [Powah! (Rearchitected)](https://www.curseforge.com/minecraft/mc-mods/powah-rearchitected) | CurseForge page |
 | [Pretty Pipes](https://www.curseforge.com/minecraft/mc-mods/pretty-pipes) | [issues](https://github.com/Ellpeck/PrettyPipes/issues) |
@@ -726,6 +826,9 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Productive Trees](https://www.curseforge.com/minecraft/mc-mods/productivetrees) | [issues](https://github.com/JDKDigital/productivetrees/issues) |
 | [Project Expansion](https://www.curseforge.com/minecraft/mc-mods/project-expansion) | [issues](https://github.com/DonovanDMC/ProjectExpansion/issues/new) |
 | [Project Red - Core](https://www.curseforge.com/minecraft/mc-mods/project-red-core) | [issues](https://github.com/MrTJP/ProjectRed/issues) |
+| [Project Red - Expansion](https://www.curseforge.com/minecraft/mc-mods/project-red-expansion) | [issues](https://github.com/MrTJP/ProjectRed/issues) |
+| [Project Red - Fabrication](https://www.curseforge.com/minecraft/mc-mods/project-red-fabrication) | [issues](https://github.com/MrTJP/ProjectRed/issues) |
+| [Project Red - Illumination](https://www.curseforge.com/minecraft/mc-mods/project-red-illumination) | [issues](https://github.com/MrTJP/ProjectRed/issues) |
 | [Project Red - Integration](https://www.curseforge.com/minecraft/mc-mods/project-red-integration) | [issues](https://github.com/MrTJP/ProjectRed/issues) |
 | [Project Red - Transmission](https://www.curseforge.com/minecraft/mc-mods/project-red-transmission) | CurseForge page |
 | [ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte) | CurseForge page |
@@ -734,7 +837,9 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Put A Plug In it! (PAPI)](https://www.curseforge.com/minecraft/mc-mods/put-a-plug-in-it) | CurseForge page |
 | [Puzzles Lib](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib) | [issues](https://github.com/Fuzss/puzzleslib/issues) |
 | [Pylons](https://www.curseforge.com/minecraft/mc-mods/pylons) | [issues](https://github.com/jeremiahwinsley/pylons/issues) |
+| [QIO Integrations](https://www.curseforge.com/minecraft/mc-mods/qio-integrations) | CurseForge page |
 | [Quark](https://www.curseforge.com/minecraft/mc-mods/quark) | [issues](https://github.com/Vazkii/Quark/issues) |
+| [Quark Engineering](https://www.curseforge.com/minecraft/mc-mods/quark-engineering) | [issues](https://github.com/RickieGamer/Quark_Engineering/issues) |
 | [quick pack](https://www.curseforge.com/minecraft/mc-mods/quick-pack) | CurseForge page |
 | [Raided](https://www.curseforge.com/minecraft/mc-mods/raided) | [issues](https://github.com/Mrbysco/Raided/issues) |
 | [Ranged Pumps](https://www.curseforge.com/minecraft/mc-mods/ranged-pumps) | [issues](https://github.com/refinedmods/rangedpumps/issues) |
@@ -745,9 +850,27 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Rechiseled: Chipped](https://www.curseforge.com/minecraft/mc-mods/rechiseled-chipped) | CurseForge page |
 | [Rechiseled: Create](https://www.curseforge.com/minecraft/mc-mods/rechiseled-create) | [issues](https://github.com/SuperMartijn642/RechiseledCreate/issues) |
 | [Recipe Essentials](https://www.curseforge.com/minecraft/mc-mods/recipe-essentials-forge-fabric) | [issues](https://github.com/someaddons/recipeessentials/issues/new/choose) |
+| [Reconnectible Chains](https://www.curseforge.com/minecraft/mc-mods/reconnectible-chains) | [issues](https://github.com/evanbones/Reconnectible-Chains/issues) |
 | [Recursive AE2 Pattern Provider](https://www.curseforge.com/minecraft/mc-mods/recursive-ae2-pattern-provider) | CurseForge page |
+| [Redirected](https://www.curseforge.com/minecraft/mc-mods/redirected) | [issues](https://github.com/txnimc/Redirected/issues) |
 | [Redstone Pen](https://www.curseforge.com/minecraft/mc-mods/redstone-pen) | [issues](https://github.com/stfwi/redstonepen/issues) |
 | [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) | CurseForge page |
+| [Refined Cooking](https://www.curseforge.com/minecraft/mc-mods/refined-cooking) | [issues](https://github.com/Sebastrn/RefinedCooking/issues) |
+| [Refined Creation](https://www.curseforge.com/minecraft/mc-mods/refined-creation) | CurseForge page |
+| [Refined Delight](https://www.curseforge.com/minecraft/mc-mods/refined-delight) | [issues](https://github.com/Sebastrn/RefinedDelight/issues) |
+| [Refined Equivalence](https://www.curseforge.com/minecraft/mc-mods/refined-equivalence) | CurseForge page |
+| [Refined Fluid Substitution](https://www.curseforge.com/minecraft/mc-mods/refined-fluid-substitution) | [issues](https://github.com/starforcraft/Refined-Fluid-Substitution/issues) |
+| [Refined Schematics](https://www.curseforge.com/minecraft/mc-mods/refined-schematics) | [issues](https://github.com/enzobocalon/refinedschematics/issues) |
+| [Refined Storage](https://www.curseforge.com/minecraft/mc-mods/refined-storage) | [issues](https://github.com/refinedmods/refinedstorage2/issues) |
+| [Refined Storage - Curios Integration](https://www.curseforge.com/minecraft/mc-mods/refined-storage-curios-integration) | CurseForge page |
+| [Refined Storage - JEI Integration](https://www.curseforge.com/minecraft/mc-mods/refined-storage-jei-integration) | [issues](https://github.com/refinedmods/refinedstorage-jei-integration/issues) |
+| [Refined Storage - Mekanism Integration](https://www.curseforge.com/minecraft/mc-mods/refined-storage-mekanism-integration) | [issues](https://github.com/refinedmods/refinedstorage-mekanism-integration/issues) |
+| [Refined Storage - Quartz Arsenal](https://www.curseforge.com/minecraft/mc-mods/refined-storage-quartz-arsenal) | CurseForge page |
+| [Refined Storage Infinity \| Infinite Storage in Disks](https://www.curseforge.com/minecraft/mc-mods/refined-storage-infinity-infinite-storage-in-disks) | CurseForge page |
+| [Refined Storage Search History](https://www.curseforge.com/minecraft/mc-mods/rs-search-history) | CurseForge page |
+| [Refined Storage: Requestify](https://www.curseforge.com/minecraft/mc-mods/rs-requestify) | [issues](https://github.com/Buuz135/RS-Requestify/issues) |
+| [Refined Types](https://www.curseforge.com/minecraft/mc-mods/refined-types) | [issues](https://github.com/starforcraft/Refined-Types/issues) |
+| [Refined Wireless Upgrades](https://www.curseforge.com/minecraft/mc-mods/refined-wireless-upgrades) | [issues](https://github.com/starforcraft/Refined-Wireless-Upgrades/issues) |
 | [Regions Unexplored](https://www.curseforge.com/minecraft/mc-mods/regions-unexplored) | [issues](https://github.com/Apollounknowndev/RegionsUnexplored) |
 | [Reliable Replacer](https://www.curseforge.com/minecraft/mc-mods/reliable-replacer) | [issues](https://github.com/evanbones/Reliable-Replacer/issues) |
 | [Relics](https://www.curseforge.com/minecraft/mc-mods/relics-mod) | [issues](https://discord.gg/pHren9yxzW) |
@@ -757,6 +880,8 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Reliquified L_Ender 's Cataclysm](https://www.curseforge.com/minecraft/mc-mods/reliquified-l-ender-s-cataclysm) | CurseForge page |
 | [Reliquified Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/reliquified-twilight-forest) | [issues](https://discord.gg/pHren9yxzW) |
 | [Repeatable Trial Vaults](https://www.curseforge.com/minecraft/mc-mods/repeatable-trial-vaults) | [issues](https://github.com/Buuz135/Repeatable-Trial-Vaults/issues) |
+| [Replication](https://www.curseforge.com/minecraft/mc-mods/replication) | [issues](https://github.com/Buuz135/Replication/issues) |
+| [Replication RS2 Bridge](https://www.curseforge.com/minecraft/mc-mods/replication-rs2-bridge) | CurseForge page |
 | [Repurposed Structures (Neoforge/Forge)](https://www.curseforge.com/minecraft/mc-mods/repurposed-structures) | [issues](https://github.com/TelepathicGrunt/RepurposedStructures/issues) |
 | [Repurposed Structures - Farmer's Delight Compat Mod](https://www.curseforge.com/minecraft/mc-mods/repurposed-structures-farmers-delight-compat-mod) | [issues](https://github.com/TelepathicGrunt/RepurposedStructures/issues) |
 | [Repurposed Structures - PneumaticCraft: Repressurized Compat Mod](https://www.curseforge.com/minecraft/mc-mods/repurposed-structures-pneumaticcraft-repressurized-compat-mod) | [issues](https://github.com/TelepathicGrunt/RepurposedStructures/issues) |
@@ -774,13 +899,17 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Ritchie's Projectile Library](https://www.curseforge.com/minecraft/mc-mods/ritchies-projectile-library) | CurseForge page |
 | [Roots 4](https://www.curseforge.com/minecraft/mc-mods/roots) | [issues](https://github.com/MysticMods/Roots/issues) |
 | [Roots Classic](https://www.curseforge.com/minecraft/mc-mods/roots-classic) | [issues](https://github.com/PrinceOfAmber/RootsClassic/issues) |
+| [RS Storage Warnings](https://www.curseforge.com/minecraft/mc-mods/rs-storage-warnings) | [issues](https://github.com/unfamily/RS-Storage-Warnings/issues) |
+| [RSInfinityBooster](https://www.curseforge.com/minecraft/mc-mods/rsinfinitybooster) | [issues](https://github.com/Hexeption/RSInfinityBooster/issues) |
 | [Runelic](https://www.curseforge.com/minecraft/mc-mods/runelic) | [issues](https://github.com/Darkhax-Minecraft/Runelic/issues) |
 | [RunicLib](https://www.curseforge.com/minecraft/mc-mods/runiclib) | CurseForge page |
 | [Rustic Delight](https://www.curseforge.com/minecraft/mc-mods/rustic-delight) | CurseForge page |
+| [Sanguine Neural Networks \[Hostile Neural Networks Addon\]](https://www.curseforge.com/minecraft/mc-mods/sanguine-neural-networks) | [issues](https://github.com/MtcLeo05/Sanguine-Neural-Networks/issues) |
 | [Save Loot Tables](https://www.curseforge.com/minecraft/mc-mods/save-loot-tables) | [issues](https://github.com/LootrMinecraft/saveloottables/issues) |
 | [Sawmill](https://www.curseforge.com/minecraft/mc-mods/sawmill) | [issues](https://github.com/MehVahdJukaar/sawmill/issues) |
 | [Scalable Cat's Force](https://www.curseforge.com/minecraft/mc-mods/scalable-cats-force) | [issues](https://github.com/Kotori316/SLP/issues) |
 | [ScalableLux](https://www.curseforge.com/minecraft/mc-mods/scalablelux) | CurseForge page |
+| [Schematic Energistics](https://www.curseforge.com/minecraft/mc-mods/schematic-energistics) | [issues](https://github.com/enzobocalon/schematicenergistics/issues) |
 | [Seamless](https://www.curseforge.com/minecraft/mc-mods/seamless) | [issues](https://github.com/TeamDiopside/Seamless/issues) |
 | [Searchables](https://www.curseforge.com/minecraft/mc-mods/searchables) | [issues](https://github.com/jaredlll08/searchables/issues) |
 | [Separated Leaves](https://www.curseforge.com/minecraft/mc-mods/separatedleaves) | [issues](https://github.com/TeamDiopside/SeparatedLeaves/issues) |
@@ -791,11 +920,13 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Shrink.](https://www.curseforge.com/minecraft/mc-mods/shrink_) | [issues](https://github.com/gigabit101/Shrink/issues) |
 | [Shulker Box Tooltip \[Fabric/Forge/NeoForge\]](https://www.curseforge.com/minecraft/mc-mods/shulkerboxtooltip) | [issues](https://github.com/MisterPeModder/ShulkerBoxTooltip/issues) |
 | [Silent Gear](https://www.curseforge.com/minecraft/mc-mods/silent-gear) | [issues](https://github.com/SilentChaos512/Silent-Gear/issues) |
+| [Silent Gear Catalog](https://www.curseforge.com/minecraft/mc-mods/silent-gear-catalog) | CurseForge page |
 | [Silent Gear JEI](https://www.curseforge.com/minecraft/mc-mods/silent-gear-jei) | CurseForge page |
 | [Silent Gear Metalworks](https://www.curseforge.com/minecraft/mc-mods/silent-gear-metalworks) | [issues](https://github.com/JDKDigital/sgearmetalworks/issues) |
 | [Silent Lib (silentlib)](https://www.curseforge.com/minecraft/mc-mods/silent-lib) | [issues](https://github.com/SilentChaos512/SilentLib/issues) |
 | [Silent's Gems](https://www.curseforge.com/minecraft/mc-mods/silents-gems) | [issues](https://github.com/SilentChaos512/SilentGems/issues) |
 | [Simple Backups](https://www.curseforge.com/minecraft/mc-mods/simple-backups) | [issues](https://github.com/ChaoticTrials/SimpleBackups/issues) |
+| [Simple Generators](https://www.curseforge.com/minecraft/mc-mods/simple-generators) | [issues](http://vd.valkilla.com/) |
 | [Simple Loot Viewer](https://www.curseforge.com/minecraft/mc-mods/simple-loot-viewer) | [issues](https://github.com/Darkhax-Minecraft/SimpleLootViewer) |
 | [Simple Magnets](https://www.curseforge.com/minecraft/mc-mods/simple-magnets) | [issues](https://github.com/SuperMartijn642/SimpleMagnets/issues) |
 | [Simple Weather](https://www.curseforge.com/minecraft/mc-mods/simple-weather) | [issues](https://github.com/Soaryn/XyCraftTracker/issues) |
@@ -815,13 +946,20 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [issues](https://github.com/CaffeineMC/sodium-fabric/issues) |
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [issues](https://github.com/FlashyReese/sodium-extra-fabric/issues) |
 | [Sodium x Accessories render fix](https://www.curseforge.com/minecraft/mc-mods/sodium-x-accessories-render-fix) | CurseForge page |
+| [Sodium/Embeddium Options API](https://www.curseforge.com/minecraft/mc-mods/sodium-options-api) | [issues](https://github.com/txnimc/SodiumOptionsAPI/issues) |
+| [Sodium/Embeddium Options Mod Compat](https://www.curseforge.com/minecraft/mc-mods/sodium-embeddium-options-mod-compat) | [issues](https://github.com/txnimc/SodiumOptionsModCompat/issues) |
 | [Somake Spells - Iron's Spells Addon](https://www.curseforge.com/minecraft/mc-mods/somake-spells-irons-spells-addon) | CurseForge page |
 | [Sophisticated ATM Tiers](https://www.curseforge.com/minecraft/mc-mods/sophisticated-atm-tiers) | CurseForge page |
 | [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | [issues](https://github.com/P3pp3rF1y/SophisticatedBackpacks/issues) |
+| [Sophisticated Backpacks : Iron Jetpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-iron-jetpacks) | CurseForge page |
 | [Sophisticated Backpacks Create Integration](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-create-integration) | [issues](https://github.com/P3pp3rF1y/SophisticatedBackpacksCreateIntegration/issues) |
+| [Sophisticated Backpacks RS Bridge \| Quick Deposit into Refined Storage Networks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-rs-bridge-quick-deposit) | CurseForge page |
 | [Sophisticated Backpacks: Ars Compat   \|   Sophisticated Backpacks Ars-Nouveau Compatibility](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-ars-compat-sophisticated) | CurseForge page |
+| [Sophisticated Backpacks: Digital Storage (AE2, RS, TOMS, SCC,  ID)](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-digital-storage-expansion) | CurseForge page |
 | [Sophisticated Core](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | CurseForge page |
+| [Sophisticated Inventory Interactions](https://www.curseforge.com/minecraft/mc-mods/sophisticated-inventory-interactions) | [issues](https://github.com/P3pp3rF1y/SophisticatedInventoryInteractions/issues) |
 | [Sophisticated Item Actions](https://www.curseforge.com/minecraft/mc-mods/sophisticated-item-actions) | [issues](https://github.com/P3pp3rF1y/SophisticatedItemActions/issues) |
+| [Sophisticated JEI Index](https://www.curseforge.com/minecraft/mc-mods/sophisticated-jei-index) | CurseForge page |
 | [Sophisticated Storage](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage) | [issues](https://github.com/P3pp3rF1y/SophisticatedStorage/issues) |
 | [Sophisticated Storage Allthemodium tier](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-allthemodium-tier) | CurseForge page |
 | [Sophisticated Storage Create Integration](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration) | [issues](https://github.com/P3pp3rF1y/SophisticatedStorageCreateIntegration/issues) |
@@ -839,16 +977,20 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Stick It!](https://www.curseforge.com/minecraft/mc-mods/stick-it) | [issues](https://github.com/Porting-Dead-Mods/Stick-It/issues) |
 | [Stoneworks](https://www.curseforge.com/minecraft/mc-mods/stoneworks) | [issues](https://github.com/Fuzss/stoneworks/issues) |
 | [Storage Delight (Forge & Neoforge)](https://www.curseforge.com/minecraft/mc-mods/storage-delight-forge) | [issues](https://github.com/axperty/storagedelight-forge/issues) |
+| [Storage Labels](https://www.curseforge.com/minecraft/mc-mods/labels) | [issues](https://github.com/MehVahdJukaar/labels-multi/issues) |
 | [Storage No Poof](https://www.curseforge.com/minecraft/mc-mods/storage-no-poof) | CurseForge page |
 | [Structory](https://www.curseforge.com/minecraft/mc-mods/structory) | CurseForge page |
+| [Structory: Towers](https://www.curseforge.com/minecraft/mc-mods/structory-towers) | CurseForge page |
 | [Structure Essentials](https://www.curseforge.com/minecraft/mc-mods/structure-essentials-forge-fabric) | [issues](https://github.com/someaddons/structureessentials/issues) |
 | [Structure Layout Optimizer](https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer) | [issues](https://github.com/TelepathicGrunt/StructureLayoutOptimizer/issues) |
 | [StructureOverlapless](https://www.curseforge.com/minecraft/mc-mods/structureoverlapless) | [issues](https://github.com/MCTeamPotato/Overlapless/issues) |
+| [Structurify - Structure Control](https://www.curseforge.com/minecraft/mc-mods/structurify) | [issues](https://github.com/Faboslav/structurify/issues) |
 | [Structurize](https://www.curseforge.com/minecraft/mc-mods/structurize) | [issues](https://github.com/ldtteam/structurize/issues) |
 | [Stylecolonies](https://www.curseforge.com/minecraft/mc-mods/stylecolonies) | CurseForge page |
 | [Stylish Effects](https://www.curseforge.com/minecraft/mc-mods/stylish-effects) | [issues](https://github.com/Fuzss/stylisheffects/issues) |
 | [Subtle Effects](https://www.curseforge.com/minecraft/mc-mods/subtle-effects) | [issues](https://github.com/MincraftEinstein/SubtleEffects/issues) |
 | [Super Factory Manager ( SFM )](https://www.curseforge.com/minecraft/mc-mods/super-factory-manager) | [issues](https://github.com/TeamDman/SuperFactoryManager/issues) |
+| [Super Factory Manager GUI](https://www.curseforge.com/minecraft/mc-mods/super-factory-manager-gui) | CurseForge page |
 | [Super Factory Manager Retro](https://www.curseforge.com/minecraft/mc-mods/super-factory-manager-retro) | [issues](https://github.com/breakinblocks/RetroSFM/issues) |
 | [SuperMartijn642's Config Lib](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib) | [issues](https://github.com/SuperMartijn642/SuperMartijn642sConfigLib/issues) |
 | [SuperMartijn642's Core Lib](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib) | [issues](https://github.com/SuperMartijn642/SuperMartijn642sCoreLib/issues) |
@@ -857,17 +999,27 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Sushi Go Crafting](https://www.curseforge.com/minecraft/mc-mods/sushigocrafting) | [issues](https://github.com/Buuz135/SushiGoCrafting/issues) |
 | [Sussy Sniffers](https://www.curseforge.com/minecraft/mc-mods/sussy-sniffers) | [issues](https://github.com/JDKDigital/sussysniffers/issues) |
 | [Synergy](https://www.curseforge.com/minecraft/mc-mods/synergy) | [issues](https://github.com/DevDyna/Synergy/issues) |
+| [TaCZ addon](https://www.curseforge.com/minecraft/mc-mods/tacz-addon) | CurseForge page |
+| [TaCZ Tweaks](https://www.curseforge.com/minecraft/mc-mods/tacz-tweaks) | [issues](https://github.com/MUKSC/TaCZTweaks/issues) |
 | [Tag Localizations](https://www.curseforge.com/minecraft/mc-mods/tag-localizations-fixes) | CurseForge page |
 | [Tank Storage](https://www.curseforge.com/minecraft/mc-mods/tank-storage) | [issues](https://github.com/Natanaelel/TankStorage/issues) |
 | [Tax Free Levels](https://www.curseforge.com/minecraft/mc-mods/tax-free-levels) | [issues](https://github.com/Fourmisain/TaxFreeLevels/issues) |
+| [Technolith](https://www.curseforge.com/minecraft/mc-mods/technolith) | CurseForge page |
 | [TelePastries](https://www.curseforge.com/minecraft/mc-mods/telepastries) | [issues](https://github.com/Mrbysco/TelePastries/issues) |
 | [Tempad](https://www.curseforge.com/minecraft/mc-mods/tempad) | CurseForge page |
 | [TerraBlender (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge) | [issues](https://github.com/Glitchfiend/TerraBlender/) |
 | [Tesseract](https://www.curseforge.com/minecraft/mc-mods/tesseract) | [issues](https://github.com/SuperMartijn642/Tesseract/issues) |
 | [Tesseract API (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/tesseract-api-neoforge) | [issues](https://github.com/Swedz/tesseract-neoforge/issues) |
+| [Thaumaturge](https://www.curseforge.com/minecraft/mc-mods/thaumaturge) | [issues](https://github.com/Leclowndu93150/Thaumaturge/issues) |
+| [Thaumaturge Tooltip Plus](https://www.curseforge.com/minecraft/mc-mods/thaumaturge-tooltip-plus) | CurseForge page |
+| [ThaumaturgeIO](https://www.curseforge.com/minecraft/mc-mods/thaumaturgeio) | CurseForge page |
+| [Thaumaturgic Tinkerer](https://www.curseforge.com/minecraft/mc-mods/thaumaturgic-tinkerer) | [issues](https://github.com/Oculifelis/ThaumicTinkerer-Source/issues) |
+| [Thaumaturgic Wonders](https://www.curseforge.com/minecraft/mc-mods/thaumaturgic-wonders) | [issues](https://github.com/Oculifelis/ThaumicWonders-Source/issues) |
+| [Thaumic Twilight](https://www.curseforge.com/minecraft/mc-mods/thaumic-twilight) | CurseForge page |
 | [Thaumon](https://www.curseforge.com/minecraft/mc-mods/thaumon) | [issues](https://github.com/shizotoaster/thaumon/issues) |
 | [The Aether](https://www.curseforge.com/minecraft/mc-mods/aether) | [issues](https://github.com/The-Aether-Team/The-Aether/issues) |
 | [The Bumblezone (NeoForge/Forge)](https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-forge) | [issues](https://github.com/TelepathicGrunt/Bumblezone/issues) |
+| [The Lost Cities](https://www.curseforge.com/minecraft/mc-mods/the-lost-cities) | [issues](https://github.com/McJty/LostCities/issues) |
 | [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) | [issues](https://github.com/TeamTwilight/twilightforest/issues) |
 | [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden) | [issues](https://github.com/quek04/The-Undergarden/issues) |
 | [Theurgy](https://www.curseforge.com/minecraft/mc-mods/theurgy) | [issues](https://github.com/klikli-dev/theurgy/issues) |
@@ -879,6 +1031,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Titanium](https://www.curseforge.com/minecraft/mc-mods/titanium) | [issues](https://github.com/InnovativeOnlineIndustries/Titanium/issues) |
 | [Toast Control](https://www.curseforge.com/minecraft/mc-mods/toast-control) | [issues](https://github.com/Shadows-of-Fire/Toast-Control/issues) |
 | [Tool Belt](https://www.curseforge.com/minecraft/mc-mods/tool-belt) | [issues](https://github.com/gigaherz/ToolBelt/issues) |
+| [Tooltip Overhaul](https://www.curseforge.com/minecraft/mc-mods/tooltip-overhaul) | CurseForge page |
 | [Torchmaster](https://www.curseforge.com/minecraft/mc-mods/torchmaster) | [issues](https://github.com/Xalcon/TorchMaster/issues) |
 | [Totemic](https://www.curseforge.com/minecraft/mc-mods/totemic) | [issues](https://github.com/TeamTotemic/Totemic/issues) |
 | [Towers of the Wild Modded](https://www.curseforge.com/minecraft/mc-mods/towers-of-the-wild-modded) | [issues](https://github.com/zachsai/TowersOfTheWildModded/issues) |
@@ -895,12 +1048,16 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Trenzalore](https://www.curseforge.com/minecraft/mc-mods/trenzalore) | [issues](https://github.com/nanite/Trenzalore/issues) |
 | [Tropicraft](https://www.curseforge.com/minecraft/mc-mods/tropicraft) | [issues](https://github.com/Tropicraft/Tropicraft/issues) |
 | [Twigs](https://www.curseforge.com/minecraft/mc-mods/twigs) | [issues](https://github.com/N1nn1/twigs/issues) |
+| [Twilight Forest - Dungeons & Villages](https://www.curseforge.com/minecraft/mc-mods/twilight-forest-dungeons-villages) | CurseForge page |
 | [Twilight Forest Bosses Resurrection](https://www.curseforge.com/minecraft/mc-mods/tw-resurrection) | [issues](https://github.com/Dimas-Studio/TFBR/issues) |
 | [Twilight Lootr - Twilight Forest & Lootr Integration](https://www.curseforge.com/minecraft/mc-mods/twilight-lootr) | [issues](https://github.com/LootrMinecraft/TwilightLootr/issues) |
 | [Twilight's Flavors & Delight](https://www.curseforge.com/minecraft/mc-mods/twilights-flavors-delight) | [issues](https://github.com/Minecraft-LightLand/Twilight-Delight/issues) |
 | [TwilightForest Thread Safety Addon](https://www.curseforge.com/minecraft/mc-mods/tfthreadsafetyaddon) | [issues](https://github.com/ishland/TFThreadSafetyAddon/issues) |
+| [TxniLib](https://www.curseforge.com/minecraft/mc-mods/txnilib) | [issues](https://github.com/txnimc/TxniLib/issues) |
 | [Umbral Skies](https://www.curseforge.com/minecraft/mc-mods/umbral-skies) | [issues](https://github.com/TeamTwilight/Umbral-Skies/issues) |
 | [Underground Villages](https://www.curseforge.com/minecraft/mc-mods/underground-villages) | [issues](https://github.com/Mrbysco/UndergroundVillages/issues) |
+| [UniLib](https://www.curseforge.com/minecraft/mc-mods/unilib) | [issues](https://gitlab.com/CDAGaming/UniLib/-/issues) |
+| [Universal Grid](https://www.curseforge.com/minecraft/mc-mods/universal-grid) | [issues](https://github.com/starforcraft/Universal-Grid/issues) |
 | [Upgrade Aquatic](https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic) | [issues](https://github.com/team-abnormals/upgrade-aquatic/issues) |
 | [Uranus](https://www.curseforge.com/minecraft/mc-mods/uranus) | [issues](https://github.com/IAFEnvoy/Uranus/issues) |
 | [Useful Slime (NeoForge/Fabric)](https://www.curseforge.com/minecraft/mc-mods/useful-slime) | [issues](https://github.com/MincraftEinstein/UsefulSlime/issues) |
@@ -910,6 +1067,7 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Valhelsia Furniture](https://www.curseforge.com/minecraft/mc-mods/valhelsia-furniture) | [issues](https://github.com/ValhelsiaTeam/Valhelsia-Furniture/issues) |
 | [Valhelsia Structures](https://www.curseforge.com/minecraft/mc-mods/valhelsia-structures) | [issues](https://github.com/ValhelsiaTeam/Valhelsia-Structures/issues) |
 | [ValkyrieLib](https://www.curseforge.com/minecraft/mc-mods/valkyrielib) | [issues](http://vd.valkilla.com/) |
+| [Vampirism - Become a vampire!](https://www.curseforge.com/minecraft/mc-mods/vampirism-become-a-vampire) | [issues](https://github.com/TeamLapen/Vampirism/issues) |
 | [Variants&Ventures](https://www.curseforge.com/minecraft/mc-mods/variants-and-ventures) | [issues](https://github.com/Faboslav/variants-and-ventures/issues) |
 | [Village Artifacts](https://www.curseforge.com/minecraft/mc-mods/villager-tools) | [issues](https://github.com/Lothrazar/VillagerTools/issues) |
 | [Villager API](https://www.curseforge.com/minecraft/mc-mods/villagerapi) | CurseForge page |
@@ -919,17 +1077,15 @@ Report crashes and pack-level problems in this repository first. If a bug is cle
 | [Wabi-Sabi Structures (Forge)](https://www.curseforge.com/minecraft/mc-mods/wabi-sabi-structures-forge) | [issues](https://github.com/WightofShadows/Wabi_Sabi_Structures/issues) |
 | [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones) | [issues](https://github.com/TwelveIterations/Waystones/issues) |
 | [Whaleborne](https://www.curseforge.com/minecraft/mc-mods/whaleborne) | CurseForge page |
+| [What The Bucket](https://www.curseforge.com/minecraft/mc-mods/what-the-bucket) | [issues](https://github.com/Darkhax-Minecraft/What-The-Bucket/issues) |
 | [When Dungeons Arise - Forge!](https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise) | CurseForge page |
 | [When Dungeons Arise - Seven Seas](https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise-seven-seas) | CurseForge page |
 | [Wireless Chargers](https://www.curseforge.com/minecraft/mc-mods/wireless-chargers) | [issues](https://github.com/SuperMartijn642/WirelessChargers/issues) |
 | [Wither Skeleton Tweaks](https://www.curseforge.com/minecraft/mc-mods/wither-skeleton-tweaks) | [issues](https://github.com/Shadows-of-Fire/Wither-Skeleton-Fixer/issues) |
 | [WITS (What Is This Structure?)](https://www.curseforge.com/minecraft/mc-mods/wits) | [issues](https://github.com/TelepathicGrunt/WITS/issues) |
 | [Woot Revived](https://www.curseforge.com/minecraft/mc-mods/woot-revived) | [issues](https://github.com/wootrevived/wootrevived/issues) |
+| [Worldsure](https://www.curseforge.com/minecraft/mc-mods/worldsure) | CurseForge page |
 | [Wyrmroost](https://www.curseforge.com/minecraft/mc-mods/wyrmroost) | [issues](https://github.com/WolfShotz/Wyrmroost/issues) |
-| [Xaero's Minimap](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap) | [issues](https://legacy.curseforge.com/minecraft/mc-mods/xaeros-minimap/issues) |
-| [Xaero's Minimap & World Map - Waystones Compatibility \[Forge & NeoForge\]](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap-world-map-waystones-compability) | CurseForge page |
-| [Xaero's World Map](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map) | [issues](https://legacy.curseforge.com/minecraft/mc-mods/xaeros-world-map/issues) |
-| [XaeroPlus](https://www.curseforge.com/minecraft/mc-mods/xaeroplus) | [issues](https://github.com/rfresh2/XaeroPlus/issues) |
 | [XNet](https://www.curseforge.com/minecraft/mc-mods/xnet) | [issues](https://github.com/McJty/XNet/issues) |
 | [XNet Gases](https://www.curseforge.com/minecraft/mc-mods/xnet-gases) | [issues](https://github.com/Terrails/xnet-gases/issues) |
 | [XP Tome](https://www.curseforge.com/minecraft/mc-mods/xp-tome) | [issues](https://github.com/bl4ckscor3/XP-Tome/issues) |

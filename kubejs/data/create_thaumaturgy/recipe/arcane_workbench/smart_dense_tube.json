@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_thaumaturgy:feature",
+      "feature": "smart_tube"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "T": {
+      "item": "create_thaumaturgy:dense_tube"
+    },
+    "E": {
+      "tag": "kitchensink:unify/electron_tube"
+    }
+  },
+  "pattern": [
+    "B",
+    "T",
+    "E"
+  ],
+  "research": {
+    "entry": "create_thaumaturgy:smart_tubes"
+  },
+  "result": {
+    "id": "create_thaumaturgy:smart_dense_tube",
+    "count": 1
+  },
+  "vis": 10
+}

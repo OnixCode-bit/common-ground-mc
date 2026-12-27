@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "result": {
+    "count": 4,
+    "id": "alltheores:copper_rod"
+  },
+  "pattern": [
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:ingots/copper"
+    }
+  }
+}

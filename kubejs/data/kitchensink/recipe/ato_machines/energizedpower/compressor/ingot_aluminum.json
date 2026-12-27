@@ -1,0 +1,10 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "tag": "c:ingots/aluminum"
+  },
+  "output": {
+    "item": "alltheores:aluminum_plate",
+    "count": 1
+  }
+}

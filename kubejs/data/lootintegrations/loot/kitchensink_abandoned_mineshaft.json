@@ -12,6 +12,8 @@
     "repurposed_structures:chests/mineshafts/savanna": 2,
     "repurposed_structures:chests/mineshafts/stone": 2,
     "repurposed_structures:chests/mineshafts/swamp": 2,
-    "repurposed_structures:chests/mineshafts/taiga": 2
+    "repurposed_structures:chests/mineshafts/taiga": 2,
+    "tf_dnv:chests/dungeon_mine": 2,
+    "tf_dnv:chests/dungeon_mine_barrel": 2
   }
 }

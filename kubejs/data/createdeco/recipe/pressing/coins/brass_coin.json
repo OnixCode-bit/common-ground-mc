@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "alltheores:brass_nugget"
+    }
+  ],
+  "results": [
+    {
+      "id": "createdeco:brass_coin"
+    }
+  ]
+}

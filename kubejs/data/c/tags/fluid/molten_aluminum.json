@@ -1,0 +1,29 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_aluminum",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_aluminum",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_aluminum",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_aluminum",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_aluminum",
+      "required": false
+    },
+    {
+      "id": "synergy:molten_aluminum_source",
+      "required": false
+    }
+  ]
+}

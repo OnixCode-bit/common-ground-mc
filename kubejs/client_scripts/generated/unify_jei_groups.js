@@ -4,7 +4,7 @@ const KS_JEI_GROUP_NAMES = {}
 const KS_JEI_TAG_GROUPS = []
 const KS_JEI_COLOR_GROUPS = {}
 
-CGEvents.groups(event => {
+if (typeof CGEvents !== 'undefined') CGEvents.groups(event => {
 
   let label = (kind, g) => {
     let n = KS_JEI_GROUP_NAMES[kind + ':' + g] || {}

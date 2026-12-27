@@ -1,4 +1,4 @@
-exceptions = []
+exceptions = ["elementalcraft:pure_ore/.*"]
 
 		[compat.ars_technica.transmutation_focus]
 			cut_double_processing_amount = true

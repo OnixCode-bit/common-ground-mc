@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ],
+  "type": "synergy:foundry",
+  "fluid": {
+    "amount": 90,
+    "id": "alltheores:molten_steel"
+  },
+  "input": {
+    "tag": "c:plates/steel"
+  },
+  "ticks": 100
+}

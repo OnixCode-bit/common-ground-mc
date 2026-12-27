@@ -1,0 +1,181 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:molten_aluminum",
+      "required": false
+    },
+    {
+      "id": "alltheores:molten_bronze",
+      "required": false
+    },
+    {
+      "id": "alltheores:molten_copper",
+      "required": false
+    },
+    {
+      "id": "alltheores:molten_gold",
+      "required": false
+    },
+    {
+      "id": "alltheores:molten_iridium",
+      "required": false
+    },
+    {
+      "id": "alltheores:molten_iron",
+      "required": false
+    },
+    {
+      "id": "alltheores:molten_lead",
+      "required": false
+    },
+    {
+      "id": "alltheores:molten_nickel",
+      "required": false
+    },
+    {
+      "id": "alltheores:molten_osmium",
+      "required": false
+    },
+    {
+      "id": "alltheores:molten_platinum",
+      "required": false
+    },
+    {
+      "id": "alltheores:molten_silver",
+      "required": false
+    },
+    {
+      "id": "alltheores:molten_steel",
+      "required": false
+    },
+    {
+      "id": "alltheores:molten_tin",
+      "required": false
+    },
+    {
+      "id": "alltheores:molten_uranium",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:molten_bronze",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:molten_steel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_aluminum",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_bronze",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_copper",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_gold",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_iridium",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_iron",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_lead",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_nickel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_osmium",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_platinum",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_silver",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_steel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_tin",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_uranium",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_aluminum",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_bronze",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_copper",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_gold",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_iridium",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_iron",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_lead",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_nickel",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_osmium",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_platinum",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_silver",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_steel",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_tin",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_uranium",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "overenchanted:combo",
+      "required": false
+    },
+    {
+      "id": "overenchanted:multi_jump",
+      "required": false
+    },
+    {
+      "id": "overenchanted:reflect",
+      "required": false
+    },
+    {
+      "id": "overenchanted:ricochet",
+      "required": false
+    }
+  ]
+}

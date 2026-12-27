@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1223T3221",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1223T3221",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "nautec:stellar_combustion_booster"
+    },
+    "2": {
+      "item": "nautec:laser_crafting_matrix"
+    },
+    "3": {
+      "item": "nautec:event_horizon_containment_frame"
+    },
+    "4": {
+      "item": "fluxnetworks:flux_core"
+    },
+    "5": {
+      "item": "appflux:core_256m"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "rftoolspower:power_core3"
+    },
+    "N": {
+      "item": "draconicevolution:awakened_core"
+    },
+    "O": {
+      "item": "bigreactors:insanite_block"
+    },
+    "P": {
+      "item": "fluxnetworks:gargantuan_flux_storage"
+    },
+    "Q": {
+      "item": "appflux:fe_256m_cell"
+    },
+    "R": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "S": {
+      "item": "powah:nitro_crystal_block"
+    },
+    "T": {
+      "item": "nautec:extradimensional_energy_storage"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "draconicevolution:chaotic_energy_core"
+    }
+  },
+  "result": {
+    "id": "nautec:creative_energy_source",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "energizedpower:metal_press",
+  "ingredient": {
+    "tag": "c:plates/nickel"
+  },
+  "inputCount": 1,
+  "pressMold": {
+    "tag": "energizedpower:metal_press/press_molds/rod"
+  },
+  "output": {
+    "item": "alltheores:nickel_rod",
+    "count": 2
+  }
+}

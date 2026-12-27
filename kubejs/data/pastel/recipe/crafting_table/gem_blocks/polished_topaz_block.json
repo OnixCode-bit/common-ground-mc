@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GG",
+    "GG"
+  ],
+  "key": {
+    "G": [
+      {
+        "item": "pastel:topaz_block"
+      }
+    ]
+  },
+  "result": {
+    "id": "pastel:polished_topaz_block",
+    "count": 4
+  }
+}

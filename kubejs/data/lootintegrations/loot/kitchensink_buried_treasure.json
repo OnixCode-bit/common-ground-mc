@@ -16,8 +16,16 @@
     "dldungeonsjbg:chest/chests/treasure_boss/level_5": 2,
     "dldungeonsjbg:chest/chests/treasure_boss/level_6": 2,
     "dldungeonsjbg:chest/chests/treasure_boss/level_7": 2,
+    "goety:chests/assembly_treasure": 2,
+    "goety:chests/graveyard_treasure": 2,
+    "goety:chests/shrine_treasure": 2,
+    "goety:chests/spider_den_treasure": 2,
+    "integrated_villages:chests/mossy_mounds/mossy_mounds_treasure": 2,
     "irons_spellbooks:chests/citadel/spawner_reward": 2,
     "irons_spellbooks:chests/generic_magic_treasure": 2,
-    "mes:bloody_mary_treasure": 2
+    "mes:bloody_mary_treasure": 2,
+    "nautec:chests/buried_treasure": 2,
+    "thaumaturge:chests/treasure_common": 2,
+    "thaumaturge:chests/treasure_smith": 2
   }
 }

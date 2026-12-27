@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1223T3221",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1223T3221",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "thaumaturgicwonders:void_beacon"
+    },
+    "2": {
+      "item": "thaumaturge:ingot_void"
+    },
+    "3": {
+      "item": "thaumaturgicwonders:enchanted_panacea"
+    },
+    "4": {
+      "item": "malum:soul_stained_steel_ingot"
+    },
+    "5": {
+      "item": "forbidden_arcanus:quantum_core"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "irons_spellbooks:legendary_ink"
+    },
+    "N": {
+      "item": "neovitae:prismatic_spiritus_gem"
+    },
+    "O": {
+      "item": "astralsorcery:attuned_celestial_crystal"
+    },
+    "P": {
+      "item": "malum:block_of_soul_stained_steel"
+    },
+    "Q": {
+      "item": "occultism:dimensional_matrix"
+    },
+    "R": {
+      "item": "malum:block_of_malignant_pewter"
+    },
+    "S": {
+      "item": "forbidden_arcanus:deorum_ingot"
+    },
+    "T": {
+      "item": "thaumaturge:jar_void"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "mysticalagradditions:insanium_block"
+    }
+  },
+  "result": {
+    "id": "thaumaturgicwonders:creative_essentia_jar",
+    "count": 1
+  }
+}

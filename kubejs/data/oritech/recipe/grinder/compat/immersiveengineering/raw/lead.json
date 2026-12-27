@@ -20,12 +20,16 @@
   ],
   "results": [
     {
-      "count": 1,
-      "id": "alltheores:lead_dust"
+      "id": "alltheores:lead_clump",
+      "count": 1
     },
     {
-      "count": 3,
-      "id": "alltheores:lead_nugget"
+      "id": "alltheores:lead_nugget",
+      "count": 3
+    },
+    {
+      "id": "alltheores:tin_nugget",
+      "count": 3
     }
   ],
   "time": 40

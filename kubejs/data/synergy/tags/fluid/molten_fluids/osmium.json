@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:molten_osmium",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_osmium",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_osmium",
+      "required": false
+    }
+  ]
+}

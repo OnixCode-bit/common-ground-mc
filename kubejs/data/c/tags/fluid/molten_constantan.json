@@ -1,0 +1,25 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_constantan",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_constantan",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_constantan",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_constantan",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_constantan",
+      "required": false
+    }
+  ]
+}

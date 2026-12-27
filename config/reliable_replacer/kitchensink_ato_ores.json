@@ -13,11 +13,31 @@
   {
     "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
+      "thaumaturge:ore_cinnabar"
+    ],
+    "outputs": [
+      "alltheores:cinnabar_ore"
+    ],
+    "retrogen": true
+  },
+  {
+    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
+    "inputs": [
       "immersiveengineering:deepslate_ore_aluminum",
       "xycraft_world:aluminum_ore_deepslate"
     ],
     "outputs": [
       "alltheores:deepslate_aluminum_ore"
+    ],
+    "retrogen": true
+  },
+  {
+    "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
+    "inputs": [
+      "thaumaturge:deepslate_ore_cinnabar"
+    ],
+    "outputs": [
+      "alltheores:deepslate_cinnabar_ore"
     ],
     "retrogen": true
   },
@@ -265,6 +285,8 @@
   {
     "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
+      "eidolon_repraised:deep_lead_ore",
+      "eidolon_repraised:lead_ore",
       "immersiveengineering:ore_lead",
       "mekanism:lead_ore"
     ],
@@ -428,6 +450,8 @@
   {
     "_comment": "GERADO por audit-ores --write (tools/ores.py, write_ore_replacer). N\u00e3o editar.",
     "inputs": [
+      "eidolon_repraised:deep_silver_ore",
+      "eidolon_repraised:silver_ore",
       "iceandfire:silver_ore",
       "immersiveengineering:ore_silver",
       "mekanism:silver_ore",

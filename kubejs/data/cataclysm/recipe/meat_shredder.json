@@ -1,0 +1,30 @@
+{
+    "type":  "create:mechanical_crafting",
+    "accept_mirrored":  true,
+    "key":  {
+                "I":  {
+                          "item":  "alltheores:iron_plate"
+                      },
+                "R":  {
+                          "item":  "minecraft:redstone"
+                      },
+                "W":  {
+                          "item":  "cataclysm:witherite_ingot"
+                      },
+                "C":  {
+                          "item":  "create:large_cogwheel"
+                      }
+            },
+    "pattern":  [
+                    "  I  ",
+                    " IRI ",
+                    "IRCRI",
+                    " IRI ",
+                    "  I  ",
+                    "  W  ",
+                    "  W  "
+                ],
+    "result":  {
+                   "id":  "cataclysm:meat_shredder"
+               }
+}

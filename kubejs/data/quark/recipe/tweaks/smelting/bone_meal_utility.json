@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "minecraft:bone"
+  },
+  "result": {
+    "id": "minecraft:bone_meal",
+    "count": 3
+  },
+  "experience": 0.05,
+  "cookingtime": 100,
+  "neoforge:conditions": [
+    {
+      "type": "zeta:flag",
+      "flag": "bone_meal_utility"
+    }
+  ]
+}

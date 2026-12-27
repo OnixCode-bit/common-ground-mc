@@ -10,6 +10,10 @@
       "required": false
     },
     {
+      "id": "nautec:oil",
+      "required": false
+    },
+    {
       "id": "oritech:still_oil",
       "required": false
     },

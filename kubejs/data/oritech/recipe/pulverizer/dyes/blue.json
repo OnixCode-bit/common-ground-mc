@@ -1,0 +1,15 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "item": "minecraft:cornflower"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "minecraft:blue_dye"
+    }
+  ],
+  "time": 100
+}

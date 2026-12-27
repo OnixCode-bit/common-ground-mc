@@ -1,4 +1,4 @@
-enableHints = true
+enableHints = false
 allowDeletionWhileTrashSlotIsInvisible = false
 deletionDenyList = []
 instantDeletion = false

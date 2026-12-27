@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "cyclic",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "item": "cyclic:crusher",
+      "type": "neoforge:item_exists"
+    }
+  ],
+  "type": "cyclic:crusher",
+  "ingredient": {
+    "item": "minecraft:detector_rail"
+  },
+  "energy": {
+    "ticks": 100,
+    "rfpertick": 20
+  },
+  "result": {
+    "count": 9,
+    "id": "minecraft:iron_nugget"
+  },
+  "bonus": {
+    "percent": 5,
+    "bonus": {
+      "id": "minecraft:redstone",
+      "count": 1
+    }
+  }
+}

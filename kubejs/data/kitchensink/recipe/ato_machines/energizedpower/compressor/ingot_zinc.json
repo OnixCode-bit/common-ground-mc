@@ -1,0 +1,10 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "tag": "c:ingots/zinc"
+  },
+  "output": {
+    "item": "alltheores:zinc_plate",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "mekanism:dissolution",
+  "chemical_input": {"amount": 100, "chemical": "mekanism:sulfuric_acid"},
+  "item_input": {"count": 1, "tag": "c:ores/aluminum"},
+  "output": {"amount": 1000, "chemical_type": "slurry", "id": "alltheores:dirty_aluminum"},
+  "per_tick_usage": false
+}

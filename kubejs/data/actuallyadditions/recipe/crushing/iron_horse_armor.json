@@ -1,0 +1,14 @@
+{
+  "type": "actuallyadditions:crushing",
+  "ingredient": {
+    "item": "minecraft:iron_horse_armor"
+  },
+  "result": [
+    {
+      "result": {
+        "count": 4,
+        "id": "minecraft:iron_ingot"
+      }
+    }
+  ]
+}

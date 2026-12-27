@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "overenchanted:reflect",
+      "required": false
+    },
+    {
+      "id": "overenchanted:ricochet",
+      "required": false
+    }
+  ]
+}

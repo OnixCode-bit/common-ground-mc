@@ -1,0 +1,27 @@
+{
+  "type": "alchemistry:combiner",
+  "group": "alchemistry:combiner",
+  "input": [
+    {
+      "count": 32,
+      "ingredient": {
+        "item": "chemlib:beryl_dust"
+      }
+    },
+    {
+      "count": 8,
+      "ingredient": {
+        "item": "chemlib:chromium"
+      }
+    },
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "chemlib:vanadium"
+      }
+    }
+  ],
+  "result": {
+    "item": "minecraft:emerald"
+  }
+}

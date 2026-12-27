@@ -1,0 +1,18 @@
+{
+  "type": "elementalcraft:grinding",
+  "element_amount": 1000,
+  "ingredient": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "c:cobblestones"
+    },
+    "subtracted": {
+      "tag": "c:stones"
+    }
+  },
+  "luck_ratio": 2.0,
+  "output": {
+    "count": 1,
+    "id": "minecraft:gravel"
+  }
+}

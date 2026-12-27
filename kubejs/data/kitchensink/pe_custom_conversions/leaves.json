@@ -1539,7 +1539,7 @@
       {
         "type": "projecte:item",
         "id": "integrateddynamics:crystalized_menril_chunk",
-        "emc_value": 256
+        "emc_value": 2
       },
       {
         "type": "projecte:item",
@@ -3198,6 +3198,266 @@
       },
       {
         "type": "projecte:item",
+        "id": "aether:aether_grass_block",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:angelic_stone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:carved_stone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:enchanted_aether_grass_block",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:hellfire_stone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:light_angelic_stone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "aether:sentry_stone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:aercloud_root_carpet",
+        "emc_value": 4
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:aercloud_roots",
+        "emc_value": 4
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:golden_heights_grass_block",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:light_nimbus_stone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:nimbus_stone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "deep_aether:rotten_roseroot_log",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:amaramber_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:amaramber_grass_bush",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:amethysia_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:blazebank_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:circulush",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:crescent_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:crystallized_lunar_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:fantafern",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:fantagrass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:fantasy_grass_block",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:glintgrass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:gloreed",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:glowing_crescent_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:glowing_lunar_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:glowing_night_sprouts",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:glowing_parasol_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:glowlis",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:golden_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:golden_grass_block",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:green_fantafern",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:green_fantagrass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:hanging_fantagrass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:luminis",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:lunar_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:mauve_fern",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:moonlight_duckweed",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:moonlight_lily_pad",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:night_sprouts",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:nightfall_grass_block",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:nightfall_podzol",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:parasol_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:scarlet_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:small_glowing_night_sprouts",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:small_night_sprouts",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:starlight_seagrass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:tall_crescent_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:tall_glowing_crescent_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:tall_golden_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:wick_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
         "id": "farmersdelight:tree_bark",
         "emc_value": "free"
       },
@@ -3235,6 +3495,46 @@
         "type": "projecte:item",
         "id": "enigmaticdelicacy:glistening_powder",
         "emc_value": "free"
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:white_yeti_fur",
+        "emc_value": 12
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:starfire",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:thermal_springstone_ingot",
+        "emc_value": 256
+      },
+      {
+        "type": "projecte:item",
+        "id": "eternal_starlight:crinoa",
+        "emc_value": 24
+      },
+      {
+        "type": "projecte:item",
+        "id": "pastel:shimmerstone_gem",
+        "emc_value": 256
+      },
+      {
+        "type": "projecte:item",
+        "id": "tombstone:grave_dust",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "chemlib:graphite_dust",
+        "emc_value": 512
+      },
+      {
+        "type": "projecte:item",
+        "id": "wyrmroost:dragon_egg",
+        "emc_value": 4096
       }
     ]
   },

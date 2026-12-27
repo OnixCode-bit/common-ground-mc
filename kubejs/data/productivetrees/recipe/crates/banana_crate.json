@@ -3,10 +3,10 @@
   "category": "misc",
   "key": {
     "#": {
-      "tag": "c:fruits/banana"
+      "item": "productivetrees:banana"
     },
     "R": {
-      "tag": "kitchensink:unify/banana"
+      "item": "productivetrees:banana"
     }
   },
   "pattern": [

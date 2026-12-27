@@ -1,0 +1,29 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_nickel",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_nickel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_nickel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_nickel",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_nickel",
+      "required": false
+    },
+    {
+      "id": "synergy:molten_nickel_source",
+      "required": false
+    }
+  ]
+}

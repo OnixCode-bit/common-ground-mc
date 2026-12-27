@@ -1,0 +1,25 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_lumium",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_lumium",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_lumium",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_lumium",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_lumium",
+      "required": false
+    }
+  ]
+}

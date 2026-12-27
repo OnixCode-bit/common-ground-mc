@@ -17,4 +17,17 @@ ItemEvents.modifyTooltips(event => {
     Text.gray('Not compatible with Mekanism 10.7.20.86. Do not place it.'),
     Text.gray('Make Minor Actinides in the Isotopic Centrifuge instead.')
   ])
+
+  event.add('appliedcreate:me_blueprint_cannon', [
+    Text.red('Disabled in this modpack: crashes the game when it fires.'),
+    Text.gray('Not compatible with Create 6.0.10. Do not use it.'),
+    Text.gray('Use the Schematicannon instead.')
+  ])
+
+  ;['pastel:upgrade_yield', 'pastel:upgrade_yield2', 'pastel:upgrade_efficiency', 'pastel:upgrade_efficiency2'].forEach(id => {
+    event.add(id, [
+      Text.red('Disabled in this modpack: it gave free items.'),
+      Text.gray('Speed and Experience upgrades still work.')
+    ])
+  })
 })

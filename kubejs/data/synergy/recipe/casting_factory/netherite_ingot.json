@@ -1,0 +1,18 @@
+{
+  "type": "synergy:machine/casting_factory",
+  "consume_item": true,
+  "energy": 500,
+  "input_fluid": {
+    "amount": 360,
+    "fluid": "synergy:molten_ancient_debris_source"
+  },
+  "input_item": {
+    "count": 1,
+    "item": "minecraft:gold_ingot"
+  },
+  "output": {
+    "count": 1,
+    "id": "minecraft:netherite_ingot"
+  },
+  "ticks": 10
+}

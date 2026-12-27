@@ -202,11 +202,11 @@
 	"Quark V D O" = true
 
 	[general.chest_button_offsets]
-		"Player X" = 0
+		"Player X" = -10000
 		"Player Y" = 0
-		"Top X" = 0
+		"Top X" = -10000
 		"Top Y" = 0
-		"Middle X" = 0
+		"Middle X" = -10000
 		"Middle Y" = 0
 
 [categories]

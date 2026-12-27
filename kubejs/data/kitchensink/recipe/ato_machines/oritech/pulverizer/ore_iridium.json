@@ -1,0 +1,15 @@
+{
+  "type": "oritech:pulverizer",
+  "time": 150,
+  "ingredients": [
+    {
+      "tag": "c:ores/iridium"
+    }
+  ],
+  "results": [
+    {
+      "id": "alltheores:raw_iridium",
+      "count": 2
+    }
+  ]
+}

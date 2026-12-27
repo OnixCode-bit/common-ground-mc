@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GG",
+    "GG"
+  ],
+  "key": {
+    "G": [
+      {
+        "item": "pastel:citrine_block"
+      }
+    ]
+  },
+  "result": {
+    "id": "pastel:polished_citrine_block",
+    "count": 4
+  }
+}

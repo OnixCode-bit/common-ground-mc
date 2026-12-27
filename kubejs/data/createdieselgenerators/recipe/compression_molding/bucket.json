@@ -1,0 +1,20 @@
+{
+  "type": "createdieselgenerators:compression_molding",
+  "ingredients": [
+    {
+      "tag": "c:plates/iron"
+    },
+    {
+      "tag": "c:plates/iron"
+    },
+    {
+      "tag": "c:plates/iron"
+    }
+  ],
+  "mold": "createdieselgenerators:bowl",
+  "results": [
+    {
+      "id": "minecraft:bucket"
+    }
+  ]
+}

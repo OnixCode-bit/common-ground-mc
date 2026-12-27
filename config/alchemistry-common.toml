@@ -32,5 +32,5 @@
 
 [fusion]
 	energyCapacity = 100000
-	energyPerTick = 300
+	energyPerTick = 6000
 	ticksPerOperation = 50

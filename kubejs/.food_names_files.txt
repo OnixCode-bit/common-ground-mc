@@ -13,6 +13,7 @@ assets/create/lang/en_us.json
 assets/crittersandcompanions/lang/en_us.json
 assets/croptopia/lang/en_us.json
 assets/culturaldelights/lang/en_us.json
+assets/cyclic/lang/en_us.json
 assets/doggytalents/lang/en_us.json
 assets/dungeonsdelight/lang/en_us.json
 assets/ecologics/lang/en_us.json
@@ -54,9 +55,11 @@ assets/snowyspirit/lang/en_us.json
 assets/spider_overhaul/lang/en_us.json
 assets/sushigocrafting/lang/en_us.json
 assets/synergy/lang/en_us.json
+assets/thaumaturge/lang/en_us.json
 assets/totemic/lang/en_us.json
 assets/tropicraft/lang/en_us.json
 assets/twilightdelight/lang/en_us.json
 assets/twilightforest/lang/en_us.json
 assets/upgrade_aquatic/lang/en_us.json
+assets/vampirism/lang/en_us.json
 assets/vinery/lang/en_us.json

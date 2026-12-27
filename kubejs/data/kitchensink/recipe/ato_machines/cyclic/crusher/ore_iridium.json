@@ -1,0 +1,21 @@
+{
+  "type": "cyclic:crusher",
+  "ingredient": {
+    "tag": "c:ores/iridium"
+  },
+  "energy": {
+    "rfpertick": 60,
+    "ticks": 600
+  },
+  "result": {
+    "id": "alltheores:raw_iridium",
+    "count": 3
+  },
+  "bonus": {
+    "percent": 70,
+    "bonus": {
+      "id": "alltheores:iridium_nugget",
+      "count": 9
+    }
+  }
+}

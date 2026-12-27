@@ -1,0 +1,14 @@
+{
+  "type": "create_dragons_plus:freezing",
+  "ingredients": [
+    {
+      "item": "minecraft:blaze_rod"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.17,
+      "id": "minecraft:breeze_rod"
+    }
+  ]
+}

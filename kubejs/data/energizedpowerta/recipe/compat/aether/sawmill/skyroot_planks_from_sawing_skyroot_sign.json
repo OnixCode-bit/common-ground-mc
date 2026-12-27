@@ -1,0 +1,11 @@
+{
+  "type": "energizedpower:sawmill",
+  "ingredient": {
+    "item": "aether:skyroot_sign"
+  },
+  "output": {
+    "count": 1,
+    "item": "aether:skyroot_planks"
+  },
+  "sawdustAmount": 1
+}

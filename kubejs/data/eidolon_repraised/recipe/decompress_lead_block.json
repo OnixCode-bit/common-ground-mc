@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "eidolon_repraised",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/lead"
+    }
+  ],
+  "result": {
+    "id": "alltheores:lead_ingot",
+    "count": 9
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "enderio:sag_milling",
+  "bonus": "none",
+  "energy": 2400,
+  "input": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "c:stones"
+    },
+    "subtracted": [
+      {
+        "item": "minecraft:deepslate"
+      },
+      {
+        "tag": "c:sandstone/blocks"
+      }
+    ]
+  },
+  "outputs": [
+    {
+      "item": {
+        "count": 1,
+        "id": "minecraft:cobblestone"
+      }
+    }
+  ]
+}

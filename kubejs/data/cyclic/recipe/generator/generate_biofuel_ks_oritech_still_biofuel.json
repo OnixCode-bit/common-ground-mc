@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "cyclic",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "industrialforegoing",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "item": "cyclic:generator_fluid",
+      "type": "neoforge:item_exists"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ],
+  "type": "cyclic:generator_fluid",
+  "fuel": {
+    "fluid": "oritech:still_biofuel",
+    "amount": 1000
+  },
+  "energy": {
+    "ticks": 640,
+    "rfpertick": 100
+  }
+}

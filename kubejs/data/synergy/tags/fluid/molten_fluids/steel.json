@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:molten_steel",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:molten_steel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_steel",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_steel",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "minecraft:oxidized_cut_copper_slab"
+    },
+    {
+      "tag": "kitchensink:unify/fat"
+    }
+  ],
+  "result": {
+    "id": "minecraft:waxed_oxidized_cut_copper_slab",
+    "count": 1
+  }
+}

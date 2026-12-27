@@ -1,9 +1,15 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ],
   "type": "synergy:casting_table",
   "consume_input": false,
   "fluid": {
     "amount": 90,
-    "fluid": "synergy:molten_iridium_source"
+    "fluid": "alltheores:molten_iridium"
   },
   "input": {
     "item": "synergy:ingot_mold"

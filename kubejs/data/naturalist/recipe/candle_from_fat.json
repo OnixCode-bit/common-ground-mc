@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "F": {
+      "tag": "kitchensink:unify/fat"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "S",
+    "F"
+  ],
+  "result": {
+    "id": "minecraft:candle",
+    "count": 1
+  }
+}

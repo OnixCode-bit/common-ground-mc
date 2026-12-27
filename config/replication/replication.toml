@@ -1,0 +1,31 @@
+	[ReplicationConfig.IdentificationChamber]
+		MAX_PROGRESS = 100
+		POWER_USAGE = 5000
+		IDENTIFICATION_PROGRESS = 0.5
+
+	[ReplicationConfig.MatterPipe]
+		POWER_TRANSFER = 2560
+
+	[ReplicationConfig.MatterTank]
+		CAPACITY = 256000
+
+	[ReplicationConfig.Disintegrator]
+		MAX_PROGRESS = 40
+		POWER_USAGE = 1500
+		TANK_CAPACITY = 16000
+
+	[ReplicationConfig.Replicator]
+		MAX_PROGRESS = 100
+		POWER_TICK = 80
+		ENCLOSURE_SPEED_MULTIPLIER = 0.8
+		ENCLOSURE_POWER_MULTIPLIER = 1.1
+
+	[ReplicationConfig.Client]
+		SHOW_PRESS_SHIFT_TEXT = false
+		SHOW_MATTER_TOOLTIP_VALUES_OUTSIDE_TERMINAL = true
+
+	[ReplicationConfig.RecipeCalculation]
+		MAX_RECIPE_DEPTH = 11
+		MAX_VISITED_RECIPES = 50
+		SUBTRACT_CRAFTING_REMAINING_ITEM = true
+		IGNORED_RECIPE_MODS = ["ae2qolrecipes"]

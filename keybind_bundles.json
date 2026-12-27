@@ -122,6 +122,14 @@
         }
       },
       {
+        "key": "key.thaumaturge.thaumonomicon",
+        "title": "Thaumaturge: Thaumonomicon",
+        "icon": {
+          "id": "minecraft:enchanted_book",
+          "count": 1
+        }
+      },
+      {
         "key": "key.spellstoneAbility",
         "title": "Enigmatic Legacy: Spellstone",
         "icon": {
@@ -150,6 +158,86 @@
         "title": "Overenchanted: Echo Sight",
         "icon": {
           "id": "minecraft:echo_shard",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.goety.wand",
+        "title": "Goety: Wand Focus",
+        "icon": {
+          "id": "minecraft:blaze_rod",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.goety.focusCircle",
+        "title": "Goety: Focus Circle",
+        "icon": {
+          "id": "minecraft:clock",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.goety.bag",
+        "title": "Goety: Focus Bag",
+        "icon": {
+          "id": "minecraft:bundle",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.goety.ceaseFire",
+        "title": "Goety: Ceasefire/Attack",
+        "icon": {
+          "id": "minecraft:white_banner",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.goety.dismiss",
+        "title": "Goety: Dismiss Servants",
+        "icon": {
+          "id": "minecraft:bone",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.goety.activate_curio",
+        "title": "Goety: Activate Curio",
+        "icon": {
+          "id": "minecraft:totem_of_undying",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.goety.lich.lichForm",
+        "title": "Goety: Lich Form",
+        "icon": {
+          "id": "minecraft:wither_skeleton_skull",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.create_thaumaturgy.aura_view_mode",
+        "title": "Create Thaumaturgy: Aura View",
+        "icon": {
+          "id": "minecraft:spyglass",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.create_thaumaturgy.aura_view_mark",
+        "title": "Create Thaumaturgy: Mark Chunk",
+        "icon": {
+          "id": "minecraft:target",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.create_thaumaturgy.flux_signs",
+        "title": "Create Thaumaturgy: Flux Signs",
+        "icon": {
+          "id": "minecraft:oak_sign",
           "count": 1
         }
       }
@@ -284,50 +372,50 @@
     "name": "Map & Info",
     "entries": [
       {
-        "key": "gui.xaero_new_waypoint",
-        "title": "Xaero: New Waypoint",
+        "key": "key.journeymap.create_waypoint",
+        "title": "JourneyMap: New Waypoint",
         "icon": {
           "id": "minecraft:red_banner",
           "count": 1
         }
       },
       {
-        "key": "gui.xaero_instant_waypoint",
-        "title": "Xaero: Instant Waypoint",
-        "icon": {
-          "id": "minecraft:lodestone",
-          "count": 1
-        }
-      },
-      {
-        "key": "gui.xaero_waypoints_key",
-        "title": "Xaero: Waypoints",
+        "key": "key.journeymap.fullscreen_waypoints",
+        "title": "JourneyMap: Waypoints",
         "icon": {
           "id": "minecraft:lectern",
           "count": 1
         }
       },
       {
-        "key": "gui.xaero_enlarge_map",
-        "title": "Xaero: Enlarge Map",
+        "key": "key.journeymap.toggle_waypoints",
+        "title": "JourneyMap: Toggle Waypoints",
         "icon": {
-          "id": "minecraft:spyglass",
+          "id": "minecraft:lodestone",
           "count": 1
         }
       },
       {
-        "key": "gui.xaero_minimap_settings",
-        "title": "Xaero: Minimap Settings",
+        "key": "key.journeymap.minimap_type",
+        "title": "JourneyMap: Map Type",
         "icon": {
           "id": "minecraft:compass",
           "count": 1
         }
       },
       {
-        "key": "gui.xaero_open_settings",
-        "title": "Xaero: Settings",
+        "key": "key.journeymap.minimap_preset",
+        "title": "JourneyMap: Minimap Preset",
         "icon": {
-          "id": "minecraft:comparator",
+          "id": "minecraft:spyglass",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.journeymap.toggle_entity_names",
+        "title": "JourneyMap: Entity Names",
+        "icon": {
+          "id": "minecraft:name_tag",
           "count": 1
         }
       },

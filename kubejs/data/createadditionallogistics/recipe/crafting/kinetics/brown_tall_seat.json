@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "result": {
+    "count": 1,
+    "id": "createadditionallogistics:brown_tall_seat"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:brown_wool"
+    },
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ]
+}

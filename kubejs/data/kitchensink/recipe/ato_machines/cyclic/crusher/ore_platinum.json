@@ -1,0 +1,21 @@
+{
+  "type": "cyclic:crusher",
+  "ingredient": {
+    "tag": "c:ores/platinum"
+  },
+  "energy": {
+    "rfpertick": 60,
+    "ticks": 600
+  },
+  "result": {
+    "id": "alltheores:raw_platinum",
+    "count": 3
+  },
+  "bonus": {
+    "percent": 70,
+    "bonus": {
+      "id": "alltheores:platinum_nugget",
+      "count": 9
+    }
+  }
+}

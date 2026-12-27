@@ -1,0 +1,14 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "tag": "c:clumps/iridium"
+    }
+  ],
+  "results": [
+    {
+      "id": "alltheores:iridium_nugget",
+      "count": 9
+    }
+  ]
+}

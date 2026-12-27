@@ -3,7 +3,7 @@
   "ingredient": {
     "tag": "c:plates/steel"
   },
-  "inputCount": 2,
+  "inputCount": 4,
   "output": {
     "item": "alltheores:steel_gear"
   },

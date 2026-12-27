@@ -1,0 +1,33 @@
+{
+  "type": "alchemistry:combiner",
+  "group": "alchemistry:combiner",
+  "input": [
+    {
+      "count": 15,
+      "ingredient": {
+        "item": "chemlib:sodium"
+      }
+    },
+    {
+      "count": 8,
+      "ingredient": {
+        "item": "chemlib:mullite"
+      }
+    },
+    {
+      "count": 5,
+      "ingredient": {
+        "item": "chemlib:calcium_sulfide"
+      }
+    },
+    {
+      "count": 8,
+      "ingredient": {
+        "item": "chemlib:silicon"
+      }
+    }
+  ],
+  "result": {
+    "item": "minecraft:lapis_lazuli"
+  }
+}

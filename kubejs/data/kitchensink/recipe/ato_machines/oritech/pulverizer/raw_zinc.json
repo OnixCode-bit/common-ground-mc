@@ -1,0 +1,19 @@
+{
+  "type": "oritech:pulverizer",
+  "time": 100,
+  "ingredients": [
+    {
+      "tag": "c:raw_materials/zinc"
+    }
+  ],
+  "results": [
+    {
+      "id": "alltheores:zinc_dust",
+      "count": 1
+    },
+    {
+      "id": "alltheores:zinc_nugget",
+      "count": 3
+    }
+  ]
+}

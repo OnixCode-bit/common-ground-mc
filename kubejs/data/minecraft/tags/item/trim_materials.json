@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     {
+      "id": "alltheores:brass_ingot",
+      "required": false
+    },
+    {
       "id": "alltheores:bronze_ingot",
       "required": false
     },

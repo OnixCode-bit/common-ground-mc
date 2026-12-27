@@ -122,6 +122,34 @@
       "required": false
     },
     {
+      "id": "goety:chorus_bookshelf",
+      "required": false
+    },
+    {
+      "id": "goety:corrupt_chorus_bookshelf",
+      "required": false
+    },
+    {
+      "id": "goety:haunted_bookshelf",
+      "required": false
+    },
+    {
+      "id": "goety:marsh_bookshelf",
+      "required": false
+    },
+    {
+      "id": "goety:pine_bookshelf",
+      "required": false
+    },
+    {
+      "id": "goety:rotten_bookshelf",
+      "required": false
+    },
+    {
+      "id": "goety:windswept_bookshelf",
+      "required": false
+    },
+    {
       "id": "irons_spellbooks:wisewood_bookshelf",
       "required": false
     },

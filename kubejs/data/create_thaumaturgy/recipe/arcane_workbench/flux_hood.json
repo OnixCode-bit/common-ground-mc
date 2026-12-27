@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_thaumaturgy:feature",
+      "feature": "flux_hood"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 3
+    }
+  ],
+  "key": {
+    "P": {
+      "item": "thaumaturge:plate_thaumium"
+    },
+    "B": {
+      "item": "alltheores:brass_ingot"
+    },
+    "F": {
+      "item": "create:propeller"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "BFB"
+  ],
+  "research": {
+    "entry": "create_thaumaturgy:flux_hood"
+  },
+  "result": {
+    "id": "create_thaumaturgy:flux_hood",
+    "count": 1
+  },
+  "vis": 40
+}

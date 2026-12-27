@@ -1,13 +1,13 @@
 {
-  "name": "Akashic Tome",
-  "icon": "akashictome:tome",
+  "name": "Eccentric Tome",
+  "icon": "eccentrictome:tome",
   "category": "patchouli:inicio",
   "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:spotlight",
-      "item": "akashictome:tome",
-      "text": "You start with an $(item)Akashic Tome$(): one book that holds the guide books of many mods, this guide included. Right click to open it and pick a book."
+      "item": "eccentrictome:tome",
+      "text": "You start with an $(item)Eccentric Tome$(): one book that holds the guide books of many mods, this guide included. Right click to open it and pick a book; Shift + right click turns the open book back into the tome."
     },
     {
       "type": "patchouli:text",

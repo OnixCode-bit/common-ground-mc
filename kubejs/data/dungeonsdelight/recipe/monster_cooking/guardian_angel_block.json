@@ -10,7 +10,7 @@
       "item": "dungeonsdelight:slime_bar"
     },
     {
-      "item": "farmersdelight:fried_egg"
+      "tag": "kitchensink:unify/fried_egg"
     },
     {
       "tag": "kitchensink:unify/fruit_salad"

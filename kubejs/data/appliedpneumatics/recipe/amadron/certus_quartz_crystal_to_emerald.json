@@ -1,0 +1,17 @@
+{
+  "type": "pneumaticcraft:amadron",
+  "input": {
+    "resource": {
+      "count": 64,
+      "id": "ae2:certus_quartz_crystal"
+    }
+  },
+  "level": 0,
+  "offer_id": "appliedpneumatics:amadron/certus_quartz_crystal_to_emerald",
+  "output": {
+    "resource": {
+      "count": 1,
+      "id": "minecraft:emerald"
+    }
+  }
+}

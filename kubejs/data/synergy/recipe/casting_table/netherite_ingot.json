@@ -1,0 +1,16 @@
+{
+  "type": "synergy:casting_table",
+  "consume_input": true,
+  "fluid": {
+    "amount": 360,
+    "fluid": "synergy:molten_ancient_debris_source"
+  },
+  "input": {
+    "item": "minecraft:gold_ingot"
+  },
+  "output": {
+    "count": 1,
+    "id": "minecraft:netherite_ingot"
+  },
+  "ticks": 40
+}

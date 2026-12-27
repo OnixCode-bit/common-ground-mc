@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1223T3221",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1223T3221",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "applied_thaumaturgy:thaumic_pattern_provider"
+    },
+    "2": {
+      "item": "applied_thaumaturgy:me_essentia_jar"
+    },
+    "3": {
+      "item": "applied_thaumaturgy:vis_relay_interface"
+    },
+    "4": {
+      "item": "sophisticatedstorage:stack_upgrade_tier_5"
+    },
+    "5": {
+      "item": "dimstorage:solid_dim_core"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "applied_thaumaturgy:thaumic_pattern_encoder"
+    },
+    "N": {
+      "item": "applied_thaumaturgy:arcane_terminal"
+    },
+    "O": {
+      "item": "applied_thaumaturgy:essentia_cell_housing"
+    },
+    "P": {
+      "item": "thaumaturge:infusion_matrix"
+    },
+    "Q": {
+      "item": "megacells:bulk_cell_component"
+    },
+    "R": {
+      "item": "megacells:cell_component_256m"
+    },
+    "S": {
+      "item": "allthecompressed:nether_star_block_2x"
+    },
+    "T": {
+      "item": "applied_thaumaturgy:essentia_cell_256k"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "sophisticatedstorage:stack_upgrade_omega_tier"
+    }
+  },
+  "result": {
+    "id": "applied_thaumaturgy:creative_essentia_cell",
+    "count": 1
+  }
+}

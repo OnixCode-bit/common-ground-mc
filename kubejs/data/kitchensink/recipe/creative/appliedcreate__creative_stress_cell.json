@@ -1,0 +1,77 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "M142Q241N",
+    "1223T3221",
+    "4LB2F2BL4",
+    "2L25T52L2",
+    "VTFKUKFTR",
+    "2L25T52L2",
+    "4LB2F2BL4",
+    "1223T3221",
+    "P142S241O"
+  ],
+  "key": {
+    "1": {
+      "item": "appliedcreate:stress_storage_component_256m"
+    },
+    "2": {
+      "item": "appliedcreate:advanced_stress_processor"
+    },
+    "3": {
+      "item": "appliedcreate:kinetic_energy_acceptor"
+    },
+    "4": {
+      "item": "fluxnetworks:flux_core"
+    },
+    "5": {
+      "item": "appflux:core_256m"
+    },
+    "B": {
+      "item": "extendedcrafting:the_ultimate_block"
+    },
+    "F": {
+      "item": "extendedcrafting:flux_star"
+    },
+    "K": {
+      "item": "extendedcrafting:the_ultimate_component"
+    },
+    "L": {
+      "item": "evolvedmekanism:alloy_creative"
+    },
+    "M": {
+      "item": "appflux:fe_256m_cell"
+    },
+    "N": {
+      "item": "rftoolspower:power_core3"
+    },
+    "O": {
+      "item": "draconicevolution:awakened_core"
+    },
+    "P": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "Q": {
+      "item": "bigreactors:insanite_block"
+    },
+    "R": {
+      "item": "draconicevolution:chaotic_energy_core"
+    },
+    "S": {
+      "item": "fluxnetworks:gargantuan_flux_storage"
+    },
+    "T": {
+      "item": "appliedcreate:stress_storage_cell_256m"
+    },
+    "U": {
+      "item": "extendedcrafting:ultimate_singularity"
+    },
+    "V": {
+      "item": "powah:nitro_crystal_block"
+    }
+  },
+  "result": {
+    "id": "appliedcreate:creative_stress_cell",
+    "count": 1
+  }
+}

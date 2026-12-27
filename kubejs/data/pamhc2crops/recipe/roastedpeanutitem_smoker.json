@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "c:crops/peanut"
+    },
+    "subtracted": {
+      "item": "croptopia:peanut"
+    }
+  },
+  "result": {
+    "id": "pamhc2crops:roastedpeanutitem"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

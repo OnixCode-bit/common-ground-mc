@@ -1,0 +1,25 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_signalum",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_signalum",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_signalum",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_signalum",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_signalum",
+      "required": false
+    }
+  ]
+}

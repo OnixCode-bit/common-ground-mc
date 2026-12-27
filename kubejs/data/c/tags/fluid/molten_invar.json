@@ -1,0 +1,25 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_invar",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_invar",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_invar",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_invar",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_invar",
+      "required": false
+    }
+  ]
+}

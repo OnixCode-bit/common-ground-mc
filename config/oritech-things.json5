@@ -36,7 +36,7 @@
     {
       "speedMultiplier": -1.5,
       "efficiencyDown": 2.0,
-      "efficiencyUp": 0.0,
+      "efficiencyUp": 0.2,
       "capacitorCapacity": 10000000,
       "capacitorRate": 5000,
       "acceptorCapacity": 2500000,
@@ -47,7 +47,7 @@
     {
       "speedMultiplier": -2.0,
       "efficiencyDown": 2.2,
-      "efficiencyUp": -0.2,
+      "efficiencyUp": 0.2,
       "capacitorCapacity": 12000000,
       "capacitorRate": 6000,
       "acceptorCapacity": 3000000,
@@ -58,7 +58,7 @@
     {
       "speedMultiplier": -2.5,
       "efficiencyDown": 2.4,
-      "efficiencyUp": -0.4,
+      "efficiencyUp": 0.2,
       "capacitorCapacity": 14000000,
       "capacitorRate": 7000,
       "acceptorCapacity": 3500000,
@@ -69,7 +69,7 @@
     {
       "speedMultiplier": -3.0,
       "efficiencyDown": 2.6,
-      "efficiencyUp": -0.6,
+      "efficiencyUp": 0.2,
       "capacitorCapacity": 16000000,
       "capacitorRate": 8000,
       "acceptorCapacity": 4000000,
@@ -80,7 +80,7 @@
     {
       "speedMultiplier": -3.5,
       "efficiencyDown": 2.8,
-      "efficiencyUp": -0.8,
+      "efficiencyUp": 0.2,
       "capacitorCapacity": 18000000,
       "capacitorRate": 9000,
       "acceptorCapacity": 4500000,

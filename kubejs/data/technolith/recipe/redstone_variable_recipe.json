@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "redstone_variable",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "ccc"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:comparator"
+    },
+    "b": {
+      "item": "technolith:ender_jade"
+    },
+    "c": {
+      "item": "alltheores:steel_ingot"
+    }
+  },
+  "result": {
+    "id": "technolith:redstone_variable",
+    "count": 4
+  }
+}

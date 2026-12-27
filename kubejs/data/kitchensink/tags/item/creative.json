@@ -1,0 +1,1093 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra_giselle_addon:creative_oxygen_can",
+      "required": false
+    },
+    {
+      "id": "ae2:creative_energy_cell",
+      "required": false
+    },
+    {
+      "id": "ae2:creative_storage_cell",
+      "required": false
+    },
+    {
+      "id": "allthearcanistgear:creative_spell_book",
+      "required": false
+    },
+    {
+      "id": "applied_ammo_box:creative_ammo_box",
+      "required": false
+    },
+    {
+      "id": "applied_thaumaturgy:creative_essentia_cell",
+      "required": false
+    },
+    {
+      "id": "appliedcreate:creative_stress_cell",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:creative_source_jar",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:creative_spell_book",
+      "required": false
+    },
+    {
+      "id": "betterblockz:better_builder",
+      "required": false
+    },
+    {
+      "id": "betterblockz:checkered_builder",
+      "required": false
+    },
+    {
+      "id": "bigreactors:basic_turbinecreativesteamgenerator",
+      "required": false
+    },
+    {
+      "id": "bigreactors:reinforced_reactorcreativewatergenerator",
+      "required": false
+    },
+    {
+      "id": "bigreactors:reinforced_turbinecreativesteamgenerator",
+      "required": false
+    },
+    {
+      "id": "botania:corporea_spark_creative",
+      "required": false
+    },
+    {
+      "id": "botania:creative_pool",
+      "required": false
+    },
+    {
+      "id": "cabletiers:black_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:black_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:black_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:black_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:black_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:black_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:blue_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:blue_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:blue_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:blue_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:blue_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:blue_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:brown_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:brown_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:brown_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:brown_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:brown_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:brown_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:creative_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:cyan_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:cyan_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:cyan_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:cyan_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:cyan_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:cyan_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:gray_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:gray_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:green_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:green_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:green_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:green_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:green_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:green_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:light_blue_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:light_blue_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:light_blue_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:light_blue_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:light_gray_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:light_gray_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:light_gray_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:light_gray_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:light_gray_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:light_gray_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:lime_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:lime_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:lime_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:lime_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:lime_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:lime_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:magenta_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:magenta_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:magenta_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:magenta_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:magenta_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:magenta_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:orange_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:orange_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:orange_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:orange_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:orange_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:orange_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:pink_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:pink_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:pink_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:pink_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:pink_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:pink_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:purple_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:purple_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:purple_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:purple_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:purple_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:purple_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:red_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:red_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:red_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:red_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:red_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:red_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:white_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:white_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:white_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:white_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:white_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:white_creative_importer",
+      "required": false
+    },
+    {
+      "id": "cabletiers:yellow_creative_autocrafter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:yellow_creative_constructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:yellow_creative_destructor",
+      "required": false
+    },
+    {
+      "id": "cabletiers:yellow_creative_disk_interface",
+      "required": false
+    },
+    {
+      "id": "cabletiers:yellow_creative_exporter",
+      "required": false
+    },
+    {
+      "id": "cabletiers:yellow_creative_importer",
+      "required": false
+    },
+    {
+      "id": "chancecubes:creative_pendant",
+      "required": false
+    },
+    {
+      "id": "create:creative_blaze_cake",
+      "required": false
+    },
+    {
+      "id": "create:creative_crate",
+      "required": false
+    },
+    {
+      "id": "create:creative_fluid_tank",
+      "required": false
+    },
+    {
+      "id": "create:creative_motor",
+      "required": false
+    },
+    {
+      "id": "create:handheld_worldshaper",
+      "required": false
+    },
+    {
+      "id": "create_connected:creative_fluid_vessel",
+      "required": false
+    },
+    {
+      "id": "create_enchantment_industry:creative_bookshelf",
+      "required": false
+    },
+    {
+      "id": "create_sa:creative_filling_tank",
+      "required": false
+    },
+    {
+      "id": "createaddition:creative_energy",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:creative_autocannon_ammo_container",
+      "required": false
+    },
+    {
+      "id": "deepnullreforged:damp_null_6",
+      "required": false
+    },
+    {
+      "id": "deepnullreforged:deep_null_6",
+      "required": false
+    },
+    {
+      "id": "doggytalents:creative_canine_tracker",
+      "required": false
+    },
+    {
+      "id": "doggytalents:creative_collar",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:creative_capacitor",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:creative_op_capacitor",
+      "required": false
+    },
+    {
+      "id": "elementalcraft:creative_container",
+      "required": false
+    },
+    {
+      "id": "elementalcraft:elementpipe_creative",
+      "required": false
+    },
+    {
+      "id": "enderdrives:ender_disk_creative",
+      "required": false
+    },
+    {
+      "id": "enderdrives:ender_fluid_disk_creative",
+      "required": false
+    },
+    {
+      "id": "enderio:creative_power",
+      "required": false
+    },
+    {
+      "id": "energizedpower:creative_battery",
+      "required": false
+    },
+    {
+      "id": "energizedpower:creative_battery_box",
+      "required": false
+    },
+    {
+      "id": "energizedpower:creative_fluid_tank",
+      "required": false
+    },
+    {
+      "id": "energizedpower:creative_item_silo",
+      "required": false
+    },
+    {
+      "id": "envirocore:creative_energy_source",
+      "required": false
+    },
+    {
+      "id": "evilcraft:creative_blood_drop",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_alloying_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_combining_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_compressing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_control_circuit",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_crushing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_enriching_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_induction_cell",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_induction_provider",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_infusing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_injecting_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_logistical_transporter",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_lunar_generator",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_mechanical_pipe",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_personal_barrel",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_personal_chest",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_pressurized_tube",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_purifying_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_sawing_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_smelting_factory",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_solar_generator",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_thermodynamic_conductor",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_tier_installer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_universal_cable",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_wind_generator",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:qio_drive_creative",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:creative_builders_wand",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:creative_chest",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:creative_destruction_wand",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:creative_drum",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:creative_energy_source",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:creative_harvest",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:creative_mill",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:creative_spike",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:creative_upgrade",
+      "required": false
+    },
+    {
+      "id": "functionalstorage:creative_vending_upgrade",
+      "required": false
+    },
+    {
+      "id": "functionalstorage:max_storage_upgrade",
+      "required": false
+    },
+    {
+      "id": "hexerei:creative_waxing_kit",
+      "required": false
+    },
+    {
+      "id": "iceandfire:creative_dragon_meal",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:capacitor_creative",
+      "required": false
+    },
+    {
+      "id": "integrateddynamics:energy_battery_creative",
+      "required": false
+    },
+    {
+      "id": "justdynathings:creative_goo",
+      "required": false
+    },
+    {
+      "id": "mekanism:creative_bin",
+      "required": false
+    },
+    {
+      "id": "mekanism:creative_chemical_tank",
+      "required": false
+    },
+    {
+      "id": "mekanism:creative_energy_cube",
+      "required": false
+    },
+    {
+      "id": "mekanism:creative_fluid_tank",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_centrifuging_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_crystallizing_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_dissolving_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_lathing_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_liquifying_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_oxidizing_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_painting_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_pigment_extracting_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_planting_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_pressing_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_pressurised_reacting_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_recycling_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_replicating_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_rolling_mill_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_stamping_factory",
+      "required": false
+    },
+    {
+      "id": "mekmm:creative_washing_factory",
+      "required": false
+    },
+    {
+      "id": "mffs:infinite_power_card",
+      "required": false
+    },
+    {
+      "id": "mininggadgets:upgrade_battery_creative",
+      "required": false
+    },
+    {
+      "id": "modularrouters:creative_module",
+      "required": false
+    },
+    {
+      "id": "mysticalagradditions:creative_essence",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:creative_soulium_dagger",
+      "required": false
+    },
+    {
+      "id": "nautec:creative_energy_source",
+      "required": false
+    },
+    {
+      "id": "nautec:creative_power_source",
+      "required": false
+    },
+    {
+      "id": "neovitae:activation_crystal_creative",
+      "required": false
+    },
+    {
+      "id": "oritech:creative_storage_block",
+      "required": false
+    },
+    {
+      "id": "oritech:creative_tank_block",
+      "required": false
+    },
+    {
+      "id": "pastel:creative_ink_assortment",
+      "required": false
+    },
+    {
+      "id": "pastel:creative_particle_spawner",
+      "required": false
+    },
+    {
+      "id": "pipez:infinity_upgrade",
+      "required": false
+    },
+    {
+      "id": "pneumaticcraft:creative_compressed_iron_block",
+      "required": false
+    },
+    {
+      "id": "pneumaticcraft:creative_compressor",
+      "required": false
+    },
+    {
+      "id": "pneumaticcraft:creative_upgrade",
+      "required": false
+    },
+    {
+      "id": "powah:energy_cell_creative",
+      "required": false
+    },
+    {
+      "id": "psi:cad_assembly_creative",
+      "required": false
+    },
+    {
+      "id": "quarryplus:creative_generator",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:black_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:blue_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:brown_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:creative_fluid_storage_block",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:creative_fluid_storage_disk",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:creative_portable_grid",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:creative_range_upgrade",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:creative_storage_block",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:creative_storage_disk",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:creative_wireless_autocrafting_monitor",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:creative_wireless_grid",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:cyan_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:gray_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:green_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:light_gray_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:lime_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:magenta_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:orange_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:pink_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:purple_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:red_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:white_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:yellow_creative_controller",
+      "required": false
+    },
+    {
+      "id": "refinedstorage_mekanism_integration:creative_chemical_storage_block",
+      "required": false
+    },
+    {
+      "id": "refinedstorage_mekanism_integration:creative_chemical_storage_disk",
+      "required": false
+    },
+    {
+      "id": "refinedstorage_quartz_arsenal:creative_wireless_crafting_grid",
+      "required": false
+    },
+    {
+      "id": "refinedtypes:creative_energy_storage_block",
+      "required": false
+    },
+    {
+      "id": "refinedtypes:creative_energy_storage_disk",
+      "required": false
+    },
+    {
+      "id": "refinedtypes:creative_soul_storage_block",
+      "required": false
+    },
+    {
+      "id": "refinedtypes:creative_soul_storage_disk",
+      "required": false
+    },
+    {
+      "id": "refinedtypes:creative_source_storage_block",
+      "required": false
+    },
+    {
+      "id": "refinedtypes:creative_source_storage_disk",
+      "required": false
+    },
+    {
+      "id": "replication:creative_matter_tank",
+      "required": false
+    },
+    {
+      "id": "replication:creative_memory_chip",
+      "required": false
+    },
+    {
+      "id": "rftoolspower:dimensionalcell_creative",
+      "required": false
+    },
+    {
+      "id": "rftoolsutility:creative_screen",
+      "required": false
+    },
+    {
+      "id": "roots:creative_pouch",
+      "required": false
+    },
+    {
+      "id": "roots:creative_staff",
+      "required": false
+    },
+    {
+      "id": "tempad:creative_chronometer",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:creative_flux_sponge",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:creative_node_placer",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:jar_creative",
+      "required": false
+    },
+    {
+      "id": "thaumaturgicwonders:creative_essentia_jar",
+      "required": false
+    },
+    {
+      "id": "titanium:creative_fe_generator",
+      "required": false
+    },
+    {
+      "id": "totemic:ceremony_cheat",
+      "required": false
+    },
+    {
+      "id": "totemic:creative_medicine_bag",
+      "required": false
+    },
+    {
+      "id": "universalgrid:creative_wireless_universal_grid",
+      "required": false
+    },
+    {
+      "id": "woot_revived:creative_power",
+      "required": false
+    },
+    {
+      "id": "woot_revived:creative_tank",
+      "required": false
+    },
+    {
+      "id": "xycraft_machines:creative_cell",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alltheores:molten_lead",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_lead",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_lead",
+      "required": false
+    }
+  ]
+}

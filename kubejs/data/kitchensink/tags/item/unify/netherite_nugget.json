@@ -2,6 +2,14 @@
   "replace": false,
   "values": [
     {
+      "id": "createdeco:netherite_nugget",
+      "required": false
+    },
+    {
+      "id": "cyclic:netherite_nugget",
+      "required": false
+    },
+    {
       "id": "immersiveengineering:nugget_netherite",
       "required": false
     },

@@ -1,0 +1,10 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "tag": "c:ingots/silver"
+  },
+  "output": {
+    "item": "alltheores:silver_plate",
+    "count": 1
+  }
+}

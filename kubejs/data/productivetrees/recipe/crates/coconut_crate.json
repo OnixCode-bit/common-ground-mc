@@ -3,10 +3,10 @@
   "category": "misc",
   "key": {
     "#": {
-      "tag": "c:fruits/coconut"
+      "item": "productivetrees:coconut"
     },
     "R": {
-      "tag": "kitchensink:unify/coconut"
+      "item": "productivetrees:coconut"
     }
   },
   "pattern": [

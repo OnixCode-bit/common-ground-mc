@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ],
+  "type": "synergy:machine/casting_factory",
+  "consume_item": false,
+  "energy": 500,
+  "input_fluid": {
+    "amount": 90,
+    "fluid": "alltheores:molten_gold"
+  },
+  "input_item": {
+    "count": 1,
+    "item": "synergy:ingot_mold"
+  },
+  "output": {
+    "count": 1,
+    "id": "minecraft:gold_ingot"
+  },
+  "ticks": 10
+}

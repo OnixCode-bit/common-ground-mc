@@ -6,6 +6,10 @@
       "required": false
     },
     {
+      "id": "alltheores:constantan_rod",
+      "required": false
+    },
+    {
       "id": "alltheores:copper_rod",
       "required": false
     },
@@ -15,6 +19,22 @@
     },
     {
       "id": "alltheores:gold_rod",
+      "required": false
+    },
+    {
+      "id": "alltheores:lead_rod",
+      "required": false
+    },
+    {
+      "id": "alltheores:nickel_rod",
+      "required": false
+    },
+    {
+      "id": "alltheores:silver_rod",
+      "required": false
+    },
+    {
+      "id": "alltheores:uranium_rod",
       "required": false
     }
   ]

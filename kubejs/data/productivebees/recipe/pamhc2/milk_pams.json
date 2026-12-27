@@ -2,12 +2,12 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     {
-      "tag": "kitchensink:unify/milk_bottle"
+      "item": "productivebees:milk_bottle"
     }
   ],
   "result": {
     "id": "pamhc2foodcore:freshmilkitem",
-    "count": 2
+    "count": 1
   },
   "neoforge:conditions": [
     {

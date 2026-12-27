@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GG",
+    "GG"
+  ],
+  "key": {
+    "G": [
+      {
+        "item": "pastel:moonstone_block"
+      }
+    ]
+  },
+  "result": {
+    "id": "pastel:polished_moonstone_block",
+    "count": 4
+  }
+}

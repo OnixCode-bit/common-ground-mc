@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "conveyor",
+  "category": "redstone",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "bbb"
+  ],
+  "key": {
+    "a": {
+      "item": "technolith:refined_carbon"
+    },
+    "b": {
+      "item": "alltheores:steel_ingot"
+    },
+    "c": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "technolith:conveyor",
+    "count": 4
+  }
+}

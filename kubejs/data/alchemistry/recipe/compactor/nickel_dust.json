@@ -2,7 +2,7 @@
   "type": "alchemistry:compactor",
   "group": "alchemistry:compactor",
   "input": {
-    "count": 16,
+    "count": 34,
     "ingredient": {
       "item": "chemlib:nickel"
     }

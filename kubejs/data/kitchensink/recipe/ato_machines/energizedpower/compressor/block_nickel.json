@@ -1,0 +1,10 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "tag": "c:storage_blocks/nickel"
+  },
+  "output": {
+    "item": "alltheores:nickel_plate",
+    "count": 9
+  }
+}

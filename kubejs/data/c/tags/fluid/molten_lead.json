@@ -1,0 +1,29 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alltheores:molten_lead",
+      "required": false
+    },
+    {
+      "id": "alltheores:flowing_molten_lead",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:flowing_molten_lead",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_lead",
+      "required": false
+    },
+    {
+      "id": "productivemetalworks:molten_lead",
+      "required": false
+    },
+    {
+      "id": "synergy:molten_lead_source",
+      "required": false
+    }
+  ]
+}
