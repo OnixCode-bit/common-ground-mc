@@ -7,7 +7,7 @@
 | [\[ESC\] Extra Special Core](https://www.curseforge.com/minecraft/mc-mods/esc-extra-special-core) | `extraspecialcore-2.1.1-1.21.1-neoforge.jar` |
 | [\[ESH\] Extra Special Hub](https://www.curseforge.com/minecraft/mc-mods/esh-extra-special-hub) | `extraspecialhub-1.0.1+1.21.1-neoforge.jar` |
 | [\[ESL\] Extra Special LIB](https://www.curseforge.com/minecraft/mc-mods/esl-extra-special-lib) | `extraspeciallib-1.2.0+1.21.1-neoforge.jar` |
-| [\[Let's Do\] Foundation](https://www.curseforge.com/minecraft/mc-mods/lets-do-foundation) | `letsdo-foundation-neoforge-1.1.4.jar` |
+| [\[Let's Do\] Foundation](https://www.curseforge.com/minecraft/mc-mods/lets-do-foundation) | `letsdo-foundation-neoforge-1.1.5.jar` |
 | [\[Let's Do\] HerbalBrews](https://www.curseforge.com/minecraft/mc-mods/lets-do-herbal-brews) | `letsdo-herbalbrews-neoforge-1.1.4.jar` |
 | [\[Let's Do\] Meadow](https://www.curseforge.com/minecraft/mc-mods/lets-do-meadow) | `letsdo-meadow-neoforge-1.4.13.jar` |
 | [\[Let's Do\] Vinery](https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery) | `letsdo-vinery-neoforge-1.5.7.jar` |
@@ -64,7 +64,7 @@
 | [AllTheLeaks (Memory Leak Fix)](https://www.curseforge.com/minecraft/mc-mods/alltheleaks) | `alltheleaks-1.1.16-1.21.1-neoforge.jar` |
 | [Allthemodium](https://www.curseforge.com/minecraft/mc-mods/allthemodium) | `allthemodium-3.2.1_mc_1.21.1.jar` |
 | [Almanac Lib](https://www.curseforge.com/minecraft/mc-mods/almanac-lib) | `almanac-neoforge-1.21.1-1.26.11.1.jar` |
-| [Almost Unified](https://www.curseforge.com/minecraft/mc-mods/almostunified) | `almostunified-neoforge-1.21.1-1.5.0.jar` |
+| [Almost Unified](https://www.curseforge.com/minecraft/mc-mods/almostunified) | `almostunified-neoforge-1.21.1-1.5.1.jar` |
 | [Alternate Current](https://www.curseforge.com/minecraft/mc-mods/alternate-current) | `alternate_current-mc1.21-1.9.0.jar` |
 | [Amendments](https://www.curseforge.com/minecraft/mc-mods/amendments) | `amendments-1.21-2.3.7-neoforge.jar` |
 | [Ancient Iron](https://www.curseforge.com/minecraft/mc-mods/wolfs-ancient-iron) | `wolfsancientiron-1.1.2-1.21.1.jar` |
@@ -652,7 +652,7 @@
 | [Lootr Liaison](https://www.curseforge.com/minecraft/mc-mods/lootr-liaison) | `lootr_liaison-1.3.1-1.21.1-neoforge.jar` |
 | [Lootr More Compat](https://www.curseforge.com/minecraft/mc-mods/lootr-more-compat) | `lootr_more_compat-1.21.1-neoforge-1.1.0.jar` |
 | [Lost Souls](https://www.curseforge.com/minecraft/mc-mods/lost-souls) | `lostsouls-1.21-5.0.2.jar` |
-| [Lucid Advancements](https://www.curseforge.com/minecraft/mc-mods/lucid-advancements) | `lucidadvancements-neoforge-1.21-1.2.21.jar` |
+| [Lucid Advancements](https://www.curseforge.com/minecraft/mc-mods/lucid-advancements) | `lucidadvancements-neoforge-1.21-1.2.3.jar` |
 | [Lucky's Spelunker's Charm II](https://www.curseforge.com/minecraft/mc-mods/spelunkers-charm-ii) | `spelunkers_charm-5.1.0.jar` |
 | [Luggage](https://www.curseforge.com/minecraft/mc-mods/luggage) | `luggage-1.21-1.6.12.jar` |
 | [Luminax](https://www.curseforge.com/minecraft/mc-mods/luminax) | `luminax-1.3.1_neoforge_1.21.1.jar` |

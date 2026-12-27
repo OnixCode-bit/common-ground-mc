@@ -7,12 +7,13 @@
         "primary": true
       }
     ],
-    "recommendedRam": 14336
+    "recommendedRam": 16384,
+    "javaVersion": 25
   },
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Common Ground",
-  "version": "0.7.1",
+  "version": "0.7.1b",
   "author": "OnixCode-bit",
   "files": [
     {
@@ -267,7 +268,7 @@
     },
     {
       "projectID": 633823,
-      "fileID": 10435418,
+      "fileID": 10655828,
       "required": true
     },
     {
@@ -3022,7 +3023,7 @@
     },
     {
       "projectID": 1733606,
-      "fileID": 10631758,
+      "fileID": 10649968,
       "required": true
     },
     {
@@ -3197,7 +3198,7 @@
     },
     {
       "projectID": 1583668,
-      "fileID": 9131809,
+      "fileID": 10650274,
       "required": true
     },
     {

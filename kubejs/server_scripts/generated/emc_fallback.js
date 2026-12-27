@@ -8918,7 +8918,6 @@ const KS_EMC_FALLBACK = {
   "animusnv:willful_stone_white": 92,
   "animusnv:willful_stone_yellow": 92,
   "apotheosis:boss_summoner": 8192,
-  "apotheosis:gem": 8192,
   "apotheosis:sigil_of_malice": 8192,
   "apotheosis:sigil_of_supremacy": 8192,
   "apotheosis:spawner_chain": 8192,

@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": {
+    "type": "neoforge:not",
+    "value": "#kitchensink:spawns/arid"
+  },
+  "entity_types": [
+    "born_in_chaos_v1:skeleton_demoman",
+    "born_in_chaos_v1:skeleton_thrasher"
+  ]
+}

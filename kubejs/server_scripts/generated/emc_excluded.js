@@ -354,6 +354,8 @@ const KS_EMC_EXCLUDED = [
   'tempad:chronon_battery',
   'tempad:chronon_cell',
 
+  'apotheosis:gem',
+
   'appliedcreate:creative_stress_cell',
   'evolvedmekanism:alloy_creative',
   'evolvedmekanism:block_alloy_creative',

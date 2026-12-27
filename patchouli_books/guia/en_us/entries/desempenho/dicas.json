@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(li)$(bold)RAM$(): 14 GB allocated (10 GB minimum), on a computer with 16 GB or more. Set it in the launcher slider.$(li)$(bold)Render distance$(): the setting that weighs the most; lower it first if FPS drops.$(li)$(bold)Shaders$(): optional. Iris is included, but none is on by default."
+      "text": "$(li)$(bold)RAM$(): 16 GB allocated, on a computer with 32 GB. If yours has 16 GB, set the launcher slider to 10 GB.$(li)$(bold)Java$(): 25. The CurseForge app picks it for you; on other launchers, select it yourself.$(li)$(bold)Render distance$(): the setting that weighs the most; lower it first if FPS drops.$(li)$(bold)Shaders$(): optional. Iris is included, but none is on by default."
     },
     {
       "type": "patchouli:text",

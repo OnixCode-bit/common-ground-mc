@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "mob": ["vampirism:vampire", "vampirism:advanced_vampire"],
+    "spawntype": "natural",
+    "biome": "vampirism:vampire_forest",
+    "result": "default"
+  },
+  {
+    "mob": ["vampirism:vampire", "vampirism:advanced_vampire"],
+    "spawntype": "natural",
+    "random": 0.999,
+    "result": "deny"
+  }
+]

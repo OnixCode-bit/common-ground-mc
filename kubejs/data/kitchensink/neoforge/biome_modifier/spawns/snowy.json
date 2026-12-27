@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": {
+    "type": "neoforge:not",
+    "value": "#kitchensink:spawns/snowy"
+  },
+  "entity_types": [
+    "born_in_chaos_v1:krampus",
+    "born_in_chaos_v1:krampus_henchman",
+    "merrymaking:christmas_creeper"
+  ]
+}

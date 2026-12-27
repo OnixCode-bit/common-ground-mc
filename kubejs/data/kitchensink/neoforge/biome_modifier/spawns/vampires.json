@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": {
+    "type": "neoforge:not",
+    "value": "#kitchensink:spawns/vampires"
+  },
+  "entity_types": [
+    "vampirism:advanced_vampire",
+    "vampirism:vampire"
+  ]
+}

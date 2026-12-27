@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": {
+    "type": "neoforge:not",
+    "value": "#kitchensink:spawns/eastern"
+  },
+  "entity_types": [
+    "iss_magicfromtheeast:jiangshi"
+  ]
+}

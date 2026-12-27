@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": {
+    "type": "neoforge:not",
+    "value": "#kitchensink:spawns/insects"
+  },
+  "entity_types": [
+    "born_in_chaos_v1:bloody_gadfly",
+    "born_in_chaos_v1:corpse_fly",
+    "born_in_chaos_v1:swarmer"
+  ]
+}
