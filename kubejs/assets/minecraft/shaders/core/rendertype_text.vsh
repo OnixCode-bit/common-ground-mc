@@ -37,6 +37,11 @@ void main() {
             color.rgb = vec3(94.0, 107.0, 134.0) / 255.0;
         } else if (is(color.rgb, vec3(65.0, 63.0, 84.0)) || is(color.rgb, vec3(64.0, 64.0, 96.0))) {    // 0x413F54 AE2, 0x404060 PneumaticCraft
             color.rgb = vec3(201.0, 214.0, 238.0) / 255.0;
+        } else if (Position.z < 390.0 && (is(color.rgb, vec3(44.0, 44.0, 44.0)) || is(color.rgb, vec3(50.0, 50.0, 50.0)) || is(color.rgb, vec3(60.0, 60.0, 60.0))
+                || is(color.rgb, vec3(68.0, 68.0, 68.0)) || is(color.rgb, vec3(42.0, 38.0, 43.0)))) {
+            // 0x2C2C2C Sophisticated Storage, 0x323232 Pastel, 0x3C3C3C Technolith, 0x444444 Powah, 0x2A262B Ad Astra. Grays that are mostly the
+            // shadow of a light text (0x373737, 0x333333, 0x303030, 0x2A2A2A) must stay out: the shadow would be as light as the text.
+            color.rgb = vec3(201.0, 214.0, 238.0) / 255.0;
         } else if (Position.z < 390.0 && (is(color.rgb, vec3(85.0, 85.0, 85.0)) || is(color.rgb, vec3(80.0, 80.0, 80.0)))) {
             color.rgb = vec3(148.0, 163.0, 184.0) / 255.0;      // 0x555555 and 0x505050, secondary labels; tooltips (z 400) keep theirs
         } else if (FogColor.a < -2.5 && is(color.rgb, vec3(32.0, 32.0, 32.0))) {      // 0x202020, Mekanism headings

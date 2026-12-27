@@ -2,6 +2,7 @@ key_crafting_on_a_stick.key.open_curios:key.keyboard.unknown:NONE
 key_framedblocks.key.update_cull:key.keyboard.unknown:NONE
 key_gnetum.config.keyMapping:key.keyboard.unknown:NONE
 key_iris.keybind.reload:key.keyboard.insert:NONE
+key_iris.keybind.toggleShaders:key.keyboard.unknown:NONE
 key_justdirethings.key.toggle_tool:key.keyboard.d:ALT
 key_justzoom.keybinds.keybind.open_options:key.keyboard.unknown:NONE
 key_justzoom.keybinds.keybind.zoom:key.keyboard.y:SHIFT

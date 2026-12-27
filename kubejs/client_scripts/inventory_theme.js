@@ -83,13 +83,9 @@ const KS_INV_TICK = (r, g, b) => r === 55 ? 0x5E6B86 : -1
 const KS_INV_TWEAKS = (r, g, b) => r !== g || g !== b || r === 0 || r > 230 ? -1 : r < 64 ? 0x162238 : r < 100 ? 0x1B2A48 : r < 160 ? 0x23385C : 0x4A6FA8
 const KS_INV_EDGE = r => r < 80 ? 0x070B14 : 0x4A6FA8
 
-const KS_INV_CELLS = [[2, 0], [4, 0], [6, 0], [11, 0], [13, 0], [2, 1], [10, 3], [0, 4], [1, 4], [2, 5], [4, 5], [1, 6], [2, 6], [3, 6], [12, 6], [14, 6], [0, 7]]
-  .map(cell => [cell[0] * 16, cell[1] * 16, 16, 16]).concat([[12, 144, 51, 12], [0, 156, 12, 12], [48, 156, 12, 12]])
-
 const KS_INV_TB = (file, cells) => ({ mod: 'travelersbackpack', texture: `travelersbackpack:textures/gui/${file}.png`, screens: 'travelersbackpack', cells: cells, rule: KS_INV_WOOD })
 const KS_INV_PAINT = [
   { mod: 'craftingtweaks', texture: 'craftingtweaks:gui.png', screens: '', cells: [[0, 0, 112, 155]], rule: KS_INV_TWEAKS },
-  { mod: 'sophisticatedcore', texture: 'sophisticatedcore:textures/gui/icons.png', screens: '', cells: KS_INV_CELLS, rule: KS_INV_LIGHTEN },
   { mod: 'extremesoundmuffler', texture: 'extremesoundmuffler:textures/gui/dark/icons.png', screens: '', cells: [[133, 48, 9, 9]], rule: KS_INV_SPEAKER, edge: [132, 47, 11, 11] },
   { mod: 'apothic_enchanting', texture: 'apothic_enchanting:textures/gui/enchanting_table.png', screens: 'apothic_enchanting', cells: [[0, 0, 203, 197], [148, 199, 108, 57]], rule: KS_INV_WOOD },
   { mod: 'extradelight', texture: 'extradelight:textures/gui/styleable.png', screens: 'extradelight.gui.Styleable', cells: [[0, 0, 256, 256]], rule: KS_INV_WOOD },

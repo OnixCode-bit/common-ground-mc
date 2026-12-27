@@ -304,7 +304,7 @@
 | [Curios Performance Fix](https://www.curseforge.com/minecraft/mc-mods/curios-performance-fix) | `curios-performance-fix-1.0.5-neoforge-1.21.1.jar` |
 | [Curious Armor Stands](https://www.curseforge.com/minecraft/mc-mods/curious-armor-stands) | `curious_armor_stands-8.0.1.jar` |
 | [Cyclic](https://www.curseforge.com/minecraft/mc-mods/cyclic) | `cyclic-1.21.1-1.14.2.jar` |
-| [Cyclops Core](https://www.curseforge.com/minecraft/mc-mods/cyclops-core) | `cyclopscore-1.21.1-neoforge-1.31.0.jar` |
+| [Cyclops Core](https://www.curseforge.com/minecraft/mc-mods/cyclops-core) | `cyclopscore-1.21.1-neoforge-1.31.1.jar` |
 | [Dank Storage](https://www.curseforge.com/minecraft/mc-mods/dank-storage) | `dankstorage-neoforge-1.21.1-20.jar` |
 | [Dark Doppelganger : Iron's Spells and Spellbooks Addon](https://www.curseforge.com/minecraft/mc-mods/dark-doppelganger) | `darkdoppelganger-4.6.0-1.21.1.jar` |
 | [Dark Utilities](https://www.curseforge.com/minecraft/mc-mods/dark-utilities) | `darkutils-neoforge-1.21.1-21.1.1.jar` |
@@ -674,7 +674,7 @@
 | [Mama's Herbs and Harvest](https://www.curseforge.com/minecraft/mc-mods/mamas-herbs-and-harvest) | `herbsandharvest-1.21.1-30.jar` |
 | [Mama's Merrymaking - A Minecraft Christmas and Winter Holiday Mod](https://www.curseforge.com/minecraft/mc-mods/maidens-merry-making) | `merrymaking-1.21.1-20.jar` |
 | [Max Health Fix](https://www.curseforge.com/minecraft/mc-mods/max-health-fix) | `maxhealthfix-neoforge-1.21.1-21.1.4.jar` |
-| [McJtyLib](https://www.curseforge.com/minecraft/mc-mods/mcjtylib) | `mcjtylib-1.21-9.0.23.jar` |
+| [McJtyLib](https://www.curseforge.com/minecraft/mc-mods/mcjtylib) | `mcjtylib-1.21-9.0.24.jar` |
 | [ME Requester](https://www.curseforge.com/minecraft/mc-mods/merequester) | `merequester-neoforge-1.21.1-1.5.1.jar` |
 | [Measurements](https://www.curseforge.com/minecraft/mc-mods/measurements) | `Measurements-neoforge-1.21.1-3.0.3.jar` |
 | [Medieval Buildings - New Structures!](https://www.curseforge.com/minecraft/mc-mods/medieval-buildings) | `medieval_buildings-1.21.1-1.1.1-neoforge.jar` |
@@ -904,10 +904,10 @@
 | [RFTools Base](https://www.curseforge.com/minecraft/mc-mods/rftools-base) | `rftoolsbase-1.21-6.0.15.jar` |
 | [RFTools Builder](https://www.curseforge.com/minecraft/mc-mods/rftools-builder) | `rftoolsbuilder-1.21-7.0.11.jar` |
 | [RFTools Control](https://www.curseforge.com/minecraft/mc-mods/rftools-control) | `rftoolscontrol-1.21-8.0.5.jar` |
-| [RFTools Dimensions](https://www.curseforge.com/minecraft/mc-mods/rftools-dimensions) | `rftoolsdim-1.21-12.1.2.jar` |
-| [RFTools Power](https://www.curseforge.com/minecraft/mc-mods/rftools-power) | `rftoolspower-1.21-7.0.9.jar` |
-| [RFTools Storage](https://www.curseforge.com/minecraft/mc-mods/rftools-storage) | `rftoolsstorage-1.21-6.0.6.jar` |
-| [RFTools Utility](https://www.curseforge.com/minecraft/mc-mods/rftools-utility) | `rftoolsutility-1.21-7.0.16.jar` |
+| [RFTools Dimensions](https://www.curseforge.com/minecraft/mc-mods/rftools-dimensions) | `rftoolsdim-1.21-12.1.3.jar` |
+| [RFTools Power](https://www.curseforge.com/minecraft/mc-mods/rftools-power) | `rftoolspower-1.21-7.0.10.jar` |
+| [RFTools Storage](https://www.curseforge.com/minecraft/mc-mods/rftools-storage) | `rftoolsstorage-1.21-6.0.7.jar` |
+| [RFTools Utility](https://www.curseforge.com/minecraft/mc-mods/rftools-utility) | `rftoolsutility-1.21-7.0.17.jar` |
 | [Rhino](https://www.curseforge.com/minecraft/mc-mods/rhino) | `rhino-2101.2.7-build.85.jar` |
 | [Ritchie's Projectile Library](https://www.curseforge.com/minecraft/mc-mods/ritchies-projectile-library) | `ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar` |
 | [Roots 4](https://www.curseforge.com/minecraft/mc-mods/roots) | `roots-4.0.0.34-alpha.jar` |
@@ -963,13 +963,13 @@
 | [Sodium/Embeddium Options Mod Compat](https://www.curseforge.com/minecraft/mc-mods/sodium-embeddium-options-mod-compat) | `sodium_options_mod_compat-2.0.0-1.21.1-neoforge.jar` |
 | [Somake Spells - Iron's Spells Addon](https://www.curseforge.com/minecraft/mc-mods/somake-spells-irons-spells-addon) | `somakespells-1.1.0-1.21.1.jar` |
 | [Sophisticated ATM Tiers](https://www.curseforge.com/minecraft/mc-mods/sophisticated-atm-tiers) | `sophisticatedatm-1.21.1-0.5.0.jar` |
-| [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | `sophisticatedbackpacks-1.21.1-3.26.27.2292.jar` |
+| [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | `sophisticatedbackpacks-1.21.1-3.26.28.2310.jar` |
 | [Sophisticated Backpacks : Iron Jetpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-iron-jetpacks) | `sb_iron_jetpacks-neoforge-1.0.1-1.21.1.jar` |
 | [Sophisticated Backpacks Create Integration](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-create-integration) | `sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar` |
 | [Sophisticated Backpacks RS Bridge \| Quick Deposit into Refined Storage Networks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-rs-bridge-quick-deposit) | `backpackrs-1.0.0+mc1.21.1-neoforge.jar` |
 | [Sophisticated Backpacks: Ars Compat   \|   Sophisticated Backpacks Ars-Nouveau Compatibility](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-ars-compat-sophisticated) | `arssophisticatedcompat-0.3.0.jar` |
 | [Sophisticated Backpacks: Digital Storage (AE2, RS, TOMS, SCC,  ID)](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-digital-storage-expansion) | `sophisticated_backpacks_digital_storages_expansion-0.12.0-beta.1-1.21.1-neoforge.jar` |
-| [Sophisticated Core](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | `sophisticatedcore-1.21.1-1.5.53.2551.jar` |
+| [Sophisticated Core](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | `sophisticatedcore-1.21.1-1.5.54.2555.jar` |
 | [Sophisticated Inventory Interactions](https://www.curseforge.com/minecraft/mc-mods/sophisticated-inventory-interactions) | `sophisticatedinventoryinteractions-1.21.1-0.1.17.241.jar` |
 | [Sophisticated Item Actions](https://www.curseforge.com/minecraft/mc-mods/sophisticated-item-actions) | `sophisticateditemactions-1.21.1-0.5.20.451.jar` |
 | [Sophisticated JEI Index](https://www.curseforge.com/minecraft/mc-mods/sophisticated-jei-index) | `sophisticated_jei_index-1.2.5-1.21.1.jar` |
@@ -1100,7 +1100,7 @@
 | [Woot Revived](https://www.curseforge.com/minecraft/mc-mods/woot-revived) | `woot-revived-21.1.1.13-kjs.jar` |
 | [Worldsure](https://www.curseforge.com/minecraft/mc-mods/worldsure) | `worldsure-neoforge-1.0.0-1.21.1.jar` |
 | [Wyrmroost](https://www.curseforge.com/minecraft/mc-mods/wyrmroost) | `wyrmroost-1.4.1.jar` |
-| [XNet](https://www.curseforge.com/minecraft/mc-mods/xnet) | `xnet-1.21-7.0.10.jar` |
+| [XNet](https://www.curseforge.com/minecraft/mc-mods/xnet) | `xnet-1.21-7.0.11.jar` |
 | [XNet Gases](https://www.curseforge.com/minecraft/mc-mods/xnet-gases) | `xnetgases-1.21.1-6.0.2.jar` |
 | [XP Tome](https://www.curseforge.com/minecraft/mc-mods/xp-tome) | `xptome-1.21.1-2.4.jar` |
 | [Xtones Reworked](https://www.curseforge.com/minecraft/mc-mods/xtones-reworked) | `xtonesreworked-1.1.1-1.21.1.jar` |
