@@ -109,7 +109,7 @@ element {
 element {
   element_type = text_v2
   instance_identifier = ks_footer
-  source = Common Ground v0.6.4 · {"placeholder":"loadedmods"} mods%n%Minecraft {"placeholder":"mcversion"} · {"placeholder":"loadername"} {"placeholder":"loaderver"}
+  source = Common Ground v0.7.0 · {"placeholder":"loadedmods"} mods%n%Minecraft {"placeholder":"mcversion"} · {"placeholder":"loadername"} {"placeholder":"loaderver"}
   source_mode = direct
   markdown_style_text_color = #94A3B8
   x = 4
